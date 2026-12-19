@@ -39,3 +39,12 @@ def test_solve_optional_linear_perturbation_action():
     assert render_command(row).provenance == {"Action": "omitted"}
     assert render_command(row, {"Action": "ELFORM"}).text == "SOLVE,ELFORM\n"
     assert not render_command(row, {"Action": "OTHER"}).ready
+
+
+def test_allsel_documented_defaults_and_choices():
+    commands = load_pack("mechanical-apdl", "25.2")["commands"]
+    row = next(item for item in commands if item["command_path"] == "ALLSEL")
+    assert render_command(row).text == "ALLSEL,ALL,ALL\n"
+    result = render_command(row, {"LabT": "BELOW", "Entity": "AREA"})
+    assert result.text == "ALLSEL,BELOW,AREA\n"
+    assert not render_command(row, {"Entity": "UNKNOWN"}).ready
