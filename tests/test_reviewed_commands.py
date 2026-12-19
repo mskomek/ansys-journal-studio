@@ -12,9 +12,9 @@ from ansys_journal_studio.core.commands.reviewed import apply_reviewed
 def test_reviewed_fluent_paths_keep_unknown_signatures():
     rows = load_pack("fluent", "25.2")["commands"]
     reviewed = [row for row in rows if row["verification_status"] == "documented"]
-    assert len(reviewed) == 96
-    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 91
-    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 5
+    assert len(reviewed) == 112
+    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 95
+    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 17
     assert sum(row["kind"] == "menu" for row in reviewed) == 11
     assert all(row["parameter_status"] == "unknown" and not render_command(row).ready
                for row in reviewed)
@@ -25,6 +25,8 @@ def test_reviewed_fluent_paths_keep_unknown_signatures():
     }
     method = next(row for row in reviewed if row["command_path"].endswith("/remove-slivers/method"))
     assert method["extensions"]["documented_default_token"] == "fast"
+    shared = next(row for row in rows if row["command_path"] == "/file/read-case")
+    assert shared["mode_scope"] == "unknown"
 
 
 def test_overlay_rejects_wrong_path_and_preserves_input():

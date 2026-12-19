@@ -19,6 +19,15 @@ CHAPTERS = {
         "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html"
     ),
 }
+FILE_CHAPTERS = {
+    "meshing": (
+        "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/"
+        "tgd_tcl_tui_file.html"
+    ),
+    "solution": (
+        "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html"
+    ),
+}
 
 
 class HeadingParser(HTMLParser):
@@ -57,15 +66,15 @@ class HeadingParser(HTMLParser):
 
 class ChapterRedirectGuard(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if newurl not in CHAPTERS.values():
+        if newurl not in {*CHAPTERS.values(), *FILE_CHAPTERS.values()}:
             raise ValueError("unexpected source redirect")
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch_chapters():
+def fetch_chapters(selected=CHAPTERS):
     opener = urllib.request.build_opener(ChapterRedirectGuard())
     chapters = {}
-    for mode, url in CHAPTERS.items():
+    for mode, url in selected.items():
         with opener.open(url, timeout=40) as response:
             raw = response.read()
         parser = HeadingParser()
@@ -96,12 +105,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--packet", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--chapter", choices=("mesh", "file"), default="mesh")
     args = parser.parse_args()
     packet = json.loads(args.packet.read_text(encoding="utf-8"))
     scope = packet["scope"]
     if scope["product_id"] != "fluent" or scope["version_id"] != "25.2" or scope["language"] != "tui":
         parser.error("only Fluent 25.2 TUI packets are supported")
-    chapters = fetch_chapters()
+    chapters = fetch_chapters(FILE_CHAPTERS if args.chapter == "file" else CHAPTERS)
     report = {"packet_id": packet["packet_id"], "release": "25.2",
               "accessed_utc": datetime.now(timezone.utc).isoformat(),
               "sources": {mode: {k: v for k, v in chapter.items() if k != "headings"}

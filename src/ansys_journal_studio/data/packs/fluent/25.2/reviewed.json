@@ -16,6 +16,22 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
       "accessed_utc": "2026-12-19",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-meshing-file",
+      "release": "25.2",
+      "title": "Fluent Text Command List, Part II, Chapter 6",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_file.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-solution-file",
+      "release": "25.2",
+      "title": "Fluent Text Command List, Part III, Chapter 5",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -802,6 +818,134 @@
       "mode_scope": "meshing",
       "source_id": "fluent-25r2-meshing-mesh",
       "locator": "Part II, Chapter 8, mesh/tet/delete-virtual-cells"
+    },
+    {
+      "command_id": "fluent.tui.d5d0912bf998",
+      "command_path": "/file/read-case-data",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/read-case-data"
+    },
+    {
+      "command_id": "fluent.tui.7fd5f09073df",
+      "command_path": "/file/read-data",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/read-data"
+    },
+    {
+      "command_id": "fluent.tui.a997c184e0f0",
+      "command_path": "/file/read-mesh",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-file",
+      "locator": "Part II, Chapter 6, file/read-mesh"
+    },
+    {
+      "command_id": "fluent.tui.17c49df1ba35",
+      "command_path": "/file/read-profile",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/read-profile"
+    },
+    {
+      "command_id": "fluent.tui.749d03692042",
+      "command_path": "/file/read-case-info",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/read-case-info"
+    },
+    {
+      "command_id": "fluent.tui.b25e61c08ddc",
+      "command_path": "/file/read-case-lightweight",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/read-case-lightweight"
+    },
+    {
+      "command_id": "fluent.tui.64d41d42d8fe",
+      "command_path": "/file/read-boundary-mesh",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-file",
+      "locator": "Part II, Chapter 6, file/read-boundary-mesh"
+    },
+    {
+      "command_id": "fluent.tui.1d204961f804",
+      "command_path": "/file/read-options",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-file",
+      "locator": "Part II, Chapter 6, file/read-options"
+    },
+    {
+      "command_id": "fluent.tui.08b4dad82107",
+      "command_path": "/file/read-settings",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/read-settings"
+    },
+    {
+      "command_id": "fluent.tui.ef503a74b3c2",
+      "command_path": "/file/write-case-data",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/write-case-data"
+    },
+    {
+      "command_id": "fluent.tui.a77cea2a5f6e",
+      "command_path": "/file/write-data",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/write-data"
+    },
+    {
+      "command_id": "fluent.tui.ae392a10577d",
+      "command_path": "/file/write-mesh",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-file",
+      "locator": "Part II, Chapter 6, file/write-mesh"
+    },
+    {
+      "command_id": "fluent.tui.a4799a3173cf",
+      "command_path": "/file/write-profile",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/write-profile"
+    },
+    {
+      "command_id": "fluent.tui.d66b2d6d0bab",
+      "command_path": "/file/write-boundary-mesh",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/write-boundary-mesh"
+    },
+    {
+      "command_id": "fluent.tui.2b0856bb5490",
+      "command_path": "/file/write-cleanup-script",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/write-cleanup-script"
+    },
+    {
+      "command_id": "fluent.tui.7f2c5c4e1c44",
+      "command_path": "/file/write-field-functions",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/write-field-functions"
     }
   ]
 }
