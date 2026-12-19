@@ -18,3 +18,19 @@ The deterministic [packet index](research-packet-index.json) covers 5,044
 records in 159 packets across Fluent and MAPDL. It is planning evidence only.
 Generate a packet using `python scripts/plan_command_research.py --packet
 <packet-id> --out <scratch-file>`. Source verification remains BLOCKED.
+
+## Local continuation
+
+Children `413c504`, `46ebedf`, and `0b0b2f1` add structural response
+checks, public prompt generation and a hash-bound manual field-review ledger.
+They perform no network access or production promotion.
+
+Child `960f9d0` compares the catalog with the locally installed 25.2 Fluent
+GUI help XML. The source is
+`commonfiles/help/en-us/fluent_gui_help/fluent_gui_help.xml` under the
+installation root. Its SHA-256 is
+`f74efb16db836651ee747fafed896535e96445a61e8de396fffef69de4821bea`.
+The file contains 118,819 GUI help sections. A path-to-ID spelling heuristic
+finds 196 unique leads and 4,686 unmatched catalog records. These are
+GUI help leads only. TUI signatures, defaults, mode and workflow order remain
+unverified. No help prose was copied into the repository.
