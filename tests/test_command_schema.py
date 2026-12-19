@@ -90,3 +90,10 @@ def test_shipped_pack_migrates_offline():
     pack = load_pack("fluent", "25.2")
     assert len(pack["commands"]) == 4882
     assert all(row["parameter_status"] == "unknown" for row in pack["commands"])
+
+
+def test_mapdl_pack_preserves_curated_entries():
+    pack = load_pack("mechanical-apdl", "25.2")
+    assert len(pack["commands"]) == 162
+    assert len({row["command_id"] for row in pack["commands"]}) == 162
+    assert all(row["parameter_status"] == "unknown" for row in pack["commands"])

@@ -4,7 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from .migration import migrate_registry
+from .migration import migrate_mapdl_catalog, migrate_registry
 from .validation import validate_registry
 
 DATA_ROOT = Path(__file__).resolve().parents[2] / "data"
@@ -27,13 +27,16 @@ def load_pack(product: str, release: str, data_root: Path = DATA_ROOT) -> dict:
         1, product, release
     ):
         raise ValueError("pack manifest identity mismatch")
-    source = _inside(data_root, manifest["source"])
+    source_root = data_root.parent if manifest.get("source_scope") == "package" else data_root
+    source = _inside(source_root, manifest["source"])
     raw = source.read_bytes()
     if hashlib.sha256(raw).hexdigest() != manifest["sha256"]:
         raise ValueError("pack checksum mismatch")
     registry = json.loads(raw)
     if manifest["format"] == "legacy-v1":
         registry = migrate_registry(registry)
+    elif manifest["format"] == "mapdl-core-v1":
+        registry = migrate_mapdl_catalog(registry)
     elif manifest["format"] != "registry-v2":
         raise ValueError("unsupported pack format")
     errors = validate_registry(registry)

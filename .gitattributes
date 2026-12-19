@@ -1,2 +1,3 @@
 src/ansys_journal_studio/data/command_registry.json text eol=lf
 src/ansys_journal_studio/data/packs/** text eol=lf
+src/ansys_journal_studio/core/ansys_lint/data/mapdl_commands.json text eol=lf

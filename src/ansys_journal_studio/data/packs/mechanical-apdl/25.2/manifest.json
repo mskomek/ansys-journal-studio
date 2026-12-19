@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "product_id": "mechanical-apdl",
+  "version_id": "25.2",
+  "format": "mapdl-core-v1",
+  "source_scope": "package",
+  "source": "core/ansys_lint/data/mapdl_commands.json",
+  "sha256": "876e590995e7c2a87eeb90747c336799d87efabff2fa104377fef6eff492a5a3"
+}

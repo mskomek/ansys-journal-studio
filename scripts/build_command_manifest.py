@@ -21,6 +21,16 @@ def main():
     path = root / "packs" / product / release / "manifest.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    package = root.parent
+    source = "core/ansys_lint/data/mapdl_commands.json"
+    manifest = {
+        "schema_version": 1, "product_id": "mechanical-apdl", "version_id": "25.2",
+        "format": "mapdl-core-v1", "source_scope": "package", "source": source,
+        "sha256": hashlib.sha256((package / source).read_bytes()).hexdigest(),
+    }
+    path = root / "packs/mechanical-apdl/25.2/manifest.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
