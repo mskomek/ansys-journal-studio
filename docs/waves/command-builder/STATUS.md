@@ -1,0 +1,36 @@
+# Wave durum defteri
+
+Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wave sonrası durum, commit SHA ve rapor yolu ekleyecek. Bu tablo plan durumudur, repo test sonucu değildir.
+
+| Wave | Görev | Başlangıç bağımlılığı | Durum |
+|---|---|---|---|
+| W00 | Baseline, kapsam ve araç hazırlığı | Yok | PARTIAL |
+| W01 | New Document ve güvenli belge yaşam döngüsü | W00 yerel baseline | NOT_STARTED |
+| W02 | Command Browser context menu ve tree state | W00 | NOT_STARTED |
+| W03 | Registry v2 şeması ve migration | W00 | NOT_STARTED |
+| W04 | Parametre, prompt ve journal render motoru | W03 | NOT_STARTED |
+| W05 | Insert Command ve Insert with Edit GUI | W01,W02,W03,W04 | NOT_STARTED |
+| W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | NOT_STARTED |
+| W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | NOT_STARTED |
+| W08 | Fluent sürüm farkları 24.2, 25.1, 25.2, 26.1 | W06,W07 | NOT_STARTED |
+| W09 | MAPDL / APDL komut kütüphanesi | W03,W04 | NOT_STARTED |
+| W10 | Mechanical, Workbench, SpaceClaim/Discovery, DesignModeler | W03,W04 | NOT_STARTED |
+| W11 | CFX, CFD-Post, ICEM CFD, TurboGrid | W03,W04 | NOT_STARTED |
+| W12 | AEDT, AQWA, Motion, System Coupling ve kapsam kapanışı | W03,W04 | NOT_STARTED |
+| W13 | İş akışı ontolojisi ve sıralama veri motoru | W03,W06–W12 araştırma çıktıları; partial data ile geliştirilebilir | NOT_STARTED |
+| W14 | Workflow / Command Tree / A–Z ve filtre arayüzü | W02,W05,W13 | NOT_STARTED |
+| W15 | Journal bağımlılık ve parametre linter entegrasyonu | W04,W13 | NOT_STARTED |
+| W16 | Büyük katalog performansı, erişilebilirlik, i18n ve offline | W05,W14 | NOT_STARTED |
+| W17 | Registry kalite kapısı, kaynak lisansı ve kapsam denetimi | W06–W16 | NOT_STARTED |
+| W18 | Paketleme, CLI ve HPC Client GUI plugin sözleşmesi | W03–W17 implemented subset | NOT_STARTED |
+| W19 | Gerçek ANSYS lokal doğrulama ve uçtan uca senaryolar | W05,W06–W18 relevant scope | NOT_STARTED |
+| W20 | Luna bağımsız final audit, düzeltmeler ve teslim | W00–W19; blockers allowed for reporting not GO | NOT_STARTED |
+
+## Son durum
+- Başlangıç repo HEAD: `4c3dbf919035104e2e6e526c1fb13a8433f11898`.
+- W00: yerel baseline doğrulandı; HY4 web probe HTTP 429. Rapor `reports/command-builder/W00/`.
+- Son implementation commit: yok.
+- Son audit: NOT_RUN.
+- Offline editor readiness: NOT_RUN.
+- Runtime readiness: NOT_RUN.
+- Sonraki wave: W01. Araştırma kapısı W06 ve sonrasında yeniden değerlendirilecek.

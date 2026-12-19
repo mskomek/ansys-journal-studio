@@ -1,0 +1,37 @@
+{
+  "example_only": true,
+  "packet_id": "Wxx-Rnnn",
+  "command_id": "<existing or candidate ID>",
+  "product_id": "<product>",
+  "version_id": "<release>",
+  "mode_scope": "<mode>",
+  "language": "<dialect>",
+  "command_path": "<public command path>",
+  "kind": "unknown",
+  "signature_status": "unknown",
+  "description": null,
+  "parameters": [],
+  "parameter_schema_example": {
+    "name": "<parameter>", "order": 0, "type": "unknown", "required": null,
+    "default": {"kind": "unknown", "value": null, "source_ids": []},
+    "allowed_values": null, "minimum": null, "maximum": null, "unit": null,
+    "condition": null, "repeat": null, "source_ids": []
+  },
+  "prompt_sequence": null,
+  "workflow_memberships": [],
+  "preconditions": [],
+  "dependencies": [],
+  "headless_compatibility": "unknown",
+  "examples": [],
+  "source_evidence": [],
+  "source_schema_example": {
+    "id": "<source ID>", "url": "<public URL>", "title": "<title>",
+    "release": "<release>", "locator": "<section or anchor>",
+    "accessed_utc": "<timestamp>", "access_status": "unknown",
+    "field_paths": [], "paraphrase": "<short factual evidence>"
+  },
+  "conflicts": [],
+  "unknowns": [],
+  "research_status": "unverified",
+  "luna_verification": "pending"
+}
