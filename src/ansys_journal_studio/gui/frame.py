@@ -39,6 +39,7 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         self._diagnostics = []
         self._dialect = ""
         self._config = wx.Config("AnsysJournalStudio")
+        self._command_checks = self._config.ReadBool("command_checks", False)
         self._preferences = read_preferences(self._config)
         self._auto_lint = self._preferences["auto_lint"]
         self._language = "en"
@@ -140,6 +141,7 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         self._config.Write("perspective", self._aui.SavePerspective())
         self._config.Write("command_tree_expanded", self.command_pane.tree_state())
         self._config.Write("command_view", self.command_pane._view)
+        self._config.WriteBool("command_checks", self._command_checks)
         write_preferences(self._config, self._preferences)
         self._aui.UnInit()
         event.Skip()
@@ -215,7 +217,8 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
                     except ValueError:
                         return
 
-    def _lint_targets(self, paths, cancel, current_path, current_text, options):
+    def _lint_targets(self, paths, cancel, current_path, current_text, options,
+                      command_checks=False, command_mode="all"):
         files = []
         for path in paths:
             files.extend(collect_files([path]) if path.is_dir() else [path] if path.is_file() else [])
@@ -228,6 +231,12 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
                 break
             result = (lint_text(current_text, file_name=str(path), options=options)
                       if path == current_path else lint_file(path, options))
+            if command_checks:
+                from ansys_journal_studio.core.commands.lint import apply_shipped_checks
+
+                text = current_text if path == current_path else path.read_text(
+                    encoding="utf-8-sig", errors="replace")
+                apply_shipped_checks(result, text, version=options.target_version, mode=command_mode)
             output.extend(result.diagnostics)
             wx.CallAfter(self._update_progress, index, total, path.name)
         return output
@@ -259,12 +268,15 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         override = self.dialect_choice.GetValue()
         options = LintOptions(target_version=self.version_choice.GetValue(),
                               dialect_override=None if override == i18n.text("choice.auto") else override)
+        command_checks = self._command_checks
+        command_mode = self.command_pane._mode or "all"
         self.SetStatusText(i18n.text("status.linting"), 0)
 
         def work():
             try:
                 result = self._lint_targets([Path(path) for path in paths], self._cancel,
-                                            current_path, current_text, options)
+                                            current_path, current_text, options,
+                                            command_checks, command_mode)
             except Exception as exc:
                 wx.CallAfter(self._lint_failed, exc)
             else:
@@ -308,7 +320,14 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         if not editor:
             return []
         options = LintOptions(target_version=self.version_choice.GetValue() or "25.2")
-        results = lint_text(editor.GetText(), file_name=str(editor.file_path or editor.document_name), options=options).diagnostics
+        text = editor.GetText()
+        result = lint_text(text, file_name=str(editor.file_path or editor.document_name), options=options)
+        if self._command_checks:
+            from ansys_journal_studio.core.commands.lint import apply_shipped_checks
+
+            apply_shipped_checks(result, text, version=options.target_version,
+                                 mode=self.command_pane._mode or "all")
+        results = result.diagnostics
         self._show_results(results)
         return results
 

@@ -140,5 +140,6 @@
   "view.all_modes": "All modes",
   "view.unknown": "Unknown mode",
   "view.meshing": "Meshing",
-  "view.solution": "Solution"
+  "view.solution": "Solution",
+  "action.command_checks": "Source-backed command checks"
 }

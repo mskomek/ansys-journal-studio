@@ -99,6 +99,8 @@ def build_menus(frame):
     _add_item(frame, lint_menu, "action.lint_folder", frame.lint_project, "Shift+F6")
     _add_item(frame, lint_menu, "action.commands", frame.command_browser)
     _add_item(frame, lint_menu, "action.auto_lint", frame.toggle_auto_lint, check=True)
+    item = _add_item(frame, lint_menu, "action.command_checks", frame.toggle_command_checks, check=True)
+    item.Check(frame._command_checks)
     frame.view_menu = wx.Menu()
     _add_item(frame, frame.view_menu, "action.lang_en", lambda: frame.set_language("en"))
     _add_item(frame, frame.view_menu, "action.lang_tr", lambda: frame.set_language("tr"))

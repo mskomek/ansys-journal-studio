@@ -140,5 +140,6 @@
   "view.all_modes": "Tüm modlar",
   "view.unknown": "Bilinmeyen mod",
   "view.meshing": "Ağ Oluşturma",
-  "view.solution": "Çözüm"
+  "view.solution": "Çözüm",
+  "action.command_checks": "Kaynak tabanlı komut denetimleri"
 }

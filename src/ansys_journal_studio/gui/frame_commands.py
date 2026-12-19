@@ -10,6 +10,9 @@ from .browser_views import PRODUCTS
 
 
 class FrameCommandsMixin:
+    def toggle_command_checks(self):
+        self._command_checks = not self._command_checks
+
     def command_browser(self):
         self.toggle_pane("commands", True)
 

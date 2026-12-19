@@ -19,6 +19,7 @@ import argparse
 import json
 import sys
 import traceback
+from pathlib import Path
 
 from . import ENGINE_VERSION, __version__
 from .detection import detect
@@ -85,6 +86,10 @@ def build_parser() -> argparse.ArgumentParser:
         help="Lint even when detection confidence is low (best effort).",
     )
     parser.add_argument("--list-dialects", action="store_true", help="List supported dialects and exit.")
+    parser.add_argument("--command-checks", action="store_true",
+                        help="Enable source-backed command value checks.")
+    parser.add_argument("--command-mode", choices=["all", "meshing", "solution"], default="all",
+                        help="Fluent command scope for command checks.")
     return parser
 
 
@@ -98,6 +103,10 @@ def _options_from_args(args) -> LintOptions:
         launch_command=args.launch_command,
         force=args.force,
     )
+
+
+def _read_for_command_checks(path):
+    return Path(path).read_text(encoding="utf-8-sig", errors="replace")
 
 
 def render_text(run) -> str:
@@ -180,6 +189,12 @@ def main(argv: list[str] | None = None) -> int:
             if outcome.confidence < 0.35 and not options.dialect_override and not options.force:
                 undetected = True
         run = lint_paths(args.paths, options, recursive=not args.no_recursive)
+        if args.command_checks:
+            from ansys_journal_studio.core.commands.lint import apply_shipped_checks
+
+            for result in run.files:
+                text = _read_for_command_checks(result.file_path)
+                apply_shipped_checks(result, text, version=options.target_version, mode=args.command_mode)
     except Exception:  # pragma: no cover - defensive boundary
         traceback.print_exc()
         return EXIT_INTERNAL
