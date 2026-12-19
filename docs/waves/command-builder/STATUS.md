@@ -10,8 +10,8 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W03 | Registry v2 şeması ve migration | W00 | PASS |
 | W04 | Parametre, prompt ve journal render motoru | W03 | PARTIAL |
 | W05 | Insert Command ve Insert with Edit GUI | W01,W02,W03,W04 | PARTIAL |
-| W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | NOT_STARTED |
-| W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | NOT_STARTED |
+| W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | BLOCKED |
+| W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | BLOCKED |
 | W08 | Fluent sürüm farkları 24.2, 25.1, 25.2, 26.1 | W06,W07 | NOT_STARTED |
 | W09 | MAPDL / APDL komut kütüphanesi | W03,W04 | NOT_STARTED |
 | W10 | Mechanical, Workbench, SpaceClaim/Discovery, DesignModeler | W03,W04 | NOT_STARTED |
@@ -38,4 +38,4 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W06.
+- Sonraki wave: W08 (yerel sürüm karşılaştırması); W06–W07 araştırma bekliyor.
