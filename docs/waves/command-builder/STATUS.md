@@ -22,7 +22,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W15 | Journal bağımlılık ve parametre linter entegrasyonu | W04,W13 | PARTIAL |
 | W16 | Büyük katalog performansı, erişilebilirlik, i18n ve offline | W05,W14 | PARTIAL |
 | W17 | Registry kalite kapısı, kaynak lisansı ve kapsam denetimi | W06–W16 | PARTIAL |
-| W18 | Paketleme, CLI ve HPC Client GUI plugin sözleşmesi | W03–W17 implemented subset | NOT_STARTED |
+| W18 | Paketleme, CLI ve HPC Client GUI plugin sözleşmesi | W03–W17 implemented subset | PASS |
 | W19 | Gerçek ANSYS lokal doğrulama ve uçtan uca senaryolar | W05,W06–W18 relevant scope | NOT_STARTED |
 | W20 | Luna bağımsız final audit, düzeltmeler ve teslim | W00–W19; blockers allowed for reporting not GO | NOT_STARTED |
 
@@ -41,8 +41,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W15 implementation: `2e96cd2e7828e01987a1de2c14b4f765b3524173`. Rapor `reports/command-builder/W15/`.
 - W16 implementation: `299ff87829e42b6fc6aa5d24743fc419f74ca651`. Rapor `reports/command-builder/W16/`.
 - W17 implementation: `55876b2f7a6b35572b28130f95abb86e67da2fa6`. Rapor `reports/command-builder/W17/`.
-- Son implementation commit: `55876b2f7a6b35572b28130f95abb86e67da2fa6`.
+- W18 implementation: `8bb0945`. Rapor `reports/command-builder/W18/`.
+- Son implementation commit: `8bb0945`.
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W18.
+- Sonraki wave: W19.
