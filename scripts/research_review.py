@@ -47,7 +47,7 @@ def review_template(packet, response):
             entries.append({"command_id": record["command_id"], "field": field,
                             "source_id": None, "source_url": None, "source_release": None,
                             "locator": None, "reviewed_utc": None, "decision": "pending",
-                            "note": ""})
+                            "source_role": None, "rights_status": None, "note": ""})
     return {"packet_sha256": digest(packet), "response_sha256": digest(response),
             "entries": entries}
 
@@ -90,6 +90,10 @@ def check_review(packet, response, review):
                 or entry.get("source_url") != source.get("url")
                 or entry.get("source_release") != source.get("release")
                 or entry.get("locator") != source.get("locator")
+                or entry.get("source_role") not in ("primary", "secondary")
+                or entry.get("rights_status") not in (
+                    "unverified", "local_only", "permission_confirmed", "restricted"
+                )
                 or not entry.get("reviewed_utc") or not entry.get("note")):
             findings.append(f"review evidence mismatch: {key[0]} {key[1]}")
     for ident, field in sorted(expected - resolved):

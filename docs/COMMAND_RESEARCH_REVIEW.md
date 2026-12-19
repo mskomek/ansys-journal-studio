@@ -35,6 +35,8 @@ types and literal defaults.
 
 Prepare a pending field review, then record each decision after opening the
 primary source and checking its scope, locator, field claim and licensing.
+Record the source role and rights status for each field. Unverified rights
+remain unverified even when the factual review is recorded.
 
 ```powershell
 python scripts/research_review.py --packet <packet> --response <response> --template --out <review>

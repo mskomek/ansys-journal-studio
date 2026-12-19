@@ -29,7 +29,8 @@ def attest(packet, response):
     for entry in review["entries"]:
         entry.update(source_id=source["id"], source_url=source["url"],
                      source_release=source["release"], locator=source["locator"],
-                     reviewed_utc="2026-12-19", decision="confirmed", note="Synthetic test")
+                     reviewed_utc="2026-12-19", decision="confirmed", source_role="primary",
+                     rights_status="unverified", note="Synthetic test")
     return review
 
 
@@ -56,3 +57,10 @@ def test_conflicting_claims_block_review():
     packet, response = fixture()
     response["records"][0]["conflicts"] = ["Synthetic conflict"]
     assert check_review(packet, response, attest(packet, response))["status"] == "INCOMPLETE"
+
+
+def test_review_records_rights_without_assuming_permission():
+    packet, response = fixture()
+    review = attest(packet, response)
+    review["entries"][0]["rights_status"] = None
+    assert check_review(packet, response, review)["status"] == "INCOMPLETE"
