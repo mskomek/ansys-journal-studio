@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "scopes": [
+    {
+      "scope": {
+        "product_id": "fluent",
+        "version_id": "25.2",
+        "mode_scope": "meshing",
+        "language": "tui"
+      },
+      "records": 95,
+      "unique_non_alias_paths": 95,
+      "kinds": {
+        "executable": 86,
+        "menu": 9
+      },
+      "complete_signatures": 0,
+      "parameters": 0,
+      "documented_literal_defaults": 0,
+      "documented_records": 95,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "fluent",
+        "version_id": "25.2",
+        "mode_scope": "solution",
+        "language": "tui"
+      },
+      "records": 18,
+      "unique_non_alias_paths": 18,
+      "kinds": {
+        "executable": 16,
+        "menu": 2
+      },
+      "complete_signatures": 0,
+      "parameters": 1,
+      "documented_literal_defaults": 1,
+      "documented_records": 18,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "fluent",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "tui"
+      },
+      "records": 4769,
+      "unique_non_alias_paths": 4769,
+      "kinds": {
+        "unknown": 4769
+      },
+      "complete_signatures": 0,
+      "parameters": 0,
+      "documented_literal_defaults": 0,
+      "documented_records": 0,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "mechanical-apdl",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "apdl"
+      },
+      "records": 1375,
+      "unique_non_alias_paths": 1375,
+      "kinds": {
+        "executable": 14,
+        "unknown": 1361
+      },
+      "complete_signatures": 5,
+      "parameters": 22,
+      "documented_literal_defaults": 14,
+      "documented_records": 14,
+      "runtime_records": 0,
+      "default_renderable": 5,
+      "official_denominator": 1370,
+      "missing_official_paths": 0,
+      "outside_official_paths": 5,
+      "denominator_basis": {
+        "scope": "Unique uppercase command-shaped dictionary links",
+        "source_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CmdTOC.html",
+        "source_sha256": "837787e9a0b95612fd8aba84e33d9dc6c200488d973dd2e1d5d861ed1899f8ff",
+        "limitations": "Excludes external links and nonmatching labels; aliases unresolved."
+      }
+    },
+    {
+      "scope": {
+        "product_id": "system-coupling",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "system-coupling"
+      },
+      "records": 2,
+      "unique_non_alias_paths": 2,
+      "kinds": {
+        "executable": 2
+      },
+      "complete_signatures": 1,
+      "parameters": 6,
+      "documented_literal_defaults": 0,
+      "documented_records": 2,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    }
+  ],
+  "unresolved_count": 6242,
+  "packs": [
+    {
+      "product": "aedt",
+      "release": "25.2",
+      "source_sha256": "8e47a3a339b9a06785a2e594fe30561f69cd53bbdfa2239f856dd95f4b48a339",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "aqwa",
+      "release": "25.2",
+      "source_sha256": "1cacf45f337ca90154dcada2a166cab800cb6eb3d0224b02cb7b1fb497fe7988",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 2,
+      "guide_reference_count": 2
+    },
+    {
+      "product": "cfd-post",
+      "release": "25.2",
+      "source_sha256": "cb9dbc5cfe5f79ffe5638f83a88a3b7f09bd2c4a914064e8ef75c65847514fa7",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "cfx",
+      "release": "25.2",
+      "source_sha256": "8cfda7085b2b52e44437329ea0bb0c88d2039c2abb9685fb51f8b00b266b1ae7",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "designmodeler",
+      "release": "25.2",
+      "source_sha256": "94d541657f4cb88315cf4ea6c75f2663647dca53bb90f0e36b49b046b1151051",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "fluent",
+      "release": "25.2",
+      "source_sha256": "12721072690cf5d5539d3dfbde9b018c686220978fbc006964b143460c3e6566",
+      "source_license_review": "unverified",
+      "record_count": 4882,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 2,
+      "guide_reference_count": 2,
+      "reviewed_sha256": "dce0099cc2efcd2105b047155dd7009f0a8a15abe52e77d6f7bed265d3558734"
+    },
+    {
+      "product": "icem",
+      "release": "25.2",
+      "source_sha256": "89248b22626b8821b1d2a532aea852f7b4aaa0e308a767b2dac45ef2c0cd7ac4",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "mechanical",
+      "release": "25.2",
+      "source_sha256": "874ffe2224bb96ee141d39ed975d46c18289881ed3db36567858003d1691a2b4",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "mechanical-apdl",
+      "release": "25.2",
+      "source_sha256": "876e590995e7c2a87eeb90747c336799d87efabff2fa104377fef6eff492a5a3",
+      "source_license_review": "unverified",
+      "record_count": 1375,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 1,
+      "guide_reference_count": 0,
+      "reviewed_sha256": "cfcccf6f285fa904bf89ce61866ffcc9789f120de5c9975a4a880ccda6a4e681",
+      "dictionary_sha256": "014d327a9575561562826e22a6794a31616df5cf25e09f3208ef668ccdc32503"
+    },
+    {
+      "product": "motion",
+      "release": "25.2",
+      "source_sha256": "99cc48ab002b4ff70308f5ca9b7f2f1b2c50e20d96cbe7e76c6dc7b4489b1e26",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "spaceclaim",
+      "release": "25.2",
+      "source_sha256": "052c875cc5da3c0d8b29f50591b441438863c34c1c2ddb427a8d6e852475beb4",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "system-coupling",
+      "release": "25.2",
+      "source_sha256": "577f2be360de2754b998b6ea36ef5cc17edfa39912f52ced6ebd06e3ba7c9305",
+      "source_license_review": "unverified",
+      "record_count": 2,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 2,
+      "guide_reference_count": 2
+    },
+    {
+      "product": "turbo-grid",
+      "release": "25.2",
+      "source_sha256": "8d2b4da1d95d6a8783f6e2e227c3c6dbb4dfddae0e1bdbc4390b8e28f24673d3",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "workbench",
+      "release": "25.2",
+      "source_sha256": "4cf603af1a938a65244fc36c0417e101b2fbbb1c53429af06c6806114e257fdf",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    }
+  ]
+}

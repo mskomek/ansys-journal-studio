@@ -14,19 +14,36 @@ def main():
     parser.add_argument("--unresolved", type=Path, required=True)
     args = parser.parse_args()
     packs = available_packs()
-    rows = [row for product, release in packs
-            for row in load_pack(product, release)["commands"]]
-    report = coverage_report(rows)
+    loaded = {(product, release): load_pack(product, release) for product, release in packs}
+    rows = [row for pack in loaded.values() for row in pack["commands"]]
+    dictionary = json.loads((DATA_ROOT / "packs/mechanical-apdl/25.2/dictionary.json")
+                            .read_text(encoding="utf-8"))
+    scope = ("mechanical-apdl", "25.2", "unknown", "apdl")
+    report = coverage_report(rows, {scope: dictionary["labels"]})
+    for summary in report["scopes"]:
+        if tuple(summary["scope"].values()) == scope:
+            summary["denominator_basis"] = {
+                "scope": "Unique uppercase command-shaped dictionary links",
+                "source_url": dictionary["source_url"],
+                "source_sha256": dictionary["source_sha256"],
+                "limitations": "Excludes external links and nonmatching labels; aliases unresolved.",
+            }
     unresolved = report.pop("unresolved")
     report["unresolved_count"] = len(unresolved)
     report["packs"] = []
     for product, release in packs:
         manifest = json.loads((DATA_ROOT / "packs" / product / release / "manifest.json")
                               .read_text(encoding="utf-8"))
+        flows = loaded[product, release].get("workflow_packs", [])
         entry = {"product": product, "release": release,
-                 "source_sha256": manifest["sha256"], "source_license_review": "unverified"}
-        if "reviewed_sha256" in manifest:
-            entry["reviewed_sha256"] = manifest["reviewed_sha256"]
+                 "source_sha256": manifest["sha256"], "source_license_review": "unverified",
+                 "record_count": len(loaded[product, release]["commands"]),
+                 "inventory_status": loaded[product, release].get("inventory_status", "PARTIAL"),
+                 "workflow_count": len(flows),
+                 "guide_reference_count": sum(bool(flow.get("reference_only")) for flow in flows)}
+        for key in ("reviewed_sha256", "dictionary_sha256"):
+            if key in manifest:
+                entry[key] = manifest[key]
         report["packs"].append(entry)
     args.out.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n",
                         encoding="utf-8", newline="\n")
