@@ -5,7 +5,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | Wave | Görev | Başlangıç bağımlılığı | Durum |
 |---|---|---|---|
 | W00 | Baseline, kapsam ve araç hazırlığı | Yok | PARTIAL |
-| W01 | New Document ve güvenli belge yaşam döngüsü | W00 yerel baseline | NOT_STARTED |
+| W01 | New Document ve güvenli belge yaşam döngüsü | W00 yerel baseline | PASS |
 | W02 | Command Browser context menu ve tree state | W00 | NOT_STARTED |
 | W03 | Registry v2 şeması ve migration | W00 | NOT_STARTED |
 | W04 | Parametre, prompt ve journal render motoru | W03 | NOT_STARTED |
@@ -29,8 +29,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 ## Son durum
 - Başlangıç repo HEAD: `4c3dbf919035104e2e6e526c1fb13a8433f11898`.
 - W00: yerel baseline doğrulandı; HY4 web probe HTTP 429. Rapor `reports/command-builder/W00/`.
-- Son implementation commit: yok.
+- W01 implementation: `4af2d4d1b77cdc54ebc43c85c4a6f37c5b0ad074`. Rapor `reports/command-builder/W01/`.
+- Son implementation commit: `4af2d4d`.
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W01. Araştırma kapısı W06 ve sonrasında yeniden değerlendirilecek.
+- Sonraki wave: W02. Araştırma kapısı W06 ve sonrasında yeniden değerlendirilecek.
