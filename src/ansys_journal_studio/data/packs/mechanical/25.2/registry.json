@@ -1,0 +1,217 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "mechanical-25r2-guide",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.mechanical.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb_sim/ds_overview_approach.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Mechanical User's Guide, Chapter 4",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "analysis",
+          "label_key": "workflow.mechanical.stage.analysis",
+          "source_id": "mechanical-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "materials",
+          "label_key": "workflow.mechanical.stage.materials",
+          "source_id": "mechanical-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "geometry",
+          "label_key": "workflow.mechanical.stage.geometry",
+          "source_id": "mechanical-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "behavior",
+          "label_key": "workflow.mechanical.stage.behavior",
+          "source_id": "mechanical-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "template",
+          "label_key": "workflow.mechanical.stage.template",
+          "source_id": "mechanical-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "geometry_create",
+          "label_key": "workflow.mechanical.stage.geometry_create",
+          "source_id": "mechanical-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "substructures",
+          "label_key": "workflow.mechanical.stage.substructures",
+          "source_id": "mechanical-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "connections",
+          "label_key": "workflow.mechanical.stage.connections",
+          "source_id": "mechanical-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "mesh",
+          "label_key": "workflow.mechanical.stage.mesh",
+          "source_id": "mechanical-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "settings",
+          "label_key": "workflow.mechanical.stage.settings",
+          "source_id": "mechanical-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "initial",
+          "label_key": "workflow.mechanical.stage.initial",
+          "source_id": "mechanical-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "prestress",
+          "label_key": "workflow.mechanical.stage.prestress",
+          "source_id": "mechanical-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "boundary",
+          "label_key": "workflow.mechanical.stage.boundary",
+          "source_id": "mechanical-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "solve",
+          "label_key": "workflow.mechanical.stage.solve",
+          "source_id": "mechanical-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "results",
+          "label_key": "workflow.mechanical.stage.results",
+          "source_id": "mechanical-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "report",
+          "label_key": "workflow.mechanical.stage.report",
+          "source_id": "mechanical-25r2-guide",
+          "optional": true,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "analysis",
+          "after": "materials",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "materials",
+          "after": "geometry",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "geometry",
+          "after": "behavior",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "behavior",
+          "after": "template",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "template",
+          "after": "geometry_create",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "geometry_create",
+          "after": "substructures",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "substructures",
+          "after": "connections",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "connections",
+          "after": "mesh",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "mesh",
+          "after": "settings",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "settings",
+          "after": "initial",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "initial",
+          "after": "prestress",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "prestress",
+          "after": "boundary",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "boundary",
+          "after": "solve",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "solve",
+          "after": "results",
+          "source_id": "mechanical-25r2-guide"
+        },
+        {
+          "before": "results",
+          "after": "report",
+          "source_id": "mechanical-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

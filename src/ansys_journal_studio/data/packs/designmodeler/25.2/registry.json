@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "designmodeler-25r2-guide",
+      "product_id": "designmodeler",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.designmodeler.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "designmodeler-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb_dm/dmScriptFeaExample.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "DesignModeler User's Guide, Features Example",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "planes",
+          "label_key": "workflow.designmodeler.stage.planes",
+          "source_id": "designmodeler-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "sketch",
+          "label_key": "workflow.designmodeler.stage.sketch",
+          "source_id": "designmodeler-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "skin",
+          "label_key": "workflow.designmodeler.stage.skin",
+          "source_id": "designmodeler-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "sweep",
+          "label_key": "workflow.designmodeler.stage.sweep",
+          "source_id": "designmodeler-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "revolve",
+          "label_key": "workflow.designmodeler.stage.revolve",
+          "source_id": "designmodeler-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "extrude",
+          "label_key": "workflow.designmodeler.stage.extrude",
+          "source_id": "designmodeler-25r2-guide",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "planes",
+          "after": "sketch",
+          "source_id": "designmodeler-25r2-guide"
+        },
+        {
+          "before": "sketch",
+          "after": "skin",
+          "source_id": "designmodeler-25r2-guide"
+        },
+        {
+          "before": "skin",
+          "after": "sweep",
+          "source_id": "designmodeler-25r2-guide"
+        },
+        {
+          "before": "sweep",
+          "after": "revolve",
+          "source_id": "designmodeler-25r2-guide"
+        },
+        {
+          "before": "revolve",
+          "after": "extrude",
+          "source_id": "designmodeler-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

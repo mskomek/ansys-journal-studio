@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "designmodeler",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/designmodeler/25.2/registry.json",
+  "sha256": "94d541657f4cb88315cf4ea6c75f2663647dca53bb90f0e36b49b046b1151051"
+}

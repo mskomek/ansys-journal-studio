@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "workbench-25r2-guide",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.workbench.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "workbench-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_help/wb2h_mechworkflow.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Workbench User's Guide, Basic Mechanical Analysis Workflow",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "geometry",
+          "label_key": "workflow.workbench.stage.geometry",
+          "source_id": "workbench-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "setup",
+          "label_key": "workflow.workbench.stage.setup",
+          "source_id": "workbench-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "solve",
+          "label_key": "workflow.workbench.stage.solve",
+          "source_id": "workbench-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "results",
+          "label_key": "workflow.workbench.stage.results",
+          "source_id": "workbench-25r2-guide",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "geometry",
+          "after": "setup",
+          "source_id": "workbench-25r2-guide"
+        },
+        {
+          "before": "setup",
+          "after": "solve",
+          "source_id": "workbench-25r2-guide"
+        },
+        {
+          "before": "solve",
+          "after": "results",
+          "source_id": "workbench-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

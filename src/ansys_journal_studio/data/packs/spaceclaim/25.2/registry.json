@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "spaceclaim-25r2-guide",
+      "product_id": "spaceclaim",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.spaceclaim.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "spaceclaim-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/design/t_pull-tool_create_edit_solid.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Discovery User Manual, Creating and Editing a Solid",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "pull",
+          "label_key": "workflow.spaceclaim.stage.pull",
+          "source_id": "spaceclaim-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "select",
+          "label_key": "workflow.spaceclaim.stage.select",
+          "source_id": "spaceclaim-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "driver",
+          "label_key": "workflow.spaceclaim.stage.driver",
+          "source_id": "spaceclaim-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "modify",
+          "label_key": "workflow.spaceclaim.stage.modify",
+          "source_id": "spaceclaim-25r2-guide",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "pull",
+          "after": "select",
+          "source_id": "spaceclaim-25r2-guide"
+        },
+        {
+          "before": "select",
+          "after": "driver",
+          "source_id": "spaceclaim-25r2-guide"
+        },
+        {
+          "before": "driver",
+          "after": "modify",
+          "source_id": "spaceclaim-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

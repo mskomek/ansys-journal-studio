@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "spaceclaim",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/spaceclaim/25.2/registry.json",
+  "sha256": "052c875cc5da3c0d8b29f50591b441438863c34c1c2ddb427a8d6e852475beb4"
+}

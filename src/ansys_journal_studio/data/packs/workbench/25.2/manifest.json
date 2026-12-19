@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "workbench",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/workbench/25.2/registry.json",
+  "sha256": "4cf603af1a938a65244fc36c0417e101b2fbbb1c53429af06c6806114e257fdf"
+}
