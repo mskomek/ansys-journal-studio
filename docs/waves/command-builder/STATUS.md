@@ -14,9 +14,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | BLOCKED |
 | W08 | Fluent sürüm farkları 24.2, 25.1, 25.2, 26.1 | W06,W07 | PARTIAL |
 | W09 | MAPDL / APDL komut kütüphanesi | W03,W04 | PARTIAL |
-| W10 | Mechanical, Workbench, SpaceClaim/Discovery, DesignModeler | W03,W04 | NOT_STARTED |
-| W11 | CFX, CFD-Post, ICEM CFD, TurboGrid | W03,W04 | NOT_STARTED |
-| W12 | AEDT, AQWA, Motion, System Coupling ve kapsam kapanışı | W03,W04 | NOT_STARTED |
+| W10 | Mechanical, Workbench, SpaceClaim/Discovery, DesignModeler | W03,W04 | BLOCKED |
+| W11 | CFX, CFD-Post, ICEM CFD, TurboGrid | W03,W04 | BLOCKED |
+| W12 | AEDT, AQWA, Motion, System Coupling ve kapsam kapanışı | W03,W04 | BLOCKED |
 | W13 | İş akışı ontolojisi ve sıralama veri motoru | W03,W06–W12 araştırma çıktıları; partial data ile geliştirilebilir | NOT_STARTED |
 | W14 | Workflow / Command Tree / A–Z ve filtre arayüzü | W02,W05,W13 | NOT_STARTED |
 | W15 | Journal bağımlılık ve parametre linter entegrasyonu | W04,W13 | NOT_STARTED |
@@ -40,4 +40,4 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W10.
+- Sonraki wave: W13 (bağımsız motor); W10–W12 kaynak erişimi bekliyor.
