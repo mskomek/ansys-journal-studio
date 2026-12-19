@@ -5,6 +5,15 @@ packet IDs in `reports/command-builder/W06/research-packet-index.json`.
 Use `--packet <id> --out <scratch-file>` to select a packet. The packet
 contains command IDs, paths and scope only.
 
+Build the research-only prompt from that packet.
+
+```powershell
+python scripts/research_prompt.py --packet <packet-file> --out <prompt-file>
+```
+
+Use the prompt only with the locally verified OpenCode HY4 Flash model and
+the read-only web research permissions described in the execution protocol.
+
 Research responses use an object with `packet_id` and `records`. Each
 record follows the fields in
 `docs/waves/command-builder/templates/research_record.example.json`.
