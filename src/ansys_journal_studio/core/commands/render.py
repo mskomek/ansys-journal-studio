@@ -37,6 +37,12 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     if language == "apdl" and command["product_id"] not in ("mapdl", "mechanical-apdl"):
         return RenderResult(errors=("APDL adapter requires MAPDL",))
     extensions = command.get("extensions", {})
+    if language == "system-coupling" and (
+        command["product_id"] != "system-coupling"
+        or extensions.get("call_style") != "keyword"
+        or not has_evidence(command, "extensions.call_style")
+    ):
+        return RenderResult(errors=("System Coupling keyword syntax is not documented",))
     if language in ("python", "scheme") and (
         extensions.get("call_style") != "positional"
         or not has_evidence(command, "extensions.call_style")

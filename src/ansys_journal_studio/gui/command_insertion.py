@@ -47,6 +47,8 @@ def insert_command(frame, record, edit=False):
 
 def _document_dialect(command):
     language = command["language"]
+    if language == "system-coupling" and command["product_id"] == "system-coupling":
+        return "sysc-python"
     if language == "tui":
         return "fluent" if command["product_id"] == "fluent" else ""
     if language == "apdl":

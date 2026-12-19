@@ -43,6 +43,15 @@ def python_value(kind, value):
     raise ValueError(f"unsupported Python argument type: {kind}")
 
 
+def _system_coupling_value(parameter, value):
+    if parameter["type"] == "list":
+        kind = parameter.get("constraints", {}).get("item_type")
+        if kind not in ("integer", "decimal", "boolean", "string", "path", "token"):
+            raise ValueError("System Coupling list item type is unknown")
+        return "[" + ", ".join(python_value(kind, item) for item in value) + "]"
+    return python_value(parameter["type"], value)
+
+
 def scheme_value(kind, value):
     if kind in {"integer", "decimal"}:
         return str(value)
@@ -90,6 +99,16 @@ def serialize(language, path, prompts, extensions, has_evidence):
         if not all(part.isidentifier() and not keyword.iskeyword(part) for part in path.split(".")):
             raise ValueError("invalid Python callable")
         fields = [python_value(p["type"], v) for p, v, _ in prompts]
+        return f"{path}({', '.join(fields)})\n"
+    if language == "system-coupling":
+        if not path.isidentifier() or keyword.iskeyword(path):
+            raise ValueError("invalid System Coupling command")
+        fields = []
+        for parameter, value, _ in prompts:
+            name = parameter["name"]
+            if not name.isidentifier() or keyword.iskeyword(name):
+                raise ValueError("invalid System Coupling argument")
+            fields.append(f"{name}={_system_coupling_value(parameter, value)}")
         return f"{path}({', '.join(fields)})\n"
     if language == "scheme":
         if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_*-]*", path):

@@ -15,11 +15,13 @@ class FrameDocumentsMixin:
         dialect = self.dialect_choice.GetValue()
         if dialect == i18n.text("choice.auto"):
             dialect = {"Fluent": "fluent", "MAPDL": "mapdl", "Workbench": "workbench",
-                       "CFX": "ccl"}.get(self.product_choice.GetValue(), "")
+                       "CFX": "ccl", "System Coupling": "sysc-python"}.get(
+                           self.product_choice.GetValue(), "")
         if dialect_override:
             dialect = dialect_override
         extensions = {"fluent": ".jou", "mapdl": ".inp", "ccl": ".ccl",
-                      "workbench": ".wbjn", "mechanical": ".py", "spaceclaim": ".py"}
+                      "workbench": ".wbjn", "mechanical": ".py", "spaceclaim": ".py",
+                      "sysc-python": ".py"}
         filename = name or f"Untitled-{self._document_sequence}{extensions.get(dialect, '.txt')}"
         used = {editor.document_name for editor in self._editors()}
         while filename in used:

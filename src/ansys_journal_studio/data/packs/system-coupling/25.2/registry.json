@@ -163,7 +163,7 @@
       "language": "system-coupling",
       "command_path": "AddAerodampingDataTransfers",
       "kind": "executable",
-      "parameter_status": "partial",
+      "parameter_status": "complete",
       "parameters": [
         {
           "name": "Interface",
@@ -181,7 +181,7 @@
           "type": "list",
           "required": false,
           "default": {
-            "kind": "unknown"
+            "kind": "context"
           },
           "source_ids": [
             "sysc-25r2-commands"
@@ -191,7 +191,17 @@
           }
         }
       ],
-      "prompts": [],
+      "prompts": [
+        {
+          "id": "interface",
+          "parameter": "Interface",
+          "next": "shapes"
+        },
+        {
+          "id": "shapes",
+          "parameter": "ModeShapes"
+        }
+      ],
       "workflows": [],
       "sources": [
         {
@@ -251,10 +261,44 @@
           "source_id": "sysc-25r2-commands",
           "level": "documented",
           "locator": "AddAerodampingDataTransfers"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers: essential and optional arguments; example"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers: essential and optional arguments; example"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers: essential and optional arguments; example"
+        },
+        {
+          "field": "parameters.ModeShapes.default",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers: essential and optional arguments; example"
+        },
+        {
+          "field": "parameters.ModeShapes.omission",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers: essential and optional arguments; example"
         }
       ],
       "verification_status": "documented",
-      "headless_compatibility": "unknown"
+      "headless_compatibility": "unknown",
+      "prompt_start": "interface",
+      "extensions": {
+        "call_style": "keyword"
+      }
     }
   ],
   "workflow_packs": [

@@ -25,6 +25,12 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
             break
         if name in supplied:
             value, origin = supplied[name], "user"
+        elif (command["language"] == "system-coupling" and not parameter["required"]
+              and has_evidence(command, f"parameters.{name}.omission")
+              and not node.get("branches")):
+            provenance[name] = "omitted"
+            cursor = node.get("next")
+            continue
         else:
             default = parameter["default"]
             if default["kind"] != "literal" or not has_evidence(
