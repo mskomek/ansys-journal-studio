@@ -1178,6 +1178,102 @@
           "source_id": "wtm-volume"
         }
       ]
+    },
+    {
+      "id": "fluent-25r2-solution-guide",
+      "product_id": "fluent",
+      "version_id": "25.2",
+      "mode_scope": "solution",
+      "label": "Fluent solution guide",
+      "label_key": "workflow.fluent_solution.title",
+      "reference_only": true,
+      "sources": [
+        {
+          "source_id": "fluent-solver",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_chp_solve.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide Chapter 37",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "fluent-init",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_sec_solve_initialize.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide 37.9",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "settings",
+          "label": "Configure solver",
+          "label_key": "workflow.fluent_solution.settings",
+          "source_id": "fluent-solver",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "initialize",
+          "label": "Initialize solution",
+          "label_key": "workflow.fluent_solution.initialize",
+          "source_id": "fluent-init",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "patch",
+          "label": "Patch selected values",
+          "label_key": "workflow.fluent_solution.patch",
+          "source_id": "fluent-init",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "run",
+          "label": "Run steady or time-dependent calculation",
+          "label_key": "workflow.fluent_solution.run",
+          "source_id": "fluent-solver",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "monitor",
+          "label": "Monitor convergence",
+          "label_key": "workflow.fluent_solution.monitor",
+          "source_id": "fluent-solver",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "settings",
+          "after": "initialize",
+          "source_id": "fluent-solver"
+        },
+        {
+          "before": "initialize",
+          "after": "patch",
+          "source_id": "fluent-init"
+        },
+        {
+          "before": "initialize",
+          "after": "run",
+          "source_id": "fluent-init"
+        },
+        {
+          "before": "patch",
+          "after": "run",
+          "source_id": "fluent-init"
+        },
+        {
+          "before": "run",
+          "after": "monitor",
+          "source_id": "fluent-solver"
+        }
+      ]
     }
   ]
 }

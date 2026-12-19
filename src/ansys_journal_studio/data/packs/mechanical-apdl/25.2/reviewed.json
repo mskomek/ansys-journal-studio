@@ -63,5 +63,80 @@
       "prompts": [],
       "signature_locator": "/POST1 syntax line contains no argument fields"
     }
+  ],
+  "workflow_packs": [
+    {
+      "id": "mapdl-25r2-basic-analysis",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "MAPDL basic analysis",
+      "label_key": "workflow.mapdl.title",
+      "reference_only": true,
+      "sources": [
+        {
+          "source_id": "mapdl-build",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_bas/Hlp_G_BAS1_2.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Basic Analysis Guide 1.1",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "mapdl-load",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_bas/a8YRsq29bldm.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Basic Analysis Guide 1.2",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "mapdl-results",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_bas/afbRsqe0ldm.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Basic Analysis Guide 1.3",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "build",
+          "label": "Build the model",
+          "label_key": "workflow.mapdl.build",
+          "source_id": "mapdl-build",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "solve",
+          "label": "Apply loads and solve",
+          "label_key": "workflow.mapdl.solve",
+          "source_id": "mapdl-load",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "results",
+          "label": "Review results",
+          "label_key": "workflow.mapdl.results",
+          "source_id": "mapdl-results",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "build",
+          "after": "solve",
+          "source_id": "mapdl-load"
+        },
+        {
+          "before": "solve",
+          "after": "results",
+          "source_id": "mapdl-results"
+        }
+      ]
+    }
   ]
 }
