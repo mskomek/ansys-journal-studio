@@ -48,3 +48,12 @@ def test_allsel_documented_defaults_and_choices():
     result = render_command(row, {"LabT": "BELOW", "Entity": "AREA"})
     assert result.text == "ALLSEL,BELOW,AREA\n"
     assert not render_command(row, {"Entity": "UNKNOWN"}).ready
+
+
+def test_partial_mapdl_defaults_do_not_enable_rendering():
+    commands = load_pack("mechanical-apdl", "25.2")["commands"]
+    row = next(item for item in commands if item["command_path"] == "AMESH")
+    defaults = {item["name"]: item["default"] for item in row["parameters"]}
+    assert defaults == {"NA2": {"kind": "context"}, "NINC": {"kind": "literal", "value": 1}}
+    assert row["extensions"]["signature_fields"] == ["NA1", "NA2", "NINC"]
+    assert not render_command(row).ready
