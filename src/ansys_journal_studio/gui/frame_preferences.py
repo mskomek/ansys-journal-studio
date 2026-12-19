@@ -75,6 +75,8 @@ class FramePreferencesMixin:
         if hasattr(self, "_pane_menu_items") and name in self._pane_menu_items:
             self._pane_menu_items[name].Check(pane.IsShown())
         self._aui.Update()
+        if name == "commands" and pane.IsShown():
+            self._ensure_command_catalog()
 
     def reset_layout(self):
         self._aui.LoadPerspective(self._default_perspective)

@@ -16,6 +16,7 @@ from ansys_journal_studio.core.ansys_lint.model import LintOptions
 from . import i18n
 from .chrome import build_menus, build_toolbar
 from .frame_preferences import FramePreferencesMixin
+from .frame_commands import FrameCommandsMixin
 from .command_pane import CommandBrowserPane
 from .details import RuleDetailsPane
 from .diagnostics import DiagnosticsPane
@@ -27,7 +28,7 @@ from .template_gallery import TemplateGalleryDialog
 from .welcome import WelcomePanel
 
 
-class AnsysFrame(FramePreferencesMixin, wx.Frame):
+class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
     def __init__(self, parent=None, initial_path: str | Path | None = None):
         super().__init__(parent, title=i18n.text("app.title"), size=wx.Size(1280, 820))
         self.SetName(i18n.text("access.main_window"))
@@ -49,6 +50,10 @@ class AnsysFrame(FramePreferencesMixin, wx.Frame):
         build_toolbar(self)
         self.set_language(self._language)
         self.Bind(wx.EVT_CLOSE, self._on_close)
+        self._catalog_loading = False
+        self._catalog_loaded = False
+        self._closing = False
+        wx.CallAfter(self._load_visible_command_browser)
         if initial_path:
             path = Path(initial_path)
             self.open_folder(path) if path.is_dir() else self.open_file(path)
@@ -108,6 +113,7 @@ class AnsysFrame(FramePreferencesMixin, wx.Frame):
         self.welcome.set_recent(self._recent)
 
     def _on_close(self, event):
+        self._closing = True
         self.cancel_lint()
         self.project_tree.cancel()
         self.diagnostics._save_widths()
@@ -404,29 +410,6 @@ class AnsysFrame(FramePreferencesMixin, wx.Frame):
     def toggle_auto_lint(self):
         self._auto_lint = not self._auto_lint
         self._preferences["auto_lint"] = self._auto_lint
-
-    def command_browser(self):
-        registry = Path(__file__).resolve().parents[1] / "data" / "command_registry.json"
-
-        def load():
-            try:
-                commands = json.loads(registry.read_text(encoding="utf-8")).get("commands", [])
-            except (OSError, ValueError) as exc:
-                wx.CallAfter(self._lint_failed, exc)
-            else:
-                wx.CallAfter(self._commands_loaded, commands)
-
-        threading.Thread(target=load, daemon=True, name="ansys-command-catalog").start()
-
-    def _commands_loaded(self, commands):
-        self.command_pane.set_commands(commands)
-        self.toggle_pane("commands", True)
-
-    def _insert_command(self, command):
-        editor = self._active_editor()
-        if editor:
-            editor.AddText(command)
-            editor.SetFocus()
 
     def new_from_template(self):
         directory = Path(__file__).resolve().parents[1] / "templates"

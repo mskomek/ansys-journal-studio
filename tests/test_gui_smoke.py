@@ -20,6 +20,23 @@ def wx_app():
     app.ExitMainLoop()
 
 
+def test_command_browser_loads_when_reopened(wx_app, monkeypatch):
+    frame = AnsysFrame()
+    calls = []
+    monkeypatch.setattr(frame, "_ensure_command_catalog", lambda: calls.append(True))
+    frame.toggle_pane("commands", False)
+    frame.toggle_pane("commands", True)
+    assert calls == [True]
+    frame.toggle_pane("commands", False)
+    frame._load_visible_command_browser()
+    assert calls == [True]
+    frame.toggle_pane("commands", True)
+    frame._load_visible_command_browser()
+    assert calls == [True, True, True]
+    frame.Close()
+    wx_app.Yield()
+
+
 def test_frame_open_lint_localize_close(wx_app):
     fixture = Path(__file__).parent / "fixtures" / "fluent_missing_version.jou"
     frame = AnsysFrame()
