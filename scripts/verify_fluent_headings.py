@@ -28,6 +28,11 @@ FILE_CHAPTERS = {
         "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html"
     ),
 }
+SOLVE_CHAPTERS = {
+    "solution": (
+        "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html"
+    ),
+}
 
 
 class HeadingParser(HTMLParser):
@@ -66,7 +71,7 @@ class HeadingParser(HTMLParser):
 
 class ChapterRedirectGuard(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if newurl not in {*CHAPTERS.values(), *FILE_CHAPTERS.values()}:
+        if newurl not in {*CHAPTERS.values(), *FILE_CHAPTERS.values(), *SOLVE_CHAPTERS.values()}:
             raise ValueError("unexpected source redirect")
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 

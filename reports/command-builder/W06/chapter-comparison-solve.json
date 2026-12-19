@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "release": "25.2",
+  "scope": "Parsed headings with descriptions in selected chapters",
+  "limitations": "Path matches do not establish mode, signature, or full TUI coverage.",
+  "unique_chapter_labels": 1305,
+  "unique_local_matches": 1305,
+  "unique_missing_count": 0,
+  "chapters": {
+    "meshing-file": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_file.html",
+      "sha256": "37b9abfed784ae970a209d302351d777aa57a035aec88d997682fefee7c79ec3",
+      "heading_count": 74,
+      "local_path_matches": 74,
+      "missing_count": 0,
+      "missing": []
+    },
+    "meshing-mesh": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "sha256": "e349b59763538caf54f791bff699334454bdd4d749fc9c8a816fcdbedfc9ab3d",
+      "heading_count": 372,
+      "local_path_matches": 372,
+      "missing_count": 0,
+      "missing": []
+    },
+    "solution-file": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
+      "sha256": "7280cec2083293fec1391c4063daab3da69b2c6bf4cdd9845f18f75afbf52048",
+      "heading_count": 214,
+      "local_path_matches": 214,
+      "missing_count": 0,
+      "missing": []
+    },
+    "solution-mesh": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+      "sha256": "6f00c81bf0d7ecd95dab76b63a95569debf76648ab80d342ef0e461db9a9106e",
+      "heading_count": 137,
+      "local_path_matches": 137,
+      "missing_count": 0,
+      "missing": []
+    },
+    "solution-solve": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html",
+      "sha256": "5b399193dd7bf1eb17bee6daacea65cbf71bc48a18796c025a5bbda2a6801367",
+      "heading_count": 522,
+      "local_path_matches": 522,
+      "missing_count": 0,
+      "missing": []
+    }
+  }
+}
