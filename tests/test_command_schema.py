@@ -102,6 +102,6 @@ def test_mapdl_pack_preserves_curated_entries():
     assert documented == {"/PREP7", "FINISH", "/POST1", "SOLVE", "ALLSEL"}
     partial = {row["command_path"] for row in pack["commands"]
                if row["parameter_status"] == "partial"}
-    assert partial == {"AMESH", "ET", "N"}
+    assert partial == {"AMESH", "ET", "N", "D", "F", "MP", "ANTYPE", "NSEL", "ESEL"}
     assert all(row["parameter_status"] == "unknown" for row in pack["commands"]
                if row["command_path"] not in documented | partial)
