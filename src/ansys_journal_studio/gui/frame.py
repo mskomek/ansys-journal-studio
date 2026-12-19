@@ -29,7 +29,7 @@ from .welcome import WelcomePanel
 
 
 class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
-    def __init__(self, parent=None, initial_path: str | Path | None = None):
+    def __init__(self, parent=None, initial_path: str | Path | None = None, config=None):
         super().__init__(parent, title=i18n.text("app.title"), size=wx.Size(1280, 820))
         self.SetName(i18n.text("access.main_window"))
         self._aui = aui.AuiManager(self)
@@ -38,7 +38,7 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         self._recent: list[str] = []
         self._diagnostics = []
         self._dialect = ""
-        self._config = wx.Config("AnsysJournalStudio")
+        self._config = config if config is not None else wx.Config("AnsysJournalStudio")
         self._command_checks = self._config.ReadBool("command_checks", False)
         self._preferences = read_preferences(self._config)
         self._auto_lint = self._preferences["auto_lint"]
