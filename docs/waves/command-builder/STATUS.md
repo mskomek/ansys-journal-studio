@@ -45,8 +45,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W19 implementation: `587aa14`. Rapor `reports/command-builder/W19/`.
 - W20 implementation: `57a1172`. Rapor `reports/command-builder/W20/`.
 - W06 araştırma paket planı: `5f936c9`. HY4 ikinci deneme HTTP 429.
-- Son implementation commit: `5f936c9`.
-- Son audit: PARTIAL, W20 ikinci geçiş.
+- W06 devam: `413c504`, `46ebedf`, `0b0b2f1`, `960f9d0`, `3cdbda6`. Son HY4 denemesi HTTP 429.
+- Son implementation commit: `3cdbda6`.
+- Son audit: PARTIAL, W20 ikinci geçiş ve devam doğrulaması.
 - Offline editor readiness: OFFLINE_EDITOR_NO-GO (tam kapsam).
 - Runtime readiness: ANSYS_RUNTIME_NO-GO; gerçek çalışma NOT_RUN.
 - Sonraki wave: W06 (HY4 erişimi sonrası).

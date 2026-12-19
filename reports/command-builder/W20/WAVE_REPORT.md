@@ -63,3 +63,16 @@ run the focused and full checks. Continue W07 and W10–W12, then map actual
 workflow stages and reconcile official denominators. W19 requires confirmed
 local license availability before any runtime execution. No push, PR, merge,
 tag or release was performed.
+
+## Continuation verification
+
+Source through `3cdbda64515302eee31b4d8742ded5e302813bf5` passed 155 native
+Windows tests, Ruff and diff checks. The full-suite log SHA-256 is
+`5e06a57d311e7f66212c275ad29a0f2a9ce60488061de8c4fadc73b5c4c00ab7`.
+
+W06 children added public prompt preparation, structural response checks,
+manual field-review tracking and a local installed GUI-help comparison.
+The comparison produced 196 spelling-based leads from 4,882 Fluent paths.
+No TUI signature, default or workflow was promoted. The final HY4 retry
+returned HTTP 429 before source access. W06 and the dependent research
+remain blocked. Readiness decisions remain unchanged.

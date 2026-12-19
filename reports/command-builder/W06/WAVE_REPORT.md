@@ -34,3 +34,14 @@ The file contains 118,819 GUI help sections. A path-to-ID spelling heuristic
 finds 196 unique leads and 4,686 unmatched catalog records. These are
 GUI help leads only. TUI signatures, defaults, mode and workflow order remain
 unverified. No help prose was copied into the repository.
+
+## Final permitted retry
+
+OpenCode 2.4.1 with `opencode/hy4-flash-free` was retried after the second
+reported cooldown. Packet `research-2bb30ec1bc13-0016` contains 32 public
+Fluent paths. It was selected as a mesh-related research lead. Its mode
+remains unknown. The provider returned HTTP 429 `provider.free-limit` before
+any research output, with a new 4,294-second delay. No alternate model was used.
+The response log SHA-256 is
+`4ed5d8cc3c03c1fbed383d5a6ad2745c0322909616b912c72652a66025e9691d`
+No further retries were made.
