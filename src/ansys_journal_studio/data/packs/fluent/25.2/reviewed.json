@@ -1004,5 +1004,180 @@
         }
       ]
     }
+  ],
+  "workflow_packs": [
+    {
+      "id": "fluent-25r2-watertight-guide",
+      "product_id": "fluent",
+      "version_id": "25.2",
+      "mode_scope": "meshing",
+      "label": "Watertight Geometry guide tasks",
+      "label_key": "workflow.wtm.title",
+      "reference_only": true,
+      "sources": [
+        {
+          "source_id": "wtm-import",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_workflow_guided_tasks_import.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide, 3.3",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "wtm-local_sizing",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_workflow_guided_tasks_local_sizing.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide, 3.5",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "wtm-surface",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_workflow_guided_surface_mesh_gen.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide, 3.6",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "wtm-describe",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_workflow_guided_tasks_describe.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide, 3.8",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "wtm-regions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_workflow_guided_tasks_region_compute.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide, 3.11",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "wtm-update_regions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_workflow_guided_tasks_region_update.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide, 3.12",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "wtm-layers",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_workflow_guided_tasks_add_boundary_layer.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide, 3.14",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "wtm-volume",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_workflow_guided_tasks_vol_mesh_gen.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide, 3.17",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "import",
+          "label": "Import Geometry",
+          "label_key": "workflow.wtm.import",
+          "source_id": "wtm-import",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "local_sizing",
+          "label": "Add Local Sizing",
+          "label_key": "workflow.wtm.local_sizing",
+          "source_id": "wtm-local_sizing",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "surface",
+          "label": "Generate Surface Mesh",
+          "label_key": "workflow.wtm.surface",
+          "source_id": "wtm-surface",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "describe",
+          "label": "Describe Geometry",
+          "label_key": "workflow.wtm.describe",
+          "source_id": "wtm-describe",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "regions",
+          "label": "Create Regions",
+          "label_key": "workflow.wtm.regions",
+          "source_id": "wtm-regions",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "update_regions",
+          "label": "Update Regions",
+          "label_key": "workflow.wtm.update_regions",
+          "source_id": "wtm-update_regions",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "layers",
+          "label": "Add Boundary Layers",
+          "label_key": "workflow.wtm.layers",
+          "source_id": "wtm-layers",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "volume",
+          "label": "Generate Volume Mesh",
+          "label_key": "workflow.wtm.volume",
+          "source_id": "wtm-volume",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "import",
+          "after": "surface",
+          "source_id": "wtm-surface"
+        },
+        {
+          "before": "local_sizing",
+          "after": "surface",
+          "source_id": "wtm-local_sizing"
+        },
+        {
+          "before": "describe",
+          "after": "regions",
+          "source_id": "wtm-describe"
+        },
+        {
+          "before": "regions",
+          "after": "update_regions",
+          "source_id": "wtm-update_regions"
+        },
+        {
+          "before": "regions",
+          "after": "volume",
+          "source_id": "wtm-regions"
+        },
+        {
+          "before": "layers",
+          "after": "volume",
+          "source_id": "wtm-volume"
+        }
+      ]
+    }
   ]
 }

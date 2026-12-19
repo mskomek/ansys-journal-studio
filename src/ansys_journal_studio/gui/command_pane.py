@@ -6,7 +6,7 @@ import wx
 
 from . import i18n
 from .command_tree_actions import CommandTreeActions
-from .browser_views import browser_entries, search_text
+from .browser_views import browser_entries, reference_workflows, search_text
 
 
 class CommandBrowserPane(CommandTreeActions, wx.Panel):
@@ -17,6 +17,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self._on_insert = on_insert
         self._commands = []
         self._packs = []
+        self._reference_details = {}
         self._entries_cache = {}
         self._search_index = {}
         self._page = 0
@@ -201,6 +202,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
             self.tree.DeleteAllItems()
             root = self.tree.AddRoot("commands")
             self._nodes = {}
+            self._reference_details = {}
 
             def group(key, label, parent):
                 if key not in self._nodes:
@@ -208,6 +210,23 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
                     self.tree.SetItemData(item, key)
                     self._nodes[key] = item
                 return self._nodes[key]
+
+            if self._view == "workflow" and not query:
+                for flow in reference_workflows(self._packs, product, release, self._mode):
+                    parent = group(("group", "reference", flow["id"]),
+                                   i18n.text(flow["label_key"]), root)
+                    sources = {source["source_id"]: source for source in flow["sources"]}
+                    for stage in flow["stages"]:
+                        key = ("group", "reference", flow["id"], stage["id"])
+                        label = i18n.text(stage["label_key"])
+                        if stage.get("optional"):
+                            label += " · " + i18n.text("workflow.optional")
+                        group(key, label, parent)
+                        source = sources[stage["source_id"]]
+                        self._reference_details[key] = "\n".join((
+                            label, i18n.text("workflow.reference_only"),
+                            source["locator"], source["url"],
+                        ))
 
             for groups, command in visible:
                 parent = root
@@ -245,7 +264,9 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self.insert_button.Enable(bool(command))
         self.edit_button.Enable(bool(command))
         if not command:
-            self.help.SetValue(i18n.text("command.select_hint"))
+            self.help.SetValue(self._reference_details.get(
+                self._selection_key(), i18n.text("command.select_hint")
+            ))
             return
         details = [str(command.get("command_path", "")),
                    f"{i18n.text('command.category')}: {command.get('category') or command.get('legacy', {}).get('category', '')}",

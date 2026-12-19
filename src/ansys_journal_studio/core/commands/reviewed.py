@@ -53,5 +53,10 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
                 {**deepcopy(item), "level": "documented"} for item in evidence
             )
         updated[ident] = row
-    return {**registry, "commands": [updated.get(row["command_id"], row)
-                                      for row in registry["commands"]]}
+    result = {**registry, "commands": [updated.get(row["command_id"], row)
+                                       for row in registry["commands"]]}
+    if review.get("workflow_packs"):
+        result["workflow_packs"] = [
+            *registry.get("workflow_packs", []), *deepcopy(review["workflow_packs"])
+        ]
+    return result

@@ -1,6 +1,6 @@
 """Deterministic browser projections over the same command IDs."""
 
-from ansys_journal_studio.core.commands.workflows import project_workflows
+from ansys_journal_studio.core.commands.workflows import ordered_stages, project_workflows
 
 PRODUCTS = {
     "Fluent": "fluent", "MAPDL": "mechanical-apdl", "Mechanical": "mechanical",
@@ -52,3 +52,14 @@ def search_text(row):
     values.extend(parameter.get("name", "") if isinstance(parameter, dict) else str(parameter)
                   for parameter in row.get("parameters", []))
     return " ".join(str(value) for value in values).casefold()
+
+
+def reference_workflows(packs, product=None, release=None, mode=None):
+    """Return scoped guide references whose command mappings remain unverified."""
+    return [
+        {**pack, "stages": ordered_stages(pack)}
+        for pack in packs
+        if pack.get("reference_only") and (not product or pack["product_id"] == product)
+        and (not release or pack["version_id"] == release)
+        and (not mode or pack["mode_scope"] == mode)
+    ]

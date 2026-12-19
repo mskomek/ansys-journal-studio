@@ -143,5 +143,16 @@
   "view.solution": "Solution",
   "action.command_checks": "Source-backed command checks",
   "tree.previous": "Previous",
-  "tree.next": "Next"
+  "tree.next": "Next",
+  "workflow.wtm.title": "Watertight Geometry guide tasks",
+  "workflow.wtm.import": "Import Geometry",
+  "workflow.wtm.local_sizing": "Add Local Sizing",
+  "workflow.wtm.surface": "Create Surface Mesh",
+  "workflow.wtm.describe": "Describe Geometry",
+  "workflow.wtm.regions": "Create Regions",
+  "workflow.wtm.update_regions": "Update Regions",
+  "workflow.wtm.layers": "Add Boundary Layers",
+  "workflow.wtm.volume": "Generate Volume Mesh",
+  "workflow.optional": "Conditional",
+  "workflow.reference_only": "Guide reference. TUI command mapping and runtime order remain unverified."
 }

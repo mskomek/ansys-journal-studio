@@ -33,6 +33,11 @@ def _validate_shape(pack: dict) -> None:
     for stage in pack["stages"]:
         if not isinstance(stage, dict) or not isinstance(stage.get("id"), str) or not stage["id"]:
             raise ValueError("invalid workflow stage")
+        if pack.get("reference_only") and (
+            not isinstance(stage.get("source_id"), str)
+            or stage["source_id"] not in source_ids or stage.get("commands")
+        ):
+            raise ValueError("guide reference requires a source and no command mappings")
         for key in ("commands", "prerequisites"):
             if not isinstance(stage.get(key, []), list):
                 raise ValueError(f"stage {key} must be a list")
