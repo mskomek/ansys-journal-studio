@@ -23,9 +23,11 @@ def main():
     for product, release in packs:
         manifest = json.loads((DATA_ROOT / "packs" / product / release / "manifest.json")
                               .read_text(encoding="utf-8"))
-        report["packs"].append({"product": product, "release": release,
-                                "source_sha256": manifest["sha256"],
-                                "source_license_review": "unverified"})
+        entry = {"product": product, "release": release,
+                 "source_sha256": manifest["sha256"], "source_license_review": "unverified"}
+        if "reviewed_sha256" in manifest:
+            entry["reviewed_sha256"] = manifest["reviewed_sha256"]
+        report["packs"].append(entry)
     args.out.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n",
                         encoding="utf-8", newline="\n")
     args.unresolved.write_text(
