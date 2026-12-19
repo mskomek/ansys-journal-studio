@@ -284,6 +284,524 @@
       "mode_scope": "solution",
       "source_id": "fluent-25r2-solution-mesh",
       "locator": "Part III, Chapter 6, mesh/polyhedra/options/"
+    },
+    {
+      "command_id": "fluent.tui.3daad20b21c4",
+      "command_path": "/mesh/prism/controls/normal/compute-normal",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/normal/compute-normal"
+    },
+    {
+      "command_id": "fluent.tui.b96230d65cf5",
+      "command_path": "/mesh/prism/controls/normal/direction-method",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/normal/direction-method"
+    },
+    {
+      "command_id": "fluent.tui.e8e62343b489",
+      "command_path": "/mesh/prism/controls/normal/direction-vector",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/normal/direction-vector"
+    },
+    {
+      "command_id": "fluent.tui.11db5cabe571",
+      "command_path": "/mesh/prism/controls/normal/ignore-invalid-normals?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/normal/ignore-invalid-normals?"
+    },
+    {
+      "command_id": "fluent.tui.a870c8229979",
+      "command_path": "/mesh/prism/controls/normal/max-angle-change",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/normal/max-angle-change"
+    },
+    {
+      "command_id": "fluent.tui.6d7e74d9c637",
+      "command_path": "/mesh/prism/controls/normal/orient-mesh-object-face-normals",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/normal/orient-mesh-object-face-normals"
+    },
+    {
+      "command_id": "fluent.tui.11feb9150ee8",
+      "command_path": "/mesh/prism/controls/normal/orthogonal-layers",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/normal/orthogonal-layers"
+    },
+    {
+      "command_id": "fluent.tui.4a215f486bf6",
+      "command_path": "/mesh/prism/controls/offset/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/offset/"
+    },
+    {
+      "command_id": "fluent.tui.6bf07d2ad758",
+      "command_path": "/mesh/prism/controls/offset/first-aspect-ratio-min",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/offset/first-aspect-ratio-min"
+    },
+    {
+      "command_id": "fluent.tui.a1795d7ec448",
+      "command_path": "/mesh/prism/controls/offset/min-aspect-ratio",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/offset/min-aspect-ratio"
+    },
+    {
+      "command_id": "fluent.tui.ef06d60beb0f",
+      "command_path": "/mesh/prism/controls/post-ignore/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/post-ignore/"
+    },
+    {
+      "command_id": "fluent.tui.8d78a4f2ee8d",
+      "command_path": "/mesh/prism/controls/post-ignore/post-remove-cells?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/post-ignore/post-remove-cells?"
+    },
+    {
+      "command_id": "fluent.tui.2512221caeaf",
+      "command_path": "/mesh/prism/controls/proximity/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/proximity/"
+    },
+    {
+      "command_id": "fluent.tui.660f71eb1572",
+      "command_path": "/mesh/prism/controls/proximity/allow-ignore?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/proximity/allow-ignore?"
+    },
+    {
+      "command_id": "fluent.tui.25612376efab",
+      "command_path": "/mesh/prism/controls/proximity/allow-shrinkage?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/proximity/allow-shrinkage?"
+    },
+    {
+      "command_id": "fluent.tui.9fc601bd8d31",
+      "command_path": "/mesh/prism/controls/proximity/gap-factor",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/proximity/gap-factor"
+    },
+    {
+      "command_id": "fluent.tui.85cf301bfa41",
+      "command_path": "/mesh/prism/controls/proximity/keep-first-layer-offsets?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/proximity/keep-first-layer-offsets?"
+    },
+    {
+      "command_id": "fluent.tui.a7a689a975bc",
+      "command_path": "/mesh/prism/controls/proximity/max-aspect-ratio",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/proximity/max-aspect-ratio"
+    },
+    {
+      "command_id": "fluent.tui.66d78abf5b0e",
+      "command_path": "/mesh/prism/controls/proximity/max-shrink-factor",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/proximity/max-shrink-factor"
+    },
+    {
+      "command_id": "fluent.tui.5608a9c1171c",
+      "command_path": "/mesh/prism/controls/remove-invalid-layer?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/remove-invalid-layer?"
+    },
+    {
+      "command_id": "fluent.tui.7aef317b3b96",
+      "command_path": "/mesh/prism/controls/set-post-mesh-controls",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/set-post-mesh-controls"
+    },
+    {
+      "command_id": "fluent.tui.b9c74d325830",
+      "command_path": "/mesh/prism/controls/split?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/split?"
+    },
+    {
+      "command_id": "fluent.tui.04c8a1d0dcb1",
+      "command_path": "/mesh/prism/controls/zone-specific-growth/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/zone-specific-growth/"
+    },
+    {
+      "command_id": "fluent.tui.6f6fbf7e8b7f",
+      "command_path": "/mesh/prism/controls/zone-specific-growth/apply-growth",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/zone-specific-growth/apply-growth"
+    },
+    {
+      "command_id": "fluent.tui.0dc555ba6ad6",
+      "command_path": "/mesh/prism/controls/zone-specific-growth/clear-growth",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/zone-specific-growth/clear-growth"
+    },
+    {
+      "command_id": "fluent.tui.4a116c651671",
+      "command_path": "/mesh/prism/controls/zone-specific-growth/list-growth",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/controls/zone-specific-growth/list-growth"
+    },
+    {
+      "command_id": "fluent.tui.b9e39af59465",
+      "command_path": "/mesh/prism/create",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/create"
+    },
+    {
+      "command_id": "fluent.tui.87d65f286130",
+      "command_path": "/mesh/prism/improve/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/improve/"
+    },
+    {
+      "command_id": "fluent.tui.0d6a3460d3db",
+      "command_path": "/mesh/prism/improve/improve-prism-cells",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/improve/improve-prism-cells"
+    },
+    {
+      "command_id": "fluent.tui.cab3edfbf6c2",
+      "command_path": "/mesh/prism/improve/smooth-brute-force?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/improve/smooth-brute-force?"
+    },
+    {
+      "command_id": "fluent.tui.5a2dbd84ddb2",
+      "command_path": "/mesh/prism/improve/smooth-cell-rings",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/improve/smooth-cell-rings"
+    },
+    {
+      "command_id": "fluent.tui.5e660418d8d1",
+      "command_path": "/mesh/prism/improve/smooth-improve-prism-cells",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/prism/improve/smooth-improve-prism-cells"
+    },
+    {
+      "command_id": "fluent.tui.0138d0456285",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/boundary-sliver-skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/adv-front-method/skew-improve/boundary-sliver-skew"
+    },
+    {
+      "command_id": "fluent.tui.0cb85905b645",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/iterations",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/adv-front-method/skew-improve/iterations"
+    },
+    {
+      "command_id": "fluent.tui.a64f415b4d5c",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/sliver-skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/adv-front-method/skew-improve/sliver-skew"
+    },
+    {
+      "command_id": "fluent.tui.9d851c972134",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/target-low-skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/adv-front-method/skew-improve/target-low-skew"
+    },
+    {
+      "command_id": "fluent.tui.cf0305dbf7c5",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/target-skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/adv-front-method/skew-improve/target-skew"
+    },
+    {
+      "command_id": "fluent.tui.ae7cb0a872b0",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/target?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/adv-front-method/skew-improve/target?"
+    },
+    {
+      "command_id": "fluent.tui.4c306f78cb12",
+      "command_path": "/mesh/tet/controls/cell-sizing",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/cell-sizing"
+    },
+    {
+      "command_id": "fluent.tui.ff8ff729b71e",
+      "command_path": "/mesh/tet/controls/compute-max-cell-volume",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/compute-max-cell-volume"
+    },
+    {
+      "command_id": "fluent.tui.d09026f9008a",
+      "command_path": "/mesh/tet/controls/delete-dead-zones?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/delete-dead-zones?"
+    },
+    {
+      "command_id": "fluent.tui.76295d3c7e0d",
+      "command_path": "/mesh/tet/controls/delete-unused-nodes?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/delete-unused-nodes?"
+    },
+    {
+      "command_id": "fluent.tui.0d3420a4d6b3",
+      "command_path": "/mesh/tet/controls/improve-mesh/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/improve-mesh/"
+    },
+    {
+      "command_id": "fluent.tui.d9917fbd267d",
+      "command_path": "/mesh/tet/controls/improve-mesh/improve?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/improve-mesh/improve?"
+    },
+    {
+      "command_id": "fluent.tui.3a9e11668ddf",
+      "command_path": "/mesh/tet/controls/improve-mesh/laplace-smooth",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/improve-mesh/laplace-smooth"
+    },
+    {
+      "command_id": "fluent.tui.32b103ca73c0",
+      "command_path": "/mesh/tet/controls/improve-mesh/skewness-smooth",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/improve-mesh/skewness-smooth"
+    },
+    {
+      "command_id": "fluent.tui.8eeaba5797f8",
+      "command_path": "/mesh/tet/controls/improve-mesh/swap",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/improve-mesh/swap"
+    },
+    {
+      "command_id": "fluent.tui.638a87e40e1d",
+      "command_path": "/mesh/tet/controls/max-cell-length",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/max-cell-length"
+    },
+    {
+      "command_id": "fluent.tui.a74596d69187",
+      "command_path": "/mesh/tet/controls/max-cell-volume",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/max-cell-volume"
+    },
+    {
+      "command_id": "fluent.tui.c59418d14dff",
+      "command_path": "/mesh/tet/controls/non-fluid-type",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/non-fluid-type"
+    },
+    {
+      "command_id": "fluent.tui.a34af79cef1c",
+      "command_path": "/mesh/tet/controls/print-region-based-sizing",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/print-region-based-sizing"
+    },
+    {
+      "command_id": "fluent.tui.880d506bde57",
+      "command_path": "/mesh/tet/controls/refine-levels",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/refine-levels"
+    },
+    {
+      "command_id": "fluent.tui.d2a9d6fec0a8",
+      "command_path": "/mesh/tet/controls/refine-method",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/refine-method"
+    },
+    {
+      "command_id": "fluent.tui.fdd4391ea5dd",
+      "command_path": "/mesh/tet/controls/remove-slivers/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/remove-slivers/"
+    },
+    {
+      "command_id": "fluent.tui.914e22438dd5",
+      "command_path": "/mesh/tet/controls/remove-slivers/angle",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/remove-slivers/angle"
+    },
+    {
+      "command_id": "fluent.tui.37c72e794b5b",
+      "command_path": "/mesh/tet/controls/remove-slivers/attempts",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/remove-slivers/attempts"
+    },
+    {
+      "command_id": "fluent.tui.c585507e5a24",
+      "command_path": "/mesh/tet/controls/remove-slivers/iterations",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/remove-slivers/iterations"
+    },
+    {
+      "command_id": "fluent.tui.756f2930ea86",
+      "command_path": "/mesh/tet/controls/remove-slivers/low-skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/remove-slivers/low-skew"
+    },
+    {
+      "command_id": "fluent.tui.92838a461529",
+      "command_path": "/mesh/tet/controls/remove-slivers/method",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/remove-slivers/method",
+      "extensions": {
+        "documented_default_token": "fast"
+      }
+    },
+    {
+      "command_id": "fluent.tui.81c62f832342",
+      "command_path": "/mesh/tet/controls/remove-slivers/remove?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/remove-slivers/remove?"
+    },
+    {
+      "command_id": "fluent.tui.2297ac8ae1c8",
+      "command_path": "/mesh/tet/controls/remove-slivers/skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/remove-slivers/skew"
+    },
+    {
+      "command_id": "fluent.tui.b0e89c5b61c6",
+      "command_path": "/mesh/tet/controls/set-region-based-sizing",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/set-region-based-sizing"
+    },
+    {
+      "command_id": "fluent.tui.c226fd25414e",
+      "command_path": "/mesh/tet/controls/use-max-cell-size?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/controls/use-max-cell-size?",
+      "extensions": {
+        "documented_default_state": "disabled"
+      }
+    },
+    {
+      "command_id": "fluent.tui.3097f47a8959",
+      "command_path": "/mesh/tet/delete-virtual-cells",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/tet/delete-virtual-cells"
     }
   ]
 }
