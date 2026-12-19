@@ -1,0 +1,340 @@
+{
+  "packet_id": "research-2bb30ec1bc13-0022",
+  "release": "25.2",
+  "accessed_utc": "2026-12-19T17:53:08.123482+00:00",
+  "sources": {
+    "meshing": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "sha256": "fba75e0191fcb864a6e8f1e6c0d5663c0321c404ff76e0a848411a47703f3c1d",
+      "headings_sha256": "1f44115a0b05c8779ed537671c94ffba02db2391312c7bd31faf64a87ee4ab84"
+    },
+    "solution": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+      "sha256": "8fcf320235db7d4fad3f47a1674f8f7a8edcd7d53a8a3b9650f43e088b55e544",
+      "headings_sha256": "5950ebf749f9438e45f1c663c1cfaa7bd72b51a430d9d5f6ac819d8828df256d"
+    }
+  },
+  "results": [
+    {
+      "command_id": "fluent.tui.0138d0456285",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/boundary-sliver-skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.0cb85905b645",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/iterations",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.a64f415b4d5c",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/sliver-skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.9d851c972134",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/target-low-skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.cf0305dbf7c5",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/target-skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.ae7cb0a872b0",
+      "command_path": "/mesh/tet/controls/adv-front-method/skew-improve/target?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.4c306f78cb12",
+      "command_path": "/mesh/tet/controls/cell-sizing",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.ff8ff729b71e",
+      "command_path": "/mesh/tet/controls/compute-max-cell-volume",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.d09026f9008a",
+      "command_path": "/mesh/tet/controls/delete-dead-zones?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.76295d3c7e0d",
+      "command_path": "/mesh/tet/controls/delete-unused-nodes?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.0d3420a4d6b3",
+      "command_path": "/mesh/tet/controls/improve-mesh/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.d9917fbd267d",
+      "command_path": "/mesh/tet/controls/improve-mesh/improve?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.3a9e11668ddf",
+      "command_path": "/mesh/tet/controls/improve-mesh/laplace-smooth",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.32b103ca73c0",
+      "command_path": "/mesh/tet/controls/improve-mesh/skewness-smooth",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.8eeaba5797f8",
+      "command_path": "/mesh/tet/controls/improve-mesh/swap",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.638a87e40e1d",
+      "command_path": "/mesh/tet/controls/max-cell-length",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.a74596d69187",
+      "command_path": "/mesh/tet/controls/max-cell-volume",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.c59418d14dff",
+      "command_path": "/mesh/tet/controls/non-fluid-type",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.a34af79cef1c",
+      "command_path": "/mesh/tet/controls/print-region-based-sizing",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.880d506bde57",
+      "command_path": "/mesh/tet/controls/refine-levels",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.d2a9d6fec0a8",
+      "command_path": "/mesh/tet/controls/refine-method",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.fdd4391ea5dd",
+      "command_path": "/mesh/tet/controls/remove-slivers/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.914e22438dd5",
+      "command_path": "/mesh/tet/controls/remove-slivers/angle",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.37c72e794b5b",
+      "command_path": "/mesh/tet/controls/remove-slivers/attempts",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.c585507e5a24",
+      "command_path": "/mesh/tet/controls/remove-slivers/iterations",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.756f2930ea86",
+      "command_path": "/mesh/tet/controls/remove-slivers/low-skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.92838a461529",
+      "command_path": "/mesh/tet/controls/remove-slivers/method",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.81c62f832342",
+      "command_path": "/mesh/tet/controls/remove-slivers/remove?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.2297ac8ae1c8",
+      "command_path": "/mesh/tet/controls/remove-slivers/skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.b0e89c5b61c6",
+      "command_path": "/mesh/tet/controls/set-region-based-sizing",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.c226fd25414e",
+      "command_path": "/mesh/tet/controls/use-max-cell-size?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.3097f47a8959",
+      "command_path": "/mesh/tet/delete-virtual-cells",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    }
+  ],
+  "signature_verification": "NOT_PERFORMED"
+}

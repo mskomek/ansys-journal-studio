@@ -1,0 +1,340 @@
+{
+  "packet_id": "research-2bb30ec1bc13-0017",
+  "release": "25.2",
+  "accessed_utc": "2026-12-19T17:53:07.413358+00:00",
+  "sources": {
+    "meshing": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "sha256": "a8421e9ec29e51e8163ab2beb14590adff1aa9cd29bf116082ef2474f5a7cfab",
+      "headings_sha256": "1f44115a0b05c8779ed537671c94ffba02db2391312c7bd31faf64a87ee4ab84"
+    },
+    "solution": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+      "sha256": "010fbf03e39dc211adb1ffd92112ea2786e1ccb743dcb9c68682791de3307fd4",
+      "headings_sha256": "5950ebf749f9438e45f1c663c1cfaa7bd72b51a430d9d5f6ac819d8828df256d"
+    }
+  },
+  "results": [
+    {
+      "command_id": "fluent.tui.3daad20b21c4",
+      "command_path": "/mesh/prism/controls/normal/compute-normal",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.b96230d65cf5",
+      "command_path": "/mesh/prism/controls/normal/direction-method",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.e8e62343b489",
+      "command_path": "/mesh/prism/controls/normal/direction-vector",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.11db5cabe571",
+      "command_path": "/mesh/prism/controls/normal/ignore-invalid-normals?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.a870c8229979",
+      "command_path": "/mesh/prism/controls/normal/max-angle-change",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.6d7e74d9c637",
+      "command_path": "/mesh/prism/controls/normal/orient-mesh-object-face-normals",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.11feb9150ee8",
+      "command_path": "/mesh/prism/controls/normal/orthogonal-layers",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.4a215f486bf6",
+      "command_path": "/mesh/prism/controls/offset/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.6bf07d2ad758",
+      "command_path": "/mesh/prism/controls/offset/first-aspect-ratio-min",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.a1795d7ec448",
+      "command_path": "/mesh/prism/controls/offset/min-aspect-ratio",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.ef06d60beb0f",
+      "command_path": "/mesh/prism/controls/post-ignore/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.8d78a4f2ee8d",
+      "command_path": "/mesh/prism/controls/post-ignore/post-remove-cells?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.2512221caeaf",
+      "command_path": "/mesh/prism/controls/proximity/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.660f71eb1572",
+      "command_path": "/mesh/prism/controls/proximity/allow-ignore?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.25612376efab",
+      "command_path": "/mesh/prism/controls/proximity/allow-shrinkage?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.9fc601bd8d31",
+      "command_path": "/mesh/prism/controls/proximity/gap-factor",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.85cf301bfa41",
+      "command_path": "/mesh/prism/controls/proximity/keep-first-layer-offsets?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.a7a689a975bc",
+      "command_path": "/mesh/prism/controls/proximity/max-aspect-ratio",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.66d78abf5b0e",
+      "command_path": "/mesh/prism/controls/proximity/max-shrink-factor",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.5608a9c1171c",
+      "command_path": "/mesh/prism/controls/remove-invalid-layer?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.7aef317b3b96",
+      "command_path": "/mesh/prism/controls/set-post-mesh-controls",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.b9c74d325830",
+      "command_path": "/mesh/prism/controls/split?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.04c8a1d0dcb1",
+      "command_path": "/mesh/prism/controls/zone-specific-growth/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.6f6fbf7e8b7f",
+      "command_path": "/mesh/prism/controls/zone-specific-growth/apply-growth",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.0dc555ba6ad6",
+      "command_path": "/mesh/prism/controls/zone-specific-growth/clear-growth",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.4a116c651671",
+      "command_path": "/mesh/prism/controls/zone-specific-growth/list-growth",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.b9e39af59465",
+      "command_path": "/mesh/prism/create",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.87d65f286130",
+      "command_path": "/mesh/prism/improve/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.0d6a3460d3db",
+      "command_path": "/mesh/prism/improve/improve-prism-cells",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.cab3edfbf6c2",
+      "command_path": "/mesh/prism/improve/smooth-brute-force?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.5a2dbd84ddb2",
+      "command_path": "/mesh/prism/improve/smooth-cell-rings",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.5e660418d8d1",
+      "command_path": "/mesh/prism/improve/smooth-improve-prism-cells",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    }
+  ],
+  "signature_verification": "NOT_PERFORMED"
+}

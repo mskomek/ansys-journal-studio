@@ -1,0 +1,340 @@
+{
+  "packet_id": "research-2bb30ec1bc13-0016",
+  "release": "25.2",
+  "accessed_utc": "2026-12-19T17:53:33.687051+00:00",
+  "sources": {
+    "meshing": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "sha256": "4361f5f1b3e8e1771256d5a52835a335cba7829c8cc8880945663bf6d64b5306",
+      "headings_sha256": "1f44115a0b05c8779ed537671c94ffba02db2391312c7bd31faf64a87ee4ab84"
+    },
+    "solution": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+      "sha256": "ffa2cb7d967cfdcc03583cf627144722284d2d2b86a26ed6429e2f13b966d2c4",
+      "headings_sha256": "5950ebf749f9438e45f1c663c1cfaa7bd72b51a430d9d5f6ac819d8828df256d"
+    }
+  },
+  "results": [
+    {
+      "command_id": "fluent.tui.1013ed9be50e",
+      "command_path": "/mesh/poly/controls/feature-angle",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.e2077087d9c3",
+      "command_path": "/mesh/poly/controls/improve?",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.35464d87ad62",
+      "command_path": "/mesh/poly/controls/merge-skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.9a9da1bbcf74",
+      "command_path": "/mesh/poly/controls/non-fluid-type",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.78355a9f479c",
+      "command_path": "/mesh/poly/controls/remesh-skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.d6e2ea137f67",
+      "command_path": "/mesh/poly/controls/sliver-cell-area-fraction",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.c99e5ae88a4d",
+      "command_path": "/mesh/poly/controls/smooth-controls/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.f4ebbac3de36",
+      "command_path": "/mesh/poly/controls/smooth-controls/centroid-smooth-iterations",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.038879920879",
+      "command_path": "/mesh/poly/controls/smooth-controls/edge-smooth-iterations",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.954d48639cba",
+      "command_path": "/mesh/poly/controls/smooth-controls/laplace-smooth-iterations",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.33707039e455",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-attempts",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.a87d63bfc2e3",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-boundary",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.fcf6d3470b4a",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-iterations",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.0577ddf6e576",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-on-layer",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.04d35f7fcdb3",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-skew",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.cf8478bee35b",
+      "command_path": "/mesh/poly/improve",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.92d88e1bd993",
+      "command_path": "/mesh/poly/local-regions/",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.0bf4dbc661bb",
+      "command_path": "/mesh/poly/local-regions/activate",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.9516491b472f",
+      "command_path": "/mesh/poly/local-regions/deactivate",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.65bff08c360d",
+      "command_path": "/mesh/poly/local-regions/define",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.7a1ad41358d0",
+      "command_path": "/mesh/poly/local-regions/delete",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.4106d7c04982",
+      "command_path": "/mesh/poly/local-regions/ideal-vol",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.360c22fe5d8b",
+      "command_path": "/mesh/poly/local-regions/init",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.b8fe56dd2cb9",
+      "command_path": "/mesh/poly/local-regions/list-all-regions",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.6b927925c850",
+      "command_path": "/mesh/poly/local-regions/refine",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.2069f9d2c0fc",
+      "command_path": "/mesh/poly/quality-method",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.a38450b455bd",
+      "command_path": "/mesh/poly/remesh",
+      "matches": [
+        {
+          "mode_scope": "meshing",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.5fa9587753c2",
+      "command_path": "/mesh/polyhedra/",
+      "matches": [
+        {
+          "mode_scope": "solution",
+          "description_starts_with_enters": true
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.e3252f1f1ffe",
+      "command_path": "/mesh/polyhedra/convert-domain",
+      "matches": [
+        {
+          "mode_scope": "solution",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.90f143a783f9",
+      "command_path": "/mesh/polyhedra/convert-hanging-nodes",
+      "matches": [
+        {
+          "mode_scope": "solution",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.b31335397873",
+      "command_path": "/mesh/polyhedra/convert-skewed-cells",
+      "matches": [
+        {
+          "mode_scope": "solution",
+          "description_starts_with_enters": false
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.c0b589484c05",
+      "command_path": "/mesh/polyhedra/options/",
+      "matches": [
+        {
+          "mode_scope": "solution",
+          "description_starts_with_enters": true
+        }
+      ]
+    }
+  ],
+  "signature_verification": "NOT_PERFORMED"
+}
