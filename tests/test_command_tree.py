@@ -8,8 +8,8 @@ from ansys_journal_studio.gui.command_pane import CommandBrowserPane  # noqa: E4
 
 
 @pytest.fixture
-def pane():
-    app = wx.GetApp() or wx.App(False)
+def pane(wx_session):
+    app = wx_session
     frame = wx.Frame(None)
     panel = CommandBrowserPane(frame, lambda command: None)
     panel.set_commands([
@@ -18,6 +18,7 @@ def pane():
         {"command_id": "b", "product_id": "fluent", "version_id": "25.2",
          "category": "File", "command_path": "/file/example"},
     ])
+    panel.set_view("tree")
     yield panel
     frame.Destroy()
     app.Yield()
@@ -43,7 +44,8 @@ def test_search_restores_expansion_and_selection(pane):
 
 
 def test_context_actions_depend_on_node_type(pane):
-    for key, expected in [(None, (False, False)), (("group", "fluent"), (True, False)),
+    for key, expected in [(None, (False, False)),
+                          (("group", "tree", "fluent", "25.2", "", "mesh"), (True, False)),
                           (("command", "a"), (False, True))]:
         menu = pane.make_tree_menu(pane._nodes.get(key))
         entries = [entry for entry in menu.GetMenuItems() if not entry.IsSeparator()]
@@ -69,3 +71,16 @@ def test_context_selects_clicked_item(pane, monkeypatch):
 
     pane._item_menu(Event())
     assert seen == ["b"]
+
+
+def test_views_and_context_filter(pane):
+    for view in ("workflow", "tree", "az"):
+        pane.set_view(view)
+        pane.set_context("fluent", "25.2")
+        assert pane._total == 2
+        pane.set_context("mechanical-apdl", "25.2")
+        assert pane._total == 0
+    pane.set_context("fluent", "25.2")
+    pane.mode_choice.SetSelection(2)
+    pane._mode_changed(None)
+    assert pane._total == 0

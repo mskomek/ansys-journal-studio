@@ -48,6 +48,7 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         self._restore_layout()
         build_menus(self)
         build_toolbar(self)
+        self._bind_browser_context()
         self.set_language(self._language)
         self.Bind(wx.EVT_CLOSE, self._on_close)
         self._catalog_loading = False
@@ -100,6 +101,9 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
 
     def _restore_layout(self):
         self.command_pane.restore_tree_state(self._config.Read("command_tree_expanded", ""))
+        view = self._config.Read("command_view", "workflow")
+        if view in ("workflow", "tree", "az"):
+            self.command_pane.set_view(view)
         self.SetSize((self._config.ReadInt("width", self.FromDIP(1280)),
                       self._config.ReadInt("height", self.FromDIP(820))))
         x, y = self._config.ReadInt("x", -1), self._config.ReadInt("y", -1)
@@ -135,6 +139,7 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         self._config.Write("recent", json.dumps(self._recent))
         self._config.Write("perspective", self._aui.SavePerspective())
         self._config.Write("command_tree_expanded", self.command_pane.tree_state())
+        self._config.Write("command_view", self.command_pane._view)
         write_preferences(self._config, self._preferences)
         self._aui.UnInit()
         event.Skip()

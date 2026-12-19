@@ -14,10 +14,8 @@ from ansys_journal_studio.gui.preferences import read_preferences, write_prefere
 
 
 @pytest.fixture(scope="module")
-def wx_app():
-    app = wx.App(False)
-    yield app
-    app.ExitMainLoop()
+def wx_app(wx_session):
+    return wx_session
 
 
 def test_command_browser_loads_when_reopened(wx_app, monkeypatch):
@@ -100,14 +98,13 @@ def test_markers_details_welcome_command_pane_and_preferences(wx_app, tmp_path):
     frame.details.show_summary(frame.diagnostics.counts(), "Fluent · 25.2")
     assert frame.details.placeholder.IsShown()
     assert "select" in frame.details.placeholder.GetLabel().casefold()
-    frame._commands_loaded([{"product_id": "fluent", "version_id": "25.2",
+    frame.command_pane.set_view("tree")
+    frame._commands_loaded([{"command_id": "test", "product_id": "fluent", "version_id": "25.2",
                              "category": "Mesh", "command_path": "/mesh/scale",
                              "verification_status": "verified", "parameters": ["factor"]}])
     assert frame._aui.GetPane("commands").IsShown()
     root = frame.command_pane.tree.GetRootItem()
-    product, cookie = frame.command_pane.tree.GetFirstChild(root)
-    version, cookie = frame.command_pane.tree.GetFirstChild(product)
-    category, cookie = frame.command_pane.tree.GetFirstChild(version)
+    category, cookie = frame.command_pane.tree.GetFirstChild(root)
     command, cookie = frame.command_pane.tree.GetFirstChild(category)
     frame.command_pane.tree.SelectItem(command)
     frame.command_pane._select(None)

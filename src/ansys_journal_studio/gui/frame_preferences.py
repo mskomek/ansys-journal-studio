@@ -6,6 +6,7 @@ import wx
 
 from . import i18n
 from .chrome import build_menus
+from .browser_views import PRODUCTS
 from .preferences import PreferencesDialog, write_preferences
 
 
@@ -100,6 +101,15 @@ class FramePreferencesMixin:
             release=self.version_choice.GetValue() if hasattr(self, "version_choice") else "25.2")
 
     def _update_context(self, editor):
+        if editor and hasattr(self, "product_choice"):
+            product = {"fluent": "fluent", "mapdl": "mechanical-apdl", "ccl": "cfx",
+                       "workbench": "workbench", "mechanical": "mechanical",
+                       "spaceclaim": "spaceclaim"}.get(editor.dialect)
+            label = next((label for label, ident in PRODUCTS.items() if ident == product), None)
+            if label:
+                self.product_choice.SetStringSelection(label)
+            self.version_choice.SetStringSelection(editor.version_id)
+            self._refresh_browser_context()
         self.SetStatusText(self._context_label(editor), 1)
         if not self.diagnostics.selected():
             self._show_summary()

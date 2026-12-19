@@ -1,12 +1,12 @@
 """Load and retain the command catalog when the browser is shown."""
 
-import json
 import threading
-from pathlib import Path
 
 import wx
 
+from ansys_journal_studio.core.commands.packs import available_packs, load_pack
 from .command_insertion import insert_command
+from .browser_views import PRODUCTS
 
 
 class FrameCommandsMixin:
@@ -21,17 +21,32 @@ class FrameCommandsMixin:
         if self._closing or self._catalog_loading or self._catalog_loaded:
             return
         self._catalog_loading = True
-        registry = Path(__file__).resolve().parents[1] / "data" / "command_registry.json"
-
         def load():
             try:
-                commands = json.loads(registry.read_text(encoding="utf-8")).get("commands", [])
+                commands = [row for product, release in available_packs()
+                            for row in load_pack(product, release)["commands"]]
             except (OSError, ValueError) as exc:
                 wx.CallAfter(self._command_catalog_failed, exc)
             else:
                 wx.CallAfter(self._commands_loaded, commands)
 
         threading.Thread(target=load, daemon=True, name="ansys-command-catalog").start()
+
+    def _bind_browser_context(self):
+        self.product_choice.Bind(wx.EVT_CHOICE, self._browser_context_changed)
+        self.version_choice.Bind(wx.EVT_CHOICE, self._browser_context_changed)
+        self._refresh_browser_context()
+
+    def _refresh_browser_context(self):
+        product = PRODUCTS.get(self.product_choice.GetValue(), "")
+        self.command_pane.set_context(product, self.version_choice.GetValue())
+
+    def _browser_context_changed(self, event):
+        editor = self._active_editor()
+        if editor:
+            editor.version_id = self.version_choice.GetValue()
+        self._refresh_browser_context()
+        event.Skip()
 
     def _command_catalog_failed(self, exc):
         self._catalog_loading = False

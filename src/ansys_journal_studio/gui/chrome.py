@@ -5,6 +5,7 @@ from __future__ import annotations
 import wx
 
 from . import i18n
+from .browser_views import PRODUCTS
 
 
 def build_toolbar(frame):
@@ -57,7 +58,7 @@ def build_toolbar(frame):
     frame.product_label = wx.StaticText(toolbar, label=i18n.text("label.product"))
     toolbar.AddControl(frame.product_label)
     frame.product_choice = wx.ComboBox(
-        toolbar, choices=["Fluent", "MAPDL", "Workbench", "CFX", "ICEM"], style=wx.CB_READONLY
+        toolbar, choices=list(PRODUCTS), style=wx.CB_READONLY
     )
     frame.product_choice.SetSelection(0)
     toolbar.AddControl(frame.product_choice)

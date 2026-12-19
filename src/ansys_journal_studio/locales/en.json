@@ -133,5 +133,12 @@
   "edit.draft": "Insert draft comment",
   "edit.use_value": "Use value",
   "edit.new_document": "Create a new document for this command?",
-  "edit.context_mismatch": "The command does not match the active document dialect or selected release."
+  "edit.context_mismatch": "The command does not match the active document dialect or selected release.",
+  "view.workflow": "Workflow",
+  "view.tree": "Command Tree",
+  "view.unclassified": "Unclassified",
+  "view.all_modes": "All modes",
+  "view.unknown": "Unknown mode",
+  "view.meshing": "Meshing",
+  "view.solution": "Solution"
 }

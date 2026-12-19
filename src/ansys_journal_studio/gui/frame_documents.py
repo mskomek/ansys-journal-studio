@@ -57,6 +57,7 @@ class FrameDocumentsMixin:
         editor.file_path = path
         editor.document_name = name
         editor.dialect = dialect
+        editor.version_id = self.version_choice.GetValue()
         editor.SetText(text)
         editor.EmptyUndoBuffer()
         if not fresh or not text:

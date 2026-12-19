@@ -10,6 +10,11 @@ from .validation import validate_registry
 DATA_ROOT = Path(__file__).resolve().parents[2] / "data"
 
 
+def available_packs(data_root: Path = DATA_ROOT) -> list[tuple[str, str]]:
+    return sorted((path.parent.parent.name, path.parent.name)
+                  for path in (data_root / "packs").glob("*/*/manifest.json"))
+
+
 def _inside(root: Path, relative: str) -> Path:
     path = (root / relative).resolve()
     if not path.is_relative_to(root.resolve()):

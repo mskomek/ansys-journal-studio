@@ -24,8 +24,8 @@ def synthetic_record():
     }
 
 
-def test_preview_and_single_undo():
-    app = wx.GetApp() or wx.App(False)
+def test_preview_and_single_undo(wx_session):
+    app = wx_session
     frame = AnsysFrame()
     editor = frame.new_document()
     dialog = CommandEditDialog(frame, synthetic_record())

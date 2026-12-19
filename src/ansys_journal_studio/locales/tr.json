@@ -133,5 +133,12 @@
   "edit.draft": "Taslak yorum ekle",
   "edit.use_value": "Değeri kullan",
   "edit.new_document": "Bu komut için yeni belge oluşturulsun mu?",
-  "edit.context_mismatch": "Komut, etkin belgenin dili veya seçili sürüm ile eşleşmiyor."
+  "edit.context_mismatch": "Komut, etkin belgenin dili veya seçili sürüm ile eşleşmiyor.",
+  "view.workflow": "İş Akışı",
+  "view.tree": "Komut Ağacı",
+  "view.unclassified": "Sınıflandırılmamış",
+  "view.all_modes": "Tüm modlar",
+  "view.unknown": "Bilinmeyen mod",
+  "view.meshing": "Ağ Oluşturma",
+  "view.solution": "Çözüm"
 }

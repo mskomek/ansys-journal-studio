@@ -10,8 +10,8 @@ from ansys_journal_studio.core.ansys_lint.model import LintOptions  # noqa: E402
 
 
 @pytest.fixture
-def frame(monkeypatch):
-    app = wx.GetApp() or wx.App(False)
+def frame(monkeypatch, wx_session):
+    app = wx_session
     window = AnsysFrame()
     yield window
     monkeypatch.setattr(window, "_can_close_document", lambda editor: True)
