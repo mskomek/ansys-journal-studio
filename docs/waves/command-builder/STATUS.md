@@ -13,7 +13,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | BLOCKED |
 | W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | BLOCKED |
 | W08 | Fluent sürüm farkları 24.2, 25.1, 25.2, 26.1 | W06,W07 | PARTIAL |
-| W09 | MAPDL / APDL komut kütüphanesi | W03,W04 | NOT_STARTED |
+| W09 | MAPDL / APDL komut kütüphanesi | W03,W04 | PARTIAL |
 | W10 | Mechanical, Workbench, SpaceClaim/Discovery, DesignModeler | W03,W04 | NOT_STARTED |
 | W11 | CFX, CFD-Post, ICEM CFD, TurboGrid | W03,W04 | NOT_STARTED |
 | W12 | AEDT, AQWA, Motion, System Coupling ve kapsam kapanışı | W03,W04 | NOT_STARTED |
@@ -35,8 +35,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W04 implementation: `30e53634a59a97e26b1b28ad8f5e02b7ca434717`. Rapor `reports/command-builder/W04/`.
 - W05 implementation: `ac9f218f700df32d8a30329162b2095d9e18383e`. Rapor `reports/command-builder/W05/`.
 - W08 implementation: `d29062baab29bf0a96d19f433411a8b00faf2734`. Rapor `reports/command-builder/W08/`.
-- Son implementation commit: `d29062baab29bf0a96d19f433411a8b00faf2734`.
+- W09 implementation: `5014aa6029821b8023209c7aed7436adbb5d7582`. Rapor `reports/command-builder/W09/`.
+- Son implementation commit: `5014aa6029821b8023209c7aed7436adbb5d7582`.
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W09.
+- Sonraki wave: W10.
