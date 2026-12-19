@@ -229,9 +229,8 @@
       "product_id": "mechanical-apdl",
       "version_id": "25.2",
       "mode_scope": "unknown",
-      "label": "MAPDL basic analysis",
+      "label": "MAPDL basic analysis (selected commands)",
       "label_key": "workflow.mapdl.title",
-      "reference_only": true,
       "sources": [
         {
           "source_id": "mapdl-build",
@@ -265,7 +264,9 @@
           "label_key": "workflow.mapdl.build",
           "source_id": "mapdl-build",
           "optional": false,
-          "commands": []
+          "commands": [
+            "mapdl.b5b3588e8385dbe5"
+          ]
         },
         {
           "id": "solve",
@@ -273,7 +274,9 @@
           "label_key": "workflow.mapdl.solve",
           "source_id": "mapdl-load",
           "optional": false,
-          "commands": []
+          "commands": [
+            "mapdl.849ccc49965988f1"
+          ]
         },
         {
           "id": "results",
@@ -281,7 +284,9 @@
           "label_key": "workflow.mapdl.results",
           "source_id": "mapdl-results",
           "optional": false,
-          "commands": []
+          "commands": [
+            "mapdl.2bb7a2bdf01a43c7"
+          ]
         }
       ],
       "edges": [

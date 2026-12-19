@@ -266,7 +266,7 @@
   "workflow.designmodeler.stage.sweep": "Create sweep",
   "workflow.designmodeler.stage.revolve": "Create revolve",
   "workflow.designmodeler.stage.extrude": "Create extrude",
-  "workflow.mapdl.title": "MAPDL basic analysis",
+  "workflow.mapdl.title": "MAPDL basic analysis (selected commands)",
   "workflow.mapdl.build": "Build the model",
   "workflow.mapdl.solve": "Apply loads and solve",
   "workflow.mapdl.results": "Review results",
