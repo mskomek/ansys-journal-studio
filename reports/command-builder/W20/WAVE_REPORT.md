@@ -76,3 +76,9 @@ The comparison produced 196 spelling-based leads from 4,882 Fluent paths.
 No TUI signature, default or workflow was promoted. The final HY4 retry
 returned HTTP 429 before source access. W06 and the dependent research
 remain blocked. Readiness decisions remain unchanged.
+
+## Continuation evidence — 2026-12-19
+
+**PARTIAL**. The final implementation at 599c0d8 passed 198 native Windows tests, Ruff and diff checks. The detailed second-pass audit is in CONTINUATION_AUDIT.md.
+
+Full signatures, additional product inventories, source rights and licensed runtime evidence remain open. Complete-scope readiness remains NO-GO.

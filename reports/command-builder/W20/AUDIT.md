@@ -14,3 +14,9 @@ plugin and package contracts, and evidence counts. Full tests passed on the
 source revision named in the wave report. The workflow loader rejects
 unmatched releases, unknown references and cycles. The final readiness
 decisions remain NO-GO for the complete requested scope.
+
+## Continuation second pass — 2026-12-19
+
+**PARTIAL**. The final implementation at 599c0d8 passed 198 native Windows tests, Ruff and diff checks. The detailed second-pass audit is in CONTINUATION_AUDIT.md.
+
+Full signatures, additional product inventories, source rights and licensed runtime evidence remain open. Complete-scope readiness remains NO-GO.

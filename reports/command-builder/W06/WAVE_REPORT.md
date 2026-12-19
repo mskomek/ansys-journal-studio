@@ -54,3 +54,9 @@ It returned HTTP 429 `provider.free-limit` before producing research output.
 The provider reported a 3,909-second retry delay. No alternative model was used.
 Response log SHA-256
 `2f319a00c560b8807865b1ac7a7c61e865236555cd726ab2c0717ffd40288127`.
+
+## Continuation evidence — 2026-12-19
+
+**PARTIAL**. Fluent 25.2 meshing has 95 documented paths and no complete signatures. The selected file, mesh and solve chapter comparison covers 1,305 unique headings. See chapter-comparison-solve.json and the current packet index.
+
+Path and mode evidence does not establish prompt order. No full Fluent denominator is claimed. OpenCode Go replaced the rate-limited Free transport with explicit user authorization.

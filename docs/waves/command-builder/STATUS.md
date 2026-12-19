@@ -10,13 +10,13 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W03 | Registry v2 şeması ve migration | W00 | PASS |
 | W04 | Parametre, prompt ve journal render motoru | W03 | PARTIAL |
 | W05 | Insert Command ve Insert with Edit GUI | W01,W02,W03,W04 | PARTIAL |
-| W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | BLOCKED |
-| W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | BLOCKED |
+| W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | PARTIAL |
+| W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | PARTIAL |
 | W08 | Fluent sürüm farkları 24.2, 25.1, 25.2, 26.1 | W06,W07 | PARTIAL |
 | W09 | MAPDL / APDL komut kütüphanesi | W03,W04 | PARTIAL |
-| W10 | Mechanical, Workbench, SpaceClaim/Discovery, DesignModeler | W03,W04 | BLOCKED |
-| W11 | CFX, CFD-Post, ICEM CFD, TurboGrid | W03,W04 | BLOCKED |
-| W12 | AEDT, AQWA, Motion, System Coupling ve kapsam kapanışı | W03,W04 | BLOCKED |
+| W10 | Mechanical, Workbench, SpaceClaim/Discovery, DesignModeler | W03,W04 | PARTIAL |
+| W11 | CFX, CFD-Post, ICEM CFD, TurboGrid | W03,W04 | PARTIAL |
+| W12 | AEDT, AQWA, Motion, System Coupling ve kapsam kapanışı | W03,W04 | PARTIAL |
 | W13 | İş akışı ontolojisi ve sıralama veri motoru | W03,W06–W12 araştırma çıktıları; partial data ile geliştirilebilir | PARTIAL |
 | W14 | Workflow / Command Tree / A–Z ve filtre arayüzü | W02,W05,W13 | PARTIAL |
 | W15 | Journal bağımlılık ve parametre linter entegrasyonu | W04,W13 | PARTIAL |
@@ -26,7 +26,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W19 | Gerçek ANSYS lokal doğrulama ve uçtan uca senaryolar | W05,W06–W18 relevant scope | BLOCKED |
 | W20 | Luna bağımsız final audit, düzeltmeler ve teslim | W00–W19; blockers allowed for reporting not GO | PARTIAL |
 
-## Son durum
+## Önceki durum kayıtları
 - Başlangıç repo HEAD: `4c3dbf919035104e2e6e526c1fb13a8433f11898`.
 - W00: yerel baseline doğrulandı; HY4 web probe HTTP 429. Rapor `reports/command-builder/W00/`.
 - W01 implementation: `4af2d4d1b77cdc54ebc43c85c4a6f37c5b0ad074`. Rapor `reports/command-builder/W01/`.
@@ -51,3 +51,34 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - Offline editor readiness: OFFLINE_EDITOR_NO-GO (tam kapsam).
 - Runtime readiness: ANSYS_RUNTIME_NO-GO; gerçek çalışma NOT_RUN.
 - Sonraki wave: W06 (HY4 erişimi sonrası).
+
+## Güncel durum · 2026-12-19
+
+- Dal `codex/ansys-command-builder-waves`. Son uygulama commit'i
+  `599c0d8`. Ayrıntılı audit `reports/command-builder/W20/CONTINUATION_AUDIT.md`.
+- OpenCode Go `opencode-go/hy4-flash` ile araştırma çalıştı. Önceki
+  HTTP 429 kayıtları Free sağlayıcısına aittir. Araştırma çıktıları aday
+  kanıt olarak değerlendirildi ve resmî kaynaklar ayrıca açıldı.
+- W06/W07 PARTIAL. Fluent 25.2 içinde 4.882 yolun 129'u kaynakla
+  sınıflandırıldı. Tam imza doğrulanmadı. Seçili beş bölümde 1.305
+  başlık yerel yollarla eşleşti. Bu sayı tüm TUI kapsamını göstermiyor.
+- W09 PARTIAL. MAPDL 25.2 sözlük başlıklarının 1.370'i yerel
+  katalogda bulunuyor. Beş ek eski yol korunuyor. 10 tam imza ve
+  13 kısmi kayıt kaynakla incelendi.
+- W10/W11/W12 PARTIAL. Ürün kılavuzları kaydedildi. System Coupling
+  için iki komut incelendi. Diğer ürünlerde komut envanteri eksik.
+- W13/W14 PARTIAL. 16 kılavuz başvurusu ve iki seçili komut iş akışı
+  var. MAPDL işlemci geçişleri ve Fluent başlatma yöntemleri gösteriliyor.
+- W17 PARTIAL. 6.259 kayıt, 11 tam imza, varsayılan girdilerle
+  10 render sonucu ve 6.234 çözümlenmemiş kayıt var. Kaynak kullanım
+  hakları ve tüm ürünlerin resmî paydaları doğrulanmadı.
+- W18 uygulanan paketleme sözleşmesi PASS. Çevrimdışı wheel kuruldu,
+  6.259 kayıt ve 18 iş akışı yüklendi. Plugin export PASS.
+- W19 BLOCKED. Yerel lisans ve kullanım izni doğrulanamadı.
+  ANSYS çalışma testleri NOT_RUN.
+- W20 PARTIAL. Windows wxPython ile 198 test geçti, Ruff ve diff
+  kontrolleri geçti. Tam kapsam için OFFLINE_EDITOR_NO-GO ve
+  ANSYS_RUNTIME_NO-GO. Ayrıntılar W20 audit kaydında.
+- Sıradaki işler W06/W07 ve W09–W12 için kaynakla doğrulanmış
+  imzalar ve eksik envanterler. W19 için izinli yerel lisans kanıtı gerekiyor.
+  Araştırma paketi dizini `reports/command-builder/W06/research-packet-index-v7.json`.

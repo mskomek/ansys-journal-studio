@@ -14,3 +14,9 @@ The new native wx test uses shipped records and a simulated dialog decision
 for both insertion actions. It verifies that unverified records cannot insert
 executable syntax. Synthetic verified-record tests remain separate. No
 recorder transcript, geometry, solver result or license evidence is claimed.
+
+## Continuation evidence — 2026-12-19
+
+**BLOCKED for runtime**. The local Fluent executable version was previously identified as 25.2.0. Local license availability and authorization remain unverified. All real ANSYS runtime scenarios are NOT_RUN.
+
+Native GUI and static rendering tests do not establish solver behavior. No cluster, SSH or license changes were made.

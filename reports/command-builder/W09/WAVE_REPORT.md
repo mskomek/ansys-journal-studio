@@ -10,3 +10,9 @@ the official command denominator or parameter defaults. HY4 research is blocked
 by the W00 provider limit. No MAPDL runtime claim is made.
 
 Six schema tests passed, including the MAPDL pack; Ruff passed.
+
+## Continuation evidence — 2026-12-19
+
+**PARTIAL**. The pinned 25.2 dictionary supplies 1,370 linked labels. All are present in the 1,375-path catalog. Ten signatures are complete and thirteen are partial. See dictionary-comparison-installed.json. Children 356a679 through e295b14 review selected syntax and defaults.
+
+Five legacy-only paths remain outside the scoped dictionary. Aliases and processor applicability remain unresolved. Source pages support the promoted fields. The Go packet is a candidate, not authority.

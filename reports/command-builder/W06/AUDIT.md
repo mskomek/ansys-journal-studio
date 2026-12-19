@@ -10,3 +10,9 @@
 
 The final permitted HY4 packet retry also returned HTTP 429 before any
 research output. The gate remains BLOCKED.
+
+## Continuation second pass — 2026-12-19
+
+**PARTIAL**. Fluent 25.2 meshing has 95 documented paths and no complete signatures. The selected file, mesh and solve chapter comparison covers 1,305 unique headings. See chapter-comparison-solve.json and the current packet index.
+
+Path and mode evidence does not establish prompt order. No full Fluent denominator is claimed. OpenCode Go replaced the rate-limited Free transport with explicit user authorization.

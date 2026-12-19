@@ -1,7 +1,7 @@
 # Command research review
 
 Generate a public packet using `scripts/plan_command_research.py` and the
-packet IDs in `reports/command-builder/W06/research-packet-index.json`.
+packet IDs in `reports/command-builder/W06/research-packet-index-v7.json`.
 Use `--packet <id> --out <scratch-file>` to select a packet. The packet
 contains command IDs, paths and scope only.
 
@@ -13,6 +13,8 @@ python scripts/research_prompt.py --packet <packet-file> --out <prompt-file>
 
 Use the prompt only with the locally verified OpenCode HY4 Flash model and
 the read-only web research permissions described in the execution protocol.
+The user-authorized provider for the December continuation was
+`opencode-go/hy4-flash`. Check the local model list before each run.
 
 Research responses use an object with `packet_id` and `records`. Each
 record follows the fields in
