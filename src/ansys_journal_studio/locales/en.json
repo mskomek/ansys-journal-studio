@@ -122,7 +122,7 @@
   "message.save_changes": "Save changes to {name}?",
   "message.already_open": "This file is already open in another tab.",
   "message.overwrite": "Overwrite {name}?",
-  "tree.count": "Showing {shown} of {total} matches",
+  "tree.count": "Showing {start}–{end} of {total}",
   "tree.expand_all": "Expand All",
   "tree.collapse_all": "Collapse All",
   "tree.expand_branch": "Expand Branch",
@@ -141,5 +141,7 @@
   "view.unknown": "Unknown mode",
   "view.meshing": "Meshing",
   "view.solution": "Solution",
-  "action.command_checks": "Source-backed command checks"
+  "action.command_checks": "Source-backed command checks",
+  "tree.previous": "Previous",
+  "tree.next": "Next"
 }

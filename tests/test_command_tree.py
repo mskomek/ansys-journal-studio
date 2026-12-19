@@ -84,3 +84,21 @@ def test_views_and_context_filter(pane):
     pane.mode_choice.SetSelection(2)
     pane._mode_changed(None)
     assert pane._total == 0
+
+
+@pytest.mark.parametrize("size", [10_000, 50_000])
+def test_large_catalog_is_searchable_and_paged(pane, size):
+    pane.set_commands([
+        {"command_id": str(i), "product_id": "fixture", "version_id": "1",
+         "command_path": f"/example/item-{i:05d}"} for i in range(size)
+    ])
+    assert pane._total == size
+    assert pane._shown == pane.PAGE_SIZE
+    pane._change_page(1)
+    assert pane._page == 1
+    pane.search.ChangeValue(f"/example/item-{size - 1:05d}")
+    pane._filter()
+    assert pane._total == 1
+    pane.search.ChangeValue("")
+    pane._filter()
+    assert pane._page == 1

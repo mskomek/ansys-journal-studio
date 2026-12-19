@@ -10,11 +10,18 @@ from .browser_views import browser_entries, search_text
 
 
 class CommandBrowserPane(CommandTreeActions, wx.Panel):
+    PAGE_SIZE = 250
+
     def __init__(self, parent, on_insert):
         super().__init__(parent)
         self._on_insert = on_insert
         self._commands = []
         self._packs = []
+        self._entries_cache = {}
+        self._search_index = {}
+        self._page = 0
+        self._saved_page = 0
+        self._filter_timer = None
         self._context = (None, None)
         self._view = "workflow"
         self.view_choice = wx.Choice(self, choices=[i18n.text("view.workflow"),
@@ -33,6 +40,12 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self.search.SetDescriptiveText(i18n.text("field.command_search"))
         self.search.SetName(i18n.text("field.command_search"))
         self.count = wx.StaticText(self)
+        self.previous = wx.Button(self, label=i18n.text("tree.previous"))
+        self.next = wx.Button(self, label=i18n.text("tree.next"))
+        self.previous.Enable(False)
+        self.next.Enable(False)
+        self.previous.Bind(wx.EVT_BUTTON, lambda _event: self._change_page(-1))
+        self.next.Bind(wx.EVT_BUTTON, lambda _event: self._change_page(1))
         self.tree = wx.TreeCtrl(self, style=wx.TR_HAS_BUTTONS | wx.TR_LINES_AT_ROOT |
                                 wx.TR_HIDE_ROOT)
         self.tree.SetName(i18n.text("access.command_browser"))
@@ -46,13 +59,18 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         root.Add(self.mode_choice, 0, wx.EXPAND | wx.LEFT | wx.RIGHT, self.FromDIP(6))
         root.Add(self.search, 0, wx.EXPAND | wx.ALL, self.FromDIP(6))
         root.Add(self.count, 0, wx.LEFT | wx.RIGHT, self.FromDIP(6))
+        pages = wx.BoxSizer(wx.HORIZONTAL)
+        pages.Add(self.previous, 0, wx.RIGHT, self.FromDIP(4))
+        pages.Add(self.next)
+        root.Add(pages, 0, wx.LEFT | wx.RIGHT, self.FromDIP(6))
         root.Add(self.tree, 2, wx.EXPAND | wx.LEFT | wx.RIGHT, self.FromDIP(6))
         root.Add(self.help, 1, wx.EXPAND | wx.ALL, self.FromDIP(6))
         root.Add(self.insert_button, 0, wx.ALIGN_RIGHT | wx.ALL, self.FromDIP(6))
         root.Add(self.edit_button, 0, wx.ALIGN_RIGHT | wx.ALL, self.FromDIP(6))
         self.SetSizer(root)
         self.bind_tree_actions()
-        self.search.Bind(wx.EVT_TEXT, self._filter)
+        self.search.Bind(wx.EVT_TEXT, self._schedule_filter)
+        self.Bind(wx.EVT_WINDOW_DESTROY, self._destroyed)
         self.tree.Bind(wx.EVT_TREE_SEL_CHANGED, self._select)
         self.tree.Bind(wx.EVT_TREE_ITEM_ACTIVATED, self._insert)
         self.insert_button.Bind(wx.EVT_BUTTON, self._insert)
@@ -62,6 +80,8 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
     def set_commands(self, commands, packs=()):
         self._commands = list(commands)
         self._packs = list(packs)
+        self._entries_cache.clear()
+        self._search_index = {self._command_key(row): search_text(row) for row in self._commands}
         if not self._expanded and not self._state_restored:
             self._expanded.add(("group", "workflow", "unknown"))
         self._filter()
@@ -87,6 +107,8 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
     def set_language(self):
         self.view_choice.SetString(0, i18n.text("view.workflow"))
         self.view_choice.SetString(1, i18n.text("view.tree"))
+        self.view_choice.SetName(i18n.text("view.selector"))
+        self.mode_choice.SetName(i18n.text("view.mode_selector"))
         for index, key in enumerate(("view.all_modes", "view.unknown", "view.meshing", "view.solution")):
             self.mode_choice.SetString(index, i18n.text(key))
         self.search.SetName(i18n.text("field.command_search"))
@@ -94,11 +116,34 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self.tree.SetName(i18n.text("access.command_browser"))
         self.insert_button.SetLabel(i18n.text("button.insert"))
         self.edit_button.SetLabel(i18n.text("tree.insert_edit"))
+        self.previous.SetLabel(i18n.text("tree.previous"))
+        self.next.SetLabel(i18n.text("tree.next"))
         self._update_count()
 
     def _update_count(self):
+        shown = getattr(self, "_shown", 0)
+        start = self._page * self.PAGE_SIZE + 1 if shown else 0
         self.count.SetLabel(i18n.text("tree.count").format(
-            shown=getattr(self, "_shown", 0), total=getattr(self, "_total", 0)))
+            shown=shown, start=start, end=start + shown - 1 if shown else 0,
+            total=getattr(self, "_total", 0)))
+
+    def _schedule_filter(self, event):
+        if self._filter_timer:
+            self._filter_timer.Stop()
+        self.tree.Enable(False)
+        self.insert_button.Enable(False)
+        self.edit_button.Enable(False)
+        self._filter_timer = wx.CallLater(180, self._filter)
+        event.Skip()
+
+    def _destroyed(self, event):
+        if event.GetEventObject() is self and self._filter_timer:
+            self._filter_timer.Stop()
+        event.Skip()
+
+    def _change_page(self, delta):
+        self._page = max(0, min(self._last_page, self._page + delta))
+        self._filter(reset_page=False)
 
     def _selection_key(self):
         item = self.tree.GetSelection()
@@ -116,23 +161,38 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         return ("command", str(command.get("command_id") or (
             command.get("product_id"), command.get("version_id"), command.get("command_path"))))
 
-    def _filter(self, _event=None):
+    def _filter(self, _event=None, *, reset_page=True):
+        if self._filter_timer:
+            self._filter_timer.Stop()
+            self._filter_timer = None
         query = self.search.GetValue().casefold().strip()
         selection = self._selection_key()
         if query and not self._searching:
             self._saved_selection = selection
+            self._saved_page = self._page
         if not query and self._searching:
             selection = self._saved_selection
+            page = self._saved_page
+        else:
+            page = 0 if reset_page else self._page
         self._searching = bool(query)
         product, release = self._context
-        entries = browser_entries(self._commands, self._view, self._packs)
+        if self._view not in self._entries_cache:
+            self._entries_cache[self._view] = browser_entries(self._commands, self._view, self._packs)
+        entries = self._entries_cache[self._view]
         items = [(groups, row) for groups, row in entries
                  if (not product or row.get("product_id") == product)
                  and (not release or row.get("version_id") == release)
                  and (not self._mode or row.get("mode_scope") == self._mode)
-                 and (not query or query in search_text(row))]
-        self._total = len({self._command_key(row) for _, row in items})
-        self._shown = min(len(items), 5000)
+                 and (not query or query in self._search_index[self._command_key(row)])]
+        self._total = len(items)
+        self._last_page = max(0, (len(items) - 1) // self.PAGE_SIZE)
+        self._page = min(page, self._last_page)
+        start = self._page * self.PAGE_SIZE
+        visible = items[start:start + self.PAGE_SIZE]
+        self._shown = len(visible)
+        self.previous.Enable(self._page > 0)
+        self.next.Enable(self._page < self._last_page)
         self._rendering = True
         self.insert_button.Enable(False)
         self.edit_button.Enable(False)
@@ -149,7 +209,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
                     self._nodes[key] = item
                 return self._nodes[key]
 
-            for groups, command in items[:5000]:
+            for groups, command in visible:
                 parent = root
                 for key, label in groups:
                     if key == ("group", "workflow", "unknown"):
@@ -169,6 +229,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
                 self.help.SetValue(i18n.text("command.select_hint"))
         finally:
             self.tree.Thaw()
+            self.tree.Enable(True)
             self._rendering = False
         self._update_count()
 
