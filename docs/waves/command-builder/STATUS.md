@@ -7,7 +7,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W00 | Baseline, kapsam ve araç hazırlığı | Yok | PARTIAL |
 | W01 | New Document ve güvenli belge yaşam döngüsü | W00 yerel baseline | PASS |
 | W02 | Command Browser context menu ve tree state | W00 | PASS |
-| W03 | Registry v2 şeması ve migration | W00 | NOT_STARTED |
+| W03 | Registry v2 şeması ve migration | W00 | PASS |
 | W04 | Parametre, prompt ve journal render motoru | W03 | NOT_STARTED |
 | W05 | Insert Command ve Insert with Edit GUI | W01,W02,W03,W04 | NOT_STARTED |
 | W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | NOT_STARTED |
@@ -31,8 +31,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W00: yerel baseline doğrulandı; HY4 web probe HTTP 429. Rapor `reports/command-builder/W00/`.
 - W01 implementation: `4af2d4d1b77cdc54ebc43c85c4a6f37c5b0ad074`. Rapor `reports/command-builder/W01/`.
 - W02 implementation: `8f04d8d94b31b0b94e928c2dbbcf52a32b289b8d`. Rapor `reports/command-builder/W02/`.
-- Son implementation commit: `8f04d8d`.
+- W03 implementation: `11c96632926de6c28b1497363bc3492ff0dee130`. Rapor `reports/command-builder/W03/`.
+- Son implementation commit: `11c96632926de6c28b1497363bc3492ff0dee130`.
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W03. Araştırma kapısı W06 ve sonrasında yeniden değerlendirilecek.
+- Sonraki wave: W04.
