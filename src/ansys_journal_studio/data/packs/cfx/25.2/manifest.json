@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "cfx",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/cfx/25.2/registry.json",
+  "sha256": "8cfda7085b2b52e44437329ea0bb0c88d2039c2abb9685fb51f8b00b266b1ae7"
+}

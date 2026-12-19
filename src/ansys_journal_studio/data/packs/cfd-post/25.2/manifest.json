@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "cfd-post",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/cfd-post/25.2/registry.json",
+  "sha256": "cb9dbc5cfe5f79ffe5638f83a88a3b7f09bd2c4a914064e8ef75c65847514fa7"
+}

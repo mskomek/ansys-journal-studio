@@ -1,0 +1,143 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "cfd-post-25r2-guide",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "CFD-Post typical workflow",
+      "label_key": "workflow.cfd-post.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/cfxPostTypi.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "CFD-Post User's Guide, 7.6",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "start",
+          "label": "Start CFD-Post",
+          "label_key": "workflow.cfd-post.start",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "results_load",
+          "label": "Load results",
+          "label_key": "workflow.cfd-post.results_load",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "expressions",
+          "label": "Create expressions or run macros",
+          "label_key": "workflow.cfd-post.expressions",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "variables",
+          "label": "Create variables",
+          "label_key": "workflow.cfd-post.variables",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "locations",
+          "label": "Define locations",
+          "label_key": "workflow.cfd-post.locations",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "display",
+          "label": "Set display properties",
+          "label_key": "workflow.cfd-post.display",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "objects",
+          "label": "Create display objects",
+          "label_key": "workflow.cfd-post.objects",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "explore",
+          "label": "Explore in 3D",
+          "label_key": "workflow.cfd-post.explore",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "tables",
+          "label": "Create tables and charts",
+          "label_key": "workflow.cfd-post.tables",
+          "source_id": "cfd-post-25r2-guide",
+          "optional": true,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "start",
+          "after": "results_load",
+          "source_id": "cfd-post-25r2-guide"
+        },
+        {
+          "before": "results_load",
+          "after": "expressions",
+          "source_id": "cfd-post-25r2-guide"
+        },
+        {
+          "before": "expressions",
+          "after": "variables",
+          "source_id": "cfd-post-25r2-guide"
+        },
+        {
+          "before": "variables",
+          "after": "locations",
+          "source_id": "cfd-post-25r2-guide"
+        },
+        {
+          "before": "locations",
+          "after": "display",
+          "source_id": "cfd-post-25r2-guide"
+        },
+        {
+          "before": "display",
+          "after": "objects",
+          "source_id": "cfd-post-25r2-guide"
+        },
+        {
+          "before": "objects",
+          "after": "explore",
+          "source_id": "cfd-post-25r2-guide"
+        },
+        {
+          "before": "explore",
+          "after": "tables",
+          "source_id": "cfd-post-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

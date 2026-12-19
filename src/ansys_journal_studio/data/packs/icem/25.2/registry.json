@@ -1,0 +1,143 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "icem-25r2-guide",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "ICEM CFD general meshing workflow",
+      "label_key": "workflow.icem.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "icem-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_user/iuser_intro_process.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ICEM CFD User's Manual, General Meshing Workflow",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "workdir",
+          "label": "Create working directory",
+          "label_key": "workflow.icem.workdir",
+          "source_id": "icem-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "project",
+          "label": "Create or open project",
+          "label_key": "workflow.icem.project",
+          "source_id": "icem-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "geometry",
+          "label": "Create or import geometry",
+          "label_key": "workflow.icem.geometry",
+          "source_id": "icem-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "repair",
+          "label": "Repair geometry",
+          "label_key": "workflow.icem.repair",
+          "source_id": "icem-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "block",
+          "label": "Block geometry",
+          "label_key": "workflow.icem.block",
+          "source_id": "icem-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "mesh",
+          "label": "Compute mesh",
+          "label_key": "workflow.icem.mesh",
+          "source_id": "icem-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "check",
+          "label": "Check and edit mesh",
+          "label_key": "workflow.icem.check",
+          "source_id": "icem-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "physics",
+          "label": "Describe physics",
+          "label_key": "workflow.icem.physics",
+          "source_id": "icem-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "export",
+          "label": "Generate solver input",
+          "label_key": "workflow.icem.export",
+          "source_id": "icem-25r2-guide",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "workdir",
+          "after": "project",
+          "source_id": "icem-25r2-guide"
+        },
+        {
+          "before": "project",
+          "after": "geometry",
+          "source_id": "icem-25r2-guide"
+        },
+        {
+          "before": "geometry",
+          "after": "repair",
+          "source_id": "icem-25r2-guide"
+        },
+        {
+          "before": "repair",
+          "after": "block",
+          "source_id": "icem-25r2-guide"
+        },
+        {
+          "before": "block",
+          "after": "mesh",
+          "source_id": "icem-25r2-guide"
+        },
+        {
+          "before": "mesh",
+          "after": "check",
+          "source_id": "icem-25r2-guide"
+        },
+        {
+          "before": "check",
+          "after": "physics",
+          "source_id": "icem-25r2-guide"
+        },
+        {
+          "before": "physics",
+          "after": "export",
+          "source_id": "icem-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

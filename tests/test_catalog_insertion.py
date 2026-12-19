@@ -12,8 +12,8 @@ from ansys_journal_studio.gui.frame import AnsysFrame  # noqa: E402
 
 @pytest.fixture(scope="module")
 def shipped_records():
-    return [load_pack(product, release)["commands"][0]
-            for product, release in available_packs()]
+    packs = [load_pack(product, release) for product, release in available_packs()]
+    return [pack["commands"][0] for pack in packs if pack["commands"]]
 
 
 @pytest.mark.parametrize("index", [0, 1])

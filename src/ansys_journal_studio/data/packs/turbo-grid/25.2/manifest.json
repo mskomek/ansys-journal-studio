@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "turbo-grid",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/turbo-grid/25.2/registry.json",
+  "sha256": "8d2b4da1d95d6a8783f6e2e227c3c6dbb4dfddae0e1bdbc4390b8e28f24673d3"
+}

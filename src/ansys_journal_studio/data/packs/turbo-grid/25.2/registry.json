@@ -1,0 +1,117 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "turbo-grid-25r2-guide",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "TurboGrid mesh workflow",
+      "label_key": "workflow.turbo-grid.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_user/i1111990.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "TurboGrid User's Guide, 10.2",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "geometry",
+          "label": "Define geometry",
+          "label_key": "workflow.turbo-grid.geometry",
+          "source_id": "turbo-grid-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "topology",
+          "label": "Define topology",
+          "label_key": "workflow.turbo-grid.topology",
+          "source_id": "turbo-grid-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "mesh_data",
+          "label": "Adjust mesh data",
+          "label_key": "workflow.turbo-grid.mesh_data",
+          "source_id": "turbo-grid-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "layers",
+          "label": "Adjust layers",
+          "label_key": "workflow.turbo-grid.layers",
+          "source_id": "turbo-grid-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "mesh",
+          "label": "Generate 3D mesh",
+          "label_key": "workflow.turbo-grid.mesh",
+          "source_id": "turbo-grid-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "check",
+          "label": "Inspect and refine mesh",
+          "label_key": "workflow.turbo-grid.check",
+          "source_id": "turbo-grid-25r2-guide",
+          "optional": true,
+          "commands": []
+        },
+        {
+          "id": "save",
+          "label": "Save mesh",
+          "label_key": "workflow.turbo-grid.save",
+          "source_id": "turbo-grid-25r2-guide",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "geometry",
+          "after": "topology",
+          "source_id": "turbo-grid-25r2-guide"
+        },
+        {
+          "before": "topology",
+          "after": "mesh_data",
+          "source_id": "turbo-grid-25r2-guide"
+        },
+        {
+          "before": "mesh_data",
+          "after": "layers",
+          "source_id": "turbo-grid-25r2-guide"
+        },
+        {
+          "before": "layers",
+          "after": "mesh",
+          "source_id": "turbo-grid-25r2-guide"
+        },
+        {
+          "before": "mesh",
+          "after": "check",
+          "source_id": "turbo-grid-25r2-guide"
+        },
+        {
+          "before": "check",
+          "after": "save",
+          "source_id": "turbo-grid-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "cfx-25r2-guide",
+      "product_id": "cfx",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "CFX static mixer tutorial",
+      "label_key": "workflow.cfx.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "cfx-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_tutr/i1300798.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "CFX Tutorials, Chapter 2",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "workdir",
+          "label": "Prepare working directory",
+          "label_key": "workflow.cfx.workdir",
+          "source_id": "cfx-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "case",
+          "label": "Define case in CFX-Pre",
+          "label_key": "workflow.cfx.case",
+          "source_id": "cfx-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "solve",
+          "label": "Obtain solution",
+          "label_key": "workflow.cfx.solve",
+          "source_id": "cfx-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "results",
+          "label": "View results in CFD-Post",
+          "label_key": "workflow.cfx.results",
+          "source_id": "cfx-25r2-guide",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "workdir",
+          "after": "case",
+          "source_id": "cfx-25r2-guide"
+        },
+        {
+          "before": "case",
+          "after": "solve",
+          "source_id": "cfx-25r2-guide"
+        },
+        {
+          "before": "solve",
+          "after": "results",
+          "source_id": "cfx-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "icem",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/icem/25.2/registry.json",
+  "sha256": "89248b22626b8821b1d2a532aea852f7b4aaa0e308a767b2dac45ef2c0cd7ac4"
+}
