@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "fluent",
+  "version_id": "25.2",
+  "format": "legacy-v1",
+  "source": "command_registry.json",
+  "sha256": "12721072690cf5d5539d3dfbde9b018c686220978fbc006964b143460c3e6566"
+}
