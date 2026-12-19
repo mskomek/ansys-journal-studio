@@ -45,3 +45,12 @@ any research output, with a new 4,294-second delay. No alternate model was used.
 The response log SHA-256 is
 `4ed5d8cc3c03c1fbed383d5a6ad2745c0322909616b912c72652a66025e9691d`
 No further retries were made.
+
+## User-requested retry
+
+The additional user-requested OpenCode retry used
+`opencode/hy4-flash-free` and packet `research-2bb30ec1bc13-0016`.
+It returned HTTP 429 `provider.free-limit` before producing research output.
+The provider reported a 3,909-second retry delay. No alternative model was used.
+Response log SHA-256
+`2f319a00c560b8807865b1ac7a7c61e865236555cd726ab2c0717ffd40288127`.
