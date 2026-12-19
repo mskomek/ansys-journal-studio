@@ -63,3 +63,18 @@ def reference_workflows(packs, product=None, release=None, mode=None):
         and (not release or pack["version_id"] == release)
         and (not mode or pack["mode_scope"] == mode)
     ]
+
+
+def workflow_group_labels(packs):
+    """Return translation keys for mapped workflow groups."""
+    labels = {}
+    for pack in packs:
+        if pack.get("reference_only"):
+            continue
+        key = ("group", "workflow", pack["id"])
+        if pack.get("label_key"):
+            labels[key] = pack["label_key"]
+        for stage in pack["stages"]:
+            if stage.get("label_key"):
+                labels[(*key, stage["id"])] = stage["label_key"]
+    return labels

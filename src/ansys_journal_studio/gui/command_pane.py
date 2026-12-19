@@ -6,7 +6,7 @@ import wx
 
 from . import i18n
 from .command_tree_actions import CommandTreeActions
-from .browser_views import browser_entries, reference_workflows, search_text
+from .browser_views import browser_entries, reference_workflows, search_text, workflow_group_labels
 
 
 class CommandBrowserPane(CommandTreeActions, wx.Panel):
@@ -228,11 +228,14 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
                             source["locator"], source["url"],
                         ))
 
+            labels = workflow_group_labels(self._packs) if self._view == "workflow" else {}
             for groups, command in visible:
                 parent = root
                 for key, label in groups:
                     if key == ("group", "workflow", "unknown"):
                         label = i18n.text("view.unclassified")
+                    elif key in labels:
+                        label = i18n.text(labels[key])
                     parent = group(key, label, parent)
                 leaf = self.tree.AppendItem(parent, str(command.get("command_path", "")))
                 self.tree.SetItemData(leaf, command)
