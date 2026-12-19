@@ -9,7 +9,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W02 | Command Browser context menu ve tree state | W00 | PASS |
 | W03 | Registry v2 şeması ve migration | W00 | PASS |
 | W04 | Parametre, prompt ve journal render motoru | W03 | PARTIAL |
-| W05 | Insert Command ve Insert with Edit GUI | W01,W02,W03,W04 | NOT_STARTED |
+| W05 | Insert Command ve Insert with Edit GUI | W01,W02,W03,W04 | PARTIAL |
 | W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | NOT_STARTED |
 | W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | NOT_STARTED |
 | W08 | Fluent sürüm farkları 24.2, 25.1, 25.2, 26.1 | W06,W07 | NOT_STARTED |
@@ -33,8 +33,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W02 implementation: `8f04d8d94b31b0b94e928c2dbbcf52a32b289b8d`. Rapor `reports/command-builder/W02/`.
 - W03 implementation: `11c96632926de6c28b1497363bc3492ff0dee130`. Rapor `reports/command-builder/W03/`.
 - W04 implementation: `30e53634a59a97e26b1b28ad8f5e02b7ca434717`. Rapor `reports/command-builder/W04/`.
-- Son implementation commit: `30e53634a59a97e26b1b28ad8f5e02b7ca434717`.
+- W05 implementation: `ac9f218f700df32d8a30329162b2095d9e18383e`. Rapor `reports/command-builder/W05/`.
+- Son implementation commit: `ac9f218f700df32d8a30329162b2095d9e18383e`.
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W05.
+- Sonraki wave: W06.
