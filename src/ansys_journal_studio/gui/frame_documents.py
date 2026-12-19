@@ -10,12 +10,14 @@ from .editor import JournalEditor
 
 
 class FrameDocumentsMixin:
-    def new_document(self, content="", name=None):
+    def new_document(self, content="", name=None, dialect_override=None):
         self._document_sequence = getattr(self, "_document_sequence", 0) + 1
         dialect = self.dialect_choice.GetValue()
         if dialect == i18n.text("choice.auto"):
             dialect = {"Fluent": "fluent", "MAPDL": "mapdl", "Workbench": "workbench",
                        "CFX": "ccl"}.get(self.product_choice.GetValue(), "")
+        if dialect_override:
+            dialect = dialect_override
         extensions = {"fluent": ".jou", "mapdl": ".inp", "ccl": ".ccl",
                       "workbench": ".wbjn", "mechanical": ".py", "spaceclaim": ".py"}
         filename = name or f"Untitled-{self._document_sequence}{extensions.get(dialect, '.txt')}"

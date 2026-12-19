@@ -128,5 +128,10 @@
   "tree.expand_branch": "Expand Branch",
   "tree.collapse_branch": "Collapse Branch",
   "tree.copy": "Copy Command",
-  "tree.insert_edit": "Insert with Edit…"
+  "tree.insert_edit": "Insert with Edit…",
+  "edit.preview": "Preview and validation",
+  "edit.draft": "Insert draft comment",
+  "edit.use_value": "Use value",
+  "edit.new_document": "Create a new document for this command?",
+  "edit.context_mismatch": "The command does not match the active document dialect or selected release."
 }

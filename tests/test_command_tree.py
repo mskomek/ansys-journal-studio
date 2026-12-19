@@ -51,7 +51,7 @@ def test_context_actions_depend_on_node_type(pane):
         assert entries[2].IsEnabled() == expected[0]
         assert entries[4].IsEnabled() == expected[1]
         assert entries[5].IsEnabled() == expected[1]
-        assert not entries[6].IsEnabled()
+        assert entries[6].IsEnabled() == expected[1]
         menu.Destroy()
 
 

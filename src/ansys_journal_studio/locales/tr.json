@@ -128,5 +128,10 @@
   "tree.expand_branch": "Dalı Genişlet",
   "tree.collapse_branch": "Dalı Daralt",
   "tree.copy": "Komutu Kopyala",
-  "tree.insert_edit": "Düzenleyerek Ekle…"
+  "tree.insert_edit": "Düzenleyerek Ekle…",
+  "edit.preview": "Önizleme ve doğrulama",
+  "edit.draft": "Taslak yorum ekle",
+  "edit.use_value": "Değeri kullan",
+  "edit.new_document": "Bu komut için yeni belge oluşturulsun mu?",
+  "edit.context_mismatch": "Komut, etkin belgenin dili veya seçili sürüm ile eşleşmiyor."
 }

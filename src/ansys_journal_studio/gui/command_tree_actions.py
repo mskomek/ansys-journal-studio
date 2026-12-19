@@ -81,7 +81,7 @@ class CommandTreeActions:
         add("tree.collapse_branch", lambda: self.tree.Collapse(item), branch)
         add("tree.copy", self._copy_command, command)
         add("button.insert", lambda: self._insert(None), command)
-        add("tree.insert_edit", lambda: None, False)
+        add("tree.insert_edit", lambda: self._insert_edit(None), command)
         return menu
 
     def _collapse_all(self):

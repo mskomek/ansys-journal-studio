@@ -25,18 +25,22 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self.help = wx.TextCtrl(self, style=wx.TE_MULTILINE | wx.TE_READONLY)
         self.insert_button = wx.Button(self, label=i18n.text("button.insert"))
         self.insert_button.Enable(False)
+        self.edit_button = wx.Button(self, label=i18n.text("tree.insert_edit"))
+        self.edit_button.Enable(False)
         root = wx.BoxSizer(wx.VERTICAL)
         root.Add(self.search, 0, wx.EXPAND | wx.ALL, self.FromDIP(6))
         root.Add(self.count, 0, wx.LEFT | wx.RIGHT, self.FromDIP(6))
         root.Add(self.tree, 2, wx.EXPAND | wx.LEFT | wx.RIGHT, self.FromDIP(6))
         root.Add(self.help, 1, wx.EXPAND | wx.ALL, self.FromDIP(6))
         root.Add(self.insert_button, 0, wx.ALIGN_RIGHT | wx.ALL, self.FromDIP(6))
+        root.Add(self.edit_button, 0, wx.ALIGN_RIGHT | wx.ALL, self.FromDIP(6))
         self.SetSizer(root)
         self.bind_tree_actions()
         self.search.Bind(wx.EVT_TEXT, self._filter)
         self.tree.Bind(wx.EVT_TREE_SEL_CHANGED, self._select)
         self.tree.Bind(wx.EVT_TREE_ITEM_ACTIVATED, self._insert)
         self.insert_button.Bind(wx.EVT_BUTTON, self._insert)
+        self.edit_button.Bind(wx.EVT_BUTTON, self._insert_edit)
         self.set_language()
 
     def set_commands(self, commands):
@@ -51,6 +55,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self.search.SetDescriptiveText(i18n.text("field.command_search"))
         self.tree.SetName(i18n.text("access.command_browser"))
         self.insert_button.SetLabel(i18n.text("button.insert"))
+        self.edit_button.SetLabel(i18n.text("tree.insert_edit"))
         self._update_count()
 
     def _update_count(self):
@@ -88,6 +93,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self._shown = min(len(items), 5000)
         self._rendering = True
         self.insert_button.Enable(False)
+        self.edit_button.Enable(False)
         self.tree.Freeze()
         try:
             self.tree.DeleteAllItems()
@@ -117,6 +123,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
             if selection in self._nodes:
                 self.tree.SelectItem(self._nodes[selection])
                 self.insert_button.Enable(bool(self.selected_command()))
+                self.edit_button.Enable(bool(self.selected_command()))
             else:
                 self.help.SetValue(i18n.text("command.select_hint"))
         finally:
@@ -134,6 +141,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
     def _select(self, _event):
         command = self.selected_command()
         self.insert_button.Enable(bool(command))
+        self.edit_button.Enable(bool(command))
         if not command:
             self.help.SetValue(i18n.text("command.select_hint"))
             return
@@ -151,4 +159,9 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
     def _insert(self, _event):
         command = self.selected_command()
         if command:
-            self._on_insert(str(command.get("command_path", "")))
+            self._on_insert(command)
+
+    def _insert_edit(self, _event):
+        command = self.selected_command()
+        if command:
+            self._on_insert(command, edit=True)

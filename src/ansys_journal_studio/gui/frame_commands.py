@@ -6,6 +6,8 @@ from pathlib import Path
 
 import wx
 
+from .command_insertion import insert_command
+
 
 class FrameCommandsMixin:
     def command_browser(self):
@@ -42,8 +44,5 @@ class FrameCommandsMixin:
             self.command_pane.set_commands(commands)
             self._catalog_loaded = True
 
-    def _insert_command(self, command):
-        editor = self._active_editor()
-        if editor:
-            editor.AddText(command)
-            editor.SetFocus()
+    def _insert_command(self, command, edit=False):
+        insert_command(self, command, edit)
