@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added safe document lifecycle, command browser views and prompt editing.
+- Added offline registry contracts, coverage reporting and opt-in checks.
+- Source verification and complete command signatures remain pending.
+
 ## 0.2.1
 
 - Added the welcome page, dockable command tree, command help, and template preview gallery.

@@ -16,16 +16,21 @@ uv pip install -e ".[dev,gui]"
 ```powershell
 ansys-journal-studio-gui
 ansys-journal-studio path\to\journal.jou --format json
-python -m ansys_journal_studio path\to\journal.jou
+ansys-journal-studio-gui --profile path\to\studio.ini
 ```
 
 Belge açık değilken karşılama sayfasından dosya, proje, şablon veya son kullanılan
 öğeleri açın. Bir journal açıp algılanan diyalekti inceleyin ve **Lint Current**
 ya da **Lint Project** komutunu çalıştırın. Bir tanıyı seçtiğinizde açıklama,
-düzeltme ve belge bağlantısı görünür. Komut tarayıcısı proje ağacının yanına
-yerleştirilebilir; ürün, sürüm ve kategoriye göre aranabilir. Komuta çift tıklayın
-veya **Komutu ekle** düğmesini kullanın. Şablon galerisi Fluent TUI ve Scheme
-taslaklarını yeni sekmede açmadan önce önizler.
+düzeltme ve belge bağlantısı görünür. Komut tarayıcısı İş Akışı, Komut Ağacı
+ve A–Z görünümleri sunar. Ctrl+N boş belge açar. Komutu ekle ve Düzenleyerek ekle
+doğrulanmış imza gerektirir. Doğrulanmamış kayıtlar taslak yorum olarak eklenebilir.
+Şablon galerisi Fluent TUI ve Scheme taslaklarını önizler.
+
+Paket 4.882 Fluent yolu ve 162 seçilmiş MAPDL kaydı içerir. Tam imzalar ve iş
+akışı sırası doğrulanmamıştır. [Kapsam raporu](reports/command-builder/W17/coverage.json)
+ayrıntıları gösterir. Kaynak tabanlı denetimler Lint menüsünden veya
+`--command-checks` ile etkinleştirilebilir.
 
 Görünüm menüsü panelleri ve varsayılan yerleşimi yönetir. Tercihler dil, sistem/açık/
 koyu tema, yazı boyutu, yazarken lint ve gecikme ayarlarını saklar. Düzenleyicide
@@ -56,3 +61,5 @@ Ansys Inc. şirketinin ürün adıdır.
 ![Yerleştirilebilir komut tarayıcısı](docs/screenshots/command-browser.png)
 
 ![Türkçe arayüz](docs/screenshots/turkish-ui.png)
+
+![Doğrulanmamış kayıt seçili komut iş akışı tarayıcısı](docs/screenshots/command-workflow.png)
