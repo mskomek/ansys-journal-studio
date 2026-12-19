@@ -112,6 +112,78 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ESEL.html",
       "accessed_utc": "2026-12-19",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-slash-solu",
+      "release": "25.2",
+      "title": "/SOLU Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SOLU_sl.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-slash-post26",
+      "release": "25.2",
+      "title": "/POST26 Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_POST26.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-mat",
+      "release": "25.2",
+      "title": "MAT Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MAT.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-type",
+      "release": "25.2",
+      "title": "TYPE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TYPE.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-real",
+      "release": "25.2",
+      "title": "REAL Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_REAL.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-vmesh",
+      "release": "25.2",
+      "title": "VMESH Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VMESH.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-lswrite",
+      "release": "25.2",
+      "title": "LSWRITE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSWRITE.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-lssolve",
+      "release": "25.2",
+      "title": "LSSOLVE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSSOLVE.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-set",
+      "release": "25.2",
+      "title": "SET Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SET.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -977,6 +1049,371 @@
           "field": "parameters.VINC.type",
           "source_id": "mapdl-25r2-esel",
           "locator": "ESEL field description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.48b30a70247ef629",
+      "command_path": "/SOLU",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-slash-solu",
+      "locator": "/SOLU command heading",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "signature_locator": "/SOLU syntax line contains no argument fields"
+    },
+    {
+      "command_id": "mapdl.78fd9cb844e626c8",
+      "command_path": "/POST26",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-slash-post26",
+      "locator": "/POST26 command heading",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "signature_locator": "/POST26 syntax line contains no argument fields"
+    },
+    {
+      "command_id": "mapdl.321081e278de53f0",
+      "command_path": "MAT",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-mat",
+      "locator": "MAT syntax",
+      "parameter_status": "complete",
+      "signature_locator": "MAT, MAT",
+      "parameters": [
+        {
+          "name": "MAT",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-mat"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "value",
+          "parameter": "MAT"
+        }
+      ],
+      "prompt_start": "value",
+      "parameter_evidence": [
+        {
+          "field": "parameters.MAT.type",
+          "source_id": "mapdl-25r2-mat",
+          "locator": "MAT MAT type"
+        },
+        {
+          "field": "parameters.MAT.default",
+          "source_id": "mapdl-25r2-mat",
+          "locator": "MAT MAT default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.a90bab6ff81b3d09",
+      "command_path": "TYPE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-type",
+      "locator": "TYPE syntax",
+      "parameter_status": "complete",
+      "signature_locator": "TYPE, ITYPE",
+      "parameters": [
+        {
+          "name": "ITYPE",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-type"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "value",
+          "parameter": "ITYPE"
+        }
+      ],
+      "prompt_start": "value",
+      "parameter_evidence": [
+        {
+          "field": "parameters.ITYPE.type",
+          "source_id": "mapdl-25r2-type",
+          "locator": "TYPE ITYPE type"
+        },
+        {
+          "field": "parameters.ITYPE.default",
+          "source_id": "mapdl-25r2-type",
+          "locator": "TYPE ITYPE default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.f147f077a3dd56af",
+      "command_path": "REAL",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-real",
+      "locator": "REAL syntax",
+      "parameter_status": "complete",
+      "signature_locator": "REAL, NSET",
+      "parameters": [
+        {
+          "name": "NSET",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-real"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "value",
+          "parameter": "NSET"
+        }
+      ],
+      "prompt_start": "value",
+      "parameter_evidence": [
+        {
+          "field": "parameters.NSET.type",
+          "source_id": "mapdl-25r2-real",
+          "locator": "REAL NSET type"
+        },
+        {
+          "field": "parameters.NSET.default",
+          "source_id": "mapdl-25r2-real",
+          "locator": "REAL NSET default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.673a3108650df422",
+      "command_path": "VMESH",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-vmesh",
+      "locator": "VMESH syntax and field descriptions",
+      "extensions": {
+        "signature_fields": [
+          "NV1",
+          "NV2",
+          "NINC"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "NV2",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-vmesh"
+          ]
+        },
+        {
+          "name": "NINC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-vmesh"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.NV2.type",
+          "source_id": "mapdl-25r2-vmesh",
+          "locator": "VMESH NV2 type"
+        },
+        {
+          "field": "parameters.NV2.default",
+          "source_id": "mapdl-25r2-vmesh",
+          "locator": "VMESH NV2 default"
+        },
+        {
+          "field": "parameters.NINC.type",
+          "source_id": "mapdl-25r2-vmesh",
+          "locator": "VMESH NINC type"
+        },
+        {
+          "field": "parameters.NINC.default",
+          "source_id": "mapdl-25r2-vmesh",
+          "locator": "VMESH NINC default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.a4aeae79a3053945",
+      "command_path": "LSWRITE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-lswrite",
+      "locator": "LSWRITE syntax and field descriptions",
+      "extensions": {
+        "signature_fields": [
+          "LSNUM"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "LSNUM",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-lswrite"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.LSNUM.type",
+          "source_id": "mapdl-25r2-lswrite",
+          "locator": "LSWRITE LSNUM type"
+        },
+        {
+          "field": "parameters.LSNUM.default",
+          "source_id": "mapdl-25r2-lswrite",
+          "locator": "LSWRITE LSNUM default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.c50f40e18e65d978",
+      "command_path": "LSSOLVE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-lssolve",
+      "locator": "LSSOLVE syntax and field descriptions",
+      "extensions": {
+        "signature_fields": [
+          "LSMIN",
+          "LSMAX",
+          "LSINC"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "LSMAX",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-lssolve"
+          ]
+        },
+        {
+          "name": "LSINC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-lssolve"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.LSMAX.type",
+          "source_id": "mapdl-25r2-lssolve",
+          "locator": "LSSOLVE LSMAX type"
+        },
+        {
+          "field": "parameters.LSMAX.default",
+          "source_id": "mapdl-25r2-lssolve",
+          "locator": "LSSOLVE LSMAX default"
+        },
+        {
+          "field": "parameters.LSINC.type",
+          "source_id": "mapdl-25r2-lssolve",
+          "locator": "LSSOLVE LSINC type"
+        },
+        {
+          "field": "parameters.LSINC.default",
+          "source_id": "mapdl-25r2-lssolve",
+          "locator": "LSSOLVE LSINC default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.2992d15897b5bbe7",
+      "command_path": "SET",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-set",
+      "locator": "SET syntax and field descriptions",
+      "extensions": {
+        "signature_fields": [
+          "Lstep",
+          "Sbstep",
+          "Fact",
+          "KIMG",
+          "TIME",
+          "ANGLE",
+          "NSET",
+          "ORDER"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Lstep",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-set"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Lstep.type",
+          "source_id": "mapdl-25r2-set",
+          "locator": "SET Lstep type"
+        },
+        {
+          "field": "parameters.Lstep.default",
+          "source_id": "mapdl-25r2-set",
+          "locator": "SET Lstep default"
         }
       ]
     }

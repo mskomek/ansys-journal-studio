@@ -5,7 +5,7 @@ from ansys_journal_studio.core.commands.render import render_command
 from ansys_journal_studio.core.commands.reviewed import apply_reviewed
 
 
-@pytest.mark.parametrize("path", ["/PREP7", "FINISH", "/POST1"])
+@pytest.mark.parametrize("path", ["/PREP7", "FINISH", "/POST1", "/SOLU", "/POST26"])
 def test_documented_mapdl_no_argument_signatures(path):
     commands = load_pack("mechanical-apdl", "25.2")["commands"]
     row = next(item for item in commands if item["command_path"] == path)
@@ -48,6 +48,14 @@ def test_allsel_documented_defaults_and_choices():
     result = render_command(row, {"LabT": "BELOW", "Entity": "AREA"})
     assert result.text == "ALLSEL,BELOW,AREA\n"
     assert not render_command(row, {"Entity": "UNKNOWN"}).ready
+
+
+@pytest.mark.parametrize("path,name", [("MAT", "MAT"), ("TYPE", "ITYPE"), ("REAL", "NSET")])
+def test_attribute_pointer_defaults(path, name):
+    commands = load_pack("mechanical-apdl", "25.2")["commands"]
+    row = next(item for item in commands if item["command_path"] == path)
+    assert render_command(row).text == f"{path},1\n"
+    assert render_command(row, {name: 4}).text == f"{path},4\n"
 
 
 def test_partial_mapdl_defaults_do_not_enable_rendering():
