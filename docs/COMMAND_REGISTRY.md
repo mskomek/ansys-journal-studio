@@ -43,6 +43,13 @@ result. Run `python scripts/build_command_manifest.py` after an intentional
 change to the shipped v1 source. The source and manifests use LF for stable
 checksums across checkouts. No network access is required.
 
+The Fluent pack also supports a checksum-pinned reviewed overlay. It matches
+the original command ID and path, retains the legacy record and records
+field-level documentation evidence for classification and mode.
+Documented tokens and choices in `extensions` remain research metadata.
+They do not establish a complete prompt sequence or enable insertion.
+Regenerate the manifest after reviewing an overlay change.
+
 ## Workflow definitions
 
 A v2 registry may include a `workflow_packs` list. Each definition carries

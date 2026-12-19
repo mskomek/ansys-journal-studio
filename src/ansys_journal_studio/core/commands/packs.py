@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from .migration import migrate_mapdl_catalog, migrate_registry
+from .reviewed import apply_reviewed
 from .validation import validate_registry
 from .workflows import project_workflows
 
@@ -45,6 +46,12 @@ def load_pack(product: str, release: str, data_root: Path = DATA_ROOT) -> dict:
         registry = migrate_mapdl_catalog(registry)
     elif manifest["format"] != "registry-v2":
         raise ValueError("unsupported pack format")
+    if "reviewed_source" in manifest:
+        review_path = _inside(data_root, manifest["reviewed_source"])
+        review_raw = review_path.read_bytes()
+        if hashlib.sha256(review_raw).hexdigest() != manifest.get("reviewed_sha256"):
+            raise ValueError("reviewed overlay checksum mismatch")
+        registry = apply_reviewed(registry, json.loads(review_raw))
     errors = validate_registry(registry)
     if errors:
         raise ValueError("invalid command pack: " + "; ".join(errors[:5]))

@@ -1,0 +1,43 @@
+"""Apply narrowly reviewed facts to migrated records while preserving legacy data."""
+
+from copy import deepcopy
+
+
+def apply_reviewed(registry: dict, review: dict) -> dict:
+    if review.get("schema_version") != 1:
+        raise ValueError("unsupported reviewed overlay")
+    rows = {row["command_id"]: row for row in registry["commands"]}
+    sources = {source["source_id"]: source for source in review["sources"]}
+    if len(sources) != len(review["sources"]):
+        raise ValueError("duplicate reviewed source")
+    updated = {}
+    for fact in review["records"]:
+        ident = fact["command_id"]
+        if ident in updated or ident not in rows:
+            raise ValueError("duplicate or unknown reviewed command")
+        original = rows[ident]
+        if (original["command_path"] != fact["command_path"]
+                or original["mode_scope"] != "unknown"
+                or original["verification_status"] != "unknown"):
+            raise ValueError("reviewed command does not match the migration")
+        source = sources.get(fact["source_id"])
+        if not source or source.get("release") != original["version_id"]:
+            raise ValueError("reviewed source release mismatch")
+        if fact["kind"] not in ("executable", "menu") or fact["mode_scope"] not in (
+            "meshing", "solution"
+        ):
+            raise ValueError("invalid reviewed classification")
+        row = deepcopy(original)
+        row.update(kind=fact["kind"], mode_scope=fact["mode_scope"],
+                   verification_status="documented", sources=[deepcopy(source)])
+        fields = ["command_path", "kind", "mode_scope"]
+        if fact.get("extensions"):
+            row["extensions"] = deepcopy(fact["extensions"])
+            fields.extend(f"extensions.{key}" for key in fact["extensions"])
+        row["field_evidence"] = [
+            {"field": field, "source_id": fact["source_id"], "level": "documented",
+             "locator": fact["locator"]} for field in fields
+        ]
+        updated[ident] = row
+    return {**registry, "commands": [updated.get(row["command_id"], row)
+                                      for row in registry["commands"]]}

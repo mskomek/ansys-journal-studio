@@ -1,0 +1,43 @@
+"""Verify narrow source-backed overlays never enable command rendering."""
+
+from copy import deepcopy
+
+import pytest
+
+from ansys_journal_studio.core.commands.packs import load_pack
+from ansys_journal_studio.core.commands.render import render_command
+from ansys_journal_studio.core.commands.reviewed import apply_reviewed
+
+
+def test_reviewed_fluent_paths_keep_unknown_signatures():
+    rows = load_pack("fluent", "25.2")["commands"]
+    reviewed = [row for row in rows if row["verification_status"] == "documented"]
+    assert len(reviewed) == 32
+    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 27
+    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 5
+    assert sum(row["kind"] == "menu" for row in reviewed) == 4
+    assert all(row["parameter_status"] == "unknown" and not render_command(row).ready
+               for row in reviewed)
+    boundary = next(row for row in reviewed if row["command_path"].endswith("/smooth-boundary"))
+    assert boundary["extensions"]["documented_default_token"] == "no"
+    assert {e["field"] for e in boundary["field_evidence"]} >= {
+        "command_path", "kind", "mode_scope", "extensions.documented_default_token"
+    }
+
+
+def test_overlay_rejects_wrong_path_and_preserves_input():
+    registry = {"schema_version": 2, "commands": [{
+        "command_id": "a", "command_path": "/a", "mode_scope": "unknown",
+        "verification_status": "unknown", "version_id": "1",
+    }]}
+    review = {"schema_version": 1, "sources": [{"source_id": "s", "release": "1"}],
+              "records": [{"command_id": "a", "command_path": "/wrong", "kind": "menu",
+                           "mode_scope": "meshing", "source_id": "s", "locator": "test"}]}
+    before = deepcopy(registry)
+    with pytest.raises(ValueError, match="does not match"):
+        apply_reviewed(registry, review)
+    assert registry == before
+    review["records"][0]["command_path"] = "/a"
+    result = apply_reviewed(registry, review)
+    assert result["commands"][0]["kind"] == "menu"
+    assert registry == before

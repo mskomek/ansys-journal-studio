@@ -18,6 +18,10 @@ def main():
         "source": source,
         "sha256": hashlib.sha256((root / source).read_bytes()).hexdigest(),
     }
+    reviewed = f"packs/{product}/{release}/reviewed.json"
+    if (root / reviewed).exists():
+        manifest["reviewed_source"] = reviewed
+        manifest["reviewed_sha256"] = hashlib.sha256((root / reviewed).read_bytes()).hexdigest()
     path = root / "packs" / product / release / "manifest.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

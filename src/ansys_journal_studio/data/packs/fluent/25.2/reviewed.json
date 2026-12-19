@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "fluent-25r2-meshing-mesh",
+      "release": "25.2",
+      "title": "Fluent Text Command List, Part II, Chapter 8",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-solution-mesh",
+      "release": "25.2",
+      "title": "Fluent Text Command List, Part III, Chapter 6",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
+    }
+  ],
+  "records": [
+    {
+      "command_id": "fluent.tui.1013ed9be50e",
+      "command_path": "/mesh/poly/controls/feature-angle",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/feature-angle"
+    },
+    {
+      "command_id": "fluent.tui.e2077087d9c3",
+      "command_path": "/mesh/poly/controls/improve?",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/improve?"
+    },
+    {
+      "command_id": "fluent.tui.35464d87ad62",
+      "command_path": "/mesh/poly/controls/merge-skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/merge-skew"
+    },
+    {
+      "command_id": "fluent.tui.9a9da1bbcf74",
+      "command_path": "/mesh/poly/controls/non-fluid-type",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/non-fluid-type"
+    },
+    {
+      "command_id": "fluent.tui.78355a9f479c",
+      "command_path": "/mesh/poly/controls/remesh-skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/remesh-skew"
+    },
+    {
+      "command_id": "fluent.tui.d6e2ea137f67",
+      "command_path": "/mesh/poly/controls/sliver-cell-area-fraction",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/sliver-cell-area-fraction"
+    },
+    {
+      "command_id": "fluent.tui.c99e5ae88a4d",
+      "command_path": "/mesh/poly/controls/smooth-controls/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/"
+    },
+    {
+      "command_id": "fluent.tui.f4ebbac3de36",
+      "command_path": "/mesh/poly/controls/smooth-controls/centroid-smooth-iterations",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/centroid-smooth-iterations"
+    },
+    {
+      "command_id": "fluent.tui.038879920879",
+      "command_path": "/mesh/poly/controls/smooth-controls/edge-smooth-iterations",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/edge-smooth-iterations"
+    },
+    {
+      "command_id": "fluent.tui.954d48639cba",
+      "command_path": "/mesh/poly/controls/smooth-controls/laplace-smooth-iterations",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/laplace-smooth-iterations"
+    },
+    {
+      "command_id": "fluent.tui.33707039e455",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-attempts",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/smooth-attempts"
+    },
+    {
+      "command_id": "fluent.tui.a87d63bfc2e3",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-boundary",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/smooth-boundary",
+      "extensions": {
+        "documented_default_token": "no"
+      }
+    },
+    {
+      "command_id": "fluent.tui.fcf6d3470b4a",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-iterations",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/smooth-iterations"
+    },
+    {
+      "command_id": "fluent.tui.0577ddf6e576",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-on-layer",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/smooth-on-layer"
+    },
+    {
+      "command_id": "fluent.tui.04d35f7fcdb3",
+      "command_path": "/mesh/poly/controls/smooth-controls/smooth-skew",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/controls/smooth-controls/smooth-skew"
+    },
+    {
+      "command_id": "fluent.tui.cf8478bee35b",
+      "command_path": "/mesh/poly/improve",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/improve"
+    },
+    {
+      "command_id": "fluent.tui.92d88e1bd993",
+      "command_path": "/mesh/poly/local-regions/",
+      "kind": "menu",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/"
+    },
+    {
+      "command_id": "fluent.tui.0bf4dbc661bb",
+      "command_path": "/mesh/poly/local-regions/activate",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/activate"
+    },
+    {
+      "command_id": "fluent.tui.9516491b472f",
+      "command_path": "/mesh/poly/local-regions/deactivate",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/deactivate"
+    },
+    {
+      "command_id": "fluent.tui.65bff08c360d",
+      "command_path": "/mesh/poly/local-regions/define",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/define"
+    },
+    {
+      "command_id": "fluent.tui.7a1ad41358d0",
+      "command_path": "/mesh/poly/local-regions/delete",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/delete"
+    },
+    {
+      "command_id": "fluent.tui.4106d7c04982",
+      "command_path": "/mesh/poly/local-regions/ideal-vol",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/ideal-vol"
+    },
+    {
+      "command_id": "fluent.tui.360c22fe5d8b",
+      "command_path": "/mesh/poly/local-regions/init",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/init"
+    },
+    {
+      "command_id": "fluent.tui.b8fe56dd2cb9",
+      "command_path": "/mesh/poly/local-regions/list-all-regions",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/list-all-regions"
+    },
+    {
+      "command_id": "fluent.tui.6b927925c850",
+      "command_path": "/mesh/poly/local-regions/refine",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/local-regions/refine"
+    },
+    {
+      "command_id": "fluent.tui.2069f9d2c0fc",
+      "command_path": "/mesh/poly/quality-method",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/quality-method",
+      "extensions": {
+        "documented_choices": [
+          "internal-default",
+          "orthoskew",
+          "squish"
+        ]
+      }
+    },
+    {
+      "command_id": "fluent.tui.a38450b455bd",
+      "command_path": "/mesh/poly/remesh",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, Chapter 8, mesh/poly/remesh"
+    },
+    {
+      "command_id": "fluent.tui.5fa9587753c2",
+      "command_path": "/mesh/polyhedra/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/polyhedra/"
+    },
+    {
+      "command_id": "fluent.tui.e3252f1f1ffe",
+      "command_path": "/mesh/polyhedra/convert-domain",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/polyhedra/convert-domain"
+    },
+    {
+      "command_id": "fluent.tui.90f143a783f9",
+      "command_path": "/mesh/polyhedra/convert-hanging-nodes",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/polyhedra/convert-hanging-nodes"
+    },
+    {
+      "command_id": "fluent.tui.b31335397873",
+      "command_path": "/mesh/polyhedra/convert-skewed-cells",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/polyhedra/convert-skewed-cells"
+    },
+    {
+      "command_id": "fluent.tui.c0b589484c05",
+      "command_path": "/mesh/polyhedra/options/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/polyhedra/options/"
+    }
+  ]
+}
