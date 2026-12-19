@@ -19,7 +19,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W12 | AEDT, AQWA, Motion, System Coupling ve kapsam kapanışı | W03,W04 | BLOCKED |
 | W13 | İş akışı ontolojisi ve sıralama veri motoru | W03,W06–W12 araştırma çıktıları; partial data ile geliştirilebilir | PARTIAL |
 | W14 | Workflow / Command Tree / A–Z ve filtre arayüzü | W02,W05,W13 | PARTIAL |
-| W15 | Journal bağımlılık ve parametre linter entegrasyonu | W04,W13 | NOT_STARTED |
+| W15 | Journal bağımlılık ve parametre linter entegrasyonu | W04,W13 | PARTIAL |
 | W16 | Büyük katalog performansı, erişilebilirlik, i18n ve offline | W05,W14 | NOT_STARTED |
 | W17 | Registry kalite kapısı, kaynak lisansı ve kapsam denetimi | W06–W16 | NOT_STARTED |
 | W18 | Paketleme, CLI ve HPC Client GUI plugin sözleşmesi | W03–W17 implemented subset | NOT_STARTED |
@@ -38,8 +38,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W09 implementation: `5014aa6029821b8023209c7aed7436adbb5d7582`. Rapor `reports/command-builder/W09/`.
 - W13 implementation: `126130c597a5e2bd0df9741e1e14c1f27b4e1b7e`. Rapor `reports/command-builder/W13/`.
 - W14 implementation: `ad8b94ccc8a8eff137ac2dd81e351126d769eeb7`. Rapor `reports/command-builder/W14/`.
-- Son implementation commit: `ad8b94ccc8a8eff137ac2dd81e351126d769eeb7`.
+- W15 implementation: `2e96cd2e7828e01987a1de2c14b4f765b3524173`. Rapor `reports/command-builder/W15/`.
+- Son implementation commit: `2e96cd2e7828e01987a1de2c14b4f765b3524173`.
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W15.
+- Sonraki wave: W16.
