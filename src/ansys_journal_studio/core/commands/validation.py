@@ -17,7 +17,7 @@ def _value_matches(kind, value):
     if kind == "integer":
         return type(value) is int
     if kind == "decimal":
-        return type(value) in (int, float) and math.isfinite(value)
+        return type(value) is int or (type(value) is float and math.isfinite(value))
     if kind == "boolean":
         return type(value) is bool
     if kind in {"list", "vector"}:
@@ -25,6 +25,23 @@ def _value_matches(kind, value):
     if kind == "enum":
         return type(value) in (str, int, bool)
     return isinstance(value, str)
+
+
+def _constraints(parameter, name, errors):
+    limits = parameter.get("constraints", {})
+    if not isinstance(limits, dict):
+        errors.append(f"{name}: constraints must be an object")
+        return
+    for key in ("min", "max"):
+        if key in limits and not _value_matches("decimal", limits[key]):
+            errors.append(f"{name}: invalid {key}")
+    for key in ("min_length", "max_length"):
+        if key in limits and (type(limits[key]) is not int or limits[key] < 0):
+            errors.append(f"{name}: invalid {key}")
+    if "item_type" in limits and limits["item_type"] not in (
+        "integer", "decimal", "boolean", "string", "path", "token"
+    ):
+        errors.append(f"{name}: invalid item type")
 
 
 def _parameters(row, errors):
@@ -42,6 +59,7 @@ def _parameters(row, errors):
             errors.append("parameter names must be nonempty and unique")
             continue
         names.add(name)
+        _constraints(parameter, name, errors)
         if not isinstance(kind, str) or kind not in TYPES or type(parameter.get("required")) is not bool:
             errors.append(f"{name}: invalid type or required flag")
         default = parameter.get("default", {})
@@ -116,6 +134,8 @@ def _prompts(row, names, errors):
         if node.get("next"):
             targets.append(node["next"])
         for target in targets:
+            if target == "":
+                continue
             if isinstance(target, str):
                 visit(target)
             else:

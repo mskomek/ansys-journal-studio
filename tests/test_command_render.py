@@ -1,0 +1,83 @@
+from copy import deepcopy
+
+from ansys_journal_studio.core.commands.render import render_command
+
+
+def fixture(language="tui", path="/example/set", product="fluent"):
+    fields = ["command_path", "kind", "parameter_status", "prompts",
+              "parameters.count.type", "parameters.count.default",
+              "parameters.flag.type", "parameters.flag.default", "extensions.call_style"]
+    return {
+        "command_id": "fixture", "product_id": product, "version_id": "test",
+        "mode_scope": "test", "language": language, "command_path": path,
+        "kind": "executable", "parameter_status": "complete", "verification_status": "documented",
+        "parameters": [
+            {"name": "count", "type": "integer", "required": True,
+             "default": {"kind": "literal", "value": 0}, "constraints": {"min": 0}},
+            {"name": "flag", "type": "boolean", "required": False,
+             "default": {"kind": "literal", "value": False}},
+        ],
+        "prompts": [{"id": "a", "parameter": "count", "next": "b"},
+                    {"id": "b", "parameter": "flag"}], "prompt_start": "a",
+        "extensions": {"call_style": "positional"},
+        "sources": [{"source_id": "fixture", "url": "https://example.org/test",
+                     "release": "test"}],
+        "field_evidence": [{"field": field, "source_id": "fixture", "level": "documented",
+                            "locator": "synthetic test fixture"} for field in fields],
+    }
+
+
+def test_tui_defaults_validation_and_no_mutation():
+    row = fixture()
+    before = deepcopy(row)
+    result = render_command(row)
+    assert result.text == "/example/set 0 no\n"
+    assert result.provenance == {"count": "documented literal", "flag": "documented literal"}
+    assert result.warnings
+    assert row == before
+    assert not render_command(row, {"count": -1}).ready
+    assert not render_command(row, {"count": False}).ready
+    row["field_evidence"] = []
+    assert not render_command(row).ready
+
+
+def test_conditional_and_unresolved_values():
+    row = fixture()
+    row["prompts"][0]["branches"] = {"0": ""}
+    assert render_command(row).text == "/example/set 0\n"
+    assert not render_command(row, {"flag": True}).ready
+    row["parameters"][0]["default"] = {"kind": "runtime"}
+    assert not render_command(row).ready
+    assert render_command(row, {"count": 1}).text == "/example/set 1 no\n"
+
+
+def test_serializers_and_unsupported_input():
+    row = fixture("apdl", "EXAMPLE", "mechanical-apdl")
+    assert not render_command(row).ready
+    row["parameters"][1].update(type="integer", default={"kind": "literal", "value": 1})
+    assert render_command(row).text == "EXAMPLE,0,1\n"
+    assert render_command(fixture("python", "module.example")).text == "module.example(0, False)\n"
+    assert render_command(fixture("scheme", "example")).text == "(example 0 #f)\n"
+    row = fixture()
+    row["parameters"][0]["type"] = "string"
+    row["parameters"][0]["default"] = {"kind": "required"}
+    assert not render_command(row, {"count": 'a"\n/exit'}).ready
+    assert render_command(row, {"count": "a b"}).text == '/example/set "a b" no\n'
+    assert not render_command(fixture("unknown")).ready
+
+
+def test_tui_list_requires_documented_termination():
+    row = fixture()
+    row["parameters"][0] = {
+        "name": "count", "type": "list", "required": True,
+        "default": {"kind": "required"}, "constraints": {"item_type": "integer"},
+    }
+    row["prompts"][0]["repeat"] = True
+    assert not render_command(row, {"count": [1, 2]}).ready
+    row["extensions"]["tui_list_terminator"] = "()"
+    row["field_evidence"].append({
+        "field": "extensions.tui_list_terminator", "source_id": "fixture",
+        "level": "documented", "locator": "synthetic fixture",
+    })
+    assert render_command(row, {"count": [1, 2]}).text == "/example/set 1 2 () no\n"
+    assert not render_command(row, {"count": [True]}).ready

@@ -1,0 +1,60 @@
+"""Render only complete, source-backed command descriptions."""
+
+from dataclasses import dataclass, field
+
+from .prompts import has_evidence, resolve_prompts
+from .serializers import serialize
+from .validation import validate_command
+
+
+@dataclass(frozen=True)
+class RenderResult:
+    text: str = ""
+    errors: tuple[str, ...] = ()
+    warnings: tuple[str, ...] = ()
+    provenance: dict[str, str] = field(default_factory=dict)
+
+    @property
+    def ready(self) -> bool:
+        return bool(self.text) and not self.errors
+
+
+def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
+    errors = validate_command(command)
+    if errors:
+        return RenderResult(errors=tuple(errors))
+    if command["kind"] != "executable" or command["parameter_status"] != "complete":
+        return RenderResult(errors=("command or signature is unverified",))
+    if command["verification_status"] not in ("documented", "runtime"):
+        return RenderResult(errors=("command has no verified source evidence",))
+    required = ("command_path", "kind", "parameter_status", "prompts")
+    missing = [field for field in required if not has_evidence(command, field)]
+    if missing:
+        return RenderResult(errors=("missing evidence: " + ", ".join(missing),))
+    language = command["language"]
+    if language == "tui" and command["product_id"] != "fluent":
+        return RenderResult(errors=("TUI adapter is limited to Fluent",))
+    if language == "apdl" and command["product_id"] not in ("mapdl", "mechanical-apdl"):
+        return RenderResult(errors=("APDL adapter requires MAPDL",))
+    extensions = command.get("extensions", {})
+    if language in ("python", "scheme") and (
+        extensions.get("call_style") != "positional"
+        or not has_evidence(command, "extensions.call_style")
+    ):
+        return RenderResult(errors=("positional call syntax is not documented",))
+    names = {item["name"] for item in command["parameters"]}
+    prompted = {item["parameter"] for item in command.get("prompts", [])}
+    if names != prompted:
+        return RenderResult(errors=("parameter and prompt coverage differs",))
+    values, provenance, errors = resolve_prompts(command, supplied or {})
+    if errors:
+        return RenderResult(errors=tuple(errors), provenance=provenance)
+    try:
+        text = serialize(language, command["command_path"], values, extensions,
+                         lambda field: has_evidence(command, field))
+    except ValueError as exc:
+        return RenderResult(errors=(str(exc),), provenance=provenance)
+    warnings = () if command["verification_status"] == "runtime" else (
+        "Documented syntax has not been verified in a runtime session.",
+    )
+    return RenderResult(text, warnings=warnings, provenance=provenance)

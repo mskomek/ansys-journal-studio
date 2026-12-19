@@ -1,0 +1,99 @@
+"""Conservative serializers for explicitly described command syntax."""
+
+import json
+import keyword
+import re
+
+
+def _quoted(value):
+    if not isinstance(value, str) or any(ord(char) < 32 or char in '"\\' for char in value):
+        raise ValueError("quoted value contains unsupported characters")
+    return '"' + value + '"'
+
+
+def _token(value):
+    if not isinstance(value, str) or not re.fullmatch(r"[A-Za-z][A-Za-z0-9_.*:/+-]*", value):
+        raise ValueError("invalid token")
+    return value
+
+
+def tui_value(kind, value):
+    if kind in {"integer", "decimal"}:
+        return str(value)
+    if kind == "boolean":
+        return "yes" if value else "no"
+    if kind in {"string", "path"}:
+        return _quoted(value)
+    if kind in {"token", "enum"}:
+        return _token(value) if isinstance(value, str) else str(value)
+    raise ValueError(f"unsupported TUI value type: {kind}")
+
+
+def apdl_value(kind, value):
+    if kind in {"integer", "decimal"}:
+        return str(value)
+    if kind in {"token", "enum"}:
+        return _token(value) if isinstance(value, str) else str(value)
+    raise ValueError(f"unsupported APDL field type: {kind}")
+
+
+def python_value(kind, value):
+    if kind in {"integer", "decimal", "boolean", "string", "path", "token", "enum"}:
+        return repr(value)
+    raise ValueError(f"unsupported Python argument type: {kind}")
+
+
+def scheme_value(kind, value):
+    if kind in {"integer", "decimal"}:
+        return str(value)
+    if kind == "boolean":
+        return "#t" if value else "#f"
+    if kind in {"string", "path"}:
+        return json.dumps(value, ensure_ascii=False)
+    if kind in {"token", "enum"} and isinstance(value, str):
+        return _token(value)
+    raise ValueError(f"unsupported Scheme argument type: {kind}")
+
+
+def serialize(language, path, prompts, extensions, has_evidence):
+    if language == "tui":
+        if not re.fullmatch(r"/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", path):
+            raise ValueError("invalid executable TUI path")
+        fields = []
+        for parameter, value, repeat in prompts:
+            if repeat:
+                if (not isinstance(value, list) or extensions.get("tui_list_terminator") != "()"
+                        or not has_evidence("extensions.tui_list_terminator")):
+                    raise ValueError("list termination is not documented")
+                kind = parameter.get("constraints", {}).get("item_type")
+                if kind not in ("integer", "decimal", "boolean", "string", "path", "token"):
+                    raise ValueError("list item type is unknown")
+                from .values import validate_value
+
+                for item in value:
+                    problem = validate_value({"type": kind}, item)
+                    if problem:
+                        raise ValueError(problem)
+                    fields.append(tui_value(kind, item))
+                fields.append("()")
+            else:
+                fields.append(tui_value(parameter["type"], value))
+        return " ".join([path, *fields]) + "\n"
+    if any(repeat for _, _, repeat in prompts):
+        raise ValueError("repeat prompts are unsupported for this language")
+    if language == "apdl":
+        if not re.fullmatch(r"(?:[/*]?[A-Za-z][A-Za-z0-9]*)", path):
+            raise ValueError("invalid APDL command")
+        fields = [apdl_value(p["type"], v) for p, v, _ in prompts]
+        return ",".join([path, *fields]) + "\n"
+    if language == "python":
+        if not all(part.isidentifier() and not keyword.iskeyword(part) for part in path.split(".")):
+            raise ValueError("invalid Python callable")
+        fields = [python_value(p["type"], v) for p, v, _ in prompts]
+        return f"{path}({', '.join(fields)})\n"
+    if language == "scheme":
+        if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_*-]*", path):
+            raise ValueError("invalid Scheme symbol")
+        fields = [scheme_value(p["type"], v) for p, v, _ in prompts]
+        return "(" + " ".join([path, *fields]) + ")\n"
+    raise ValueError("unsupported command language")

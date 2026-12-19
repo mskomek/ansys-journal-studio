@@ -1,0 +1,50 @@
+"""Resolve an explicitly documented prompt graph."""
+
+import json
+
+from .values import validate_value
+
+
+def has_evidence(command: dict, field: str) -> bool:
+    return any(item.get("field") == field and item.get("level") in ("documented", "runtime")
+               for item in command.get("field_evidence", []))
+
+
+def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str]]:
+    parameters = {item["name"]: item for item in command["parameters"]}
+    nodes = {item["id"]: item for item in command.get("prompts", [])}
+    errors = [f"unknown parameter: {name}" for name in supplied if name not in parameters]
+    values, provenance = [], {}
+    cursor = command.get("prompt_start")
+    while cursor and not errors:
+        node = nodes[cursor]
+        name = node["parameter"]
+        parameter = parameters[name]
+        if not has_evidence(command, f"parameters.{name}.type"):
+            errors.append(f"{name}: type evidence missing")
+            break
+        if name in supplied:
+            value, origin = supplied[name], "user"
+        else:
+            default = parameter["default"]
+            if default["kind"] != "literal" or not has_evidence(
+                command, f"parameters.{name}.default"
+            ):
+                errors.append(f"{name}: explicit value required")
+                break
+            value, origin = default["value"], "documented literal"
+        problem = validate_value(parameter, value)
+        if problem:
+            errors.append(f"{name}: {problem}")
+            break
+        values.append((parameter, value, bool(node.get("repeat"))))
+        provenance[name] = origin
+        branches = node.get("branches", {})
+        branch = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+        cursor = branches.get(branch, node.get("next"))
+        if branches and not cursor and branch not in branches:
+            errors.append(f"{name}: no documented branch")
+    unused = (set(supplied) & set(parameters)) - set(provenance)
+    if unused and not errors:
+        errors.append("values supplied for inactive prompts: " + ", ".join(sorted(unused)))
+    return values, provenance, errors
