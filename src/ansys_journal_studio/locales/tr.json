@@ -121,5 +121,12 @@
   "action.cancel_close": "İptal",
   "message.save_changes": "{name} için değişiklikler kaydedilsin mi?",
   "message.already_open": "Bu dosya başka bir sekmede açık.",
-  "message.overwrite": "{name} üzerine yazılsın mı?"
+  "message.overwrite": "{name} üzerine yazılsın mı?",
+  "tree.count": "{total} eşleşmeden {shown} gösteriliyor",
+  "tree.expand_all": "Tümünü Genişlet",
+  "tree.collapse_all": "Tümünü Daralt",
+  "tree.expand_branch": "Dalı Genişlet",
+  "tree.collapse_branch": "Dalı Daralt",
+  "tree.copy": "Komutu Kopyala",
+  "tree.insert_edit": "Düzenleyerek Ekle…"
 }

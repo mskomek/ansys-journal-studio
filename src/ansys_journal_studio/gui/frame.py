@@ -99,6 +99,7 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         self._set_status_counts({"error": 0, "warning": 0, "info": 0})
 
     def _restore_layout(self):
+        self.command_pane.restore_tree_state(self._config.Read("command_tree_expanded", ""))
         self.SetSize((self._config.ReadInt("width", self.FromDIP(1280)),
                       self._config.ReadInt("height", self.FromDIP(820))))
         x, y = self._config.ReadInt("x", -1), self._config.ReadInt("y", -1)
@@ -133,6 +134,7 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         self._config.Write("language", self._language)
         self._config.Write("recent", json.dumps(self._recent))
         self._config.Write("perspective", self._aui.SavePerspective())
+        self._config.Write("command_tree_expanded", self.command_pane.tree_state())
         write_preferences(self._config, self._preferences)
         self._aui.UnInit()
         event.Skip()

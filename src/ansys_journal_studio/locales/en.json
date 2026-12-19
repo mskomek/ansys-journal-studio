@@ -121,5 +121,12 @@
   "action.cancel_close": "Cancel",
   "message.save_changes": "Save changes to {name}?",
   "message.already_open": "This file is already open in another tab.",
-  "message.overwrite": "Overwrite {name}?"
+  "message.overwrite": "Overwrite {name}?",
+  "tree.count": "Showing {shown} of {total} matches",
+  "tree.expand_all": "Expand All",
+  "tree.collapse_all": "Collapse All",
+  "tree.expand_branch": "Expand Branch",
+  "tree.collapse_branch": "Collapse Branch",
+  "tree.copy": "Copy Command",
+  "tree.insert_edit": "Insert with Edit…"
 }
