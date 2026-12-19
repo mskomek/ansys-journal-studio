@@ -1,0 +1,35 @@
+{
+  "24.2": {
+    "sha256": "189dedff5b4262b6630332db944e26c234a6c1ad973b29be7fc8447a0927cc7c",
+    "lines": 4828,
+    "unique_paths": 4828,
+    "duplicates": 0
+  },
+  "25.1": {
+    "sha256": "bf6704e835e6d0c1339c2015d1b6677dda67bb4feda0cdd4862809d892f0b50c",
+    "lines": 4784,
+    "unique_paths": 4784,
+    "duplicates": 0,
+    "added": 59,
+    "removed": 103,
+    "retained": 4725
+  },
+  "25.2": {
+    "sha256": "730b206941859bef9ff495d3ec5e09057daa105699c8eadb255d9042024c6cc8",
+    "lines": 4882,
+    "unique_paths": 4882,
+    "duplicates": 0,
+    "added": 121,
+    "removed": 23,
+    "retained": 4761
+  },
+  "26.1": {
+    "sha256": "122f378a03c8e5830ec5bcfc7a422f72e2ce9620414e4748ade5aae496870961",
+    "lines": 4944,
+    "unique_paths": 4944,
+    "duplicates": 0,
+    "added": 70,
+    "removed": 8,
+    "retained": 4874
+  }
+}
