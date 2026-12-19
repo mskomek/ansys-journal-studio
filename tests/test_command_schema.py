@@ -97,4 +97,8 @@ def test_mapdl_pack_preserves_curated_entries():
     pack = load_pack("mechanical-apdl", "25.2")
     assert len(pack["commands"]) == 162
     assert len({row["command_id"] for row in pack["commands"]}) == 162
-    assert all(row["parameter_status"] == "unknown" for row in pack["commands"])
+    documented = {row["command_path"] for row in pack["commands"]
+                  if row["parameter_status"] == "complete"}
+    assert documented == {"/PREP7", "FINISH", "/POST1"}
+    assert all(row["parameter_status"] == "unknown" for row in pack["commands"]
+               if row["command_path"] not in documented)

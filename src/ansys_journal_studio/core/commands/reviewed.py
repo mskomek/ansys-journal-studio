@@ -23,14 +23,17 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
         source = sources.get(fact["source_id"])
         if not source or source.get("release") != original["version_id"]:
             raise ValueError("reviewed source release mismatch")
-        if fact["kind"] not in ("executable", "menu") or fact["mode_scope"] not in (
-            "meshing", "solution"
-        ):
+        allowed_modes = {"meshing", "solution"}
+        if original["product_id"] == "mechanical-apdl":
+            allowed_modes.add("unknown")
+        if fact["kind"] not in ("executable", "menu") or fact["mode_scope"] not in allowed_modes:
             raise ValueError("invalid reviewed classification")
         row = deepcopy(original)
         row.update(kind=fact["kind"], mode_scope=fact["mode_scope"],
                    verification_status="documented", sources=[deepcopy(source)])
-        fields = ["command_path", "kind", "mode_scope"]
+        fields = ["command_path", "kind"]
+        if fact["mode_scope"] != "unknown":
+            fields.append("mode_scope")
         if fact.get("extensions"):
             row["extensions"] = deepcopy(fact["extensions"])
             fields.extend(f"extensions.{key}" for key in fact["extensions"])
@@ -39,7 +42,19 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
              "locator": fact["locator"]} for field in fields
         ]
         if "parameters" in fact:
-            if fact.get("parameter_status") != "partial" or not fact.get("parameter_evidence"):
+            status = fact.get("parameter_status")
+            if status == "complete" and fact["parameters"] == []:
+                if fact.get("prompts") != [] or not fact.get("signature_locator"):
+                    raise ValueError("empty signature requires explicit evidence")
+                row["parameter_status"] = "complete"
+                row["field_evidence"].extend(
+                    {"field": field, "source_id": fact["source_id"], "level": "documented",
+                     "locator": fact["signature_locator"]}
+                    for field in ("parameter_status", "prompts")
+                )
+                updated[ident] = row
+                continue
+            if status != "partial" or not fact.get("parameter_evidence"):
                 raise ValueError("reviewed parameters require partial status and evidence")
             evidence = fact["parameter_evidence"]
             source_ids = {item.get("source_id") for item in evidence}

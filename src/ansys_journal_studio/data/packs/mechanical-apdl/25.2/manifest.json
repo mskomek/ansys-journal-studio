@@ -5,5 +5,7 @@
   "format": "mapdl-core-v1",
   "source_scope": "package",
   "source": "core/ansys_lint/data/mapdl_commands.json",
-  "sha256": "876e590995e7c2a87eeb90747c336799d87efabff2fa104377fef6eff492a5a3"
+  "sha256": "876e590995e7c2a87eeb90747c336799d87efabff2fa104377fef6eff492a5a3",
+  "reviewed_source": "packs/mechanical-apdl/25.2/reviewed.json",
+  "reviewed_sha256": "495c6bd9b05c4b8b92da027613605fdf70878af634fe7cd681f51b9243ab61b0"
 }
