@@ -40,6 +40,14 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_CaseDataFiles.html",
       "accessed_utc": "2026-12-19",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-solution-solve",
+      "release": "25.2",
+      "title": "Fluent Text Command List, Part III, Chapter 12",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -1003,6 +1011,134 @@
           "locator": "Section 3.3, CFF compression-level prompt and default"
         }
       ]
+    },
+    {
+      "command_id": "fluent.tui.4e046b4d6c78",
+      "command_path": "/solve/initialize/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/"
+    },
+    {
+      "command_id": "fluent.tui.1b6077991db2",
+      "command_path": "/solve/initialize/compute-defaults/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/compute-defaults/"
+    },
+    {
+      "command_id": "fluent.tui.aa8a5edc5a16",
+      "command_path": "/solve/initialize/compute-defaults/all-zones",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/compute-defaults/all-zones"
+    },
+    {
+      "command_id": "fluent.tui.68b34d3bf442",
+      "command_path": "/solve/initialize/compute-defaults/zone",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/compute-defaults/zone"
+    },
+    {
+      "command_id": "fluent.tui.3849bf0488b6",
+      "command_path": "/solve/initialize/dpm-reset",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/dpm-reset"
+    },
+    {
+      "command_id": "fluent.tui.5edbd96c2d00",
+      "command_path": "/solve/initialize/enable-profile-memory-flushing",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/enable-profile-memory-flushing"
+    },
+    {
+      "command_id": "fluent.tui.3aa659fe39da",
+      "command_path": "/solve/initialize/fmg-initialization",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/fmg-initialization"
+    },
+    {
+      "command_id": "fluent.tui.8a182f5410f6",
+      "command_path": "/solve/initialize/hyb-initialization",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/hyb-initialization"
+    },
+    {
+      "command_id": "fluent.tui.9310981510ef",
+      "command_path": "/solve/initialize/init-acoustics-options",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/init-acoustics-options"
+    },
+    {
+      "command_id": "fluent.tui.4b4700b14c25",
+      "command_path": "/solve/initialize/init-flow-statistics",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/init-flow-statistics"
+    },
+    {
+      "command_id": "fluent.tui.acd727ab2e72",
+      "command_path": "/solve/initialize/init-turb-vel-fluctuations",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/init-turb-vel-fluctuations"
+    },
+    {
+      "command_id": "fluent.tui.6194a3d84524",
+      "command_path": "/solve/initialize/initialize-flow",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/initialize-flow"
+    },
+    {
+      "command_id": "fluent.tui.b6d4bb2747bf",
+      "command_path": "/solve/initialize/list-defaults",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/list-defaults"
+    },
+    {
+      "command_id": "fluent.tui.ffbcb6a28ea2",
+      "command_path": "/solve/initialize/lwf-initialization",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/lwf-initialization"
+    },
+    {
+      "command_id": "fluent.tui.2b647ca5346f",
+      "command_path": "/solve/initialize/mp-localized-turb-init/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/mp-localized-turb-init/"
+    },
+    {
+      "command_id": "fluent.tui.77493d10d1fd",
+      "command_path": "/solve/initialize/mp-localized-turb-init/enable?",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-solve",
+      "locator": "Part III, Chapter 12, solve/initialize/mp-localized-turb-init/enable?"
     }
   ],
   "workflow_packs": [
