@@ -6,6 +6,7 @@ from pathlib import Path
 
 from .migration import migrate_mapdl_catalog, migrate_registry
 from .validation import validate_registry
+from .workflows import project_workflows
 
 DATA_ROOT = Path(__file__).resolve().parents[2] / "data"
 
@@ -50,4 +51,22 @@ def load_pack(product: str, release: str, data_root: Path = DATA_ROOT) -> dict:
     if any(row["product_id"] != product or row["version_id"] != release
            for row in registry["commands"]):
         raise ValueError("pack contains records outside its scope")
+    workflows = registry.get("workflow_packs", [])
+    if not isinstance(workflows, list):
+        raise ValueError("workflow_packs must be a list")
+    if any(not isinstance(flow, dict) or flow.get("product_id") != product
+           or flow.get("version_id") != release for flow in workflows):
+        raise ValueError("workflow outside pack scope")
+    project_workflows(registry["commands"], workflows)
     return registry
+
+
+def load_catalog(data_root: Path = DATA_ROOT) -> tuple[list[dict], list[dict]]:
+    """Load commands and their validated workflow definitions together."""
+    commands, workflows = [], []
+    for product, release in available_packs(data_root):
+        registry = load_pack(product, release, data_root)
+        commands.extend(registry["commands"])
+        workflows.extend(registry.get("workflow_packs", []))
+    project_workflows(commands, workflows)
+    return commands, workflows

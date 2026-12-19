@@ -4,7 +4,7 @@ import threading
 
 import wx
 
-from ansys_journal_studio.core.commands.packs import available_packs, load_pack
+from ansys_journal_studio.core.commands.packs import load_catalog
 from .command_insertion import insert_command
 from .browser_views import PRODUCTS
 
@@ -26,12 +26,11 @@ class FrameCommandsMixin:
         self._catalog_loading = True
         def load():
             try:
-                commands = [row for product, release in available_packs()
-                            for row in load_pack(product, release)["commands"]]
+                commands, workflows = load_catalog()
             except (OSError, ValueError) as exc:
                 wx.CallAfter(self._command_catalog_failed, exc)
             else:
-                wx.CallAfter(self._commands_loaded, commands)
+                wx.CallAfter(self._commands_loaded, commands, workflows)
 
         threading.Thread(target=load, daemon=True, name="ansys-command-catalog").start()
 
@@ -56,10 +55,10 @@ class FrameCommandsMixin:
         if not self._closing:
             self._lint_failed(exc)
 
-    def _commands_loaded(self, commands):
+    def _commands_loaded(self, commands, workflows=()):
         self._catalog_loading = False
         if not self._closing:
-            self.command_pane.set_commands(commands)
+            self.command_pane.set_commands(commands, workflows)
             self._catalog_loaded = True
 
     def _insert_command(self, command, edit=False):

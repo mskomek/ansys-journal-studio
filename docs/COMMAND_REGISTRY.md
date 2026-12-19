@@ -42,3 +42,16 @@ source SHA-256 and scope, migrates legacy data when necessary, and validates the
 result. Run `python scripts/build_command_manifest.py` after an intentional
 change to the shipped v1 source. The source and manifests use LF for stable
 checksums across checkouts. No network access is required.
+
+## Workflow definitions
+
+A v2 registry may include a `workflow_packs` list. Each definition carries
+`id`, `product_id`, `version_id`, `mode_scope`, `sources`, and `stages`.
+Stages reference command IDs in the same scope and identify their source.
+Optional edges and prerequisites reference stage IDs and source IDs.
+Sources carry an HTTPS URL, matching release, evidence level, locator and
+access date.
+Loading rejects unknown commands, scope mismatches and cycles.
+The browser receives these definitions with the catalog. Records without
+verified membership appear under Unclassified. The shipped packs currently
+have no verified workflow definitions.
