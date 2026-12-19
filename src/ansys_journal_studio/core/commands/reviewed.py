@@ -24,7 +24,7 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
         if not source or source.get("release") != original["version_id"]:
             raise ValueError("reviewed source release mismatch")
         allowed_modes = {"meshing", "solution"}
-        if original["product_id"] == "mechanical-apdl":
+        if original.get("product_id") == "mechanical-apdl":
             allowed_modes.add("unknown")
         if fact["kind"] not in ("executable", "menu") or fact["mode_scope"] not in allowed_modes:
             raise ValueError("invalid reviewed classification")
