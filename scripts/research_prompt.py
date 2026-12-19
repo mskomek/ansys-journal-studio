@@ -14,6 +14,10 @@ SEEDS = {
     ("mechanical-apdl", "25.2"): (
         "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CmdTOC.html",
     ),
+    ("system-coupling", "25.2"): (
+        "https://developer.ansys.com/docs/system-coupling-commands-2025-r2/SyCCommands.md",
+        "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_ovr_anal_steps.html",
+    ),
 }
 
 

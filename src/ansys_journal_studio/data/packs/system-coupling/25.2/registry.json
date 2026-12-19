@@ -1,0 +1,488 @@
+{
+  "schema_version": 2,
+  "commands": [
+    {
+      "command_id": "system-coupling.25r2.AddDataTransfer",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "AddDataTransfer",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Interface",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "sysc-25r2-commands"
+          ]
+        },
+        {
+          "name": "TargetSide",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "sysc-25r2-commands"
+          ],
+          "choices": [
+            "One",
+            "Two"
+          ]
+        },
+        {
+          "name": "SourceVariable",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "sysc-25r2-commands"
+          ]
+        },
+        {
+          "name": "TargetVariable",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "sysc-25r2-commands"
+          ]
+        }
+      ],
+      "prompts": [],
+      "workflows": [],
+      "sources": [
+        {
+          "source_id": "sysc-25r2-commands",
+          "url": "https://developer.ansys.com/docs/system-coupling-commands-2025-r2/SyCCommands.md",
+          "title": "System Coupling Commands 2025 R2",
+          "release": "25.2",
+          "accessed_utc": "2026-12-19",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.Interface.type",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.Interface.required",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.Interface.default",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.TargetSide.type",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.TargetSide.required",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.TargetSide.default",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.TargetSide.choices",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.SourceVariable.type",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.SourceVariable.required",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.TargetVariable.type",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        },
+        {
+          "field": "parameters.TargetVariable.required",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddDataTransfer"
+        }
+      ],
+      "verification_status": "documented",
+      "headless_compatibility": "unknown"
+    },
+    {
+      "command_id": "system-coupling.25r2.AddAerodampingDataTransfers",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "AddAerodampingDataTransfers",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Interface",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "sysc-25r2-commands"
+          ]
+        },
+        {
+          "name": "ModeShapes",
+          "type": "list",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "sysc-25r2-commands"
+          ],
+          "constraints": {
+            "item_type": "string"
+          }
+        }
+      ],
+      "prompts": [],
+      "workflows": [],
+      "sources": [
+        {
+          "source_id": "sysc-25r2-commands",
+          "url": "https://developer.ansys.com/docs/system-coupling-commands-2025-r2/SyCCommands.md",
+          "title": "System Coupling Commands 2025 R2",
+          "release": "25.2",
+          "accessed_utc": "2026-12-19",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers"
+        },
+        {
+          "field": "parameters.Interface.type",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers"
+        },
+        {
+          "field": "parameters.Interface.required",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers"
+        },
+        {
+          "field": "parameters.Interface.default",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers"
+        },
+        {
+          "field": "parameters.ModeShapes.type",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers"
+        },
+        {
+          "field": "parameters.ModeShapes.required",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers"
+        },
+        {
+          "field": "parameters.ModeShapes.constraints",
+          "source_id": "sysc-25r2-commands",
+          "level": "documented",
+          "locator": "AddAerodampingDataTransfers"
+        }
+      ],
+      "verification_status": "documented",
+      "headless_compatibility": "unknown"
+    }
+  ],
+  "workflow_packs": [
+    {
+      "id": "system-coupling-25r2-cosim",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.sysc.cosim",
+      "reference_only": true,
+      "sources": [
+        {
+          "source_id": "sysc-25r2-analysis-steps",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_ovr_anal_steps.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "System Coupling User's Guide, Steps of a System Coupling Analysis",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "prepare",
+          "label_key": "workflow.sysc.prepare",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "participants",
+          "label_key": "workflow.sysc.participants",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "interfaces",
+          "label_key": "workflow.sysc.interfaces",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "modify",
+          "label_key": "workflow.sysc.modify",
+          "optional": true,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "run",
+          "label_key": "workflow.sysc.run",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "restart",
+          "label_key": "workflow.sysc.restart",
+          "optional": true,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "reconnect",
+          "label_key": "workflow.sysc.reconnect",
+          "optional": true,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "review",
+          "label_key": "workflow.sysc.review",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "prepare",
+          "after": "participants",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "participants",
+          "after": "interfaces",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "interfaces",
+          "after": "modify",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "modify",
+          "after": "run",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "run",
+          "after": "restart",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "restart",
+          "after": "reconnect",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "reconnect",
+          "after": "review",
+          "source_id": "sysc-25r2-analysis-steps"
+        }
+      ]
+    },
+    {
+      "id": "system-coupling-25r2-mapping",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.sysc.mapping",
+      "reference_only": true,
+      "sources": [
+        {
+          "source_id": "sysc-25r2-analysis-steps",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_ovr_anal_steps.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "System Coupling User's Guide, Steps of a System Coupling Analysis",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "prepare",
+          "label_key": "workflow.sysc.prepare",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "participants",
+          "label_key": "workflow.sysc.participants",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "interfaces",
+          "label_key": "workflow.sysc.interfaces",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "frames",
+          "label_key": "workflow.sysc.frames",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "visualize",
+          "label_key": "workflow.sysc.visualize",
+          "optional": true,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "map",
+          "label_key": "workflow.sysc.map",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "write",
+          "label_key": "workflow.sysc.write",
+          "optional": false,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        },
+        {
+          "id": "iterate",
+          "label_key": "workflow.sysc.iterate",
+          "optional": true,
+          "source_id": "sysc-25r2-analysis-steps",
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "prepare",
+          "after": "participants",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "participants",
+          "after": "interfaces",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "interfaces",
+          "after": "frames",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "frames",
+          "after": "visualize",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "visualize",
+          "after": "map",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "map",
+          "after": "write",
+          "source_id": "sysc-25r2-analysis-steps"
+        },
+        {
+          "before": "write",
+          "after": "iterate",
+          "source_id": "sysc-25r2-analysis-steps"
+        }
+      ]
+    }
+  ]
+}

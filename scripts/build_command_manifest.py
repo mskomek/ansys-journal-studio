@@ -25,6 +25,17 @@ def main():
     path = root / "packs" / product / release / "manifest.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    for registry_path in (root / "packs").glob("*/*/registry.json"):
+        product, release = registry_path.parent.parent.name, registry_path.parent.name
+        manifest = {
+            "schema_version": 1, "product_id": product, "version_id": release,
+            "format": "registry-v2",
+            "source": registry_path.relative_to(root).as_posix(),
+            "sha256": hashlib.sha256(registry_path.read_bytes()).hexdigest(),
+        }
+        (registry_path.parent / "manifest.json").write_text(
+            json.dumps(manifest, indent=2) + "\n", encoding="utf-8"
+        )
     package = root.parent
     source = "core/ansys_lint/data/mapdl_commands.json"
     manifest = {

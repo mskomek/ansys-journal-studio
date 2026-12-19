@@ -154,5 +154,20 @@
   "workflow.wtm.layers": "Sınır katmanları ekle",
   "workflow.wtm.volume": "Hacim ağını oluştur",
   "workflow.optional": "Koşullu",
-  "workflow.reference_only": "Kılavuz başvurusu. TUI komut eşlemesi ve çalışma sırası doğrulanmadı."
+  "workflow.reference_only": "Kılavuz başvurusu. TUI komut eşlemesi ve çalışma sırası doğrulanmadı.",
+  "workflow.sysc.cosim": "System Coupling eş benzetim kılavuzu",
+  "workflow.sysc.mapping": "System Coupling eşleme kılavuzu",
+  "workflow.sysc.prepare": "Analize hazırlan",
+  "workflow.sysc.participants": "Katılımcıları ekle",
+  "workflow.sysc.interfaces": "Arayüzleri ve veri aktarımlarını ekle",
+  "workflow.sysc.modify": "Analiz ayarlarını değiştir",
+  "workflow.sysc.run": "Analizi çalıştır ve izle",
+  "workflow.sysc.restart": "Gerekirse durdur ve yeniden başlat",
+  "workflow.sysc.reconnect": "GUI bağlantısını kes ve yeniden bağlan",
+  "workflow.sysc.review": "Çıktıyı incele",
+  "workflow.sysc.frames": "Referans çerçevelerini veya örnekleri tanımla",
+  "workflow.sysc.visualize": "Arayüzleri güncelle ve incele",
+  "workflow.sysc.map": "Veriyi eşle",
+  "workflow.sysc.write": "Hedef veriyi yaz",
+  "workflow.sysc.iterate": "Ayarla ve eşlemeyi yinele"
 }

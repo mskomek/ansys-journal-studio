@@ -154,5 +154,20 @@
   "workflow.wtm.layers": "Add Boundary Layers",
   "workflow.wtm.volume": "Generate Volume Mesh",
   "workflow.optional": "Conditional",
-  "workflow.reference_only": "Guide reference. TUI command mapping and runtime order remain unverified."
+  "workflow.reference_only": "Guide reference. TUI command mapping and runtime order remain unverified.",
+  "workflow.sysc.cosim": "System Coupling co-simulation guide",
+  "workflow.sysc.mapping": "System Coupling mapping guide",
+  "workflow.sysc.prepare": "Prepare for analysis",
+  "workflow.sysc.participants": "Add participants",
+  "workflow.sysc.interfaces": "Add interfaces and data transfers",
+  "workflow.sysc.modify": "Modify analysis settings",
+  "workflow.sysc.run": "Run and monitor analysis",
+  "workflow.sysc.restart": "Stop and restart if needed",
+  "workflow.sysc.reconnect": "Disconnect and reconnect GUI",
+  "workflow.sysc.review": "Review output",
+  "workflow.sysc.frames": "Define reference frames or instances",
+  "workflow.sysc.visualize": "Update and inspect interfaces",
+  "workflow.sysc.map": "Map data",
+  "workflow.sysc.write": "Write target data",
+  "workflow.sysc.iterate": "Adjust and repeat mapping"
 }
