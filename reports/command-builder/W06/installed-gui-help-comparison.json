@@ -1,0 +1,805 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "installed_fluent_gui_help",
+    "release": "25.2",
+    "release_basis": "operator supplied installation version",
+    "sha256": "f74efb16db836651ee747fafed896535e96445a61e8de396fffef69de4821bea",
+    "bytes": 29427398
+  },
+  "scope": "GUI help section IDs only; derived ID matches are research leads",
+  "match_rule": "strip outer slash and replace path separators with underscores",
+  "catalog_count": 4882,
+  "help_sections": 118819,
+  "matched_count": 196,
+  "ambiguous_count": 0,
+  "unmatched_count": 4686,
+  "matches": [
+    {
+      "command_id": "fluent.tui.783ece18206a",
+      "help_id": "exit"
+    },
+    {
+      "command_id": "fluent.tui.2e39e1446309",
+      "help_id": "file_auto-save"
+    },
+    {
+      "command_id": "fluent.tui.5b584cdcce82",
+      "help_id": "file_auto-save_append-file-name-with"
+    },
+    {
+      "command_id": "fluent.tui.1ffa942740e1",
+      "help_id": "file_auto-save_case-frequency"
+    },
+    {
+      "command_id": "fluent.tui.cf6b6c60ae92",
+      "help_id": "file_auto-save_data-frequency"
+    },
+    {
+      "command_id": "fluent.tui.8e0663dcdfe3",
+      "help_id": "file_auto-save_max-files"
+    },
+    {
+      "command_id": "fluent.tui.703e5331af12",
+      "help_id": "file_auto-save_root-name"
+    },
+    {
+      "command_id": "fluent.tui.a51595173b00",
+      "help_id": "file_auto-save_save-data-file-every"
+    },
+    {
+      "command_id": "fluent.tui.052b4556b75b",
+      "help_id": "file_cffio-options"
+    },
+    {
+      "command_id": "fluent.tui.c04bb65821d2",
+      "help_id": "file_cffio-options_compression-level"
+    },
+    {
+      "command_id": "fluent.tui.ed99290ee096",
+      "help_id": "file_cffio-options_io-mode"
+    },
+    {
+      "command_id": "fluent.tui.9ef64069668f",
+      "help_id": "file_data-file-options"
+    },
+    {
+      "command_id": "fluent.tui.963dcd810604",
+      "help_id": "file_define-macro"
+    },
+    {
+      "command_id": "fluent.tui.a3f01ebfb9ac",
+      "help_id": "file_execute-macro"
+    },
+    {
+      "command_id": "fluent.tui.a634d8fdd7ea",
+      "help_id": "file_export"
+    },
+    {
+      "command_id": "fluent.tui.36cc75c0efc1",
+      "help_id": "file_export_abaqus"
+    },
+    {
+      "command_id": "fluent.tui.1f7f4efa2859",
+      "help_id": "file_export_ascii"
+    },
+    {
+      "command_id": "fluent.tui.a9a2e1337795",
+      "help_id": "file_export_cgns"
+    },
+    {
+      "command_id": "fluent.tui.b52c825b74a7",
+      "help_id": "file_export_custom-heat-flux"
+    },
+    {
+      "command_id": "fluent.tui.321326cf122c",
+      "help_id": "file_export_dx"
+    },
+    {
+      "command_id": "fluent.tui.17b70442b4b7",
+      "help_id": "file_export_ensight"
+    },
+    {
+      "command_id": "fluent.tui.5ea14c4978c8",
+      "help_id": "file_export_ensight-gold"
+    },
+    {
+      "command_id": "fluent.tui.9865426d3346",
+      "help_id": "file_export_ensight-gold-parallel-surfaces"
+    },
+    {
+      "command_id": "fluent.tui.6f3fd210148d",
+      "help_id": "file_export_ensight-gold-parallel-volume"
+    },
+    {
+      "command_id": "fluent.tui.eba13b618811",
+      "help_id": "file_export_fast-mesh"
+    },
+    {
+      "command_id": "fluent.tui.919bab39aab2",
+      "help_id": "file_export_fast-solution"
+    },
+    {
+      "command_id": "fluent.tui.0e25277f8ef2",
+      "help_id": "file_export_fast-velocity"
+    },
+    {
+      "command_id": "fluent.tui.604484ecb466",
+      "help_id": "file_export_fieldview"
+    },
+    {
+      "command_id": "fluent.tui.6f3efc99b6b3",
+      "help_id": "file_export_fieldview-data"
+    },
+    {
+      "command_id": "fluent.tui.dd1a42890d66",
+      "help_id": "file_export_fieldview-unstruct"
+    },
+    {
+      "command_id": "fluent.tui.32018557c540",
+      "help_id": "file_export_fieldview-unstruct-data"
+    },
+    {
+      "command_id": "fluent.tui.a943e35652ef",
+      "help_id": "file_export_fieldview-unstruct-mesh"
+    },
+    {
+      "command_id": "fluent.tui.a713be9d8bcf",
+      "help_id": "file_export_fieldview-unstruct-surfaces"
+    },
+    {
+      "command_id": "fluent.tui.6ee1d94624c6",
+      "help_id": "file_export_gambit"
+    },
+    {
+      "command_id": "fluent.tui.53f454bc8e10",
+      "help_id": "file_export_icemcfd-for-icepak"
+    },
+    {
+      "command_id": "fluent.tui.82bf1280182f",
+      "help_id": "file_export_mechanical-apdl-input"
+    },
+    {
+      "command_id": "fluent.tui.9274c075cb71",
+      "help_id": "file_export_nastran"
+    },
+    {
+      "command_id": "fluent.tui.fb0791220d05",
+      "help_id": "file_export_outline-view-settings"
+    },
+    {
+      "command_id": "fluent.tui.5f9172bfdcfe",
+      "help_id": "file_export_settings"
+    },
+    {
+      "command_id": "fluent.tui.924cb4ced10c",
+      "help_id": "file_export_settings_cgns-default-cellsize-changes"
+    },
+    {
+      "command_id": "fluent.tui.f79d99f14f0b",
+      "help_id": "file_export_settings_cgns-familyname"
+    },
+    {
+      "command_id": "fluent.tui.32a417156134",
+      "help_id": "file_export_settings_cgns-merge-ngons-to-single-ngon"
+    },
+    {
+      "command_id": "fluent.tui.d4497a94cb1f",
+      "help_id": "file_export_settings_cgns-mesh-type"
+    },
+    {
+      "command_id": "fluent.tui.1ea9f9a64853",
+      "help_id": "file_export_settings_cgns-polyhedral-cpu-threads"
+    },
+    {
+      "command_id": "fluent.tui.e7a1c17523a1",
+      "help_id": "file_export_settings_cgns-separate-cellzones"
+    },
+    {
+      "command_id": "fluent.tui.3c84dbe34521",
+      "help_id": "file_export_taitherm"
+    },
+    {
+      "command_id": "fluent.tui.9e53ffb1133f",
+      "help_id": "file_export_tecplot"
+    },
+    {
+      "command_id": "fluent.tui.8e14f38f3fd8",
+      "help_id": "file_import"
+    },
+    {
+      "command_id": "fluent.tui.245346914daa",
+      "help_id": "file_interpolate"
+    },
+    {
+      "command_id": "fluent.tui.0208c8f08a9c",
+      "help_id": "file_interpolate_read-data"
+    },
+    {
+      "command_id": "fluent.tui.487694a30e9c",
+      "help_id": "file_interpolate_write-data"
+    },
+    {
+      "command_id": "fluent.tui.39ab2ac91143",
+      "help_id": "file_read-case"
+    },
+    {
+      "command_id": "fluent.tui.d5d0912bf998",
+      "help_id": "file_read-case-data"
+    },
+    {
+      "command_id": "fluent.tui.b25e61c08ddc",
+      "help_id": "file_read-case-lightweight"
+    },
+    {
+      "command_id": "fluent.tui.7fd5f09073df",
+      "help_id": "file_read-data"
+    },
+    {
+      "command_id": "fluent.tui.05cd69df887f",
+      "help_id": "file_read-field-functions"
+    },
+    {
+      "command_id": "fluent.tui.9322190886d0",
+      "help_id": "file_read-injections"
+    },
+    {
+      "command_id": "fluent.tui.aae1f12b8c62",
+      "help_id": "file_read-isat-table"
+    },
+    {
+      "command_id": "fluent.tui.5c9e673708d8",
+      "help_id": "file_read-journal"
+    },
+    {
+      "command_id": "fluent.tui.485ce67921cc",
+      "help_id": "file_read-macros"
+    },
+    {
+      "command_id": "fluent.tui.a997c184e0f0",
+      "help_id": "file_read-mesh"
+    },
+    {
+      "command_id": "fluent.tui.be96fa795b07",
+      "help_id": "file_read-pdf"
+    },
+    {
+      "command_id": "fluent.tui.17c49df1ba35",
+      "help_id": "file_read-profile"
+    },
+    {
+      "command_id": "fluent.tui.08b4dad82107",
+      "help_id": "file_read-settings"
+    },
+    {
+      "command_id": "fluent.tui.bebadd7aba05",
+      "help_id": "file_replace-mesh"
+    },
+    {
+      "command_id": "fluent.tui.e32f11e62a8c",
+      "help_id": "file_show-configuration"
+    },
+    {
+      "command_id": "fluent.tui.4bc6d8b18c25",
+      "help_id": "file_start-journal"
+    },
+    {
+      "command_id": "fluent.tui.eeecf3cd2087",
+      "help_id": "file_start-transcript"
+    },
+    {
+      "command_id": "fluent.tui.19930454b3e9",
+      "help_id": "file_stop-journal"
+    },
+    {
+      "command_id": "fluent.tui.b3fb5669b2db",
+      "help_id": "file_stop-macro"
+    },
+    {
+      "command_id": "fluent.tui.348766c1d4ba",
+      "help_id": "file_stop-transcript"
+    },
+    {
+      "command_id": "fluent.tui.3b872ca16926",
+      "help_id": "file_write-case"
+    },
+    {
+      "command_id": "fluent.tui.ef503a74b3c2",
+      "help_id": "file_write-case-data"
+    },
+    {
+      "command_id": "fluent.tui.a77cea2a5f6e",
+      "help_id": "file_write-data"
+    },
+    {
+      "command_id": "fluent.tui.3fba3a338bbf",
+      "help_id": "mesh_adapt"
+    },
+    {
+      "command_id": "fluent.tui.156935eb14d4",
+      "help_id": "mesh_adapt_adapt-mesh"
+    },
+    {
+      "command_id": "fluent.tui.5899885a4339",
+      "help_id": "mesh_adapt_display-adaption-cells"
+    },
+    {
+      "command_id": "fluent.tui.36c5003d1da4",
+      "help_id": "mesh_adapt_free-hierarchy"
+    },
+    {
+      "command_id": "fluent.tui.4e3108445320",
+      "help_id": "mesh_adapt_geometry"
+    },
+    {
+      "command_id": "fluent.tui.c746571626dc",
+      "help_id": "mesh_adapt_geometry_reconstruct-geometry"
+    },
+    {
+      "command_id": "fluent.tui.c5b865ff6373",
+      "help_id": "mesh_adapt_list-adaption-cells"
+    },
+    {
+      "command_id": "fluent.tui.2a5343c2d422",
+      "help_id": "mesh_adapt_manage-criteria"
+    },
+    {
+      "command_id": "fluent.tui.a1a14bccbeb5",
+      "help_id": "mesh_adapt_manage-criteria_delete"
+    },
+    {
+      "command_id": "fluent.tui.b4f119bbc4c4",
+      "help_id": "mesh_adapt_manage-criteria_list"
+    },
+    {
+      "command_id": "fluent.tui.ddb942604b1c",
+      "help_id": "mesh_adapt_manage-criteria_list-properties"
+    },
+    {
+      "command_id": "fluent.tui.4c56541e0260",
+      "help_id": "mesh_adapt_manual-coarsening-criteria"
+    },
+    {
+      "command_id": "fluent.tui.edec20c93295",
+      "help_id": "mesh_adapt_manual-refinement-criteria"
+    },
+    {
+      "command_id": "fluent.tui.d762ce365295",
+      "help_id": "mesh_adapt_profile"
+    },
+    {
+      "command_id": "fluent.tui.57dd847de589",
+      "help_id": "mesh_adapt_profile_clear"
+    },
+    {
+      "command_id": "fluent.tui.0def268df674",
+      "help_id": "mesh_adapt_profile_disable"
+    },
+    {
+      "command_id": "fluent.tui.4c3a02d9b6d5",
+      "help_id": "mesh_adapt_profile_enable"
+    },
+    {
+      "command_id": "fluent.tui.136b00c7d278",
+      "help_id": "mesh_adapt_profile_print"
+    },
+    {
+      "command_id": "fluent.tui.39ce551294a8",
+      "help_id": "mesh_adapt_set"
+    },
+    {
+      "command_id": "fluent.tui.846ecc9ceb05",
+      "help_id": "mesh_adapt_set_additional-refinement-layers"
+    },
+    {
+      "command_id": "fluent.tui.99ea10d77f22",
+      "help_id": "mesh_adapt_set_cell-zones"
+    },
+    {
+      "command_id": "fluent.tui.efb2f6aa2858",
+      "help_id": "mesh_adapt_set_maximum-cell-count"
+    },
+    {
+      "command_id": "fluent.tui.238837b9a199",
+      "help_id": "mesh_adapt_set_maximum-refinement-level"
+    },
+    {
+      "command_id": "fluent.tui.fb3dd93be8bc",
+      "help_id": "mesh_adapt_set_minimum-cell-quality"
+    },
+    {
+      "command_id": "fluent.tui.a763bfc97af3",
+      "help_id": "mesh_adapt_set_minimum-edge-length"
+    },
+    {
+      "command_id": "fluent.tui.a9f38963c664",
+      "help_id": "mesh_adapt_set_prismatic-boundary-zones"
+    },
+    {
+      "command_id": "fluent.tui.6790333ef3b5",
+      "help_id": "mesh_adapt_set_prismatic-split-ratio"
+    },
+    {
+      "command_id": "fluent.tui.870b6192bb59",
+      "help_id": "mesh_adapt_set_verbosity"
+    },
+    {
+      "command_id": "fluent.tui.cb52d314739f",
+      "help_id": "mesh_adjacency"
+    },
+    {
+      "command_id": "fluent.tui.f3a69be1ebb2",
+      "help_id": "mesh_check"
+    },
+    {
+      "command_id": "fluent.tui.adec1bce23e1",
+      "help_id": "mesh_check-verbosity"
+    },
+    {
+      "command_id": "fluent.tui.398586df73db",
+      "help_id": "mesh_geometry"
+    },
+    {
+      "command_id": "fluent.tui.afc7a2aeb4ad",
+      "help_id": "mesh_geometry_delete"
+    },
+    {
+      "command_id": "fluent.tui.432789e1b045",
+      "help_id": "mesh_geometry_list"
+    },
+    {
+      "command_id": "fluent.tui.abea43d8f624",
+      "help_id": "mesh_geometry_list-properties"
+    },
+    {
+      "command_id": "fluent.tui.fbda7f809156",
+      "help_id": "mesh_memory-usage"
+    },
+    {
+      "command_id": "fluent.tui.546fefc4f4a0",
+      "help_id": "mesh_mesh-info"
+    },
+    {
+      "command_id": "fluent.tui.088272cba9e2",
+      "help_id": "mesh_modify-zones"
+    },
+    {
+      "command_id": "fluent.tui.5fa9587753c2",
+      "help_id": "mesh_polyhedra"
+    },
+    {
+      "command_id": "fluent.tui.e3252f1f1ffe",
+      "help_id": "mesh_polyhedra_convert-domain"
+    },
+    {
+      "command_id": "fluent.tui.90f143a783f9",
+      "help_id": "mesh_polyhedra_convert-hanging-nodes"
+    },
+    {
+      "command_id": "fluent.tui.b31335397873",
+      "help_id": "mesh_polyhedra_convert-skewed-cells"
+    },
+    {
+      "command_id": "fluent.tui.c0b589484c05",
+      "help_id": "mesh_polyhedra_options"
+    },
+    {
+      "command_id": "fluent.tui.df15980a72c5",
+      "help_id": "mesh_polyhedra_options_preserve-interior-zones"
+    },
+    {
+      "command_id": "fluent.tui.6433535cacf3",
+      "help_id": "mesh_quality"
+    },
+    {
+      "command_id": "fluent.tui.745a8e36dbc5",
+      "help_id": "mesh_redistribute-boundary-layer"
+    },
+    {
+      "command_id": "fluent.tui.91783d3aef29",
+      "help_id": "mesh_reorder"
+    },
+    {
+      "command_id": "fluent.tui.1d1fdbe2f9dc",
+      "help_id": "mesh_reorder_band-width"
+    },
+    {
+      "command_id": "fluent.tui.95fababd3c20",
+      "help_id": "mesh_reorder_reorder-domain"
+    },
+    {
+      "command_id": "fluent.tui.ae32b3d7af89",
+      "help_id": "mesh_reorder_reorder-zones"
+    },
+    {
+      "command_id": "fluent.tui.5efc0b31892c",
+      "help_id": "mesh_repair-improve"
+    },
+    {
+      "command_id": "fluent.tui.a4ae092c85ce",
+      "help_id": "mesh_repair-improve_improve-quality"
+    },
+    {
+      "command_id": "fluent.tui.cbbcae940c83",
+      "help_id": "mesh_repair-improve_repair"
+    },
+    {
+      "command_id": "fluent.tui.83e80f43d07f",
+      "help_id": "mesh_repair-improve_repair-face-handedness"
+    },
+    {
+      "command_id": "fluent.tui.4a4aada1b919",
+      "help_id": "mesh_repair-improve_repair-face-node-order"
+    },
+    {
+      "command_id": "fluent.tui.6fd7122de2cc",
+      "help_id": "mesh_repair-improve_repair-periodic"
+    },
+    {
+      "command_id": "fluent.tui.7873e4610bd1",
+      "help_id": "mesh_repair-improve_repair-wall-distance"
+    },
+    {
+      "command_id": "fluent.tui.596cffa91419",
+      "help_id": "mesh_rotate"
+    },
+    {
+      "command_id": "fluent.tui.de0f2eda7ef8",
+      "help_id": "mesh_scale"
+    },
+    {
+      "command_id": "fluent.tui.fbdd6694e00f",
+      "help_id": "mesh_size-info"
+    },
+    {
+      "command_id": "fluent.tui.75afc4f92d72",
+      "help_id": "mesh_smooth-mesh"
+    },
+    {
+      "command_id": "fluent.tui.d308d73e6b88",
+      "help_id": "mesh_surface-mesh"
+    },
+    {
+      "command_id": "fluent.tui.bc4275bb7706",
+      "help_id": "mesh_surface-mesh_delete"
+    },
+    {
+      "command_id": "fluent.tui.e6276a3a09a9",
+      "help_id": "mesh_surface-mesh_display"
+    },
+    {
+      "command_id": "fluent.tui.03e009bd80fc",
+      "help_id": "mesh_surface-mesh_read"
+    },
+    {
+      "command_id": "fluent.tui.ce2437433649",
+      "help_id": "mesh_swap-mesh-faces"
+    },
+    {
+      "command_id": "fluent.tui.359d082f7534",
+      "help_id": "mesh_translate"
+    },
+    {
+      "command_id": "fluent.tui.4849a7d9faa2",
+      "help_id": "mesh_wall-distance-method"
+    },
+    {
+      "command_id": "fluent.tui.11a9aef92fc8",
+      "help_id": "parallel_bandwidth"
+    },
+    {
+      "command_id": "fluent.tui.a9b75d406677",
+      "help_id": "parallel_check"
+    },
+    {
+      "command_id": "fluent.tui.d6fb82c6af8e",
+      "help_id": "parallel_check-verbosity"
+    },
+    {
+      "command_id": "fluent.tui.afe6d37ec0e2",
+      "help_id": "parallel_latency"
+    },
+    {
+      "command_id": "fluent.tui.26f38ce08c5f",
+      "help_id": "parallel_load-balance"
+    },
+    {
+      "command_id": "fluent.tui.6f142466a6dd",
+      "help_id": "parallel_load-balance_dynamic-mesh"
+    },
+    {
+      "command_id": "fluent.tui.9e07eea089b5",
+      "help_id": "parallel_load-balance_mesh-adaption"
+    },
+    {
+      "command_id": "fluent.tui.5bba3c0f525d",
+      "help_id": "parallel_load-balance_physical-models"
+    },
+    {
+      "command_id": "fluent.tui.ed4597f142c0",
+      "help_id": "parallel_multidomain"
+    },
+    {
+      "command_id": "fluent.tui.6059637e3a71",
+      "help_id": "parallel_multidomain_conjugate-heat-transfer"
+    },
+    {
+      "command_id": "fluent.tui.9fac996a79fa",
+      "help_id": "parallel_multidomain_conjugate-heat-transfer_set"
+    },
+    {
+      "command_id": "fluent.tui.11bfa7e05b18",
+      "help_id": "parallel_multidomain_conjugate-heat-transfer_set_coupling"
+    },
+    {
+      "command_id": "fluent.tui.c00458267ea6",
+      "help_id": "parallel_partition"
+    },
+    {
+      "command_id": "fluent.tui.c4b4817c3796",
+      "help_id": "parallel_partition_auto"
+    },
+    {
+      "command_id": "fluent.tui.445ef43ffdb4",
+      "help_id": "parallel_partition_auto_across-zones"
+    },
+    {
+      "command_id": "fluent.tui.5e872069d0e1",
+      "help_id": "parallel_partition_auto_load-vector"
+    },
+    {
+      "command_id": "fluent.tui.71694de95aea",
+      "help_id": "parallel_partition_auto_method"
+    },
+    {
+      "command_id": "fluent.tui.bdc72857f8d2",
+      "help_id": "parallel_partition_auto_pre-test"
+    },
+    {
+      "command_id": "fluent.tui.300d6a5e450e",
+      "help_id": "parallel_partition_combine-partition"
+    },
+    {
+      "command_id": "fluent.tui.37b8aa46a754",
+      "help_id": "parallel_partition_merge-clusters"
+    },
+    {
+      "command_id": "fluent.tui.32cde1e15982",
+      "help_id": "parallel_partition_method"
+    },
+    {
+      "command_id": "fluent.tui.0324d754a088",
+      "help_id": "parallel_partition_print-active-partitions"
+    },
+    {
+      "command_id": "fluent.tui.bdc47eb41952",
+      "help_id": "parallel_partition_print-stored-partitions"
+    },
+    {
+      "command_id": "fluent.tui.a28170b20909",
+      "help_id": "parallel_partition_reorder-partitions"
+    },
+    {
+      "command_id": "fluent.tui.856d1fbfdd8d",
+      "help_id": "parallel_partition_reorder-partitions-to-architecture"
+    },
+    {
+      "command_id": "fluent.tui.1b5e8e61d999",
+      "help_id": "parallel_partition_set"
+    },
+    {
+      "command_id": "fluent.tui.1bbd296065e3",
+      "help_id": "parallel_partition_set_across-zones"
+    },
+    {
+      "command_id": "fluent.tui.fbc4d9828b2c",
+      "help_id": "parallel_partition_set_all-off"
+    },
+    {
+      "command_id": "fluent.tui.5538c2f7a364",
+      "help_id": "parallel_partition_set_all-on"
+    },
+    {
+      "command_id": "fluent.tui.682430754478",
+      "help_id": "parallel_partition_set_cell-function"
+    },
+    {
+      "command_id": "fluent.tui.0a602e69c5f9",
+      "help_id": "parallel_partition_set_dpm-load-balancing"
+    },
+    {
+      "command_id": "fluent.tui.951ed208721e",
+      "help_id": "parallel_partition_set_isat-weight"
+    },
+    {
+      "command_id": "fluent.tui.3c16f1a388b1",
+      "help_id": "parallel_partition_set_laplace-smoothing"
+    },
+    {
+      "command_id": "fluent.tui.dccf8e1aac0e",
+      "help_id": "parallel_partition_set_load-distribution"
+    },
+    {
+      "command_id": "fluent.tui.b3bb97af9268",
+      "help_id": "parallel_partition_set_merge"
+    },
+    {
+      "command_id": "fluent.tui.9cc48b8d2e26",
+      "help_id": "parallel_partition_set_model-weighted-partition"
+    },
+    {
+      "command_id": "fluent.tui.334d7d3b34a6",
+      "help_id": "parallel_partition_set_nfaces-as-weights"
+    },
+    {
+      "command_id": "fluent.tui.22000d69684c",
+      "help_id": "parallel_partition_set_origin"
+    },
+    {
+      "command_id": "fluent.tui.cd35e280afef",
+      "help_id": "parallel_partition_set_particle-weight"
+    },
+    {
+      "command_id": "fluent.tui.68d4a753bddf",
+      "help_id": "parallel_partition_set_smooth"
+    },
+    {
+      "command_id": "fluent.tui.f91283945b9f",
+      "help_id": "parallel_partition_set_solid-thread-weight"
+    },
+    {
+      "command_id": "fluent.tui.aaa247cdfc05",
+      "help_id": "parallel_partition_set_stiff-chemistry-weight"
+    },
+    {
+      "command_id": "fluent.tui.3e6b98ab729f",
+      "help_id": "parallel_partition_set_vof-free-surface-weight"
+    },
+    {
+      "command_id": "fluent.tui.bccefed1d225",
+      "help_id": "parallel_partition_smooth-partition"
+    },
+    {
+      "command_id": "fluent.tui.e6f2e6fd7b57",
+      "help_id": "parallel_partition_use-stored-partitions"
+    },
+    {
+      "command_id": "fluent.tui.98ae59ebd617",
+      "help_id": "parallel_set"
+    },
+    {
+      "command_id": "fluent.tui.98ac8447efdc",
+      "help_id": "parallel_set_partition-mask"
+    },
+    {
+      "command_id": "fluent.tui.e6e37179b8c7",
+      "help_id": "parallel_set_time-out"
+    },
+    {
+      "command_id": "fluent.tui.37abebefa9c5",
+      "help_id": "parallel_set_verbosity"
+    },
+    {
+      "command_id": "fluent.tui.8630c31ac20a",
+      "help_id": "parallel_show-connectivity"
+    },
+    {
+      "command_id": "fluent.tui.91412d8c5679",
+      "help_id": "parallel_thread-number-control"
+    },
+    {
+      "command_id": "fluent.tui.c9ef0f6a6dbe",
+      "help_id": "parallel_timer"
+    },
+    {
+      "command_id": "fluent.tui.9bf4a4a2d0b7",
+      "help_id": "parallel_timer_reset"
+    },
+    {
+      "command_id": "fluent.tui.9452a8aef11a",
+      "help_id": "parallel_timer_usage"
+    }
+  ],
+  "ambiguous": [],
+  "tui_signature_verification": "NOT_PERFORMED"
+}
