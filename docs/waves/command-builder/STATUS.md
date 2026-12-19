@@ -17,7 +17,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W10 | Mechanical, Workbench, SpaceClaim/Discovery, DesignModeler | W03,W04 | BLOCKED |
 | W11 | CFX, CFD-Post, ICEM CFD, TurboGrid | W03,W04 | BLOCKED |
 | W12 | AEDT, AQWA, Motion, System Coupling ve kapsam kapanışı | W03,W04 | BLOCKED |
-| W13 | İş akışı ontolojisi ve sıralama veri motoru | W03,W06–W12 araştırma çıktıları; partial data ile geliştirilebilir | NOT_STARTED |
+| W13 | İş akışı ontolojisi ve sıralama veri motoru | W03,W06–W12 araştırma çıktıları; partial data ile geliştirilebilir | PARTIAL |
 | W14 | Workflow / Command Tree / A–Z ve filtre arayüzü | W02,W05,W13 | NOT_STARTED |
 | W15 | Journal bağımlılık ve parametre linter entegrasyonu | W04,W13 | NOT_STARTED |
 | W16 | Büyük katalog performansı, erişilebilirlik, i18n ve offline | W05,W14 | NOT_STARTED |
@@ -36,8 +36,9 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W05 implementation: `ac9f218f700df32d8a30329162b2095d9e18383e`. Rapor `reports/command-builder/W05/`.
 - W08 implementation: `d29062baab29bf0a96d19f433411a8b00faf2734`. Rapor `reports/command-builder/W08/`.
 - W09 implementation: `5014aa6029821b8023209c7aed7436adbb5d7582`. Rapor `reports/command-builder/W09/`.
-- Son implementation commit: `5014aa6029821b8023209c7aed7436adbb5d7582`.
+- W13 implementation: `126130c597a5e2bd0df9741e1e14c1f27b4e1b7e`. Rapor `reports/command-builder/W13/`.
+- Son implementation commit: `126130c597a5e2bd0df9741e1e14c1f27b4e1b7e`.
 - Son audit: NOT_RUN.
 - Offline editor readiness: NOT_RUN.
 - Runtime readiness: NOT_RUN.
-- Sonraki wave: W13 (bağımsız motor); W10–W12 kaynak erişimi bekliyor.
+- Sonraki wave: W14.
