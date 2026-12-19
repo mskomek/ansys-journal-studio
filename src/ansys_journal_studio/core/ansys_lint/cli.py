@@ -190,7 +190,12 @@ def main(argv: list[str] | None = None) -> int:
                 undetected = True
         run = lint_paths(args.paths, options, recursive=not args.no_recursive)
         if args.command_checks:
-            from ansys_journal_studio.core.commands.lint import apply_shipped_checks
+            try:
+                from ansys_journal_studio.core.commands.lint import apply_shipped_checks
+            except ModuleNotFoundError as exc:
+                if exc.name != "ansys_journal_studio":
+                    raise
+                parser.error("command checks require the standalone Studio package")
 
             for result in run.files:
                 text = _read_for_command_checks(result.file_path)

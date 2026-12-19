@@ -65,7 +65,7 @@ def build_page(parent=None, initial_paths=None):
         rows = []
         for file_result in result.files:
             for diagnostic in file_result.sorted_diagnostics():
-                rows.append(f"{file_result.file}:{diagnostic.line}: "
+                rows.append(f"{file_result.file_path}:{diagnostic.line}: "
                             f"{diagnostic.severity.value} {diagnostic.code} {diagnostic.message}")
         output.SetValue("\\n".join(rows) if rows else "No findings.")
 
