@@ -114,5 +114,12 @@
   "command.verification": "Doğrulama",
   "command.parameters": "Parametreler",
   "command.preconditions": "Ön koşullar",
-  "toolbar.lint": "Lint"
+  "toolbar.lint": "Lint",
+  "action.new": "Yeni Belge",
+  "action.save_as": "Farklı Kaydet",
+  "action.discard": "Vazgeç",
+  "action.cancel_close": "İptal",
+  "message.save_changes": "{name} için değişiklikler kaydedilsin mi?",
+  "message.already_open": "Bu dosya başka bir sekmede açık.",
+  "message.overwrite": "{name} üzerine yazılsın mı?"
 }

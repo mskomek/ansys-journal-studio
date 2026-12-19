@@ -114,5 +114,12 @@
   "command.verification": "Verification",
   "command.parameters": "Parameters",
   "command.preconditions": "Preconditions",
-  "toolbar.lint": "Lint"
+  "toolbar.lint": "Lint",
+  "action.new": "New Document",
+  "action.save_as": "Save As",
+  "action.discard": "Discard",
+  "action.cancel_close": "Cancel",
+  "message.save_changes": "Save changes to {name}?",
+  "message.already_open": "This file is already open in another tab.",
+  "message.overwrite": "Overwrite {name}?"
 }

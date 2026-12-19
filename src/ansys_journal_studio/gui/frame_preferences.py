@@ -33,7 +33,7 @@ class FramePreferencesMixin:
             write_preferences(self._config, self._preferences)
             for editor in self._editors():
                 editor.set_font_size(values["font_size"])
-                editor.configure_language(editor.file_path.name, self._dialect)
+                editor.configure_language(editor.document_name, editor.dialect)
                 editor.apply_theme(values["theme"])
             self.set_language(values["language"])
         dialog.Destroy()

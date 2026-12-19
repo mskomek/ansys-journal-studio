@@ -9,12 +9,13 @@ from . import i18n
 
 def build_toolbar(frame):
     toolbar = frame.CreateToolBar(wx.TB_HORIZONTAL | wx.TB_FLAT)
-    groups = ((('action.open', wx.ART_FILE_OPEN, frame._open_file_dialog),
+    groups = ((('action.new', wx.ART_NEW, frame.new_document),
+               ('action.open', wx.ART_FILE_OPEN, frame._open_file_dialog),
                ('action.open_folder', wx.ART_FOLDER_OPEN, frame._open_folder_dialog)),
               (('action.save', wx.ART_FILE_SAVE, frame.save_current),
                ('action.lint', wx.ART_TICK_MARK, frame.lint_current),
                ('action.lint_folder', wx.ART_EXECUTABLE_FILE, frame.lint_project)),
-              (('action.new_template', wx.ART_NEW, frame.new_from_template),
+              (('action.new_template', wx.ART_REPORT_VIEW, frame.new_from_template),
                ('action.commands', wx.ART_LIST_VIEW, frame.command_browser)),
               (('action.export', wx.ART_FILE_SAVE_AS, frame.diagnostics.export_report),
                ('action.cancel', wx.ART_CROSS_MARK, frame.cancel_lint)))
@@ -77,6 +78,7 @@ def _add_item(frame, menu, key, callback, accelerator="", check=False):
 def build_menus(frame):
     bar = wx.MenuBar()
     file_menu = wx.Menu()
+    _add_item(frame, file_menu, "action.new", frame.new_document, "Ctrl+N")
     _add_item(frame, file_menu, "action.open", frame._open_file_dialog, "Ctrl+O")
     _add_item(frame, file_menu, "action.open_folder", frame._open_folder_dialog)
     frame.recent_menu = wx.Menu()
@@ -84,6 +86,7 @@ def build_menus(frame):
     file_menu.AppendSeparator()
     _add_item(frame, file_menu, "action.new_template", frame.new_from_template)
     _add_item(frame, file_menu, "action.save", frame.save_current, "Ctrl+S")
+    _add_item(frame, file_menu, "action.save_as", frame.save_as, "Ctrl+Shift+S")
     _add_item(frame, file_menu, "action.export", frame.diagnostics.export_report)
     _add_item(frame, file_menu, "action.exit", frame.Close)
     edit_menu = wx.Menu()

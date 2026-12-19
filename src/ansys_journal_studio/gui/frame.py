@@ -11,12 +11,12 @@ import wx
 import wx.aui as aui
 
 from ansys_journal_studio.core.ansys_lint.api import collect_files, lint_file, lint_text
-from ansys_journal_studio.core.ansys_lint.detection import detect
 from ansys_journal_studio.core.ansys_lint.model import LintOptions
 from . import i18n
 from .chrome import build_menus, build_toolbar
 from .frame_preferences import FramePreferencesMixin
 from .frame_commands import FrameCommandsMixin
+from .frame_documents import FrameDocumentsMixin
 from .command_pane import CommandBrowserPane
 from .details import RuleDetailsPane
 from .diagnostics import DiagnosticsPane
@@ -28,7 +28,7 @@ from .template_gallery import TemplateGalleryDialog
 from .welcome import WelcomePanel
 
 
-class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
+class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
     def __init__(self, parent=None, initial_path: str | Path | None = None):
         super().__init__(parent, title=i18n.text("app.title"), size=wx.Size(1280, 820))
         self.SetName(i18n.text("access.main_window"))
@@ -66,7 +66,7 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         self.center_book = wx.Simplebook(self.center)
         self.welcome = WelcomePanel(self.center_book, self._open_file_dialog,
                                     self._open_folder_dialog, self.new_from_template,
-                                    self.open_file)
+                                    self.open_file, self.new_document)
         self.notebook = aui.AuiNotebook(
             self.center_book, style=aui.AUI_NB_DEFAULT_STYLE | aui.AUI_NB_CLOSE_ON_ACTIVE_TAB)
         self.notebook.SetName(i18n.text("access.editor"))
@@ -113,7 +113,14 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         self.welcome.set_recent(self._recent)
 
     def _on_close(self, event):
+        if event.CanVeto():
+            for editor in self._editors():
+                if not self._can_close_document(editor):
+                    event.Veto()
+                    return
         self._closing = True
+        if hasattr(self, "_auto_timer"):
+            self._auto_timer.Stop()
         self.cancel_lint()
         self.project_tree.cancel()
         self.diagnostics._save_widths()
@@ -152,40 +159,6 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         self._remember(self._root)
         self.SetStatusText(f"{self._root.name} · {i18n.text('status.project')}", 1)
 
-    def open_file(self, path: str | Path, content: str | None = None):
-        file_path = Path(path).resolve()
-        for index in range(self.notebook.GetPageCount()):
-            editor = self.notebook.GetPage(index)
-            if getattr(editor, "file_path", None) == file_path:
-                self.notebook.SetSelection(index)
-                self.center_book.SetSelection(1)
-                self._update_context(editor)
-                return
-        try:
-            text_value = file_path.read_text(encoding="utf-8-sig", errors="replace") if content is None else content
-        except OSError as exc:
-            wx.MessageBox(str(exc), i18n.text("dialog.open"), wx.OK | wx.ICON_ERROR, self)
-            return
-        editor = JournalEditor(self.notebook, on_change=lambda: self._schedule_auto_lint(editor),
-                               on_cursor=self._cursor_changed,
-                               on_font_size=self._font_size_changed,
-                               font_size=self._preferences["font_size"],
-                               theme=self._preferences["theme"])
-        editor.file_path = file_path
-        editor.SetText(text_value)
-        outcome = detect(file_path.name, text_value)
-        self._dialect = outcome.dialect if outcome.confidence else ""
-        editor.dialect = self._dialect
-        editor.configure_language(file_path.name, self._dialect)
-        self.notebook.AddPage(editor, file_path.name, select=True)
-        self.center_book.SetSelection(1)
-        self._remember(file_path)
-        self._update_context(editor)
-
-    def _close_page(self, event):
-        event.Skip()
-        wx.CallAfter(self._sync_center)
-
     def _page_changed(self, event):
         event.Skip()
         wx.CallAfter(self._update_context, self._active_editor())
@@ -203,26 +176,6 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
     def _active_editor(self):
         page = self.notebook.GetCurrentPage()
         return page if isinstance(page, JournalEditor) else None
-
-    def save_current(self):
-        editor = self._active_editor()
-        if not editor:
-            return
-        path = getattr(editor, "file_path", None)
-        if path is None or str(path).startswith("<"):
-            with wx.FileDialog(self, i18n.text("action.save"), wildcard="All files|*.*",
-                               style=wx.FD_SAVE | wx.FD_OVERWRITE_PROMPT) as dialog:
-                if dialog.ShowModal() != wx.ID_OK:
-                    return
-                path = Path(dialog.GetPath())
-                editor.file_path = path
-        try:
-            path.write_text(editor.GetText(), encoding="utf-8", newline="")
-        except OSError as exc:
-            wx.MessageBox(str(exc), i18n.text("action.save"), wx.OK | wx.ICON_ERROR, self)
-            return
-        editor.SetSavePoint()
-        self.notebook.SetPageText(self.notebook.GetSelection(), path.name)
 
     def find_text(self):
         editor = self._active_editor()
@@ -274,8 +227,8 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
 
     def lint_current(self):
         editor = self._active_editor()
-        if editor and getattr(editor, "file_path", None):
-            self._start_lint([editor.file_path])
+        if editor:
+            self._start_lint([editor.file_path or Path(editor.document_name)], editor)
         else:
             wx.MessageBox(i18n.text("message.no_document"), i18n.text("app.title"),
                           wx.OK | wx.ICON_INFORMATION, self)
@@ -289,12 +242,12 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         else:
             self._open_folder_dialog()
 
-    def _start_lint(self, paths):
+    def _start_lint(self, paths, editor=None):
         if getattr(self, "_lint_thread", None) and self._lint_thread.is_alive():
             return
         self._cancel = threading.Event()
-        editor = self._active_editor()
-        current_path = getattr(editor, "file_path", None) if editor else None
+        editor = editor or self._active_editor()
+        current_path = (editor.file_path or Path(editor.document_name)) if editor else None
         current_text = editor.GetText() if editor else ""
         override = self.dialect_choice.GetValue()
         options = LintOptions(target_version=self.version_choice.GetValue(),
@@ -329,7 +282,7 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         editor = self._active_editor()
         for page in self._editors():
             page.clear_diagnostics()
-            current = Path(getattr(page, "file_path", "")).resolve()
+            current = (page.file_path or Path(page.document_name)).resolve()
             for item in diagnostics:
                 if Path(getattr(item, "file_path", "")).resolve() == current:
                     page.mark_diagnostic(getattr(item, "line", 1), getattr(item, "column", 1) or 1,
@@ -348,7 +301,7 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         if not editor:
             return []
         options = LintOptions(target_version=self.version_choice.GetValue() or "25.2")
-        results = lint_text(editor.GetText(), file_name=str(editor.file_path), options=options).diagnostics
+        results = lint_text(editor.GetText(), file_name=str(editor.file_path or editor.document_name), options=options).diagnostics
         self._show_results(results)
         return results
 
@@ -360,7 +313,13 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         if activate:
             path = getattr(item, "file_path", "")
             if path:
-                self.open_file(path)
+                existing = next((page for page in self._editors()
+                                 if (page.file_path or Path(page.document_name)).resolve()
+                                 == Path(path).resolve()), None)
+                if existing:
+                    self.notebook.SetSelection(self.notebook.GetPageIndex(existing))
+                else:
+                    self.open_file(path)
                 editor = self._active_editor()
                 if editor:
                     editor.goto_line(getattr(item, "line", 1))
@@ -375,7 +334,8 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         if not editor or not isinstance(safe_fix, dict):
             return
         replacement = safe_fix.get("replacement")
-        if replacement is None or Path(getattr(item, "file_path", "")).resolve() != Path(editor.file_path):
+        if replacement is None or Path(getattr(item, "file_path", "")).resolve() != (
+                editor.file_path or Path(editor.document_name)).resolve():
             return
         line = max(0, int(safe_fix.get("line", 1)) - 1)
         start = editor.PositionFromLine(line) + max(0, int(safe_fix.get("start_column", 1)) - 1)
@@ -401,11 +361,14 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
             self.Bind(wx.EVT_MENU, lambda _event, value=raw: self.open_file(value), id=ident)
 
     def _schedule_auto_lint(self, editor):
-        if self._auto_lint and getattr(editor, "file_path", None):
+        if self._auto_lint and hasattr(editor, "document_name") and not self._closing:
             if hasattr(self, "_auto_timer"):
                 self._auto_timer.Stop()
-            self._auto_timer = wx.CallLater(self._preferences["debounce_ms"],
-                                            lambda: self._start_lint([editor.file_path]))
+            def lint_if_open():
+                if editor in self._editors() and not self._closing:
+                    self._start_lint([editor.file_path or Path(editor.document_name)], editor)
+
+            self._auto_timer = wx.CallLater(self._preferences["debounce_ms"], lint_if_open)
 
     def toggle_auto_lint(self):
         self._auto_lint = not self._auto_lint
@@ -419,7 +382,7 @@ class AnsysFrame(FrameCommandsMixin, FramePreferencesMixin, wx.Frame):
         dialog = TemplateGalleryDialog(self, templates)
         if dialog.ShowModal() == wx.ID_OK and dialog.selected_template():
             path, content = dialog.selected_template()
-            self.open_file(Path(f"untitled-{path.stem}.jou"), content)
+            self.new_document(content, f"Untitled-{path.stem}.jou")
         dialog.Destroy()
 
 

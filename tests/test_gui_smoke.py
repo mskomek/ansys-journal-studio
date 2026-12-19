@@ -112,6 +112,7 @@ def test_markers_details_welcome_command_pane_and_preferences(wx_app, tmp_path):
     frame.command_pane.tree.SelectItem(command)
     frame.command_pane._select(None)
     assert "/mesh/scale" in frame.command_pane.help.GetValue()
+    editor.SetSavePoint()
     frame.Close()
     wx_app.Yield()
 
