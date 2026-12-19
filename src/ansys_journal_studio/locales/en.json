@@ -277,5 +277,8 @@
   "workflow.fluent_solution.run": "Run steady or time-dependent calculation",
   "workflow.fluent_solution.monitor": "Monitor convergence",
   "workflow.fluent_init.title": "Fluent initialization (selected methods)",
-  "workflow.fluent_init.methods": "Initialization methods"
+  "workflow.fluent_init.methods": "Initialization methods",
+  "workflow.mapdl.enter": "Exit preprocessing and enter solution",
+  "workflow.mapdl.exit": "Exit solution",
+  "workflow.mapdl.history": "Review time history (alternative)"
 }

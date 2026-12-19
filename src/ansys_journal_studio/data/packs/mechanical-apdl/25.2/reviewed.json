@@ -1450,6 +1450,22 @@
           "level": "documented",
           "locator": "Basic Analysis Guide 1.3",
           "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "mapdl-solu-entry",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SOLU_sl.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "/SOLU processor entry",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "mapdl-finish-entry",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FINISH.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "FINISH processor exit",
+          "accessed_utc": "2026-12-19"
         }
       ],
       "stages": [
@@ -1464,6 +1480,17 @@
           ]
         },
         {
+          "id": "enter",
+          "label": "Exit preprocessing and enter solution",
+          "label_key": "workflow.mapdl.enter",
+          "source_id": "mapdl-solu-entry",
+          "optional": false,
+          "commands": [
+            "mapdl.a7af3706a5e858c4",
+            "mapdl.48b30a70247ef629"
+          ]
+        },
+        {
           "id": "solve",
           "label": "Apply loads and solve",
           "label_key": "workflow.mapdl.solve",
@@ -1471,6 +1498,16 @@
           "optional": false,
           "commands": [
             "mapdl.849ccc49965988f1"
+          ]
+        },
+        {
+          "id": "exit",
+          "label": "Exit solution",
+          "label_key": "workflow.mapdl.exit",
+          "source_id": "mapdl-finish-entry",
+          "optional": false,
+          "commands": [
+            "mapdl.a7af3706a5e858c4"
           ]
         },
         {
@@ -1482,17 +1519,42 @@
           "commands": [
             "mapdl.2bb7a2bdf01a43c7"
           ]
+        },
+        {
+          "id": "history",
+          "label": "Review time history (alternative)",
+          "label_key": "workflow.mapdl.history",
+          "source_id": "mapdl-results",
+          "optional": true,
+          "commands": [
+            "mapdl.78fd9cb844e626c8"
+          ]
         }
       ],
       "edges": [
         {
           "before": "build",
+          "after": "enter",
+          "source_id": "mapdl-solu-entry"
+        },
+        {
+          "before": "enter",
           "after": "solve",
           "source_id": "mapdl-load"
         },
         {
           "before": "solve",
+          "after": "exit",
+          "source_id": "mapdl-finish-entry"
+        },
+        {
+          "before": "exit",
           "after": "results",
+          "source_id": "mapdl-results"
+        },
+        {
+          "before": "exit",
+          "after": "history",
           "source_id": "mapdl-results"
         }
       ]

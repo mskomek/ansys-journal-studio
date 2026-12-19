@@ -277,5 +277,8 @@
   "workflow.fluent_solution.run": "Kararlı veya zamana bağlı hesaplamayı çalıştır",
   "workflow.fluent_solution.monitor": "Yakınsamayı izle",
   "workflow.fluent_init.title": "Fluent başlangıç (seçili yöntemler)",
-  "workflow.fluent_init.methods": "Başlatma yöntemleri"
+  "workflow.fluent_init.methods": "Başlatma yöntemleri",
+  "workflow.mapdl.enter": "Ön işlemciden çık ve çözüme gir",
+  "workflow.mapdl.exit": "Çözüm işlemcisinden çık",
+  "workflow.mapdl.history": "Zaman geçmişini incele (alternatif)"
 }
