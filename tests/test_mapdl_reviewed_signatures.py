@@ -30,3 +30,12 @@ def test_empty_signature_requires_a_locator():
         apply_reviewed({"commands": [row]}, {
             "schema_version": 1, "sources": [source], "records": [fact],
         })
+
+
+def test_solve_optional_linear_perturbation_action():
+    commands = load_pack("mechanical-apdl", "25.2")["commands"]
+    row = next(item for item in commands if item["command_path"] == "SOLVE")
+    assert render_command(row).text == "SOLVE\n"
+    assert render_command(row).provenance == {"Action": "omitted"}
+    assert render_command(row, {"Action": "ELFORM"}).text == "SOLVE,ELFORM\n"
+    assert not render_command(row, {"Action": "OTHER"}).ready

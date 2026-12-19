@@ -24,6 +24,14 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_POST1.html",
       "accessed_utc": "2026-12-19",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-solve",
+      "release": "25.2",
+      "title": "SOLVE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SOLVE.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -62,6 +70,56 @@
       "parameters": [],
       "prompts": [],
       "signature_locator": "/POST1 syntax line contains no argument fields"
+    },
+    {
+      "command_id": "mapdl.849ccc49965988f1",
+      "command_path": "SOLVE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-solve",
+      "locator": "SOLVE syntax and notes",
+      "parameter_status": "complete",
+      "signature_locator": "SOLVE, Action; Action applies only to linear perturbation",
+      "parameters": [
+        {
+          "name": "Action",
+          "type": "enum",
+          "required": false,
+          "choices": [
+            "ELFORM"
+          ],
+          "default": {
+            "kind": "none"
+          },
+          "source_ids": [
+            "mapdl-25r2-solve"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "action",
+          "parameter": "Action"
+        }
+      ],
+      "prompt_start": "action",
+      "parameter_evidence": [
+        {
+          "field": "parameters.Action.type",
+          "source_id": "mapdl-25r2-solve",
+          "locator": "Action: ELFORM label"
+        },
+        {
+          "field": "parameters.Action.choices",
+          "source_id": "mapdl-25r2-solve",
+          "locator": "Action: ELFORM"
+        },
+        {
+          "field": "parameters.Action.omission",
+          "source_id": "mapdl-25r2-solve",
+          "locator": "Action used only for linear perturbation analyses"
+        }
+      ]
     }
   ],
   "workflow_packs": [

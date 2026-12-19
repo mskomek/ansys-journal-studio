@@ -7,5 +7,5 @@
   "source": "core/ansys_lint/data/mapdl_commands.json",
   "sha256": "876e590995e7c2a87eeb90747c336799d87efabff2fa104377fef6eff492a5a3",
   "reviewed_source": "packs/mechanical-apdl/25.2/reviewed.json",
-  "reviewed_sha256": "e5759e6b02e626168af255753ce2c1e55dd9a5bf382fb3b8b7eeb16c08363c25"
+  "reviewed_sha256": "9a7c3c0d6c30e25ab1f1772d8fd4922805d755ffb401bd6293177e1575f4a352"
 }

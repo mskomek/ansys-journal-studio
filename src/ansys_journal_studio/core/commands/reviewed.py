@@ -54,6 +54,26 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
                 )
                 updated[ident] = row
                 continue
+            if status == "complete":
+                evidence = fact.get("parameter_evidence", [])
+                if (not fact.get("signature_locator") or not fact.get("prompts")
+                        or not evidence or any(item.get("source_id") != fact["source_id"]
+                                               for item in evidence)):
+                    raise ValueError("complete signature requires source-linked evidence")
+                row["parameters"] = deepcopy(fact["parameters"])
+                row["prompts"] = deepcopy(fact["prompts"])
+                row["prompt_start"] = fact["prompt_start"]
+                row["parameter_status"] = "complete"
+                row["field_evidence"].extend(
+                    {"field": field, "source_id": fact["source_id"], "level": "documented",
+                     "locator": fact["signature_locator"]}
+                    for field in ("parameter_status", "prompts")
+                )
+                row["field_evidence"].extend(
+                    {**deepcopy(item), "level": "documented"} for item in evidence
+                )
+                updated[ident] = row
+                continue
             if status != "partial" or not fact.get("parameter_evidence"):
                 raise ValueError("reviewed parameters require partial status and evidence")
             evidence = fact["parameter_evidence"]
