@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "release": "25.2",
+  "source_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CmdTOC.html",
+  "source_sha256": "837787e9a0b95612fd8aba84e33d9dc6c200488d973dd2e1d5d861ed1899f8ff",
+  "scope": "Unique uppercase command-shaped labels linked to command pages in the dictionary",
+  "limitations": "Excludes external links and nonmatching labels; aliases are not resolved.",
+  "dictionary_labels": 1370,
+  "local_paths": 1375,
+  "matched": 1370,
+  "missing_count": 0,
+  "local_only_count": 5,
+  "missing": [],
+  "local_only": [
+    "*CFCLOSE",
+    "/GPLOT",
+    "/SOLUTION",
+    "PLVEC",
+    "SSTIF"
+  ],
+  "checked_utc": "2026-12-19"
+}

@@ -95,8 +95,8 @@ def test_shipped_pack_migrates_offline():
 
 def test_mapdl_pack_preserves_curated_entries():
     pack = load_pack("mechanical-apdl", "25.2")
-    assert len(pack["commands"]) == 162
-    assert len({row["command_id"] for row in pack["commands"]}) == 162
+    assert len(pack["commands"]) == 1375
+    assert len({row["command_id"] for row in pack["commands"]}) == 1375
     documented = {row["command_path"] for row in pack["commands"]
                   if row["parameter_status"] == "complete"}
     assert documented == {"/PREP7", "FINISH", "/POST1", "SOLVE", "ALLSEL"}

@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from .migration import migrate_mapdl_catalog, migrate_registry
+from .mapdl_dictionary import add_dictionary_names
 from .reviewed import apply_reviewed
 from .validation import validate_registry
 from .workflows import project_workflows
@@ -46,6 +47,13 @@ def load_pack(product: str, release: str, data_root: Path = DATA_ROOT) -> dict:
         registry = migrate_mapdl_catalog(registry)
     elif manifest["format"] != "registry-v2":
         raise ValueError("unsupported pack format")
+    if "dictionary_source" in manifest:
+        if manifest["format"] != "mapdl-core-v1":
+            raise ValueError("dictionary index requires a MAPDL pack")
+        dictionary_raw = _inside(data_root, manifest["dictionary_source"]).read_bytes()
+        if hashlib.sha256(dictionary_raw).hexdigest() != manifest["dictionary_sha256"]:
+            raise ValueError("dictionary checksum mismatch")
+        registry = add_dictionary_names(registry, json.loads(dictionary_raw))
     if "reviewed_source" in manifest:
         review_path = _inside(data_root, manifest["reviewed_source"])
         review_raw = review_path.read_bytes()

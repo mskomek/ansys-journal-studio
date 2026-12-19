@@ -43,6 +43,10 @@ def main():
         "format": "mapdl-core-v1", "source_scope": "package", "source": source,
         "sha256": hashlib.sha256((package / source).read_bytes()).hexdigest(),
     }
+    dictionary = "packs/mechanical-apdl/25.2/dictionary.json"
+    if (root / dictionary).exists():
+        manifest["dictionary_source"] = dictionary
+        manifest["dictionary_sha256"] = hashlib.sha256((root / dictionary).read_bytes()).hexdigest()
     reviewed = "packs/mechanical-apdl/25.2/reviewed.json"
     if (root / reviewed).exists():
         manifest["reviewed_source"] = reviewed

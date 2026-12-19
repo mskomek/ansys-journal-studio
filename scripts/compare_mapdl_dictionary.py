@@ -13,6 +13,7 @@ from ansys_journal_studio.core.commands.packs import load_pack
 
 SOURCE = ("https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/"
           "ans_cmd/Hlp_C_CmdTOC.html")
+REVIEWED_SHA256 = "837787e9a0b95612fd8aba84e33d9dc6c200488d973dd2e1d5d861ed1899f8ff"
 COMMAND_LINK = re.compile(r"Hlp_C_[A-Za-z0-9_-]+\.html")
 COMMAND_LABEL = re.compile(r"[*/~]?[A-Z][A-Z0-9_]*")
 
@@ -75,6 +76,7 @@ def main():
     source.add_argument("--html", type=Path)
     source.add_argument("--fetch", action="store_true")
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--index-out", type=Path, help="Write the reviewed command-label index")
     args = parser.parse_args()
     if args.fetch:
         with urlopen(SOURCE, timeout=60) as response:
@@ -85,6 +87,13 @@ def main():
     result = compare(raw, local)
     result["checked_utc"] = datetime.now(UTC).date().isoformat()
     args.out.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
+    if args.index_out:
+        if hashlib.sha256(raw).hexdigest() != REVIEWED_SHA256:
+            parser.error("dictionary differs from the reviewed source")
+        index = {"schema_version": 1, "release": "25.2", "source_url": SOURCE,
+                 "source_sha256": REVIEWED_SHA256, "labels": sorted(dictionary_labels(raw))}
+        args.index_out.write_text(json.dumps(index, indent=2) + "\n",
+                                  encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
