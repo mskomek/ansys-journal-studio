@@ -62,8 +62,9 @@ unknown. Keep unknown mode scope unchanged.
 Each source_evidence entry needs id, url, title, release (the packet version
 ID), locator, accessed_utc, access_status (accessible or unknown), field_paths
 and a short original paraphrase. Use field paths command_path, kind,
-prompt_sequence, parameters.<name>.type and parameters.<name>.default where
-applicable. Report conflicts and inaccessible sources. Source claims will
+prompt_sequence, parameters, parameters.<name>.type, .required and .default
+where applicable. Include units and constraints field paths when provided.
+Report conflicts and inaccessible sources. Source claims will
 receive independent review.
 
 Public starting URLs, whose accessibility and scope you must check

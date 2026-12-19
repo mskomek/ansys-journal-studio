@@ -33,7 +33,17 @@ locators, access dates and field paths. A complete signature requires
 field-level claims for the command path, kind, prompt sequence, parameter
 types and literal defaults.
 
-Luna must open each primary source, check its scope and field claims, record
-conflicts and licensing limitations, and test the resulting registry record
-against the v2 schema and renderer. The structural checker performs no
-network requests and never modifies the production registry.
+Prepare a pending field review, then record each decision after opening the
+primary source and checking its scope, locator, field claim and licensing.
+
+```powershell
+python scripts/research_review.py --packet <packet> --response <response> --template --out <review>
+python scripts/research_review.py --packet <packet> --response <response> --review <review> --out <result>
+```
+
+The review is bound to canonical packet and response hashes. A changed
+response, missing decision, mismatched source or unresolved conflict blocks
+the review. `REVIEW_RECORDED` checks the bookkeeping of manual decisions.
+Luna must still test any resulting registry record against the v2 schema and
+renderer. These tools perform no network requests and never modify the
+production registry.
