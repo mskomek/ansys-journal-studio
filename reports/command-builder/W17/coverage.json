@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "scopes": [
+    {
+      "scope": {
+        "product_id": "fluent",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "tui"
+      },
+      "records": 4882,
+      "unique_non_alias_paths": 4882,
+      "kinds": {
+        "unknown": 4882
+      },
+      "complete_signatures": 0,
+      "parameters": 0,
+      "documented_literal_defaults": 0,
+      "documented_records": 0,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "mechanical-apdl",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "apdl"
+      },
+      "records": 162,
+      "unique_non_alias_paths": 162,
+      "kinds": {
+        "unknown": 162
+      },
+      "complete_signatures": 0,
+      "parameters": 0,
+      "documented_literal_defaults": 0,
+      "documented_records": 0,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    }
+  ],
+  "unresolved_count": 5044,
+  "packs": [
+    {
+      "product": "fluent",
+      "release": "25.2",
+      "source_sha256": "12721072690cf5d5539d3dfbde9b018c686220978fbc006964b143460c3e6566",
+      "source_license_review": "unverified"
+    },
+    {
+      "product": "mechanical-apdl",
+      "release": "25.2",
+      "source_sha256": "876e590995e7c2a87eeb90747c336799d87efabff2fa104377fef6eff492a5a3",
+      "source_license_review": "unverified"
+    }
+  ]
+}
