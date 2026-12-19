@@ -12,12 +12,17 @@ from ansys_journal_studio.core.commands.reviewed import apply_reviewed
 def test_reviewed_fluent_paths_keep_unknown_signatures():
     rows = load_pack("fluent", "25.2")["commands"]
     reviewed = [row for row in rows if row["verification_status"] == "documented"]
-    assert len(reviewed) == 112
+    assert len(reviewed) == 113
     assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 95
-    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 17
+    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 18
     assert sum(row["kind"] == "menu" for row in reviewed) == 11
-    assert all(row["parameter_status"] == "unknown" and not render_command(row).ready
+    assert all(row["parameter_status"] in ("unknown", "partial") and not render_command(row).ready
                for row in reviewed)
+    compression = next(row for row in reviewed if row["command_path"].endswith("/compression-level"))
+    assert compression["parameter_status"] == "partial"
+    assert compression["parameters"][0]["default"] == {"kind": "literal", "value": 1}
+    assert compression["parameters"][0]["constraints"] == {"min": 0, "max": 9}
+    assert "parameters.compression-level.default" in {e["field"] for e in compression["field_evidence"]}
     boundary = next(row for row in reviewed if row["command_path"].endswith("/smooth-boundary"))
     assert boundary["extensions"]["documented_default_token"] == "no"
     assert {e["field"] for e in boundary["field_evidence"]} >= {

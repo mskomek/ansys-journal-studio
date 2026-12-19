@@ -32,6 +32,14 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
       "accessed_utc": "2026-12-19",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-case-data-guide",
+      "release": "25.2",
+      "title": "Fluent User's Guide, 3.3 Reading and Writing Case and Data Files",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_CaseDataFiles.html",
+      "accessed_utc": "2026-12-19",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -946,6 +954,55 @@
       "mode_scope": "solution",
       "source_id": "fluent-25r2-solution-file",
       "locator": "Part III, Chapter 5, file/write-field-functions"
+    },
+    {
+      "command_id": "fluent.tui.c04bb65821d2",
+      "command_path": "/file/cffio-options/compression-level",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-file",
+      "locator": "Part III, Chapter 5, file/cffio-options/compression-level",
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "compression-level",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "constraints": {
+            "min": 0,
+            "max": 9
+          },
+          "source_ids": [
+            "fluent-25r2-case-data-guide"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.compression-level.type",
+          "source_id": "fluent-25r2-case-data-guide",
+          "locator": "Section 3.3, CFF compression-level prompt and default"
+        },
+        {
+          "field": "parameters.compression-level.required",
+          "source_id": "fluent-25r2-case-data-guide",
+          "locator": "Section 3.3, CFF compression-level prompt and default"
+        },
+        {
+          "field": "parameters.compression-level.default",
+          "source_id": "fluent-25r2-case-data-guide",
+          "locator": "Section 3.3, CFF compression-level prompt and default"
+        },
+        {
+          "field": "parameters.compression-level.constraints",
+          "source_id": "fluent-25r2-case-data-guide",
+          "locator": "Section 3.3, CFF compression-level prompt and default"
+        }
+      ]
     }
   ]
 }

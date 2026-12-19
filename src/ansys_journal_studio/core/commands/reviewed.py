@@ -38,6 +38,20 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
             {"field": field, "source_id": fact["source_id"], "level": "documented",
              "locator": fact["locator"]} for field in fields
         ]
+        if "parameters" in fact:
+            if fact.get("parameter_status") != "partial" or not fact.get("parameter_evidence"):
+                raise ValueError("reviewed parameters require partial status and evidence")
+            evidence = fact["parameter_evidence"]
+            source_ids = {item.get("source_id") for item in evidence}
+            if any(ident not in sources or sources[ident].get("release") != original["version_id"]
+                   for ident in source_ids):
+                raise ValueError("reviewed parameter source release mismatch")
+            row["sources"].extend(deepcopy(sources[ident]) for ident in sorted(source_ids - {fact["source_id"]}))
+            row["parameters"] = deepcopy(fact["parameters"])
+            row["parameter_status"] = "partial"
+            row["field_evidence"].extend(
+                {**deepcopy(item), "level": "documented"} for item in evidence
+            )
         updated[ident] = row
     return {**registry, "commands": [updated.get(row["command_id"], row)
                                       for row in registry["commands"]]}

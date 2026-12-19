@@ -1,0 +1,30 @@
+{
+  "packet_id": "research-2bb30ec1bc13-9003",
+  "release": "25.2",
+  "accessed_utc": "2026-12-19T18:03:15.250918+00:00",
+  "sources": {
+    "meshing": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_file.html",
+      "sha256": "9a2ca6b61d59c512df4c7a11d21385358d418d38cd60dd6bc7a6c64f54ee0310",
+      "headings_sha256": "e0ad5b735bc6abe56d61a816b37b15615a4dd456a10abd9c558217de3e8eba56"
+    },
+    "solution": {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
+      "sha256": "4f85852a16611fb0b95f805ef27df783232dd731b1916276ccc3da26bf3e3e27",
+      "headings_sha256": "90daa8ec9b2b255d8b6e74b3a3b5b59b623168fd7e62c5ef6b8f292effa743eb"
+    }
+  },
+  "results": [
+    {
+      "command_id": "fluent.tui.c04bb65821d2",
+      "command_path": "/file/cffio-options/compression-level",
+      "matches": [
+        {
+          "mode_scope": "solution",
+          "description_starts_with_enters": false
+        }
+      ]
+    }
+  ],
+  "signature_verification": "NOT_PERFORMED"
+}

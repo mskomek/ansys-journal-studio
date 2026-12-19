@@ -89,7 +89,8 @@ def test_pack_rejects_corruption_and_escape(tmp_path):
 def test_shipped_pack_migrates_offline():
     pack = load_pack("fluent", "25.2")
     assert len(pack["commands"]) == 4882
-    assert all(row["parameter_status"] == "unknown" for row in pack["commands"])
+    assert all(row["parameter_status"] in ("unknown", "partial") for row in pack["commands"])
+    assert sum(row["parameter_status"] == "partial" for row in pack["commands"]) == 1
 
 
 def test_mapdl_pack_preserves_curated_entries():
