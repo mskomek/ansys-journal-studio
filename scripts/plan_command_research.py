@@ -26,6 +26,8 @@ def research_packets(commands, size=32):
         if ident in seen:
             raise ValueError("duplicate command ID")
         seen.add(ident)
+        if row.get("kind") == "menu" and row["verification_status"] in ("documented", "runtime"):
+            continue
         if row["parameter_status"] == "complete" and row["verification_status"] in (
             "documented", "runtime"
         ):

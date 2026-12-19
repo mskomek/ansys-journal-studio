@@ -1,5 +1,6 @@
 from ansys_journal_studio.core.commands.coverage import coverage_report
 from ansys_journal_studio.core.commands.migration import migrate_registry
+from scripts.plan_command_research import research_packets
 
 
 def test_unknown_denominator_is_not_zero_or_complete():
@@ -15,3 +16,16 @@ def test_unknown_denominator_is_not_zero_or_complete():
     summary = coverage_report(rows, {scope: ["/a", "/b"]})["scopes"][0]
     assert summary["official_denominator"] == 2
     assert summary["missing_official_paths"] == 1
+
+
+def test_documented_menus_do_not_require_executable_signatures():
+    rows = migrate_registry({"schema_version": 1, "commands": [
+        {"command_id": "menu", "product_id": "fluent", "version_id": "25.2",
+         "mode_scope": "meshing", "language": "tui", "command_path": "/menu/"},
+    ]})["commands"]
+    rows[0].update(kind="menu", verification_status="documented",
+                   sources=[{"source_id": "s", "url": "https://example.org", "release": "25.2"}],
+                   field_evidence=[{"field": "kind", "source_id": "s", "level": "documented",
+                                    "locator": "fixture"}])
+    assert coverage_report(rows)["unresolved"] == []
+    assert research_packets(rows) == {}

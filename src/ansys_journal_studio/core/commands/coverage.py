@@ -43,6 +43,8 @@ def coverage_report(commands: list[dict], official_paths=None) -> dict:
             "outside_official_paths": len(paths - universe) if universe is not None else None,
         })
         for row in rows:
+            if row["kind"] == "menu" and row["verification_status"] in ("documented", "runtime"):
+                continue
             if row["parameter_status"] != "complete" or row["verification_status"] == "unknown":
                 unresolved.append({"command_id": row["command_id"], "scope": list(scope),
                                    "reason": "signature or verification unknown"})
