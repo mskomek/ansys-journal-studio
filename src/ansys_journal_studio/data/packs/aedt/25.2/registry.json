@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "aedt-25r2-title",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.aedt.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "aedt-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/EMIT/Content/GettingStarted/GettingStartedwithANSYSElectronicsDesktop.htm",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Ansys Electronics Desktop, Getting Started",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "design",
+          "label_key": "workflow.aedt.stage.design",
+          "source_id": "aedt-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "setup",
+          "label_key": "workflow.aedt.stage.setup",
+          "source_id": "aedt-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "validate",
+          "label_key": "workflow.aedt.stage.validate",
+          "source_id": "aedt-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "solve",
+          "label_key": "workflow.aedt.stage.solve",
+          "source_id": "aedt-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "results",
+          "label_key": "workflow.aedt.stage.results",
+          "source_id": "aedt-25r2-guide",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "design",
+          "after": "setup",
+          "source_id": "aedt-25r2-guide"
+        },
+        {
+          "before": "setup",
+          "after": "validate",
+          "source_id": "aedt-25r2-guide"
+        },
+        {
+          "before": "validate",
+          "after": "solve",
+          "source_id": "aedt-25r2-guide"
+        },
+        {
+          "before": "solve",
+          "after": "results",
+          "source_id": "aedt-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

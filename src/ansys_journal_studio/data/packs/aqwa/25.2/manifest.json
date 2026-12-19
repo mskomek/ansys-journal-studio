@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "aqwa",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/aqwa/25.2/registry.json",
+  "sha256": "1cacf45f337ca90154dcada2a166cab800cb6eb3d0224b02cb7b1fb497fe7988"
+}

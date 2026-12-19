@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "commands": [],
+  "inventory_status": "NOT_RESEARCHED",
+  "workflow_packs": [
+    {
+      "id": "motion-25r2-title",
+      "product_id": "motion",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.motion.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "motion-25r2-guide",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/motion_pre/Starting_DAFUL_Preprocessor.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Motion Preprocessor User Guide, 1.2",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "start",
+          "label_key": "workflow.motion.stage.start",
+          "source_id": "motion-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "model",
+          "label_key": "workflow.motion.stage.model",
+          "source_id": "motion-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "file",
+          "label_key": "workflow.motion.stage.file",
+          "source_id": "motion-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "entities",
+          "label_key": "workflow.motion.stage.entities",
+          "source_id": "motion-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "simulate",
+          "label_key": "workflow.motion.stage.simulate",
+          "source_id": "motion-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "results",
+          "label_key": "workflow.motion.stage.results",
+          "source_id": "motion-25r2-guide",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "close",
+          "label_key": "workflow.motion.stage.close",
+          "source_id": "motion-25r2-guide",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "start",
+          "after": "model",
+          "source_id": "motion-25r2-guide"
+        },
+        {
+          "before": "model",
+          "after": "file",
+          "source_id": "motion-25r2-guide"
+        },
+        {
+          "before": "file",
+          "after": "entities",
+          "source_id": "motion-25r2-guide"
+        },
+        {
+          "before": "entities",
+          "after": "simulate",
+          "source_id": "motion-25r2-guide"
+        },
+        {
+          "before": "simulate",
+          "after": "results",
+          "source_id": "motion-25r2-guide"
+        },
+        {
+          "before": "results",
+          "after": "close",
+          "source_id": "motion-25r2-guide"
+        }
+      ]
+    }
+  ]
+}

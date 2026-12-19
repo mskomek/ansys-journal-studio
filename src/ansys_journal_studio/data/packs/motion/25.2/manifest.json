@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "motion",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/motion/25.2/registry.json",
+  "sha256": "99cc48ab002b4ff70308f5ca9b7f2f1b2c50e20d96cbe7e76c6dc7b4489b1e26"
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "product_id": "aedt",
+  "version_id": "25.2",
+  "format": "registry-v2",
+  "source": "packs/aedt/25.2/registry.json",
+  "sha256": "8e47a3a339b9a06785a2e594fe30561f69cd53bbdfa2239f856dd95f4b48a339"
+}
