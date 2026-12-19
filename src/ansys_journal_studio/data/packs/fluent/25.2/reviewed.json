@@ -1410,6 +1410,46 @@
           "source_id": "fluent-solver"
         }
       ]
+    },
+    {
+      "id": "fluent-25r2-initialization-commands",
+      "product_id": "fluent",
+      "version_id": "25.2",
+      "mode_scope": "solution",
+      "label": "Fluent initialization (selected methods)",
+      "label_key": "workflow.fluent_init.title",
+      "sources": [
+        {
+          "source_id": "fluent-init",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_sec_solve_initialize.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent User's Guide 37.9",
+          "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "fluent-init-tui",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Fluent Text Command List, Chapter 12, solve/initialize/",
+          "accessed_utc": "2026-12-19"
+        }
+      ],
+      "stages": [
+        {
+          "id": "methods",
+          "label": "Initialization methods",
+          "label_key": "workflow.fluent_init.methods",
+          "source_id": "fluent-init-tui",
+          "optional": false,
+          "commands": [
+            "fluent.tui.6194a3d84524",
+            "fluent.tui.8a182f5410f6"
+          ]
+        }
+      ],
+      "edges": []
     }
   ]
 }

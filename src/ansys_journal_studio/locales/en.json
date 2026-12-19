@@ -275,5 +275,7 @@
   "workflow.fluent_solution.initialize": "Initialize solution",
   "workflow.fluent_solution.patch": "Patch selected values",
   "workflow.fluent_solution.run": "Run steady or time-dependent calculation",
-  "workflow.fluent_solution.monitor": "Monitor convergence"
+  "workflow.fluent_solution.monitor": "Monitor convergence",
+  "workflow.fluent_init.title": "Fluent initialization (selected methods)",
+  "workflow.fluent_init.methods": "Initialization methods"
 }
