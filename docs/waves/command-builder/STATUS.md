@@ -24,7 +24,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W17 | Registry kalite kapısı, kaynak lisansı ve kapsam denetimi | W06–W16 | PARTIAL |
 | W18 | Paketleme, CLI ve HPC Client GUI plugin sözleşmesi | W03–W17 implemented subset | PASS |
 | W19 | Gerçek ANSYS lokal doğrulama ve uçtan uca senaryolar | W05,W06–W18 relevant scope | BLOCKED |
-| W20 | Luna bağımsız final audit, düzeltmeler ve teslim | W00–W19; blockers allowed for reporting not GO | NOT_STARTED |
+| W20 | Luna bağımsız final audit, düzeltmeler ve teslim | W00–W19; blockers allowed for reporting not GO | PARTIAL |
 
 ## Son durum
 - Başlangıç repo HEAD: `4c3dbf919035104e2e6e526c1fb13a8433f11898`.
@@ -43,8 +43,10 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W17 implementation: `55876b2f7a6b35572b28130f95abb86e67da2fa6`. Rapor `reports/command-builder/W17/`.
 - W18 implementation: `8bb0945`. Rapor `reports/command-builder/W18/`.
 - W19 implementation: `587aa14`. Rapor `reports/command-builder/W19/`.
-- Son implementation commit: `587aa14`.
-- Son audit: NOT_RUN.
-- Offline editor readiness: NOT_RUN.
-- Runtime readiness: NOT_RUN.
-- Sonraki wave: W20.
+- W20 implementation: `57a1172`. Rapor `reports/command-builder/W20/`.
+- W06 araştırma paket planı: `5f936c9`. HY4 ikinci deneme HTTP 429.
+- Son implementation commit: `5f936c9`.
+- Son audit: PARTIAL, W20 ikinci geçiş.
+- Offline editor readiness: OFFLINE_EDITOR_NO-GO (tam kapsam).
+- Runtime readiness: ANSYS_RUNTIME_NO-GO; gerçek çalışma NOT_RUN.
+- Sonraki wave: W06 (HY4 erişimi sonrası).
