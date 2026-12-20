@@ -10,6 +10,7 @@ def test_fluent_inline_examples_require_explicit_values():
     rows = {r["command_path"]: r for r in load_pack("fluent", "25.2")["commands"]}
     cases = [
         ("/file/read-case", {"FileName": "case files/a.cas.h5"}, '/file/read-case "case files/a.cas.h5"\n'),
+        ("/file/set-tui-version", {"Version": "25.2"}, '/file/set-tui-version "25.2"\n'),
         ("/solve/iterate", {"Iterations": 10}, "/solve/iterate 10\n"),
         ("/solve/initialize/hyb-initialization", {}, "/solve/initialize/hyb-initialization\n"),
     ]
@@ -23,6 +24,7 @@ def test_fluent_inline_examples_require_explicit_values():
     assert not render_command(rows["/file/read-case"], {"FileName": 'bad"name'}).ready
     assert not render_command(rows["/solve/iterate"], {"Iterations": 0}).ready
     assert not render_command(rows["/solve/iterate"], {"Iterations": True}).ready
+    assert not render_command(rows["/file/set-tui-version"], {"Version": "26.1"}).ready
     row = rows["/solve/iterate"]
     row["field_evidence"] = [e for e in row["field_evidence"] if e["field"] != "extensions.tui_inline_form"]
     assert not render_command(row, {"Iterations": 10}).ready
@@ -38,3 +40,14 @@ def test_startup_example_preserves_shared_mode_and_order():
     ]
     assert rows[0]["mode_scope"] == "unknown"
     assert flow["stages"][0]["shared_commands"] == [rows[0]["command_id"]]
+
+
+def test_meshing_migration_values_remain_partial():
+    rows = {r["command_path"]: r for r in load_pack("fluent", "25.2")["commands"]}
+    for path in ("/mesh/rapid-octree/geometry/volume-specification",
+                 "/mesh/rapid-octree/boundary-treatment",
+                 "/mesh/rapid-octree/boundary-mesh-optimization"):
+        row = rows[path]
+        assert row["mode_scope"] == "meshing" and row["parameter_status"] == "partial"
+        assert row["extensions"]["documented_values"]
+        assert not render_command(row).ready

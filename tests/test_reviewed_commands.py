@@ -12,8 +12,8 @@ from ansys_journal_studio.core.commands.reviewed import apply_reviewed
 def test_reviewed_fluent_paths_keep_unknown_signatures():
     rows = load_pack("fluent", "25.2")["commands"]
     reviewed = [row for row in rows if row["verification_status"] == "documented"]
-    assert len(reviewed) == 162
-    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 96
+    assert len(reviewed) == 166
+    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 99
     assert sum(row["mode_scope"] == "solution" for row in reviewed) == 65
     assert sum(row["kind"] == "menu" for row in reviewed) == 20
     mesh_check = next(row for row in reviewed if row["command_path"] == "/mesh/check")
@@ -26,7 +26,7 @@ def test_reviewed_fluent_paths_keep_unknown_signatures():
     assert render_command(complete[0]).text == "/solve/initialize/initialize-flow\n"
     inline = [row for row in reviewed if row.get("extensions", {}).get("tui_inline_form") == "example"]
     assert {row["command_path"] for row in inline} == {
-        "/file/read-case", "/solve/iterate", "/solve/initialize/hyb-initialization",
+        "/file/read-case", "/file/set-tui-version", "/solve/iterate", "/solve/initialize/hyb-initialization",
     }
     assert all(not render_command(row).ready for row in reviewed if row not in complete + inline)
     compression = next(row for row in reviewed if row["command_path"].endswith("/compression-level"))

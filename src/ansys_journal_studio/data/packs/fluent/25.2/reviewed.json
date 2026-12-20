@@ -64,6 +64,22 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_cust_fluent/ch02s02s02.html",
       "accessed_utc": "2026-12-20",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-meshing-migration",
+      "release": "25.2",
+      "title": "Fluent Migration Manual, Meshing Mode",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/flu_mig_chp_tui.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-journal-guide",
+      "release": "25.2",
+      "title": "Fluent User Guide, Creating and Reading Journal Files",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_file.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -1491,6 +1507,143 @@
           "field": "parameters.Iterations.type",
           "source_id": "fluent-25r2-act-tui-examples",
           "locator": "TUI example /solve/iterate 50; inline value type"
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.c17dcf2a2104",
+      "command_path": "/mesh/rapid-octree/geometry/volume-specification",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-migration",
+      "locator": "Meshing Mode > volume-specification, method example and context menu",
+      "parameter_status": "partial",
+      "extensions": {
+        "documented_values": [
+          "filled-from-point"
+        ],
+        "context": "Method selection may enter a context menu; exit that menu with q."
+      },
+      "parameters": [
+        {
+          "name": "Method",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "fluent-25r2-meshing-migration"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Method.type",
+          "source_id": "fluent-25r2-meshing-migration",
+          "locator": "Meshing Mode > volume-specification, method example and context menu"
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.4a77ea80ecad",
+      "command_path": "/mesh/rapid-octree/boundary-treatment",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-migration",
+      "locator": "Meshing Mode > boundary-mesh-optimization, projection selected by 0",
+      "parameter_status": "partial",
+      "extensions": {
+        "documented_values": [
+          0
+        ]
+      },
+      "parameters": [
+        {
+          "name": "Treatment",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "fluent-25r2-meshing-migration"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Treatment.type",
+          "source_id": "fluent-25r2-meshing-migration",
+          "locator": "Meshing Mode > boundary-mesh-optimization, projection selected by 0"
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.2532a46617e6",
+      "command_path": "/mesh/rapid-octree/boundary-mesh-optimization",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-migration",
+      "locator": "Meshing Mode > boundary-mesh-optimization, available modes and prerequisite",
+      "parameter_status": "partial",
+      "extensions": {
+        "documented_values": [
+          "conjugate-gradient",
+          "dmo"
+        ],
+        "context": "Available when boundary-treatment is set to 0 (Projection)."
+      },
+      "parameters": [
+        {
+          "name": "Mode",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "fluent-25r2-meshing-migration"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Mode.type",
+          "source_id": "fluent-25r2-meshing-migration",
+          "locator": "Meshing Mode > boundary-mesh-optimization, available modes and prerequisite"
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.69def7db05e8",
+      "command_path": "/file/set-tui-version",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "fluent-25r2-journal-guide",
+      "locator": "Creating and Reading Journal Files > /file/set-tui-version \"XX.X\", 25.2 for 2025 R2",
+      "parameter_status": "partial",
+      "extensions": {
+        "tui_inline_form": "example"
+      },
+      "parameters": [
+        {
+          "name": "Version",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "fluent-25r2-journal-guide"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Version.type",
+          "source_id": "fluent-25r2-journal-guide",
+          "locator": "Creating and Reading Journal Files > version string example"
         }
       ]
     }

@@ -36,5 +36,5 @@ def test_inline_examples_do_not_count_as_default_complete_signatures():
 
     rows = load_pack("fluent", "25.2")["commands"]
     summaries = coverage_report(rows)["scopes"]
-    assert sum(s["documented_inline_examples"] for s in summaries) == 3
+    assert sum(s["documented_inline_examples"] for s in summaries) == 4
     assert sum(s["default_renderable"] for s in summaries) == 1

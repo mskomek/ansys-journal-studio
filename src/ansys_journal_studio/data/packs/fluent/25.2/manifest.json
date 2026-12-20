@@ -6,5 +6,5 @@
   "source": "command_registry.json",
   "sha256": "12721072690cf5d5539d3dfbde9b018c686220978fbc006964b143460c3e6566",
   "reviewed_source": "packs/fluent/25.2/reviewed.json",
-  "reviewed_sha256": "1be387519efbb86b61a79a80ac4ecff12495197a8e23c3d604852f6cfdf283b5"
+  "reviewed_sha256": "beed51a6fdcccb9922d8afeee67bdf04b43eb0d98aa2f6fd592123dff9d1f6c7"
 }

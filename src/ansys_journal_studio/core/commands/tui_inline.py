@@ -6,6 +6,7 @@ from .values import validate_value
 
 _FORMS = {
     "/file/read-case": ("FileName", "path"),
+    "/file/set-tui-version": ("Version", "string"),
     "/solve/iterate": ("Iterations", "integer"),
     "/solve/initialize/hyb-initialization": None,
 }
@@ -32,6 +33,8 @@ def inline_values(command, supplied):
         raise ValueError(f"{name}: explicit value required; no prompt default is known")
     value = supplied[name]
     problem = validate_value(parameters[0], value)
+    if path == "/file/set-tui-version" and value != command["version_id"]:
+        raise ValueError("the documented example requires the selected release version")
     if problem or (kind == "integer" and value <= 0) or (kind == "path" and not value):
         raise ValueError(f"{name}: {problem or 'value must be nonempty and positive where applicable'}")
     return [(parameters[0], value, False)], {name: "user"}
