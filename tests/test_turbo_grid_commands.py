@@ -52,3 +52,18 @@ def test_turbo_documented_subset_remains_unresolved():
     report = coverage_report(rows)
     assert report["scopes"][0]["documented_action_subsets"] == 1
     assert any(row["command_id"] == "turbo-grid.25r2.savemesh" for row in report["unresolved"])
+
+
+def test_turbo_grid_positional_and_reference_actions():
+    rows = {row["command_path"]: row for row in load_pack("turbo-grid", "25.2")["commands"]}
+    assert render_command(rows[">print"]).text == ">print\n"
+    assert render_command(rows[">print"], {"filename": "out.jpg"}).text == ">print out.jpg\n"
+    assert render_command(rows[">chart"], {"objectname": "Chart1"}).text == ">chart Chart1\n"
+    assert render_command(rows[">delete"], {"objectnamelist": ["Chart1", "Chart2"]}).text == (
+        ">delete Chart1, Chart2\n"
+    )
+    assert not render_command(rows[">delete"], {"objectnamelist": ["Chart1\n>quit"]}).ready
+    assert render_command(rows[">session stop"]).text == ">session stop\n"
+    for name in (">calculate", ">readstate", ">session start"):
+        assert rows[name]["parameter_status"] == "partial"
+        assert not render_command(rows[name]).ready

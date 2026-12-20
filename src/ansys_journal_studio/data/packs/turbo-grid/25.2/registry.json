@@ -610,6 +610,529 @@
       "preconditions": [
         "Without a filename, STATE must supply it. Overwrite replaces an existing state file."
       ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.print",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">print",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-print"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "filename"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-print",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1013498.html",
+          "title": "TurboGrid Reference Guide, 3.2.7 Create Hardcopy",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "filename",
+      "preconditions": [
+        "Without a filename, HARDCOPY supplies it. HARDCOPY must exist."
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-print",
+          "level": "documented",
+          "locator": "3.2.7 Create Hardcopy"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-print",
+          "level": "documented",
+          "locator": "3.2.7 Create Hardcopy"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-print",
+          "level": "documented",
+          "locator": "3.2.7 Create Hardcopy"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-print",
+          "level": "documented",
+          "locator": "3.2.7 Create Hardcopy"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-print",
+          "level": "documented",
+          "locator": "3.2.7 Create Hardcopy"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "turbo-grid-25r2-print",
+          "level": "documented",
+          "locator": "3.2.7 Create Hardcopy"
+        },
+        {
+          "field": "parameters.filename.omission",
+          "source_id": "turbo-grid-25r2-print",
+          "level": "documented",
+          "locator": "3.2.7 Create Hardcopy"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "turbo-grid-25r2-print",
+          "level": "documented",
+          "locator": "3.2.7 Create Hardcopy"
+        }
+      ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.chart",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">chart",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "objectname",
+          "type": "token",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-chart"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "objectname",
+          "parameter": "objectname"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-chart",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/tg_viewing_chart.html",
+          "title": "TurboGrid Reference Guide, 3.4.2 Viewing a Chart",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "objectname",
+      "preconditions": [
+        "The specified CHART object must exist."
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-chart",
+          "level": "documented",
+          "locator": "3.4.2 Viewing a Chart"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-chart",
+          "level": "documented",
+          "locator": "3.4.2 Viewing a Chart"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-chart",
+          "level": "documented",
+          "locator": "3.4.2 Viewing a Chart"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-chart",
+          "level": "documented",
+          "locator": "3.4.2 Viewing a Chart"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-chart",
+          "level": "documented",
+          "locator": "3.4.2 Viewing a Chart"
+        },
+        {
+          "field": "parameters.objectname.type",
+          "source_id": "turbo-grid-25r2-chart",
+          "level": "documented",
+          "locator": "3.4.2 Viewing a Chart"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "turbo-grid-25r2-chart",
+          "level": "documented",
+          "locator": "3.4.2 Viewing a Chart"
+        }
+      ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.delete",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">delete",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "objectnamelist",
+          "type": "list",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-delete"
+          ],
+          "constraints": {
+            "item_type": "string",
+            "min_length": 1
+          }
+        }
+      ],
+      "prompts": [
+        {
+          "id": "objectnamelist",
+          "parameter": "objectnamelist"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-delete",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/deleting_objects.html",
+          "title": "TurboGrid Reference Guide, 3.4.1 Deleting Objects",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "objectnamelist",
+      "preconditions": [
+        "Valid objects are deleted even if other names are invalid."
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-delete",
+          "level": "documented",
+          "locator": "3.4.1 Deleting Objects"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-delete",
+          "level": "documented",
+          "locator": "3.4.1 Deleting Objects"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-delete",
+          "level": "documented",
+          "locator": "3.4.1 Deleting Objects"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-delete",
+          "level": "documented",
+          "locator": "3.4.1 Deleting Objects"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-delete",
+          "level": "documented",
+          "locator": "3.4.1 Deleting Objects"
+        },
+        {
+          "field": "parameters.objectnamelist.type",
+          "source_id": "turbo-grid-25r2-delete",
+          "level": "documented",
+          "locator": "3.4.1 Deleting Objects"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "turbo-grid-25r2-delete",
+          "level": "documented",
+          "locator": "3.4.1 Deleting Objects"
+        }
+      ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.session-stop",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">session stop",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-session-stop",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1013497.html",
+          "title": "TurboGrid Reference Guide, 3.2.5 Create Session Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-session-stop",
+          "level": "documented",
+          "locator": "3.2.5 Create Session Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-session-stop",
+          "level": "documented",
+          "locator": "3.2.5 Create Session Files"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-session-stop",
+          "level": "documented",
+          "locator": "3.2.5 Create Session Files"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-session-stop",
+          "level": "documented",
+          "locator": "3.2.5 Create Session Files"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-session-stop",
+          "level": "documented",
+          "locator": "3.2.5 Create Session Files"
+        }
+      ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.calculate",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">calculate",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "documented_fields": [
+          {
+            "name": "function name",
+            "value_hint": "Function arguments vary"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-calculate",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1003150.html",
+          "title": "TurboGrid Reference Guide, 3.3 Quantitative Calculations",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-calculate",
+          "level": "documented",
+          "locator": "3.3 Quantitative Calculations"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-calculate",
+          "level": "documented",
+          "locator": "3.3 Quantitative Calculations"
+        },
+        {
+          "field": "extensions.documented_fields",
+          "source_id": "turbo-grid-25r2-calculate",
+          "level": "documented",
+          "locator": "3.3 Quantitative Calculations"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "turbo-grid.25r2.readstate",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">readstate",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "documented_fields": [
+          {
+            "name": "mode",
+            "choices": [
+              "overwrite",
+              "append"
+            ],
+            "default_text": "overwrite"
+          },
+          {
+            "name": "filename"
+          },
+          {
+            "name": "load",
+            "choices": [
+              "true",
+              "false"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-readstate",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1013490.html",
+          "title": "TurboGrid Reference Guide, 3.2.2 Read State Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-readstate",
+          "level": "documented",
+          "locator": "3.2.2 Read State Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-readstate",
+          "level": "documented",
+          "locator": "3.2.2 Read State Files"
+        },
+        {
+          "field": "extensions.documented_fields",
+          "source_id": "turbo-grid-25r2-readstate",
+          "level": "documented",
+          "locator": "3.2.2 Read State Files"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "turbo-grid.25r2.session-start",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">session start",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "documented_fields": [
+          {
+            "name": "mode",
+            "choices": [
+              "none",
+              "overwrite",
+              "append"
+            ],
+            "default_text": "none"
+          },
+          {
+            "name": "filename"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-session-start",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1013497.html",
+          "title": "TurboGrid Reference Guide, 3.2.5 Create Session Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-session-start",
+          "level": "documented",
+          "locator": "3.2.5 Create Session Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-session-start",
+          "level": "documented",
+          "locator": "3.2.5 Create Session Files"
+        },
+        {
+          "field": "extensions.documented_fields",
+          "source_id": "turbo-grid-25r2-session-start",
+          "level": "documented",
+          "locator": "3.2.5 Create Session Files"
+        }
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",

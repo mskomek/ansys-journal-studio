@@ -93,9 +93,10 @@ def scheme_value(kind, value):
 
 def serialize(language, path, prompts, extensions, has_evidence):
     if language == "turbo-grid-ccl":
-        if extensions.get("call_style") != "keyword" or not has_evidence("extensions.call_style"):
+        style = extensions.get("call_style")
+        if style not in ("keyword", "positional") or not has_evidence("extensions.call_style"):
             raise ValueError("TurboGrid action syntax is not documented")
-        return serialize_turbo_grid(path, prompts)
+        return serialize_turbo_grid(path, prompts, style)
     if language == "icem-tcl":
         if extensions.get("call_style") != "positional" or not has_evidence("extensions.call_style"):
             raise ValueError("ICEM Tcl syntax is not documented")
