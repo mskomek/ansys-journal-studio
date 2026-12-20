@@ -30,7 +30,7 @@ def test_cfd_guide_references_remain_unmapped(product, first, last):
     elif product == "turbo-grid":
         assert pack["inventory_status"] == "PARTIAL"
         assert {row["command_path"] for row in pack["commands"]} == {
-            ">mesh", ">saveblade", ">tetin", ">savemesh"
+            ">mesh", ">saveblade", ">tetin", ">savemesh", ">readsession", ">savestate"
         }
     else:
         assert pack["inventory_status"] == "NOT_RESEARCHED"

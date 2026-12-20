@@ -349,6 +349,240 @@
           "locator": "3.2.3 Save Mesh Files"
         }
       ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.readsession",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">readsession",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-readsession"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "filename"
+        }
+      ],
+      "prompt_start": "filename",
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-readsession",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1009823.html",
+          "title": "TurboGrid Reference Guide, 3.2.6 Reading Session Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-readsession",
+          "level": "documented",
+          "locator": "3.2.6 Reading Session Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-readsession",
+          "level": "documented",
+          "locator": "3.2.6 Reading Session Files"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-readsession",
+          "level": "documented",
+          "locator": "3.2.6 Reading Session Files"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-readsession",
+          "level": "documented",
+          "locator": "3.2.6 Reading Session Files"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-readsession",
+          "level": "documented",
+          "locator": "3.2.6 Reading Session Files"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "turbo-grid-25r2-readsession",
+          "level": "documented",
+          "locator": "3.2.6 Reading Session Files"
+        },
+        {
+          "field": "parameters.filename.omission",
+          "source_id": "turbo-grid-25r2-readsession",
+          "level": "documented",
+          "locator": "3.2.6 Reading Session Files"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "turbo-grid-25r2-readsession",
+          "level": "documented",
+          "locator": "3.2.6 Reading Session Files"
+        }
+      ],
+      "verification_status": "documented",
+      "preconditions": [
+        "Without a filename, SESSION must supply the session file. The file is executed."
+      ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.savestate",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">savestate",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "mode",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-savestate"
+          ],
+          "choices": [
+            "none",
+            "overwrite"
+          ]
+        },
+        {
+          "name": "filename",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-savestate"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "mode",
+          "parameter": "mode",
+          "next": "filename"
+        },
+        {
+          "id": "filename",
+          "parameter": "filename"
+        }
+      ],
+      "prompt_start": "mode",
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-savestate",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1013370.html",
+          "title": "TurboGrid Reference Guide, 3.2.1 Save State Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "parameters.mode.choices",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "parameters.mode.type",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "parameters.mode.omission",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "parameters.filename.omission",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "turbo-grid-25r2-savestate",
+          "level": "documented",
+          "locator": "3.2.1 Save State Files"
+        }
+      ],
+      "verification_status": "documented",
+      "preconditions": [
+        "Without a filename, STATE must supply it. Overwrite replaces an existing state file."
+      ]
     }
   ],
   "inventory_status": "PARTIAL",

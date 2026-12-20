@@ -23,3 +23,18 @@ def test_turbo_grid_session_actions():
     assert not render_command(save, {"filename": "out.gtm\n>quit", "solver": "cfx5"}).ready
     assert _document_dialect(save) == "turbo-grid-session"
     assert product_for_dialect("turbo-grid-session") == "turbo-grid"
+
+
+def test_turbo_grid_state_and_session_actions():
+    rows = {row["command_path"]: row for row in load_pack("turbo-grid", "25.2")["commands"]}
+    assert render_command(rows[">readsession"]).text == ">readsession\n"
+    assert render_command(rows[">readsession"], {"filename": "run.tse"}).text == (
+        ">readsession filename=run.tse\n"
+    )
+    state = rows[">savestate"]
+    assert render_command(state).provenance == {"mode": "omitted", "filename": "omitted"}
+    assert render_command(state, {"filename": "out.tst"}).text == ">savestate filename=out.tst\n"
+    assert render_command(state, {"mode": "overwrite", "filename": "out.tst"}).text == (
+        ">savestate mode=overwrite, filename=out.tst\n"
+    )
+    assert not render_command(state, {"mode": "append"}).ready
