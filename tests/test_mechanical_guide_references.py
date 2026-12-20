@@ -12,7 +12,12 @@ from ansys_journal_studio.gui.browser_views import reference_workflows
 ])
 def test_mechanical_product_guides(product, first, last):
     pack = load_pack(product, "25.2")
-    assert pack["inventory_status"] == "NOT_RESEARCHED"
+    if product == "workbench":
+        assert pack["inventory_status"] == "PARTIAL"
+        assert {row["command_path"] for row in pack["commands"]} == {"GetTemplate", "GetSystem"}
+    else:
+        assert pack["inventory_status"] == "NOT_RESEARCHED"
+        assert not pack["commands"]
     flow, = reference_workflows(pack["workflow_packs"], product, "25.2")
     assert flow["stages"][0]["id"] == first
     assert flow["stages"][-1]["id"] == last
