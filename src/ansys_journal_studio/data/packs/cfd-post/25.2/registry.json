@@ -593,6 +593,98 @@
         "HARDCOPY must exist before printing."
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.chart",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">chart",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "objectname",
+          "type": "token",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "cfd-post-25r2-chart"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "objectname",
+          "parameter": "objectname"
+        }
+      ],
+      "prompt_start": "objectname",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-chart",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/CJAJJBJC.html",
+          "title": "CFD-Post User Guide, 18.4.2 Viewing a Chart",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-chart",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.2 Viewing a Chart"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-chart",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.2 Viewing a Chart"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "cfd-post-25r2-chart",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.2 Viewing a Chart"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-chart",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.2 Viewing a Chart"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-chart",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.2 Viewing a Chart"
+        },
+        {
+          "field": "parameters.objectname.type",
+          "source_id": "cfd-post-25r2-chart",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.2 Viewing a Chart"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "cfd-post-25r2-chart",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.2 Viewing a Chart"
+        }
+      ],
+      "preconditions": [
+        "The named Chart object must exist."
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",

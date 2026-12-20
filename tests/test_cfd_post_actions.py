@@ -70,3 +70,14 @@ def test_documented_print_action():
     assert not render_command(row, {"filename": "a b.jpg"}).ready
     with pytest.raises(ValueError, match="positional"):
         serialize_action(">load", [], "positional")
+
+
+def test_documented_chart_action():
+    row = next(row for row in load_pack("cfd-post", "25.2")["commands"]
+               if row["command_path"] == ">chart")
+    assert not render_command(row).ready
+    result = render_command(row, {"objectname": "Chart1"})
+    assert result.text == ">chart Chart1\n"
+    assert "The named Chart object must exist." in result.warnings
+    for name in ("Chart 1", "Chart1\n>exit", "Chart1,foo"):
+        assert not render_command(row, {"objectname": name}).ready

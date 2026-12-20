@@ -7,6 +7,12 @@ def serialize_action(path, prompts, style="keyword"):
     if not re.fullmatch(r">[a-z][a-z0-9]*", path):
         raise ValueError("invalid CFD-Post action")
     if style == "positional":
+        if path == ">chart" and len(prompts) == 1:
+            parameter, value, repeat = prompts[0]
+            if (parameter["name"] != "objectname" or parameter["type"] != "token" or repeat
+                    or not isinstance(value, str) or not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*", value)):
+                raise ValueError("unsupported CFD-Post chart name")
+            return f"{path} {value}\n"
         if path != ">print" or len(prompts) > 1:
             raise ValueError("unsupported CFD-Post positional action")
         if not prompts:
