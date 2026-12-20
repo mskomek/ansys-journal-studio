@@ -1259,6 +1259,144 @@
       "mode_scope": "solution",
       "source_id": "fluent-25r2-solution-mesh",
       "locator": "Part III, mesh/, mesh/adapt/display-adaption-cells"
+    },
+    {
+      "command_id": "fluent.tui.3fba3a338bbf",
+      "command_path": "/mesh/adapt/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/"
+    },
+    {
+      "command_id": "fluent.tui.e3e091459527",
+      "command_path": "/mesh/adapt/cell-registers/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/cell-registers/"
+    },
+    {
+      "command_id": "fluent.tui.36c5003d1da4",
+      "command_path": "/mesh/adapt/free-hierarchy",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/free-hierarchy"
+    },
+    {
+      "command_id": "fluent.tui.4e3108445320",
+      "command_path": "/mesh/adapt/geometry/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/"
+    },
+    {
+      "command_id": "fluent.tui.33a98d198c9c",
+      "command_path": "/mesh/adapt/geometry/manage/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/manage/"
+    },
+    {
+      "command_id": "fluent.tui.442781d3d272",
+      "command_path": "/mesh/adapt/geometry/manage/add",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/manage/add",
+      "extensions": {
+        "documented_parameter_defaults": {
+          "exponent": 0
+        }
+      }
+    },
+    {
+      "command_id": "fluent.tui.19d91c8edc73",
+      "command_path": "/mesh/adapt/geometry/manage/delete",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/manage/delete"
+    },
+    {
+      "command_id": "fluent.tui.e623b866089b",
+      "command_path": "/mesh/adapt/geometry/manage/edit",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/manage/edit",
+      "extensions": {
+        "documented_parameter_defaults": {
+          "exponent": 0
+        }
+      }
+    },
+    {
+      "command_id": "fluent.tui.f3f6de3173e5",
+      "command_path": "/mesh/adapt/geometry/manage/list",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/manage/list"
+    },
+    {
+      "command_id": "fluent.tui.415e137ce9fa",
+      "command_path": "/mesh/adapt/geometry/manage/list-properties",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/manage/list-properties"
+    },
+    {
+      "command_id": "fluent.tui.c746571626dc",
+      "command_path": "/mesh/adapt/geometry/reconstruct-geometry",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/reconstruct-geometry"
+    },
+    {
+      "command_id": "fluent.tui.b0ee6c38a539",
+      "command_path": "/mesh/adapt/geometry/set-geometry-controls",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/geometry/set-geometry-controls"
+    },
+    {
+      "command_id": "fluent.tui.c5b865ff6373",
+      "command_path": "/mesh/adapt/list-adaption-cells",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/list-adaption-cells"
+    },
+    {
+      "command_id": "fluent.tui.2a5343c2d422",
+      "command_path": "/mesh/adapt/manage-criteria/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/manage-criteria/"
+    },
+    {
+      "command_id": "fluent.tui.5de7d618425b",
+      "command_path": "/mesh/adapt/manage-criteria/add",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/manage-criteria/add"
+    },
+    {
+      "command_id": "fluent.tui.a1a14bccbeb5",
+      "command_path": "/mesh/adapt/manage-criteria/delete",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, Chapter 6, mesh/adapt/manage-criteria/delete"
     }
   ],
   "workflow_packs": [
