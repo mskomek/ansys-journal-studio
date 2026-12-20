@@ -43,6 +43,14 @@ def python_value(kind, value):
     raise ValueError(f"unsupported Python argument type: {kind}")
 
 
+def _python_callable(path):
+    for part in path.split("."):
+        match = re.fullmatch(r"([^\[\]]+)(?:\[(0|[1-9][0-9]*)\])?", part)
+        if not match or not match[1].isidentifier() or keyword.iskeyword(match[1]):
+            return False
+    return True
+
+
 def _system_coupling_value(parameter, value):
     if parameter["type"] == "list":
         kind = parameter.get("constraints", {}).get("item_type")
@@ -96,7 +104,7 @@ def serialize(language, path, prompts, extensions, has_evidence):
         fields = [apdl_value(p["type"], v) for p, v, _ in prompts]
         return ",".join([path, *fields]) + "\n"
     if language == "python":
-        if not all(part.isidentifier() and not keyword.iskeyword(part) for part in path.split(".")):
+        if not _python_callable(path):
             raise ValueError("invalid Python callable")
         if extensions.get("call_style") == "keyword":
             fields = []

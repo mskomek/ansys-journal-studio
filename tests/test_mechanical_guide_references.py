@@ -15,6 +15,9 @@ def test_mechanical_product_guides(product, first, last):
     if product == "workbench":
         assert pack["inventory_status"] == "PARTIAL"
         assert {row["command_path"] for row in pack["commands"]} == {"GetTemplate", "GetSystem"}
+    elif product == "mechanical":
+        assert pack["inventory_status"] == "PARTIAL"
+        assert len(pack["commands"]) == 6
     else:
         assert pack["inventory_status"] == "NOT_RESEARCHED"
         assert not pack["commands"]

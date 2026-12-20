@@ -1,7 +1,399 @@
 {
   "schema_version": 2,
-  "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "commands": [
+    {
+      "command_id": "mechanical.25r2.Model.Mesh.GenerateMesh",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Mesh.GenerateMesh",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Model.Mesh of the active Mechanical model."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-static-script",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_static_struct.html",
+          "title": "Mechanical Scripting Guide, Static Structural Analysis",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 5"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 5"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 5"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 5"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 5"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 5"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.AddFixedSupport",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].AddFixedSupport",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Static structural example; Model.Analyses[0] must be the intended analysis."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-static-script",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_static_struct.html",
+          "title": "Mechanical Scripting Guide, Static Structural Analysis",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 6"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 6"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 6"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 6"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 6"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 6"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.Solution.AddDirectionalDeformation",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].Solution.AddDirectionalDeformation",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Static structural example; Model.Analyses[0] must be the intended analysis."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-static-script",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_static_struct.html",
+          "title": "Mechanical Scripting Guide, Static Structural Analysis",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 9"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 9"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 9"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 9"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 9"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 9"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.Solution.AddTotalDeformation",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].Solution.AddTotalDeformation",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Static structural example; Model.Analyses[0] must be the intended analysis."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-static-script",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_static_struct.html",
+          "title": "Mechanical Scripting Guide, Static Structural Analysis",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.Solution.AddForceReaction",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].Solution.AddForceReaction",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Static structural example; Model.Analyses[0] must be the intended analysis."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-static-script",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_static_struct.html",
+          "title": "Mechanical Scripting Guide, Static Structural Analysis",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 10"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.Solution.Solve",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].Solution.Solve",
+      "kind": "executable",
+      "parameter_status": "unknown",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Static structural example; Model.Analyses[0] must be the intended analysis.",
+        "documented_example_call": "Model.Analyses[0].Solution.Solve(True)"
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-static-script",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_static_struct.html",
+          "title": "Mechanical Scripting Guide, Static Structural Analysis",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 11"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 11"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 11"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 11"
+        },
+        {
+          "field": "extensions.documented_example_call",
+          "source_id": "mechanical-25r2-static-script",
+          "level": "documented",
+          "locator": "Scripts Illustrated, Sections 1 and 11"
+        }
+      ],
+      "verification_status": "documented"
+    }
+  ],
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "mechanical-25r2-guide",
