@@ -21,3 +21,8 @@ defaults remain unknown. The original developer reference redirected
 during verification. See `AUDIT-20261220-system-coupling.md` for the
 versioned primary sources and research limitations. W13-C19 maps the
 Forte and Fluent example. The full System Coupling inventory remains open.
+## 2026-12-20 — Interactive solve commands
+
+W12-C07 adds five documented bare forms. They remain partial because the
+complete keyword sets could not be verified against the 25.2 reference.
+See `AUDIT-20261220-interactive.md`.
