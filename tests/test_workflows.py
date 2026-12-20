@@ -47,3 +47,16 @@ def test_workflow_rejects_unmatched_source_release():
     pack["sources"][0]["release"] = "2"
     with pytest.raises(ValueError, match="release-matched"):
         ordered_stages(pack)
+
+
+def test_shared_command_requires_explicit_sourced_membership():
+    commands, pack = fixture()
+    commands[0]["mode_scope"] = "unknown"
+    with pytest.raises(ValueError, match="scope"):
+        project_workflows(commands, [pack])
+    stage = pack["stages"][1]
+    stage["shared_commands"] = ["a"]
+    assert project_workflows(commands, [pack])[0][0]["stages"][0]["commands"][0] == commands[0]
+    stage["source_id"] = "missing"
+    with pytest.raises(ValueError, match="source"):
+        project_workflows(commands, [pack])

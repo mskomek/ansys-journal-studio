@@ -1804,6 +1804,69 @@
         }
       ],
       "edges": []
+    },
+    {
+      "id": "fluent-25r2-startup-example",
+      "product_id": "fluent",
+      "version_id": "25.2",
+      "mode_scope": "solution",
+      "label_key": "workflow.fluent_start.title",
+      "reference_only": false,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "fluent-start-example",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_startramp.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Text Command Option, read case, initialize, iterate example",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "read",
+          "label_key": "workflow.fluent_start.read",
+          "source_id": "fluent-start-example",
+          "optional": false,
+          "commands": [
+            "fluent.tui.39ab2ac91143"
+          ],
+          "shared_commands": [
+            "fluent.tui.39ab2ac91143"
+          ]
+        },
+        {
+          "id": "initialize",
+          "label_key": "workflow.fluent_start.initialize",
+          "source_id": "fluent-start-example",
+          "optional": false,
+          "commands": [
+            "fluent.tui.6194a3d84524"
+          ]
+        },
+        {
+          "id": "iterate",
+          "label_key": "workflow.fluent_start.iterate",
+          "source_id": "fluent-start-example",
+          "optional": false,
+          "commands": [
+            "fluent.tui.b06aef3a29a9"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "read",
+          "after": "initialize",
+          "source_id": "fluent-start-example"
+        },
+        {
+          "before": "initialize",
+          "after": "iterate",
+          "source_id": "fluent-start-example"
+        }
+      ]
     }
   ]
 }

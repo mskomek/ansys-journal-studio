@@ -43,6 +43,11 @@ def _validate_shape(pack: dict) -> None:
                 raise ValueError(f"stage {key} must be a list")
         if any(not isinstance(ident, str) for ident in stage.get("commands", [])):
             raise ValueError("invalid workflow command ID")
+        shared = stage.get("shared_commands", [])
+        if (not isinstance(shared, list) or any(not isinstance(ident, str) for ident in shared)
+                or len(set(shared)) != len(shared) or not set(shared) <= set(stage.get("commands", []))
+                or (shared and stage.get("source_id") not in source_ids)):
+            raise ValueError("shared commands require stage membership and source evidence")
         for prerequisite in stage.get("prerequisites", []):
             if (not isinstance(prerequisite, dict)
                     or not isinstance(prerequisite.get("alternatives"), list)
@@ -122,9 +127,11 @@ def project_workflows(commands: list[dict], packs: list[dict]) -> tuple[list[dic
                 if ident not in by_id:
                     raise ValueError("unknown workflow command")
                 row = by_id[ident]
-                if any(row.get(key) != pack.get(key) for key in (
-                    "product_id", "version_id", "mode_scope"
-                )):
+                same_product = all(row.get(key) == pack.get(key) for key in ("product_id", "version_id"))
+                shared = row.get("mode_scope") == "unknown" and ident in stage.get("shared_commands", [])
+                if ident in stage.get("shared_commands", []) and not shared:
+                    raise ValueError("shared workflow command requires unknown mode scope")
+                if not same_product or (row.get("mode_scope") != pack.get("mode_scope") and not shared):
                     raise ValueError("workflow command outside scope")
                 if ident in seen:
                     raise ValueError("duplicate stage membership")

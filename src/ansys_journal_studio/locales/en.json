@@ -322,5 +322,9 @@
   "edit.aqwa_si": "AQWA GLOB values must use SI units. END marks the last record in the category.",
   "edit.tui_inline": "This documented example covers inline arguments only. Interactive prompts and defaults remain unverified.",
   "workflow.aqwa.glob": "AQWA GLOB input",
-  "workflow.aqwa.glob.scalars": "Optional GLOB scalar records"
+  "workflow.aqwa.glob.scalars": "Optional GLOB scalar records",
+  "workflow.fluent_start.title": "Fluent startup example",
+  "workflow.fluent_start.read": "Read case",
+  "workflow.fluent_start.initialize": "Initialize solution",
+  "workflow.fluent_start.iterate": "Run iterations"
 }
