@@ -430,6 +430,524 @@
         }
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "workbench.25r2.system1.GetContainer",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "system1.GetContainer",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "ComponentName",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "workbench-25r2-system"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "ComponentName",
+          "parameter": "ComponentName"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "receiver_context": "system1 is the System returned by CreateSystem in the CFX journal example."
+      },
+      "sources": [
+        {
+          "source_id": "workbench-25r2-system",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_js/ContainerName58.html",
+          "title": "Workbench Scripting Guide, Project System",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "workbench-25r2-cfx-journal",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
+          "title": "CFX Introduction 5.5.5.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "workbench-25r2-system",
+          "level": "documented",
+          "locator": "System.GetContainer; ComponentName required"
+        },
+        {
+          "field": "kind",
+          "source_id": "workbench-25r2-system",
+          "level": "documented",
+          "locator": "System.GetContainer; ComponentName required"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "workbench-25r2-system",
+          "level": "documented",
+          "locator": "System.GetContainer; ComponentName required"
+        },
+        {
+          "field": "prompts",
+          "source_id": "workbench-25r2-system",
+          "level": "documented",
+          "locator": "System.GetContainer; ComponentName required"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "workbench-25r2-system",
+          "level": "documented",
+          "locator": "System.GetContainer; ComponentName required"
+        },
+        {
+          "field": "parameters.ComponentName.type",
+          "source_id": "workbench-25r2-system",
+          "level": "documented",
+          "locator": "System.GetContainer; ComponentName required"
+        },
+        {
+          "field": "parameters.ComponentName.default",
+          "source_id": "workbench-25r2-system",
+          "level": "documented",
+          "locator": "System.GetContainer; ComponentName required"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "workbench-25r2-cfx-journal",
+          "level": "documented",
+          "locator": "5.5.5.1.1 CFX-Pre journal receiver assignments"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "ComponentName"
+    },
+    {
+      "command_id": "workbench.25r2.setup1.Edit",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "setup1.Edit",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "Interactive",
+          "type": "boolean",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": true
+          },
+          "source_ids": [
+            "workbench-25r2-cfx-setup"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Interactive",
+          "parameter": "Interactive"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "receiver_context": "setup1 is the CFX Setup container returned by system1.GetContainer."
+      },
+      "sources": [
+        {
+          "source_id": "workbench-25r2-cfx-setup",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_js/ContainerName10.html",
+          "title": "Workbench Scripting Guide, CFX Setup",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "workbench-25r2-cfx-journal",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
+          "title": "CFX Introduction 5.5.5.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Edit; Interactive defaults to True"
+        },
+        {
+          "field": "kind",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Edit; Interactive defaults to True"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Edit; Interactive defaults to True"
+        },
+        {
+          "field": "prompts",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Edit; Interactive defaults to True"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Edit; Interactive defaults to True"
+        },
+        {
+          "field": "parameters.Interactive.type",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Edit; Interactive defaults to True"
+        },
+        {
+          "field": "parameters.Interactive.omission",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Edit; Interactive defaults to True"
+        },
+        {
+          "field": "parameters.Interactive.default",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Edit; Interactive defaults to True"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "workbench-25r2-cfx-journal",
+          "level": "documented",
+          "locator": "5.5.5.1.1 CFX-Pre journal receiver assignments"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "Interactive"
+    },
+    {
+      "command_id": "workbench.25r2.setup1.Exit",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "setup1.Exit",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "receiver_context": "setup1 is the CFX Setup container returned by system1.GetContainer."
+      },
+      "sources": [
+        {
+          "source_id": "workbench-25r2-cfx-setup",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_js/ContainerName10.html",
+          "title": "Workbench Scripting Guide, CFX Setup",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "workbench-25r2-cfx-journal",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
+          "title": "CFX Introduction 5.5.5.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Exit; no arguments"
+        },
+        {
+          "field": "kind",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Exit; no arguments"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Exit; no arguments"
+        },
+        {
+          "field": "prompts",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Exit; no arguments"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.Exit; no arguments"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "workbench-25r2-cfx-journal",
+          "level": "documented",
+          "locator": "5.5.5.1.1 CFX-Pre journal receiver assignments"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "workbench.25r2.setup1.SendCommand",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "setup1.SendCommand",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "Command",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "workbench-25r2-cfx-setup"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Command",
+          "parameter": "Command"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "receiver_context": "setup1 is the CFX Setup container returned by system1.GetContainer."
+      },
+      "sources": [
+        {
+          "source_id": "workbench-25r2-cfx-setup",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_js/ContainerName10.html",
+          "title": "Workbench Scripting Guide, CFX Setup",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "workbench-25r2-cfx-journal",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
+          "title": "CFX Introduction 5.5.5.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.SendCommand; Command required"
+        },
+        {
+          "field": "kind",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.SendCommand; Command required"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.SendCommand; Command required"
+        },
+        {
+          "field": "prompts",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.SendCommand; Command required"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.SendCommand; Command required"
+        },
+        {
+          "field": "parameters.Command.type",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.SendCommand; Command required"
+        },
+        {
+          "field": "parameters.Command.default",
+          "source_id": "workbench-25r2-cfx-setup",
+          "level": "documented",
+          "locator": "CFX Setup.SendCommand; Command required"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "workbench-25r2-cfx-journal",
+          "level": "documented",
+          "locator": "5.5.5.1.1 CFX-Pre journal receiver assignments"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "Command"
+    },
+    {
+      "command_id": "workbench.25r2.template1.CreateSystem",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "template1.CreateSystem",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Name",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "workbench-25r2-template"
+          ]
+        },
+        {
+          "name": "Position",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "Default"
+          },
+          "source_ids": [
+            "workbench-25r2-template"
+          ]
+        }
+      ],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "signature_fields": [
+          "ComponentsToShare",
+          "DataTransferFrom",
+          "DataTransferTo",
+          "Name",
+          "Position",
+          "RelativeTo"
+        ],
+        "receiver_context": "template1 is the Template returned by GetTemplate in the CFX journal example.",
+        "documented_argument_types": {
+          "ComponentsToShare": "List<DataReference>",
+          "DataTransferFrom": "List<TransferDataToNewComponentSpec>",
+          "DataTransferTo": "List<TransferDataFromNewComponentSpec>",
+          "Name": "string",
+          "Position": "PositionType",
+          "RelativeTo": "DataReference"
+        }
+      },
+      "sources": [
+        {
+          "source_id": "workbench-25r2-template",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_js/ContainerName58.html",
+          "title": "Workbench Scripting Guide, Project Template",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "workbench-25r2-cfx-journal",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
+          "title": "CFX Introduction 5.5.5.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments and Position default"
+        },
+        {
+          "field": "kind",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments and Position default"
+        },
+        {
+          "field": "extensions.signature_fields",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments and Position default"
+        },
+        {
+          "field": "extensions.documented_argument_types",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments and Position default"
+        },
+        {
+          "field": "parameters.Name.type",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments and Position default"
+        },
+        {
+          "field": "parameters.Position.type",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments and Position default"
+        },
+        {
+          "field": "parameters.Position.default",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments and Position default"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "workbench-25r2-cfx-journal",
+          "level": "documented",
+          "locator": "5.5.5.1.1 CFX-Pre journal receiver assignments"
+        }
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",
