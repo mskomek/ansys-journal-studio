@@ -56,6 +56,22 @@ def test_icem_geometry_file_actions():
     assert not render_command(save, {"file": "C:/mesh/out.tin", "only_fams": "[exec bad]"}).ready
 
 
+def test_icem_unstructured_mesh_files():
+    rows = {row["command_path"]: row for row in load_pack("icem", "25.2")["commands"]}
+    assert render_command(rows["ic_uns_load"], {"files": ["/mesh/domain.uns"]}).text == (
+        "ic_uns_load {/mesh/domain.uns}\n"
+    )
+    save = rows["ic_save_unstruct"]
+    assert render_command(save, {"file": "/mesh/out.uns", "inc_subs": 1,
+                                 "resnames": "Pressure Velocity"}).text == (
+        "ic_save_unstruct /mesh/out.uns 1 {Pressure Velocity}\n"
+    )
+    assert not render_command(rows["ic_uns_load"], {
+        "files": ["/mesh/domain.uns"], "maxdim": 3, "quiet": 0,
+        "reset_family_prefix": "", "check_orient": 3,
+    }).ready
+
+
 def test_icem_reference_inventory_preserves_unknown_signatures():
     index = json.loads((DATA_ROOT / "packs/icem/25.2/inventory.json").read_text(encoding="utf-8"))
     paths = inventory_paths(index)

@@ -24,7 +24,8 @@ def test_cfd_guide_references_remain_unmapped(product, first, last):
     elif product == "icem":
         assert pack["inventory_status"] == "PARTIAL"
         assert {row["command_path"] for row in pack["commands"] if row["parameter_status"] == "complete"} == {
-            "ic_geo_new_family", "ic_geo_cre_pnt", "ic_load_tetin", "ic_save_tetin"
+            "ic_geo_new_family", "ic_geo_cre_pnt", "ic_load_tetin", "ic_save_tetin",
+            "ic_uns_load", "ic_save_unstruct"
         }
     else:
         assert pack["inventory_status"] == "NOT_RESEARCHED"

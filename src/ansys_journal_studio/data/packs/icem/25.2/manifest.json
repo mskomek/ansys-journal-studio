@@ -4,7 +4,7 @@
   "version_id": "25.2",
   "format": "registry-v2",
   "source": "packs/icem/25.2/registry.json",
-  "sha256": "e2690ee8a52708ecb0986988f805c7e188984442bf71a8d5ad855359fa5b400b",
+  "sha256": "b9cb6188314cf4649500eedca280a29508b2fc1d429ad54b00889493d2e973c2",
   "inventory_source": "packs/icem/25.2/inventory.json",
   "inventory_sha256": "c54ad083ce2ad553a6ad0df58e0bdd1444af57036fefa29d9230fb11270b651a"
 }

@@ -921,6 +921,572 @@
         }
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "icem.25r2.ic_uns_load",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "icem-tcl",
+      "command_path": "ic_uns_load",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "files",
+          "type": "list",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ],
+          "constraints": {
+            "item_type": "path",
+            "min_length": 1
+          }
+        },
+        {
+          "name": "maxdim",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 3
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "quiet",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "reset_family_prefix",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "check_orient",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ],
+          "constraints": {
+            "min": 0,
+            "max": 2
+          }
+        }
+      ],
+      "prompts": [
+        {
+          "id": "files",
+          "parameter": "files",
+          "next": "maxdim"
+        },
+        {
+          "id": "maxdim",
+          "parameter": "maxdim",
+          "next": "quiet"
+        },
+        {
+          "id": "quiet",
+          "parameter": "quiet",
+          "next": "reset_family_prefix"
+        },
+        {
+          "id": "reset_family_prefix",
+          "parameter": "reset_family_prefix",
+          "next": "check_orient"
+        },
+        {
+          "id": "check_orient",
+          "parameter": "check_orient"
+        }
+      ],
+      "prompt_start": "files",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "contiguous_fields": [
+          "maxdim",
+          "quiet",
+          "reset_family_prefix",
+          "check_orient"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "icem-25r2-unstructured",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_meshdir_unstructmedfn.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Unstructured Mesh Functions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "icem-25r2-conventions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_convention.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Conventions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "kind",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "prompts",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.files.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.maxdim.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.maxdim.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.maxdim.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "parameters.quiet.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.quiet.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.quiet.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "parameters.reset_family_prefix.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.reset_family_prefix.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.reset_family_prefix.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "parameters.check_orient.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.check_orient.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_uns_load"
+        },
+        {
+          "field": "parameters.check_orient.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "extensions.contiguous_fields",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "icem.25r2.ic_save_unstruct",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "icem-tcl",
+      "command_path": "ic_save_unstruct",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "file",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "inc_subs",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "resnames",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "only_types",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "only_fams",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "only_subs",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        },
+        {
+          "name": "near_vols",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-unstructured"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "file",
+          "parameter": "file",
+          "next": "inc_subs"
+        },
+        {
+          "id": "inc_subs",
+          "parameter": "inc_subs",
+          "next": "resnames"
+        },
+        {
+          "id": "resnames",
+          "parameter": "resnames",
+          "next": "only_types"
+        },
+        {
+          "id": "only_types",
+          "parameter": "only_types",
+          "next": "only_fams"
+        },
+        {
+          "id": "only_fams",
+          "parameter": "only_fams",
+          "next": "only_subs"
+        },
+        {
+          "id": "only_subs",
+          "parameter": "only_subs",
+          "next": "near_vols"
+        },
+        {
+          "id": "near_vols",
+          "parameter": "near_vols"
+        }
+      ],
+      "prompt_start": "file",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "contiguous_fields": [
+          "inc_subs",
+          "resnames",
+          "only_types",
+          "only_fams",
+          "only_subs",
+          "near_vols"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "icem-25r2-unstructured",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_meshdir_unstructmedfn.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Unstructured Mesh Functions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "icem-25r2-conventions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_convention.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Conventions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "kind",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "prompts",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.file.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.inc_subs.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.inc_subs.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.inc_subs.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "parameters.resnames.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.resnames.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.resnames.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "parameters.only_types.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.only_types.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.only_types.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "parameters.only_fams.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.only_fams.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.only_fams.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "parameters.only_subs.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.only_subs.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.only_subs.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "parameters.near_vols.type",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.near_vols.default",
+          "source_id": "icem-25r2-unstructured",
+          "level": "documented",
+          "locator": "ic_save_unstruct"
+        },
+        {
+          "field": "parameters.near_vols.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        },
+        {
+          "field": "extensions.contiguous_fields",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, bracketed defaults"
+        }
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",

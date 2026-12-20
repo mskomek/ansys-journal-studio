@@ -28,6 +28,9 @@ def serialize_icem(path, prompts):
             words.append("{" + " ".join(value) + "}")
         elif kind == "string" and value == "":
             words.append("{}")
+        elif (kind == "string" and isinstance(value, str)
+              and re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.:-]*(?: [A-Za-z_][A-Za-z0-9_.:-]*)*", value)):
+            words.append("{" + value + "}" if " " in value else value)
         elif kind == "integer" and type(value) is int:
             words.append(str(value))
         elif kind == "decimal" and (type(value) is int or (type(value) is float and math.isfinite(value))):
