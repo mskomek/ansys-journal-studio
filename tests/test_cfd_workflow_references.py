@@ -21,6 +21,11 @@ def test_cfd_guide_references_remain_unmapped(product, first, last):
         assert {row["command_path"] for row in complete} == {
             ">load", ">readsession", ">savestate", ">readstate", ">print", ">chart"
         }
+    elif product == "icem":
+        assert pack["inventory_status"] == "PARTIAL"
+        assert {row["command_path"] for row in pack["commands"]} == {
+            "ic_geo_new_family", "ic_geo_cre_pnt"
+        }
     else:
         assert pack["inventory_status"] == "NOT_RESEARCHED"
         assert pack["commands"] == []

@@ -10,6 +10,7 @@ def product_for_dialect(dialect):
     return {
         "fluent": "fluent", "mapdl": "mechanical-apdl", "ccl": "cfx",
         "cfx-pre-session": "cfx", "cfd-post-session": "cfd-post",
+        "icem-replay-tcl": "icem",
         "workbench": "workbench", "mechanical-python": "mechanical",
         "spaceclaim-python": "spaceclaim", "aedt-python": "aedt",
         "aqwa-input": "aqwa", "sysc-python": "system-coupling",

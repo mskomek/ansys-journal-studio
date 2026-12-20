@@ -52,6 +52,8 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     if language == "apdl" and command["product_id"] not in ("mapdl", "mechanical-apdl"):
         return RenderResult(errors=("APDL adapter requires MAPDL",))
     extensions = command.get("extensions", {})
+    if language == "icem-tcl" and command["product_id"] != "icem":
+        return RenderResult(errors=("ICEM Tcl adapter requires ICEM",))
     if language == "cfd-post" and command["product_id"] != "cfd-post":
         return RenderResult(errors=("CFD-Post adapter requires CFD-Post",))
     if language == "system-coupling" and (

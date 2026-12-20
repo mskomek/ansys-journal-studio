@@ -31,6 +31,8 @@ KNOWN_IC_COMMANDS = frozenset(
         "ic_part",
         "ic_undo_begin",
         "ic_undo_end",
+        "ic_geo_new_family",
+        "ic_geo_cre_pnt",
     }
 )
 COMMON_TCL_COMMANDS = frozenset(

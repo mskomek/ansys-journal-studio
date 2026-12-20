@@ -54,6 +54,8 @@ def _document_dialect(command):
         return "cfx-pre-session"
     if language == "cfd-post" and command["product_id"] == "cfd-post":
         return "cfd-post-session"
+    if language == "icem-tcl" and command["product_id"] == "icem":
+        return "icem-replay-tcl"
     if language == "system-coupling" and command["product_id"] == "system-coupling":
         return "sysc-python"
     if language == "tui":

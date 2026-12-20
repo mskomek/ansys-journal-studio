@@ -6,6 +6,7 @@ import re
 
 from .aqwa import serialize_glob_record
 from .cfd_post import serialize_action
+from .icem import serialize_icem
 from .mapdl_components import validate_component_selection
 
 
@@ -90,6 +91,10 @@ def scheme_value(kind, value):
 
 
 def serialize(language, path, prompts, extensions, has_evidence):
+    if language == "icem-tcl":
+        if extensions.get("call_style") != "positional" or not has_evidence("extensions.call_style"):
+            raise ValueError("ICEM Tcl syntax is not documented")
+        return serialize_icem(path, prompts)
     if language == "aqwa-record":
         return serialize_glob_record(path, prompts, extensions, has_evidence)
     if language == "cfd-post":

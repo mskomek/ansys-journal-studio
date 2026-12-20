@@ -1,7 +1,285 @@
 {
   "schema_version": 2,
-  "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "commands": [
+    {
+      "command_id": "icem.25r2.ic_geo_new_family",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "icem-tcl",
+      "command_path": "ic_geo_new_family",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "token",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "do_update",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "name",
+          "parameter": "name",
+          "next": "do_update"
+        },
+        {
+          "id": "do_update",
+          "parameter": "do_update"
+        }
+      ],
+      "prompt_start": "name",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "icem-25r2-geometry",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_extcommands_geomfn.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Geometry Functions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_new_family"
+        },
+        {
+          "field": "kind",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_new_family"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_new_family"
+        },
+        {
+          "field": "prompts",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_new_family"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_new_family"
+        },
+        {
+          "field": "parameters.name.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_new_family"
+        },
+        {
+          "field": "parameters.do_update.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_new_family"
+        },
+        {
+          "field": "parameters.do_update.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_new_family"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "icem.25r2.ic_geo_cre_pnt",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "icem-tcl",
+      "command_path": "ic_geo_cre_pnt",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "family",
+          "type": "token",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "name",
+          "type": "token",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "pnt",
+          "type": "vector",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ],
+          "constraints": {
+            "item_type": "decimal",
+            "min_length": 3,
+            "max_length": 3
+          }
+        },
+        {
+          "name": "in_lcs",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ],
+          "constraints": {
+            "min": 0,
+            "max": 1
+          }
+        }
+      ],
+      "prompts": [
+        {
+          "id": "family",
+          "parameter": "family",
+          "next": "name"
+        },
+        {
+          "id": "name",
+          "parameter": "name",
+          "next": "pnt"
+        },
+        {
+          "id": "pnt",
+          "parameter": "pnt",
+          "next": "in_lcs"
+        },
+        {
+          "id": "in_lcs",
+          "parameter": "in_lcs"
+        }
+      ],
+      "prompt_start": "family",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "icem-25r2-geometry",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_extcommands_geomfn.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Geometry Functions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "kind",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "prompts",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "parameters.family.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "parameters.name.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "parameters.pnt.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "parameters.in_lcs.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "parameters.in_lcs.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_geo_cre_pnt"
+        }
+      ],
+      "verification_status": "documented"
+    }
+  ],
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "icem-25r2-guide",
