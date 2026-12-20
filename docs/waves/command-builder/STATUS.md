@@ -182,3 +182,19 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. `OFFLINE_EDITOR_NO-GO` ve
   `ANSYS_RUNTIME_NO-GO` sürüyor. Sıradaki bağımsız işler diğer ürünlerin kaynaklı
   imzaları ve envanter karşılaştırmalarıdır.
+
+## Güncel durum · 2026-12-20 TurboGrid ve örnek akışlar
+
+- W11-C15–C19, TurboGrid için 13 eylem kaydetti. 9 tam imza ve 1 kısmi
+  `savemesh` biçimi var. `onefile` alanının tam semantiği doğrulanmadı.
+- W13-C16–C18, ICEM ve TurboGrid örneklerinin sırasını kaynaklara bağladı.
+  Bunlar ürünlerin tüm iş akışlarını kapsamıyor.
+- 7.120 kayıt, 80 tam imza, 45 varsayılanlı render, 4 kısmi satır içi örnek,
+  1 belgelenmiş kısmi eylem ve 7.020 çözümlenmemiş kayıt var. 31 akışın 17'si
+  kılavuz başvurusu. 226 araştırma paketi açık. Kapsam `W17/coverage-20261220-r19.json`.
+- 276 Windows testi, Ruff, diff, çevrimdışı wheel kurulumu ve plugin export
+  doğrulaması geçti. Denetim `reports/command-builder/W20/AUDIT-20261220-r11.md`.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşme kapsamında `PASS`, W19
+  `BLOCKED`. Gerçek ANSYS `NOT_RUN`. `OFFLINE_EDITOR_NO-GO` ve
+  `ANSYS_RUNTIME_NO-GO` sürüyor. Sıradaki bağımsız işler kaynaklı imzalar ve
+  ürün envanter karşılaştırmalarıdır.
