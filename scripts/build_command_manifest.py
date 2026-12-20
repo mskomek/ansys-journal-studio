@@ -24,7 +24,7 @@ def main():
         manifest["reviewed_sha256"] = hashlib.sha256((root / reviewed).read_bytes()).hexdigest()
     path = root / "packs" / product / release / "manifest.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
     for registry_path in (root / "packs").glob("*/*/registry.json"):
         product, release = registry_path.parent.parent.name, registry_path.parent.name
         manifest = {
@@ -34,7 +34,7 @@ def main():
             "sha256": hashlib.sha256(registry_path.read_bytes()).hexdigest(),
         }
         (registry_path.parent / "manifest.json").write_text(
-            json.dumps(manifest, indent=2) + "\n", encoding="utf-8"
+            json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n"
         )
     package = root.parent
     source = "core/ansys_lint/data/mapdl_commands.json"
@@ -53,7 +53,7 @@ def main():
         manifest["reviewed_sha256"] = hashlib.sha256((root / reviewed).read_bytes()).hexdigest()
     path = root / "packs/mechanical-apdl/25.2/manifest.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
