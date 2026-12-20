@@ -93,6 +93,7 @@ def test_reopen_aqwa_record(wx_session, tmp_path):
         frame.open_file(path)
         editor = frame._active_editor()
         assert editor.dialect == "aqwa-input"
+        assert frame.product_choice.GetValue() == "AQWA"
         assert editor.GetText() == result.text
     finally:
         frame.Close()
@@ -114,6 +115,7 @@ def test_mechanical_insertion_uses_detected_dialect(wx_session, tmp_path, reopen
         else:
             editor = frame.new_document(dialect_override="mechanical")
         assert editor.dialect == "mechanical-python"
+        assert frame.product_choice.GetValue() == "Mechanical"
         frame._insert_command(record, edit=False)
         assert editor.GetText().endswith("Model.Mesh.GenerateMesh()\n")
         editor.Undo()
