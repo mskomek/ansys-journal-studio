@@ -48,6 +48,14 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html",
       "accessed_utc": "2026-12-19",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-start-command",
+      "release": "25.2",
+      "title": "Fluent User Guide, Text Command Option",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_startramp.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -1105,8 +1113,12 @@
       "command_path": "/solve/initialize/initialize-flow",
       "kind": "executable",
       "mode_scope": "solution",
-      "source_id": "fluent-25r2-solution-solve",
-      "locator": "Part III, Chapter 12, solve/initialize/initialize-flow"
+      "source_id": "fluent-25r2-start-command",
+      "locator": "Section 4.1.5.8, complete startup text command",
+      "parameter_status": "complete",
+      "signature_locator": "Section 4.1.5.8, initialize-flow used as a complete command without arguments",
+      "parameters": [],
+      "prompts": []
     },
     {
       "command_id": "fluent.tui.b6d4bb2747bf",

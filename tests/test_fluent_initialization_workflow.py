@@ -12,4 +12,8 @@ def test_initialization_methods_are_scoped_and_unverified_for_rendering():
         "/solve/initialize/initialize-flow", "/solve/initialize/hyb-initialization",
     }
     assert all(row["mode_scope"] == "solution" for row in rows)
-    assert all(not render_command(row).ready for row in rows)
+    by_path = {row["command_path"]: row for row in rows}
+    assert render_command(by_path["/solve/initialize/initialize-flow"]).text == (
+        "/solve/initialize/initialize-flow\n"
+    )
+    assert not render_command(by_path["/solve/initialize/hyb-initialization"]).ready

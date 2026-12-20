@@ -21,8 +21,10 @@ def test_reviewed_fluent_paths_keep_unknown_signatures():
     assert mesh_check["parameter_status"] == "unknown"
     geometry = next(row for row in reviewed if row["command_path"] == "/mesh/adapt/geometry/manage/add")
     assert geometry["extensions"]["documented_parameter_defaults"] == {"exponent": 0}
-    assert all(row["parameter_status"] in ("unknown", "partial") and not render_command(row).ready
-               for row in reviewed)
+    complete = [row for row in reviewed if row["parameter_status"] == "complete"]
+    assert [row["command_path"] for row in complete] == ["/solve/initialize/initialize-flow"]
+    assert render_command(complete[0]).text == "/solve/initialize/initialize-flow\n"
+    assert all(not render_command(row).ready for row in reviewed if row not in complete)
     compression = next(row for row in reviewed if row["command_path"].endswith("/compression-level"))
     assert compression["parameter_status"] == "partial"
     assert compression["parameters"][0]["default"] == {"kind": "literal", "value": 1}
