@@ -1,0 +1,53 @@
+"""Check documented HFSS calls and the recorded design sequence."""
+
+from ansys_journal_studio.core.commands.packs import load_pack
+from ansys_journal_studio.core.commands.render import render_command
+from ansys_journal_studio.core.commands.workflows import ordered_stages
+from ansys_journal_studio.gui.command_insertion import _document_dialect
+from ansys_journal_studio.gui.i18n import catalog
+
+
+def test_hfss_native_calls():
+    pack = load_pack("aedt", "25.2")
+    rows = {row["command_path"]: row for row in pack["commands"]}
+    assert pack["inventory_status"] == "PARTIAL"
+    assert len(rows) == 8
+    assert render_command(rows["oDesktop.NewProject"]).text == "oDesktop.NewProject()\n"
+    assert render_command(rows["oDesktop.OpenProject"], {"FileName": "D:/a.aedt"}).text == (
+        "oDesktop.OpenProject('D:/a.aedt')\n"
+    )
+    insert = rows["oProject.InsertDesign"]
+    values = {"DesignType": "HFSS", "DesignName": "Design1", "SolutionType": "DrivenModal"}
+    assert render_command(insert, values).text == (
+        "oProject.InsertDesign('HFSS', 'Design1', 'DrivenModal', '')\n"
+    )
+    assert not render_command(insert, {**values, "EmptyArgument": "x"}).ready
+    assert not render_command(insert, {**values, "SolutionType": "Unknown"}).ready
+    assert not render_command(rows["oDesktop.OpenProject"]).ready
+    assert render_command(rows["oProject.SetActiveDesign"], {"DesignName": "Design1"}).text == (
+        "oProject.SetActiveDesign('Design1')\n"
+    )
+    assert render_command(rows["oDesign.SetActiveEditor"], {"EditorName": "3D Modeler"}).text == (
+        "oDesign.SetActiveEditor('3D Modeler')\n"
+    )
+    assert render_command(rows["oProject.Save"]).text == "oProject.Save()\n"
+    assert render_command(rows["oProject.SaveAs"], {"NewName": "D:/a.aedt", "OverWriteOK": False}).text == (
+        "oProject.SaveAs('D:/a.aedt', False)\n"
+    )
+    assert render_command(rows["oProject.AnalyzeAll"]).text == "oProject.AnalyzeAll()\n"
+    assert all(row["verification_status"] == "documented" for row in rows.values())
+    assert all(_document_dialect(row) == "aedt-python" for row in rows.values())
+
+
+def test_hfss_example_order_and_labels():
+    pack = load_pack("aedt", "25.2")
+    flow = next(item for item in pack["workflow_packs"] if item["id"] == "aedt-25r2-hfss-design")
+    stages = ordered_stages(flow)
+    assert [stage["commands"][0] for stage in stages] == [
+        "aedt.25r2.oDesktop.NewProject", "aedt.25r2.oProject.InsertDesign",
+        "aedt.25r2.oProject.SetActiveDesign", "aedt.25r2.oDesign.SetActiveEditor",
+    ]
+    for language in ("en", "tr"):
+        labels = catalog(language)
+        assert flow["label_key"] in labels
+        assert all(stage["label_key"] in labels for stage in stages)

@@ -5,7 +5,7 @@ from ansys_journal_studio.gui.browser_views import reference_workflows
 
 
 @pytest.mark.parametrize(("product", "flow_count"), [
-    ("aqwa", 2), ("motion", 1), ("aedt", 1),
+    ("aqwa", 2), ("motion", 1),
 ])
 def test_product_guides_do_not_claim_executable_mappings(product, flow_count):
     pack = load_pack(product, "25.2")

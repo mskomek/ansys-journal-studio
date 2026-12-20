@@ -307,5 +307,10 @@
   "workflow.workbench.cfx_inlet": "Girişi tanımla",
   "workflow.workbench.cfx_outlet": "Çıkışı tanımla",
   "workflow.workbench.cfx_exit": "Setup kapat",
-  "workflow.workbench.cfx_save": "Projeyi kaydet"
+  "workflow.workbench.cfx_save": "Projeyi kaydet",
+  "workflow.aedt.hfss_design": "HFSS tasarımı oluşturma",
+  "workflow.aedt.hfss_create": "Proje oluştur",
+  "workflow.aedt.hfss_insert": "HFSS tasarımı ekle",
+  "workflow.aedt.hfss_activate": "Tasarımı etkinleştir",
+  "workflow.aedt.hfss_editor": "Düzenleyici seç"
 }

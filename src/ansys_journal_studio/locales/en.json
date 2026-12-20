@@ -307,5 +307,10 @@
   "workflow.workbench.cfx_inlet": "Define inlet",
   "workflow.workbench.cfx_outlet": "Define outlet",
   "workflow.workbench.cfx_exit": "Exit Setup",
-  "workflow.workbench.cfx_save": "Save project"
+  "workflow.workbench.cfx_save": "Save project",
+  "workflow.aedt.hfss_design": "HFSS design creation",
+  "workflow.aedt.hfss_create": "Create project",
+  "workflow.aedt.hfss_insert": "Insert HFSS design",
+  "workflow.aedt.hfss_activate": "Activate design",
+  "workflow.aedt.hfss_editor": "Select editor"
 }

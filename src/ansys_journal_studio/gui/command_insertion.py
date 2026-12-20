@@ -61,7 +61,9 @@ def _document_dialect(command):
     if language == "scheme" and command["product_id"] == "fluent":
         return "fluent"
     if language == "python":
-        return {"mechanical": "mechanical", "workbench": "workbench"}.get(command["product_id"], "")
+        return {"mechanical": "mechanical", "workbench": "workbench", "aedt": "aedt-python"}.get(
+            command["product_id"], ""
+        )
     return ""
 
 

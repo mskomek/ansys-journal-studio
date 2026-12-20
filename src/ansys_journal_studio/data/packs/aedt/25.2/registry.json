@@ -1,7 +1,721 @@
 {
   "schema_version": 2,
-  "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "commands": [
+    {
+      "command_id": "aedt.25r2.oDesktop.NewProject",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oDesktop.NewProject",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "design_scope": "HFSS"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-hfss-newproject",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/NewProject.htm",
+          "title": "HFSS Scripting Guide, NewProject",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-hfss-newproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > NewProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-hfss-newproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > NewProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-hfss-newproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > NewProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-hfss-newproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > NewProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-hfss-newproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > NewProject > Parameters and Python Syntax"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oDesktop.OpenProject",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oDesktop.OpenProject",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "FileName",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-openproject"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "FileName",
+          "parameter": "FileName"
+        }
+      ],
+      "prompt_start": "FileName",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "design_scope": "HFSS"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-hfss-openproject",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/OpenProject.htm",
+          "title": "HFSS Scripting Guide, OpenProject",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-hfss-openproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > OpenProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-hfss-openproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > OpenProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-hfss-openproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > OpenProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-hfss-openproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > OpenProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-hfss-openproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > OpenProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.FileName.type",
+          "source_id": "aedt-25r2-hfss-openproject",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > OpenProject > Parameters and Python Syntax"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oProject.InsertDesign",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oProject.InsertDesign",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "DesignType",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-insertdesign"
+          ],
+          "choices": [
+            "HFSS"
+          ]
+        },
+        {
+          "name": "DesignName",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-insertdesign"
+          ]
+        },
+        {
+          "name": "SolutionType",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-insertdesign"
+          ],
+          "choices": [
+            "DrivenModal",
+            "DrivenTerminal",
+            "Eigenmode"
+          ]
+        },
+        {
+          "name": "EmptyArgument",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-insertdesign"
+          ],
+          "choices": [
+            ""
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "DesignType",
+          "parameter": "DesignType",
+          "next": "DesignName"
+        },
+        {
+          "id": "DesignName",
+          "parameter": "DesignName",
+          "next": "SolutionType"
+        },
+        {
+          "id": "SolutionType",
+          "parameter": "SolutionType",
+          "next": "EmptyArgument"
+        },
+        {
+          "id": "EmptyArgument",
+          "parameter": "EmptyArgument"
+        }
+      ],
+      "prompt_start": "DesignType",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "design_scope": "HFSS",
+        "fixed_arguments": {
+          "EmptyArgument": "Required empty string in HFSS syntax"
+        }
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/InsertDesign.htm",
+          "title": "HFSS Scripting Guide, InsertDesign",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.DesignType.type",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.DesignName.type",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.SolutionType.type",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.EmptyArgument.type",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.EmptyArgument.default",
+          "source_id": "aedt-25r2-hfss-insertdesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oProject.SetActiveDesign",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oProject.SetActiveDesign",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "DesignName",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-setactivedesign"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "DesignName",
+          "parameter": "DesignName"
+        }
+      ],
+      "prompt_start": "DesignName",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "design_scope": "HFSS"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-hfss-setactivedesign",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/SetActiveDesign.htm",
+          "title": "HFSS Scripting Guide, SetActiveDesign",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-hfss-setactivedesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-hfss-setactivedesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-hfss-setactivedesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-hfss-setactivedesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-hfss-setactivedesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.DesignName.type",
+          "source_id": "aedt-25r2-hfss-setactivedesign",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveDesign > Parameters and Python Syntax"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oDesign.SetActiveEditor",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oDesign.SetActiveEditor",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "EditorName",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-setactiveeditor"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "EditorName",
+          "parameter": "EditorName"
+        }
+      ],
+      "prompt_start": "EditorName",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "design_scope": "HFSS"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-hfss-setactiveeditor",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/SetActiveEditor.htm",
+          "title": "HFSS Scripting Guide, SetActiveEditor",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-hfss-setactiveeditor",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveEditor > Parameters and Python Syntax"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-hfss-setactiveeditor",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveEditor > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-hfss-setactiveeditor",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveEditor > Parameters and Python Syntax"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-hfss-setactiveeditor",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveEditor > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-hfss-setactiveeditor",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveEditor > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.EditorName.type",
+          "source_id": "aedt-25r2-hfss-setactiveeditor",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SetActiveEditor > Parameters and Python Syntax"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oProject.Save",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oProject.Save",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "design_scope": "HFSS"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-hfss-save",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/Save.htm",
+          "title": "HFSS Scripting Guide, Save",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-hfss-save",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > Save > Parameters and Python Syntax"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-hfss-save",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > Save > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-hfss-save",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > Save > Parameters and Python Syntax"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-hfss-save",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > Save > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-hfss-save",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > Save > Parameters and Python Syntax"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oProject.SaveAs",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oProject.SaveAs",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "NewName",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-saveas"
+          ]
+        },
+        {
+          "name": "OverWriteOK",
+          "type": "boolean",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-hfss-saveas"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "NewName",
+          "parameter": "NewName",
+          "next": "OverWriteOK"
+        },
+        {
+          "id": "OverWriteOK",
+          "parameter": "OverWriteOK"
+        }
+      ],
+      "prompt_start": "NewName",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "design_scope": "HFSS",
+        "signature_scope": "Non-Schematic/Layout projects"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-hfss-saveas",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/SaveAs.htm",
+          "title": "HFSS Scripting Guide, SaveAs",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-hfss-saveas",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SaveAs > Parameters and Python Syntax"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-hfss-saveas",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SaveAs > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-hfss-saveas",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SaveAs > Parameters and Python Syntax"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-hfss-saveas",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SaveAs > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-hfss-saveas",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SaveAs > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.NewName.type",
+          "source_id": "aedt-25r2-hfss-saveas",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SaveAs > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameters.OverWriteOK.type",
+          "source_id": "aedt-25r2-hfss-saveas",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > SaveAs > Parameters and Python Syntax"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oProject.AnalyzeAll",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oProject.AnalyzeAll",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "design_scope": "HFSS"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-hfss-analyzeall",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/AnalyzeAllProjectmenu.htm",
+          "title": "HFSS Scripting Guide, AnalyzeAll",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-hfss-analyzeall",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > AnalyzeAll > Parameters and Python Syntax"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-hfss-analyzeall",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > AnalyzeAll > Parameters and Python Syntax"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-hfss-analyzeall",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > AnalyzeAll > Parameters and Python Syntax"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-hfss-analyzeall",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > AnalyzeAll > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-hfss-analyzeall",
+          "level": "documented",
+          "locator": "HFSS Scripting Guide > AnalyzeAll > Parameters and Python Syntax"
+        }
+      ],
+      "verification_status": "documented"
+    }
+  ],
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "aedt-25r2-title",
@@ -78,6 +792,78 @@
           "before": "solve",
           "after": "results",
           "source_id": "aedt-25r2-guide"
+        }
+      ]
+    },
+    {
+      "id": "aedt-25r2-hfss-design",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.aedt.hfss_design",
+      "sources": [
+        {
+          "source_id": "aedt-25r2-standalone-example",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/Mechanical/Subsystems/Mechanical%20Scripting/Content/StandaloneIronPythonandDesktopIronPython.htm",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Mechanical Scripting Guide > Standalone IronPython > Example Script",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "create",
+          "label_key": "workflow.aedt.hfss_create",
+          "source_id": "aedt-25r2-standalone-example",
+          "optional": false,
+          "commands": [
+            "aedt.25r2.oDesktop.NewProject"
+          ]
+        },
+        {
+          "id": "insert",
+          "label_key": "workflow.aedt.hfss_insert",
+          "source_id": "aedt-25r2-standalone-example",
+          "optional": false,
+          "commands": [
+            "aedt.25r2.oProject.InsertDesign"
+          ]
+        },
+        {
+          "id": "activate",
+          "label_key": "workflow.aedt.hfss_activate",
+          "source_id": "aedt-25r2-standalone-example",
+          "optional": false,
+          "commands": [
+            "aedt.25r2.oProject.SetActiveDesign"
+          ]
+        },
+        {
+          "id": "editor",
+          "label_key": "workflow.aedt.hfss_editor",
+          "source_id": "aedt-25r2-standalone-example",
+          "optional": false,
+          "commands": [
+            "aedt.25r2.oDesign.SetActiveEditor"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "create",
+          "after": "insert",
+          "source_id": "aedt-25r2-standalone-example"
+        },
+        {
+          "before": "insert",
+          "after": "activate",
+          "source_id": "aedt-25r2-standalone-example"
+        },
+        {
+          "before": "activate",
+          "after": "editor",
+          "source_id": "aedt-25r2-standalone-example"
         }
       ]
     }
