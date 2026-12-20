@@ -32,3 +32,12 @@ def test_numeric_material_properties():
     )
     assert not render_command(mp, {"Lab": "EX", "C0": 200, "C2": 1}).ready
     assert not render_command(mp, {"Lab": "INVALID", "C0": 200}).ready
+
+
+def test_numeric_element_type_options():
+    rows = {row["command_path"]: row for row in load_pack("mechanical-apdl", "25.2")["commands"]}
+    et = rows["ET"]
+    assert render_command(et, {"Ename": 185}).text == "ET,,185\n"
+    assert render_command(et, {"ITYPE": 1, "Ename": 185, "KOP2": 1}).text == "ET,1,185,,1\n"
+    assert not render_command(et, {"Ename": 0}).ready
+    assert not render_command(et, {"Ename": 185, "INOPR": 2}).ready

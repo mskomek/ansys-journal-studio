@@ -879,9 +879,10 @@
           "KOP5",
           "KOP6",
           "INOPR"
-        ]
+        ],
+        "input_policy": "Numeric element library numbers only. Element-specific KEYOPT validity is not checked. Ename 0 and full names are excluded."
       },
-      "parameter_status": "partial",
+      "parameter_status": "complete",
       "parameters": [
         {
           "name": "ITYPE",
@@ -893,20 +894,242 @@
           "source_ids": [
             "mapdl-25r2-et"
           ]
+        },
+        {
+          "name": "Ename",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-et"
+          ],
+          "constraints": {
+            "min": 1
+          }
+        },
+        {
+          "name": "KOP1",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-et"
+          ]
+        },
+        {
+          "name": "KOP2",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-et"
+          ]
+        },
+        {
+          "name": "KOP3",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-et"
+          ]
+        },
+        {
+          "name": "KOP4",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-et"
+          ]
+        },
+        {
+          "name": "KOP5",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-et"
+          ]
+        },
+        {
+          "name": "KOP6",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-et"
+          ]
+        },
+        {
+          "name": "INOPR",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-et"
+          ],
+          "choices": [
+            1
+          ]
         }
       ],
       "parameter_evidence": [
         {
           "field": "parameters.ITYPE.type",
           "source_id": "mapdl-25r2-et",
-          "locator": "Local element-type number"
+          "locator": "ET > ITYPE description"
+        },
+        {
+          "field": "parameters.ITYPE.omission",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > ITYPE defaults to current maximum plus one"
         },
         {
           "field": "parameters.ITYPE.default",
           "source_id": "mapdl-25r2-et",
-          "locator": "Current maximum plus one"
+          "locator": "ET > ITYPE defaults to current maximum plus one"
+        },
+        {
+          "field": "parameters.Ename.type",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > Ename description"
+        },
+        {
+          "field": "parameters.KOP1.type",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > KOP1 description"
+        },
+        {
+          "field": "parameters.KOP1.omission",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > Options specified as desired"
+        },
+        {
+          "field": "parameters.KOP2.type",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > KOP2 description"
+        },
+        {
+          "field": "parameters.KOP2.omission",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > Options specified as desired"
+        },
+        {
+          "field": "parameters.KOP3.type",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > KOP3 description"
+        },
+        {
+          "field": "parameters.KOP3.omission",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > Options specified as desired"
+        },
+        {
+          "field": "parameters.KOP4.type",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > KOP4 description"
+        },
+        {
+          "field": "parameters.KOP4.omission",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > Options specified as desired"
+        },
+        {
+          "field": "parameters.KOP5.type",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > KOP5 description"
+        },
+        {
+          "field": "parameters.KOP5.omission",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > Options specified as desired"
+        },
+        {
+          "field": "parameters.KOP6.type",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > KOP6 description"
+        },
+        {
+          "field": "parameters.KOP6.omission",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > Options specified as desired"
+        },
+        {
+          "field": "parameters.INOPR.type",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > INOPR description"
+        },
+        {
+          "field": "parameters.INOPR.omission",
+          "source_id": "mapdl-25r2-et",
+          "locator": "ET > Options specified as desired"
         }
-      ]
+      ],
+      "prompts": [
+        {
+          "id": "ITYPE",
+          "parameter": "ITYPE",
+          "next": "Ename"
+        },
+        {
+          "id": "Ename",
+          "parameter": "Ename",
+          "next": "KOP1"
+        },
+        {
+          "id": "KOP1",
+          "parameter": "KOP1",
+          "next": "KOP2"
+        },
+        {
+          "id": "KOP2",
+          "parameter": "KOP2",
+          "next": "KOP3"
+        },
+        {
+          "id": "KOP3",
+          "parameter": "KOP3",
+          "next": "KOP4"
+        },
+        {
+          "id": "KOP4",
+          "parameter": "KOP4",
+          "next": "KOP5"
+        },
+        {
+          "id": "KOP5",
+          "parameter": "KOP5",
+          "next": "KOP6"
+        },
+        {
+          "id": "KOP6",
+          "parameter": "KOP6",
+          "next": "INOPR"
+        },
+        {
+          "id": "INOPR",
+          "parameter": "INOPR"
+        }
+      ],
+      "prompt_start": "ITYPE",
+      "signature_locator": "ET syntax and field descriptions"
     },
     {
       "command_id": "mapdl.8ce86a6ae65d3692",
