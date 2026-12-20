@@ -294,5 +294,10 @@
   "workflow.mapdl.exit": "Exit solution",
   "workflow.mapdl.history": "Review time history (alternative)",
   "workflow.cfd-post.file_actions": "CFD-Post file input actions",
-  "workflow.cfd-post.file_input": "Load results or replay a session"
+  "workflow.cfd-post.file_input": "Load results or replay a session",
+  "workflow.cfx.pre_journal": "CFX-Pre journal example",
+  "workflow.cfx.pre_system": "Create CFX system",
+  "workflow.cfx.pre_mesh": "Import mesh",
+  "workflow.cfx.pre_inlet": "Define inlet boundary",
+  "workflow.cfx.pre_outlet": "Define outlet boundary"
 }

@@ -205,6 +205,77 @@
           "source_id": "cfx-25r2-guide"
         }
       ]
+    },
+    {
+      "id": "cfx-25r2-pre-journal-example",
+      "product_id": "cfx",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "CFX-Pre journal example",
+      "label_key": "workflow.cfx.pre_journal",
+      "sources": [
+        {
+          "source_id": "cfx-25r2-workbench-journal",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "5.5.5.1.1 Journal of an Operation That Uses CFX-Pre",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "system",
+          "label": "Create CFX system",
+          "label_key": "workflow.cfx.pre_system",
+          "source_id": "cfx-25r2-workbench-journal",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "mesh",
+          "label": "Import mesh",
+          "label_key": "workflow.cfx.pre_mesh",
+          "source_id": "cfx-25r2-workbench-journal",
+          "optional": false,
+          "commands": [
+            "cfx.25r2.gtmImport"
+          ]
+        },
+        {
+          "id": "inlet",
+          "label": "Define inlet boundary",
+          "label_key": "workflow.cfx.pre_inlet",
+          "source_id": "cfx-25r2-workbench-journal",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "outlet",
+          "label": "Define outlet boundary",
+          "label_key": "workflow.cfx.pre_outlet",
+          "source_id": "cfx-25r2-workbench-journal",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "system",
+          "after": "mesh",
+          "source_id": "cfx-25r2-workbench-journal"
+        },
+        {
+          "before": "mesh",
+          "after": "inlet",
+          "source_id": "cfx-25r2-workbench-journal"
+        },
+        {
+          "before": "inlet",
+          "after": "outlet",
+          "source_id": "cfx-25r2-workbench-journal"
+        }
+      ]
     }
   ]
 }

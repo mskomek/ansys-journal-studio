@@ -294,5 +294,10 @@
   "workflow.mapdl.exit": "Çözüm işlemcisinden çık",
   "workflow.mapdl.history": "Zaman geçmişini incele (alternatif)",
   "workflow.cfd-post.file_actions": "CFD-Post dosya giriş işlemleri",
-  "workflow.cfd-post.file_input": "Sonuç yükle veya oturumu yürüt"
+  "workflow.cfd-post.file_input": "Sonuç yükle veya oturumu yürüt",
+  "workflow.cfx.pre_journal": "CFX-Pre journal örneği",
+  "workflow.cfx.pre_system": "CFX sistemi oluştur",
+  "workflow.cfx.pre_mesh": "Ağı içe aktar",
+  "workflow.cfx.pre_inlet": "Giriş sınırını tanımla",
+  "workflow.cfx.pre_outlet": "Çıkış sınırını tanımla"
 }
