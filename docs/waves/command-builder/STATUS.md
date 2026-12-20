@@ -124,3 +124,8 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W06–W17 ve W20 `PARTIAL`. W18 uygulanan paketleme sözleşmesi kapsamında `PASS`. W19 `BLOCKED`, gerçek ANSYS `NOT_RUN`. İzinli yerel lisans ve kurulum doğrulanmadı.
 - 251 native Windows testi, Ruff, diff, çevrimdışı wheel kurulumu ve plugin export doğrulaması geçti. Audit `reports/command-builder/W20/AUDIT-20261220-r5.md`, kapsam `W17/coverage-20261220-r14.json`, araştırma dizini `W06/research-packet-index-v20.json`.
 - Tam kapsam `OFFLINE_EDITOR_NO-GO` ve `ANSYS_RUNTIME_NO-GO`. Sıradaki bağımsız işler W06/W09–W12 kaynak incelemesi ve resmî envanter karşılaştırmalarıdır. W19 izinli yerel kurulum ve lisans kanıtını bekliyor.
+
+### Belge bağlamı düzeltmesi
+
+- W04-C04/C05 Mechanical yeniden açma ve etkin belge ürün seçimini düzeltti. `f1c3c50` ve `0e4cb72` üzerinde 254 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin export kontrolleri geçti.
+- İkinci geçiş `reports/command-builder/W20/AUDIT-20261220-r6.md` içinde. Kapsam ve engeller r5 ile aynı.
