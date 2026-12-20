@@ -97,3 +97,28 @@ def test_reopen_aqwa_record(wx_session, tmp_path):
     finally:
         frame.Close()
         wx_session.Yield()
+
+
+@pytest.mark.parametrize("reopen", [False, True])
+def test_mechanical_insertion_uses_detected_dialect(wx_session, tmp_path, reopen):
+    record = next(row for row in load_pack("mechanical", "25.2")["commands"]
+                  if row["command_path"] == "Model.Mesh.GenerateMesh")
+    frame = AnsysFrame()
+    try:
+        if reopen:
+            path = tmp_path / "mechanical.py"
+            path.write_text("Model.AddStaticStructuralAnalysis()\n", encoding="utf-8")
+            frame.open_file(path)
+            editor = frame._active_editor()
+            editor.GotoPos(editor.GetTextLength())
+        else:
+            editor = frame.new_document(dialect_override="mechanical")
+        assert editor.dialect == "mechanical-python"
+        frame._insert_command(record, edit=False)
+        assert editor.GetText().endswith("Model.Mesh.GenerateMesh()\n")
+        editor.Undo()
+        assert "GenerateMesh" not in editor.GetText()
+        editor.SetSavePoint()
+    finally:
+        frame.Close()
+        wx_session.Yield()

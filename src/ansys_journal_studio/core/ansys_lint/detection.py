@@ -28,6 +28,12 @@ _ICEM_RE = re.compile(r"\bic_[a-z_]+\s*\(")
 _CCL_HEADER_RE = re.compile(r"^\S[^\n:=]{0,60}:", re.MULTILINE)
 _AEDT_RE = re.compile(r"\bo(Desktop|Project|Design|Editor)\b")
 _MECH_RE = re.compile(r"\bExtAPI\b|\bDataModel\.|\bQuantity\(")
+_MECH_MODEL_RE = re.compile(
+    r"^\s*(?:[A-Za-z_]\w*\s*=\s*)?Model\.(?:Mesh\.GenerateMesh|AddStaticStructuralAnalysis|"
+    r"AddNamedSelection|Analyses\[0\]\.(?:AddFixedSupport|AddForce|Solve|"
+    r"Solution\.(?:AddDirectionalDeformation|AddTotalDeformation|AddForceReaction|"
+    r"AddEquivalentStress|EvaluateAllResults)))\s*\(", re.MULTILINE,
+)
 
 
 @dataclass(frozen=True)
@@ -180,6 +186,9 @@ def detect(file_name: str, text: str, launch_command: str = "") -> DetectionOutc
     if _MECH_RE.search(signature_text):
         mech_base += 0.52 if lowered_name.endswith(".py") else 0.3
         mech_evidence.append("ExtAPI/DataModel signatures")
+    if lowered_name.endswith(".py") and _MECH_MODEL_RE.search(signature_text):
+        mech_base = max(mech_base, 0.75)
+        mech_evidence.append("documented Mechanical Model calls")
 
     aedt_base = 0.05
     aedt_evidence: list[str] = []

@@ -21,6 +21,7 @@ from .command_pane import CommandBrowserPane
 from .details import RuleDetailsPane
 from .diagnostics import DiagnosticsPane
 from .editor import JournalEditor
+from .document_dialects import canonical_dialect
 from .preferences import read_preferences, write_preferences
 from .project_tree import ProjectTree
 from .reports import allowed_documentation_url
@@ -267,7 +268,7 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         current_text = editor.GetText() if editor else ""
         override = self.dialect_choice.GetValue()
         options = LintOptions(target_version=self.version_choice.GetValue(),
-                              dialect_override=None if override == i18n.text("choice.auto") else override)
+                              dialect_override=None if override == i18n.text("choice.auto") else canonical_dialect(override))
         command_checks = self._command_checks
         command_mode = self.command_pane._mode or "all"
         self.SetStatusText(i18n.text("status.linting"), 0)

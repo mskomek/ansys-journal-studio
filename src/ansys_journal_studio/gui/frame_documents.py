@@ -7,6 +7,7 @@ import wx
 from ansys_journal_studio.core.ansys_lint.detection import detect
 from . import i18n
 from .editor import JournalEditor
+from .document_dialects import canonical_dialect
 
 
 class FrameDocumentsMixin:
@@ -20,8 +21,9 @@ class FrameDocumentsMixin:
                            self.product_choice.GetValue(), "")
         if dialect_override:
             dialect = dialect_override
+        dialect = canonical_dialect(dialect)
         extensions = {"fluent": ".jou", "mapdl": ".inp", "ccl": ".ccl",
-                      "workbench": ".wbjn", "mechanical": ".py", "spaceclaim": ".py",
+                      "workbench": ".wbjn", "mechanical-python": ".py", "spaceclaim-python": ".py",
                       "sysc-python": ".py", "aedt-python": ".py", "aqwa-input": ".txt", "cfd-post-session": ".cse",
                       "cfx-pre-session": ".pre"}
         filename = name or f"Untitled-{self._document_sequence}{extensions.get(dialect, '.txt')}"

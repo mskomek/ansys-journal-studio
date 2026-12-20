@@ -86,7 +86,9 @@ class JournalEditor(stc.StyledTextCtrl):
 
     def configure_language(self, file_name: str, dialect: str = ""):
         suffix = file_name.lower().rsplit(".", 1)[-1] if "." in file_name else ""
-        if suffix in {"py", "wbjn"} or dialect in {"mechanical", "spaceclaim", "sysc"}:
+        if suffix in {"py", "wbjn"} or dialect in {
+            "mechanical", "spaceclaim", "sysc", "mechanical-python", "spaceclaim-python", "sysc-python"
+        }:
             lexer, words = stc.STC_LEX_PYTHON, "from import def class if else for while return True False None"
             styles = {"comment": (stc.STC_P_COMMENTLINE, stc.STC_P_COMMENTBLOCK),
                       "keyword": (stc.STC_P_WORD,), "string": (stc.STC_P_STRING, stc.STC_P_STRINGEOL),

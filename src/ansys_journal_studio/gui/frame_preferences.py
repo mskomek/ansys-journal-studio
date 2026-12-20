@@ -103,8 +103,8 @@ class FramePreferencesMixin:
     def _update_context(self, editor):
         if editor and hasattr(self, "product_choice"):
             product = {"fluent": "fluent", "mapdl": "mechanical-apdl", "ccl": "cfx",
-                       "workbench": "workbench", "mechanical": "mechanical",
-                       "spaceclaim": "spaceclaim"}.get(editor.dialect)
+                       "workbench": "workbench", "mechanical": "mechanical", "mechanical-python": "mechanical",
+                       "spaceclaim": "spaceclaim", "spaceclaim-python": "spaceclaim"}.get(editor.dialect)
             label = next((label for label, ident in PRODUCTS.items() if ident == product), None)
             if label:
                 self.product_choice.SetStringSelection(label)
