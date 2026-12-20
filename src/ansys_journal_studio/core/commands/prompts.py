@@ -57,6 +57,13 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
             values.append((parameter, None, False))
             cursor = node.get("next")
             continue
+        elif (command["language"] == "icem-tcl" and not parameter["required"]
+              and has_evidence(command, f"parameters.{name}.omission") and not node.get("branches")):
+            provenance[name] = "omitted"
+            gap = gap or name in contiguous
+            values.append((parameter, None, False))
+            cursor = node.get("next")
+            continue
         elif (command["language"] == "system-coupling" and not parameter["required"]
               and has_evidence(command, f"parameters.{name}.omission")
               and not node.get("branches")):

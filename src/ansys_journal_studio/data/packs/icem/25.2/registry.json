@@ -49,13 +49,24 @@
       "prompt_start": "name",
       "workflows": [],
       "extensions": {
-        "call_style": "positional"
+        "call_style": "positional",
+        "contiguous_fields": [
+          "do_update"
+        ]
       },
       "sources": [
         {
           "source_id": "icem-25r2-geometry",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_extcommands_geomfn.html",
           "title": "ICEM CFD Programmer\u2019s Guide, Geometry Functions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "icem-25r2-conventions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_convention.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Conventions",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
@@ -109,6 +120,18 @@
           "source_id": "icem-25r2-geometry",
           "level": "documented",
           "locator": "Geometry Functions, ic_geo_new_family"
+        },
+        {
+          "field": "extensions.contiguous_fields",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.do_update.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
         }
       ],
       "verification_status": "documented"
@@ -202,13 +225,24 @@
       "prompt_start": "family",
       "workflows": [],
       "extensions": {
-        "call_style": "positional"
+        "call_style": "positional",
+        "contiguous_fields": [
+          "in_lcs"
+        ]
       },
       "sources": [
         {
           "source_id": "icem-25r2-geometry",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_extcommands_geomfn.html",
           "title": "ICEM CFD Programmer\u2019s Guide, Geometry Functions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "icem-25r2-conventions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_convention.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Conventions",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
@@ -274,6 +308,616 @@
           "source_id": "icem-25r2-geometry",
           "level": "documented",
           "locator": "Geometry Functions, ic_geo_cre_pnt"
+        },
+        {
+          "field": "extensions.contiguous_fields",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.in_lcs.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "icem.25r2.ic_load_tetin",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "icem-tcl",
+      "command_path": "ic_load_tetin",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filenames",
+          "type": "list",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ],
+          "constraints": {
+            "item_type": "path",
+            "min_length": 1
+          }
+        },
+        {
+          "name": "tri_tolerance",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "keep_model_params",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "blanks",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "quiet",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filenames",
+          "parameter": "filenames",
+          "next": "tri_tolerance"
+        },
+        {
+          "id": "tri_tolerance",
+          "parameter": "tri_tolerance",
+          "next": "keep_model_params"
+        },
+        {
+          "id": "keep_model_params",
+          "parameter": "keep_model_params",
+          "next": "blanks"
+        },
+        {
+          "id": "blanks",
+          "parameter": "blanks",
+          "next": "quiet"
+        },
+        {
+          "id": "quiet",
+          "parameter": "quiet"
+        }
+      ],
+      "prompt_start": "filenames",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "contiguous_fields": [
+          "tri_tolerance",
+          "keep_model_params",
+          "blanks",
+          "quiet"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "icem-25r2-geometry",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_extcommands_geomfn.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Geometry Functions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "icem-25r2-conventions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_convention.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Conventions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "kind",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "prompts",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.filenames.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.tri_tolerance.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.tri_tolerance.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.keep_model_params.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.keep_model_params.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.blanks.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.blanks.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.quiet.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "parameters.quiet.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_load_tetin"
+        },
+        {
+          "field": "extensions.contiguous_fields",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.tri_tolerance.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.keep_model_params.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.blanks.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.quiet.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "icem.25r2.ic_save_tetin",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "icem-tcl",
+      "command_path": "ic_save_tetin",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "file",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "only_visible",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "v4",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "only_fams",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "only_ents",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "v10",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "quiet",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        },
+        {
+          "name": "clear_undo",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "icem-25r2-geometry"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "file",
+          "parameter": "file",
+          "next": "only_visible"
+        },
+        {
+          "id": "only_visible",
+          "parameter": "only_visible",
+          "next": "v4"
+        },
+        {
+          "id": "v4",
+          "parameter": "v4",
+          "next": "only_fams"
+        },
+        {
+          "id": "only_fams",
+          "parameter": "only_fams",
+          "next": "only_ents"
+        },
+        {
+          "id": "only_ents",
+          "parameter": "only_ents",
+          "next": "v10"
+        },
+        {
+          "id": "v10",
+          "parameter": "v10",
+          "next": "quiet"
+        },
+        {
+          "id": "quiet",
+          "parameter": "quiet",
+          "next": "clear_undo"
+        },
+        {
+          "id": "clear_undo",
+          "parameter": "clear_undo"
+        }
+      ],
+      "prompt_start": "file",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "contiguous_fields": [
+          "only_visible",
+          "v4",
+          "only_fams",
+          "only_ents",
+          "v10",
+          "quiet",
+          "clear_undo"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "icem-25r2-geometry",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_extcommands_geomfn.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Geometry Functions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "icem-25r2-conventions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_convention.html",
+          "title": "ICEM CFD Programmer\u2019s Guide, Conventions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "kind",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "prompts",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.file.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.only_visible.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.only_visible.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.v4.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.v4.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.only_fams.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.only_fams.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.only_ents.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.only_ents.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.v10.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.v10.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.quiet.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.quiet.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.clear_undo.type",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "parameters.clear_undo.default",
+          "source_id": "icem-25r2-geometry",
+          "level": "documented",
+          "locator": "Geometry Functions, ic_save_tetin"
+        },
+        {
+          "field": "extensions.contiguous_fields",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.only_visible.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.v4.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.only_fams.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.only_ents.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.v10.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.quiet.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
+        },
+        {
+          "field": "parameters.clear_undo.omission",
+          "source_id": "icem-25r2-conventions",
+          "level": "documented",
+          "locator": "Conventions, default arguments in brackets"
         }
       ],
       "verification_status": "documented"
