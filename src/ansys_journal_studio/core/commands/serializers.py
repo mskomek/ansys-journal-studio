@@ -98,6 +98,14 @@ def serialize(language, path, prompts, extensions, has_evidence):
     if language == "python":
         if not all(part.isidentifier() and not keyword.iskeyword(part) for part in path.split(".")):
             raise ValueError("invalid Python callable")
+        if extensions.get("call_style") == "keyword":
+            fields = []
+            for parameter, value, _ in prompts:
+                name = parameter["name"]
+                if not name.isidentifier() or keyword.iskeyword(name):
+                    raise ValueError("invalid Python argument name")
+                fields.append(f"{name}={python_value(parameter['type'], value)}")
+            return f"{path}({', '.join(fields)})\n"
         fields = [python_value(p["type"], v) for p, v, _ in prompts]
         return f"{path}({', '.join(fields)})\n"
     if language == "system-coupling":

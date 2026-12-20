@@ -37,6 +37,13 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
             provenance[name] = "omitted"
             cursor = node.get("next")
             continue
+        elif (command["language"] == "python"
+              and command.get("extensions", {}).get("call_style") == "keyword"
+              and not parameter["required"] and not node.get("branches")
+              and has_evidence(command, f"parameters.{name}.omission")):
+            provenance[name] = "omitted"
+            cursor = node.get("next")
+            continue
         else:
             default = parameter["default"]
             if default["kind"] != "literal" or not has_evidence(

@@ -43,11 +43,11 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
         or not has_evidence(command, "extensions.call_style")
     ):
         return RenderResult(errors=("System Coupling keyword syntax is not documented",))
-    if language in ("python", "scheme") and (
-        extensions.get("call_style") != "positional"
-        or not has_evidence(command, "extensions.call_style")
-    ):
-        return RenderResult(errors=("positional call syntax is not documented",))
+    if language in ("python", "scheme"):
+        styles = {"positional", "keyword"} if language == "python" else {"positional"}
+        if (extensions.get("call_style") not in styles
+                or not has_evidence(command, "extensions.call_style")):
+            return RenderResult(errors=("call syntax is not documented",))
     names = {item["name"] for item in command["parameters"]}
     prompted = {item["parameter"] for item in command.get("prompts", [])}
     if names != prompted:

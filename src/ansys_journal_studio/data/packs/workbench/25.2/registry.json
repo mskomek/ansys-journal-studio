@@ -1,7 +1,214 @@
 {
   "schema_version": 2,
-  "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "commands": [
+    {
+      "command_id": "workbench.25r2.GetTemplate",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "GetTemplate",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "TemplateName",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "workbench-25r2-project-commands"
+          ]
+        },
+        {
+          "name": "Solver",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "workbench-25r2-project-commands"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "TemplateName",
+          "parameter": "TemplateName",
+          "next": "Solver"
+        },
+        {
+          "id": "Solver",
+          "parameter": "Solver"
+        }
+      ],
+      "prompt_start": "TemplateName",
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "workbench-25r2-project-commands",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_js/Namespace15.html",
+          "title": "Workbench Scripting Guide, Project namespaced commands",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        },
+        {
+          "field": "kind",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        },
+        {
+          "field": "prompts",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        },
+        {
+          "field": "parameters.TemplateName.type",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        },
+        {
+          "field": "parameters.TemplateName.default",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        },
+        {
+          "field": "parameters.Solver.type",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        },
+        {
+          "field": "parameters.Solver.omission",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetTemplate: required and optional arguments"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "workbench.25r2.GetSystem",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "GetSystem",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "Name",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "workbench-25r2-project-commands"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Name",
+          "parameter": "Name"
+        }
+      ],
+      "prompt_start": "Name",
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "workbench-25r2-project-commands",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_js/Namespace15.html",
+          "title": "Workbench Scripting Guide, Project namespaced commands",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetSystem: required and optional arguments"
+        },
+        {
+          "field": "kind",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetSystem: required and optional arguments"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetSystem: required and optional arguments"
+        },
+        {
+          "field": "prompts",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetSystem: required and optional arguments"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetSystem: required and optional arguments"
+        },
+        {
+          "field": "parameters.Name.type",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetSystem: required and optional arguments"
+        },
+        {
+          "field": "parameters.Name.default",
+          "source_id": "workbench-25r2-project-commands",
+          "level": "documented",
+          "locator": "Project > GetSystem: required and optional arguments"
+        }
+      ],
+      "verification_status": "documented"
+    }
+  ],
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "workbench-25r2-guide",
