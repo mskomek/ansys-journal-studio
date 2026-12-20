@@ -21,3 +21,9 @@ Five legacy-only paths remain outside the scoped dictionary. Aliases and process
 **PARTIAL**. W09-C20 promotes MSHAPE and adds source-backed partial
 defaults for BF, BFE and LESIZE plus ESIZE field types. The full signatures
 of those four commands remain open. See `AUDIT-20261220-mesh-load.md`.
+## 2026-12-20 — Dictionary syntax inventory
+
+W09-C22 indexed the versioned dictionary's linked syntax lines. The
+1,346 parsed lines and 24 unsupported forms remain distinct. Field names
+are read-only until their types, defaults and context are reviewed.
+See `AUDIT-20261220-notation.md`.
