@@ -152,3 +152,18 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Tam kapsam `OFFLINE_EDITOR_NO-GO` ve
   `ANSYS_RUNTIME_NO-GO`. Sıradaki bağımsız işler diğer kaynaklı imzalar ve
   ürün envanter karşılaştırmalarıdır.
+
+## Güncel durum · 2026-12-20 CFD-Post geçişi
+
+- W11-C05/C06, belgelenmiş `>print` ve `>chart` biçimlerini ekledi. W11-C07
+  dört kısmi komutu ve aranabilir kaynak alanlarını kaydetti. Eksik imzalar
+  render edilmiyor. W11-C08 kaynak ve sınır denetimini kaydetti.
+- 6.304 kayıt, 65 tam imza, 40 varsayılanlı render, 4 kısmi satır içi örnek ve
+  6.219 çözümlenmemiş kayıt var. 29 akışın 17'si kılavuz başvurusu. 200 araştırma
+  paketi açık. Kapsam `W17/coverage-20261220-r17.json` içinde.
+- 265 Windows testi, Ruff, diff, çevrimdışı wheel kurulumu ve plugin export
+  doğrulaması geçti. Denetim `reports/command-builder/W20/AUDIT-20261220-r9.md`.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşme kapsamında `PASS`, W19
+  `BLOCKED`. Gerçek ANSYS `NOT_RUN`. `OFFLINE_EDITOR_NO-GO` ve
+  `ANSYS_RUNTIME_NO-GO` sürüyor. Sıradaki bağımsız işler kaynaklı imzalar ve
+  ürün envanter karşılaştırmalarıdır.
