@@ -7,9 +7,6 @@ from ansys_journal_studio.core.commands.render import render_command
 def test_geometry_reference_fields_and_partial_signature():
     rows = {row["command_path"]: row for row in load_pack("mechanical-apdl", "25.2")["commands"]}
     expected = {
-        "K": ["NPT", "X", "Y", "Z"],
-        "L": ["P1", "P2", "NDIV", "SPACE", "XV1", "YV1", "ZV1", "XV2", "YV2", "ZV2"],
-        "A": [f"P{i}" for i in range(1, 19)],
         "AL": [f"L{i}" for i in range(1, 11)],
         "LSTR": ["P1", "P2"],
     }

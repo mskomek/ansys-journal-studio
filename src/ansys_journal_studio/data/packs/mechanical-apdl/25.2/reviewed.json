@@ -608,6 +608,14 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_BFE.html",
       "accessed_utc": "2026-12-20",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-e",
+      "release": "25.2",
+      "title": "E Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_E.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -906,7 +914,8 @@
       "kind": "executable",
       "mode_scope": "unknown",
       "source_id": "mapdl-25r2-n",
-      "locator": "N syntax and parameter descriptions",
+      "locator": "N syntax and field descriptions",
+      "signature_locator": "N syntax and argument descriptions",
       "extensions": {
         "signature_fields": [
           "NODE",
@@ -916,9 +925,10 @@
           "THXY",
           "THYZ",
           "THZX"
-        ]
+        ],
+        "input_policy": "Numeric coordinates and explicit inputs where defaults are undocumented; GUI picking excluded."
       },
-      "parameter_status": "partial",
+      "parameter_status": "complete",
       "parameters": [
         {
           "name": "NODE",
@@ -930,18 +940,156 @@
           "source_ids": [
             "mapdl-25r2-n"
           ]
+        },
+        {
+          "name": "X",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-n"
+          ]
+        },
+        {
+          "name": "Y",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-n"
+          ]
+        },
+        {
+          "name": "Z",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-n"
+          ]
+        },
+        {
+          "name": "THXY",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-n"
+          ]
+        },
+        {
+          "name": "THYZ",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-n"
+          ]
+        },
+        {
+          "name": "THZX",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-n"
+          ]
         }
       ],
+      "prompts": [
+        {
+          "id": "NODE",
+          "parameter": "NODE",
+          "next": "X"
+        },
+        {
+          "id": "X",
+          "parameter": "X",
+          "next": "Y"
+        },
+        {
+          "id": "Y",
+          "parameter": "Y",
+          "next": "Z"
+        },
+        {
+          "id": "Z",
+          "parameter": "Z",
+          "next": "THXY"
+        },
+        {
+          "id": "THXY",
+          "parameter": "THXY",
+          "next": "THYZ"
+        },
+        {
+          "id": "THYZ",
+          "parameter": "THYZ",
+          "next": "THZX"
+        },
+        {
+          "id": "THZX",
+          "parameter": "THZX"
+        }
+      ],
+      "prompt_start": "NODE",
       "parameter_evidence": [
         {
           "field": "parameters.NODE.type",
           "source_id": "mapdl-25r2-n",
-          "locator": "Node number"
+          "locator": "N > NODE description"
+        },
+        {
+          "field": "parameters.NODE.omission",
+          "source_id": "mapdl-25r2-n",
+          "locator": "N > Maximum used node number plus one"
         },
         {
           "field": "parameters.NODE.default",
           "source_id": "mapdl-25r2-n",
-          "locator": "Maximum node number used plus one"
+          "locator": "N > Maximum used node number plus one"
+        },
+        {
+          "field": "parameters.X.type",
+          "source_id": "mapdl-25r2-n",
+          "locator": "N > X description"
+        },
+        {
+          "field": "parameters.Y.type",
+          "source_id": "mapdl-25r2-n",
+          "locator": "N > Y description"
+        },
+        {
+          "field": "parameters.Z.type",
+          "source_id": "mapdl-25r2-n",
+          "locator": "N > Z description"
+        },
+        {
+          "field": "parameters.THXY.type",
+          "source_id": "mapdl-25r2-n",
+          "locator": "N > THXY description"
+        },
+        {
+          "field": "parameters.THYZ.type",
+          "source_id": "mapdl-25r2-n",
+          "locator": "N > THYZ description"
+        },
+        {
+          "field": "parameters.THZX.type",
+          "source_id": "mapdl-25r2-n",
+          "locator": "N > THZX description"
         }
       ]
     },
@@ -1847,15 +1995,108 @@
       "kind": "executable",
       "mode_scope": "unknown",
       "source_id": "mapdl-25r2-k",
-      "locator": "K syntax and parameter descriptions",
+      "locator": "K syntax and field descriptions",
+      "signature_locator": "K syntax and argument descriptions",
       "extensions": {
         "signature_fields": [
           "NPT",
           "X",
           "Y",
           "Z"
-        ]
-      }
+        ],
+        "input_policy": "Numeric coordinates and explicit inputs where defaults are undocumented; GUI picking excluded."
+      },
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "NPT",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-k"
+          ]
+        },
+        {
+          "name": "X",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-k"
+          ]
+        },
+        {
+          "name": "Y",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-k"
+          ]
+        },
+        {
+          "name": "Z",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-k"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "NPT",
+          "parameter": "NPT",
+          "next": "X"
+        },
+        {
+          "id": "X",
+          "parameter": "X",
+          "next": "Y"
+        },
+        {
+          "id": "Y",
+          "parameter": "Y",
+          "next": "Z"
+        },
+        {
+          "id": "Z",
+          "parameter": "Z"
+        }
+      ],
+      "prompt_start": "NPT",
+      "parameter_evidence": [
+        {
+          "field": "parameters.NPT.type",
+          "source_id": "mapdl-25r2-k",
+          "locator": "K > NPT description"
+        },
+        {
+          "field": "parameters.X.type",
+          "source_id": "mapdl-25r2-k",
+          "locator": "K > X description"
+        },
+        {
+          "field": "parameters.Y.type",
+          "source_id": "mapdl-25r2-k",
+          "locator": "K > Y description"
+        },
+        {
+          "field": "parameters.Z.type",
+          "source_id": "mapdl-25r2-k",
+          "locator": "K > Z description"
+        }
+      ]
     },
     {
       "command_id": "mapdl.72dfcfb0c470ac25",
@@ -1863,7 +2104,8 @@
       "kind": "executable",
       "mode_scope": "unknown",
       "source_id": "mapdl-25r2-l",
-      "locator": "L syntax and parameter descriptions",
+      "locator": "L syntax and field descriptions",
+      "signature_locator": "L syntax and argument descriptions",
       "extensions": {
         "signature_fields": [
           "P1",
@@ -1876,8 +2118,296 @@
           "XV2",
           "YV2",
           "ZV2"
-        ]
-      }
+        ],
+        "input_policy": "Numeric coordinates and explicit inputs where defaults are undocumented; GUI picking excluded."
+      },
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "P1",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "P2",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "NDIV",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "SPACE",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "XV1",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "YV1",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "ZV1",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "XV2",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "YV2",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        },
+        {
+          "name": "ZV2",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-l"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "P1",
+          "parameter": "P1",
+          "next": "P2"
+        },
+        {
+          "id": "P2",
+          "parameter": "P2",
+          "next": "NDIV"
+        },
+        {
+          "id": "NDIV",
+          "parameter": "NDIV",
+          "next": "SPACE"
+        },
+        {
+          "id": "SPACE",
+          "parameter": "SPACE",
+          "next": "XV1"
+        },
+        {
+          "id": "XV1",
+          "parameter": "XV1",
+          "next": "YV1"
+        },
+        {
+          "id": "YV1",
+          "parameter": "YV1",
+          "next": "ZV1"
+        },
+        {
+          "id": "ZV1",
+          "parameter": "ZV1",
+          "next": "XV2"
+        },
+        {
+          "id": "XV2",
+          "parameter": "XV2",
+          "next": "YV2"
+        },
+        {
+          "id": "YV2",
+          "parameter": "YV2",
+          "next": "ZV2"
+        },
+        {
+          "id": "ZV2",
+          "parameter": "ZV2"
+        }
+      ],
+      "prompt_start": "P1",
+      "parameter_evidence": [
+        {
+          "field": "parameters.P1.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > P1 description"
+        },
+        {
+          "field": "parameters.P2.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > P2 description"
+        },
+        {
+          "field": "parameters.NDIV.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > NDIV description"
+        },
+        {
+          "field": "parameters.NDIV.omission",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.SPACE.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > SPACE description"
+        },
+        {
+          "field": "parameters.SPACE.omission",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.XV1.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > XV1 description"
+        },
+        {
+          "field": "parameters.XV1.omission",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.XV1.default",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.YV1.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > YV1 description"
+        },
+        {
+          "field": "parameters.YV1.omission",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.YV1.default",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.ZV1.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > ZV1 description"
+        },
+        {
+          "field": "parameters.ZV1.omission",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.ZV1.default",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.XV2.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > XV2 description"
+        },
+        {
+          "field": "parameters.XV2.omission",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.XV2.default",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.YV2.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > YV2 description"
+        },
+        {
+          "field": "parameters.YV2.omission",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.YV2.default",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.ZV2.type",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > ZV2 description"
+        },
+        {
+          "field": "parameters.ZV2.omission",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        },
+        {
+          "field": "parameters.ZV2.default",
+          "source_id": "mapdl-25r2-l",
+          "locator": "L > Automatically calculated straight line when end slopes are omitted"
+        }
+      ]
     },
     {
       "command_id": "mapdl.559aead08264d579",
@@ -1885,7 +2415,8 @@
       "kind": "executable",
       "mode_scope": "unknown",
       "source_id": "mapdl-25r2-a",
-      "locator": "A syntax and parameter descriptions",
+      "locator": "A syntax and field descriptions",
+      "signature_locator": "A syntax and argument descriptions",
       "extensions": {
         "signature_fields": [
           "P1",
@@ -1906,8 +2437,489 @@
           "P16",
           "P17",
           "P18"
+        ],
+        "input_policy": "Numeric coordinates and explicit inputs where defaults are undocumented; GUI picking excluded.",
+        "contiguous_fields": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P18"
         ]
-      }
+      },
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "P1",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P2",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P3",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P4",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P5",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P6",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P7",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P8",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P9",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P10",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P11",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P12",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P13",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P14",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P15",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P16",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P17",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        },
+        {
+          "name": "P18",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-a"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "P1",
+          "parameter": "P1",
+          "next": "P2"
+        },
+        {
+          "id": "P2",
+          "parameter": "P2",
+          "next": "P3"
+        },
+        {
+          "id": "P3",
+          "parameter": "P3",
+          "next": "P4"
+        },
+        {
+          "id": "P4",
+          "parameter": "P4",
+          "next": "P5"
+        },
+        {
+          "id": "P5",
+          "parameter": "P5",
+          "next": "P6"
+        },
+        {
+          "id": "P6",
+          "parameter": "P6",
+          "next": "P7"
+        },
+        {
+          "id": "P7",
+          "parameter": "P7",
+          "next": "P8"
+        },
+        {
+          "id": "P8",
+          "parameter": "P8",
+          "next": "P9"
+        },
+        {
+          "id": "P9",
+          "parameter": "P9",
+          "next": "P10"
+        },
+        {
+          "id": "P10",
+          "parameter": "P10",
+          "next": "P11"
+        },
+        {
+          "id": "P11",
+          "parameter": "P11",
+          "next": "P12"
+        },
+        {
+          "id": "P12",
+          "parameter": "P12",
+          "next": "P13"
+        },
+        {
+          "id": "P13",
+          "parameter": "P13",
+          "next": "P14"
+        },
+        {
+          "id": "P14",
+          "parameter": "P14",
+          "next": "P15"
+        },
+        {
+          "id": "P15",
+          "parameter": "P15",
+          "next": "P16"
+        },
+        {
+          "id": "P16",
+          "parameter": "P16",
+          "next": "P17"
+        },
+        {
+          "id": "P17",
+          "parameter": "P17",
+          "next": "P18"
+        },
+        {
+          "id": "P18",
+          "parameter": "P18"
+        }
+      ],
+      "prompt_start": "P1",
+      "parameter_evidence": [
+        {
+          "field": "parameters.P1.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P1 description"
+        },
+        {
+          "field": "parameters.P2.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P2 description"
+        },
+        {
+          "field": "parameters.P3.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P3 description"
+        },
+        {
+          "field": "parameters.P4.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P4 description"
+        },
+        {
+          "field": "parameters.P4.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P5.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P5 description"
+        },
+        {
+          "field": "parameters.P5.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P6.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P6 description"
+        },
+        {
+          "field": "parameters.P6.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P7.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P7 description"
+        },
+        {
+          "field": "parameters.P7.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P8.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P8 description"
+        },
+        {
+          "field": "parameters.P8.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P9.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P9 description"
+        },
+        {
+          "field": "parameters.P9.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P10.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P10 description"
+        },
+        {
+          "field": "parameters.P10.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P11.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P11 description"
+        },
+        {
+          "field": "parameters.P11.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P12.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P12 description"
+        },
+        {
+          "field": "parameters.P12.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P13.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P13 description"
+        },
+        {
+          "field": "parameters.P13.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P14.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P14 description"
+        },
+        {
+          "field": "parameters.P14.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P15.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P15 description"
+        },
+        {
+          "field": "parameters.P15.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P16.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P16 description"
+        },
+        {
+          "field": "parameters.P16.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P17.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P17 description"
+        },
+        {
+          "field": "parameters.P17.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P18.type",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > P18 description"
+        },
+        {
+          "field": "parameters.P18.omission",
+          "source_id": "mapdl-25r2-a",
+          "locator": "A > documented optional positional field or variable-length list"
+        }
+      ]
     },
     {
       "command_id": "mapdl.b7aea05ac84d296a",
@@ -3824,6 +4836,248 @@
           "VAL4"
         ]
       }
+    },
+    {
+      "command_id": "mapdl.a9f51566bd6705f7",
+      "command_path": "E",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-e",
+      "locator": "E syntax and field descriptions",
+      "signature_locator": "E syntax and argument descriptions",
+      "extensions": {
+        "signature_fields": [
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P"
+        ],
+        "input_policy": "Numeric coordinates and explicit inputs where defaults are undocumented; GUI picking excluded.",
+        "contiguous_fields": [
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P"
+        ]
+      },
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "I",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-e"
+          ]
+        },
+        {
+          "name": "J",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-e"
+          ]
+        },
+        {
+          "name": "K",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-e"
+          ]
+        },
+        {
+          "name": "L",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-e"
+          ]
+        },
+        {
+          "name": "M",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-e"
+          ]
+        },
+        {
+          "name": "N",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-e"
+          ]
+        },
+        {
+          "name": "O",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-e"
+          ]
+        },
+        {
+          "name": "P",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-e"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "I",
+          "parameter": "I",
+          "next": "J"
+        },
+        {
+          "id": "J",
+          "parameter": "J",
+          "next": "K"
+        },
+        {
+          "id": "K",
+          "parameter": "K",
+          "next": "L"
+        },
+        {
+          "id": "L",
+          "parameter": "L",
+          "next": "M"
+        },
+        {
+          "id": "M",
+          "parameter": "M",
+          "next": "N"
+        },
+        {
+          "id": "N",
+          "parameter": "N",
+          "next": "O"
+        },
+        {
+          "id": "O",
+          "parameter": "O",
+          "next": "P"
+        },
+        {
+          "id": "P",
+          "parameter": "P"
+        }
+      ],
+      "prompt_start": "I",
+      "parameter_evidence": [
+        {
+          "field": "parameters.I.type",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > I description"
+        },
+        {
+          "field": "parameters.J.type",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > J description"
+        },
+        {
+          "field": "parameters.J.omission",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.K.type",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > K description"
+        },
+        {
+          "field": "parameters.K.omission",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.L.type",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > L description"
+        },
+        {
+          "field": "parameters.L.omission",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.M.type",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > M description"
+        },
+        {
+          "field": "parameters.M.omission",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.N.type",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > N description"
+        },
+        {
+          "field": "parameters.N.omission",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.O.type",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > O description"
+        },
+        {
+          "field": "parameters.O.omission",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > documented optional positional field or variable-length list"
+        },
+        {
+          "field": "parameters.P.type",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > P description"
+        },
+        {
+          "field": "parameters.P.omission",
+          "source_id": "mapdl-25r2-e",
+          "locator": "E > documented optional positional field or variable-length list"
+        }
+      ]
     }
   ],
   "workflow_packs": [

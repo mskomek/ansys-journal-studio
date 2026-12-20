@@ -15,6 +15,10 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
     nodes = {item["id"]: item for item in command.get("prompts", [])}
     errors = [f"unknown parameter: {name}" for name in supplied if name not in parameters]
     values, provenance = [], {}
+    contiguous = command.get("extensions", {}).get("contiguous_fields", [])
+    gap = False
+    if contiguous and not has_evidence(command, "extensions.contiguous_fields"):
+        return [], {}, ["contiguous field order is not documented"]
     cursor = command.get("prompt_start")
     while cursor and not errors:
         node = nodes[cursor]
@@ -39,11 +43,13 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
         elif name in supplied:
             value, origin = supplied[name], "user"
         elif (command["language"] == "apdl" and not parameter["required"]
-              and parameter["default"]["kind"] == "none"
               and has_evidence(command, f"parameters.{name}.omission")
-              and not node.get("next") and not node.get("branches")):
+              and not node.get("branches")):
             provenance[name] = "omitted"
-            break
+            gap = gap or name in contiguous
+            values.append((parameter, None, False))
+            cursor = node.get("next")
+            continue
         elif (command["language"] == "system-coupling" and not parameter["required"]
               and has_evidence(command, f"parameters.{name}.omission")
               and not node.get("branches")):
@@ -71,6 +77,9 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
                 errors.append(f"{name}: explicit value required")
                 break
             value, origin = default["value"], "documented literal"
+        if name in contiguous and gap:
+            errors.append(f"{name}: preceding list fields must be supplied")
+            break
         problem = validate_value(parameter, value)
         if problem:
             errors.append(f"{name}: {problem}")
