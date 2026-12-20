@@ -41,3 +41,16 @@ are rejected. Positional omissions must be trailing. The remaining 793 heading
 records have no verified executable signatures. Export and blocking semantics,
 aliases and obsolete entries require further review. No ICEM runtime was run.
 See `AUDIT-20261220-icem.md` and W06/W17 for source scope and counts.
+
+## 2026-12-20 — TurboGrid continuation
+
+**PARTIAL**. W11-C15/C16 added documented mesh, export, state and session
+actions. C17 classified `>savemesh` as a documented subset because a batch
+example uses an additional `onefile` field. Its complete semantics remain
+unverified. C18 added print, chart, delete and session stop, and retained
+calculate, readstate and session start as partial references.
+
+The pack contains 13 action records, 9 complete signatures and one documented
+action subset. The CCL object/parameter inventory remains incomplete. The
+batch example workflow maps mesh and save in the documented order. Source
+details are in W06 and `AUDIT-20261220-turbo.md`. Runtime remains NOT_RUN.
