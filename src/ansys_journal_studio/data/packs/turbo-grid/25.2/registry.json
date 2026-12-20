@@ -1,7 +1,357 @@
 {
   "schema_version": 2,
-  "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "commands": [
+    {
+      "command_id": "turbo-grid.25r2.mesh",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">mesh",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-mesh",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/tg_creating_mesh.html",
+          "title": "TurboGrid Reference Guide, 3.4.3 Creating a Mesh",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "preconditions": [
+        "Current Topology and Mesh Data objects are used to create the mesh."
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-mesh",
+          "level": "documented",
+          "locator": "3.4.3 Creating a Mesh"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-mesh",
+          "level": "documented",
+          "locator": "3.4.3 Creating a Mesh"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-mesh",
+          "level": "documented",
+          "locator": "3.4.3 Creating a Mesh"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-mesh",
+          "level": "documented",
+          "locator": "3.4.3 Creating a Mesh"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-mesh",
+          "level": "documented",
+          "locator": "3.4.3 Creating a Mesh"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "turbo-grid-25r2-mesh",
+          "level": "documented",
+          "locator": "3.4.3 Creating a Mesh"
+        }
+      ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.saveblade",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">saveblade",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-saveblade"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "filename"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-saveblade",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1021833.html",
+          "title": "TurboGrid Reference Guide, 3.2.4 Save Blade Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "filename",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-saveblade",
+          "level": "documented",
+          "locator": "3.2.4 Save Blade Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-saveblade",
+          "level": "documented",
+          "locator": "3.2.4 Save Blade Files"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-saveblade",
+          "level": "documented",
+          "locator": "3.2.4 Save Blade Files"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-saveblade",
+          "level": "documented",
+          "locator": "3.2.4 Save Blade Files"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-saveblade",
+          "level": "documented",
+          "locator": "3.2.4 Save Blade Files"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "turbo-grid-25r2-saveblade",
+          "level": "documented",
+          "locator": "3.2.4 Save Blade Files"
+        }
+      ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.tetin",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">tetin",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-tetin"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "filename"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-tetin",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1014602.html",
+          "title": "TurboGrid Reference Guide, 3.2.8 Export Geometry",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "filename",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-tetin",
+          "level": "documented",
+          "locator": "3.2.8 Export Geometry"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-tetin",
+          "level": "documented",
+          "locator": "3.2.8 Export Geometry"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-tetin",
+          "level": "documented",
+          "locator": "3.2.8 Export Geometry"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-tetin",
+          "level": "documented",
+          "locator": "3.2.8 Export Geometry"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-tetin",
+          "level": "documented",
+          "locator": "3.2.8 Export Geometry"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "turbo-grid-25r2-tetin",
+          "level": "documented",
+          "locator": "3.2.8 Export Geometry"
+        }
+      ]
+    },
+    {
+      "command_id": "turbo-grid.25r2.savemesh",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "turbo-grid-ccl",
+      "command_path": ">savemesh",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-savemesh"
+          ]
+        },
+        {
+          "name": "solver",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "turbo-grid-25r2-savemesh"
+          ],
+          "choices": [
+            "cfx5",
+            "tascflow"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "filename",
+          "next": "solver"
+        },
+        {
+          "id": "solver",
+          "parameter": "solver"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-savemesh",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1013493.html",
+          "title": "TurboGrid Reference Guide, 3.2.3 Save Mesh Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "filename",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "turbo-grid-25r2-savemesh",
+          "level": "documented",
+          "locator": "3.2.3 Save Mesh Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "turbo-grid-25r2-savemesh",
+          "level": "documented",
+          "locator": "3.2.3 Save Mesh Files"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "turbo-grid-25r2-savemesh",
+          "level": "documented",
+          "locator": "3.2.3 Save Mesh Files"
+        },
+        {
+          "field": "prompts",
+          "source_id": "turbo-grid-25r2-savemesh",
+          "level": "documented",
+          "locator": "3.2.3 Save Mesh Files"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "turbo-grid-25r2-savemesh",
+          "level": "documented",
+          "locator": "3.2.3 Save Mesh Files"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "turbo-grid-25r2-savemesh",
+          "level": "documented",
+          "locator": "3.2.3 Save Mesh Files"
+        },
+        {
+          "field": "parameters.solver.choices",
+          "source_id": "turbo-grid-25r2-savemesh",
+          "level": "documented",
+          "locator": "3.2.3 Save Mesh Files"
+        },
+        {
+          "field": "parameters.solver.type",
+          "source_id": "turbo-grid-25r2-savemesh",
+          "level": "documented",
+          "locator": "3.2.3 Save Mesh Files"
+        }
+      ]
+    }
+  ],
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "turbo-grid-25r2-guide",

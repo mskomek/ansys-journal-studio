@@ -54,6 +54,8 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     extensions = command.get("extensions", {})
     if language == "icem-tcl" and command["product_id"] != "icem":
         return RenderResult(errors=("ICEM Tcl adapter requires ICEM",))
+    if language == "turbo-grid-ccl" and command["product_id"] != "turbo-grid":
+        return RenderResult(errors=("TurboGrid adapter requires TurboGrid",))
     if language == "cfd-post" and command["product_id"] != "cfd-post":
         return RenderResult(errors=("CFD-Post adapter requires CFD-Post",))
     if language == "system-coupling" and (

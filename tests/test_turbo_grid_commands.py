@@ -1,0 +1,25 @@
+"""Check documented TurboGrid session actions."""
+
+from ansys_journal_studio.core.commands.packs import load_pack
+from ansys_journal_studio.core.commands.render import render_command
+from ansys_journal_studio.gui.command_insertion import _document_dialect
+from ansys_journal_studio.gui.document_dialects import product_for_dialect
+
+
+def test_turbo_grid_session_actions():
+    rows = {row["command_path"]: row for row in load_pack("turbo-grid", "25.2")["commands"]}
+    mesh = render_command(rows[">mesh"])
+    assert mesh.text == ">mesh\n"
+    assert any("Topology" in warning for warning in mesh.warnings)
+    assert render_command(rows[">saveblade"], {"filename": "out.inf"}).text == (
+        ">saveblade filename=out.inf\n"
+    )
+    assert render_command(rows[">tetin"], {"filename": "out.tin"}).text == ">tetin filename=out.tin\n"
+    save = rows[">savemesh"]
+    assert render_command(save, {"filename": "out.gtm", "solver": "cfx5"}).text == (
+        ">savemesh filename=out.gtm, solver=cfx5\n"
+    )
+    assert not render_command(save, {"filename": "out.gtm", "solver": "unknown"}).ready
+    assert not render_command(save, {"filename": "out.gtm\n>quit", "solver": "cfx5"}).ready
+    assert _document_dialect(save) == "turbo-grid-session"
+    assert product_for_dialect("turbo-grid-session") == "turbo-grid"

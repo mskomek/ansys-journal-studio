@@ -8,6 +8,7 @@ from .aqwa import serialize_glob_record
 from .cfd_post import serialize_action
 from .icem import serialize_icem
 from .mapdl_components import validate_component_selection
+from .turbo_grid import serialize_turbo_grid
 
 
 def _quoted(value):
@@ -91,6 +92,10 @@ def scheme_value(kind, value):
 
 
 def serialize(language, path, prompts, extensions, has_evidence):
+    if language == "turbo-grid-ccl":
+        if extensions.get("call_style") != "keyword" or not has_evidence("extensions.call_style"):
+            raise ValueError("TurboGrid action syntax is not documented")
+        return serialize_turbo_grid(path, prompts)
     if language == "icem-tcl":
         if extensions.get("call_style") != "positional" or not has_evidence("extensions.call_style"):
             raise ValueError("ICEM Tcl syntax is not documented")

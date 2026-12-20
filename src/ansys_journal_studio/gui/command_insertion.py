@@ -56,6 +56,8 @@ def _document_dialect(command):
         return "cfd-post-session"
     if language == "icem-tcl" and command["product_id"] == "icem":
         return "icem-replay-tcl"
+    if language == "turbo-grid-ccl" and command["product_id"] == "turbo-grid":
+        return "turbo-grid-session"
     if language == "system-coupling" and command["product_id"] == "system-coupling":
         return "sysc-python"
     if language == "tui":

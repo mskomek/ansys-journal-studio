@@ -27,6 +27,11 @@ def test_cfd_guide_references_remain_unmapped(product, first, last):
             "ic_geo_new_family", "ic_geo_cre_pnt", "ic_load_tetin", "ic_save_tetin",
             "ic_uns_load", "ic_save_unstruct"
         }
+    elif product == "turbo-grid":
+        assert pack["inventory_status"] == "PARTIAL"
+        assert {row["command_path"] for row in pack["commands"]} == {
+            ">mesh", ">saveblade", ">tetin", ">savemesh"
+        }
     else:
         assert pack["inventory_status"] == "NOT_RESEARCHED"
         assert pack["commands"] == []

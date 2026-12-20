@@ -11,6 +11,7 @@ def product_for_dialect(dialect):
         "fluent": "fluent", "mapdl": "mechanical-apdl", "ccl": "cfx",
         "cfx-pre-session": "cfx", "cfd-post-session": "cfd-post",
         "icem-replay-tcl": "icem",
+        "turbo-grid-session": "turbo-grid",
         "workbench": "workbench", "mechanical-python": "mechanical",
         "spaceclaim-python": "spaceclaim", "aedt-python": "aedt",
         "aqwa-input": "aqwa", "sysc-python": "system-coupling",
