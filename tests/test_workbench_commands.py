@@ -18,6 +18,9 @@ def test_workbench_project_lookups():
         "GetTemplate(TemplateName='Static Structural', Solver='ANSYS')\n"
     )
     assert render_command(rows["GetSystem"], {"Name": "SYS"}).text == "GetSystem(Name='SYS')\n"
+    assert render_command(rows["Open"], {"FilePath": "project.wbpj"}).text == "Open(FilePath='project.wbpj')\n"
+    assert render_command(rows["Save"]).text == "Save()\n"
+    assert render_command(rows["Save"], {"Overwrite": False}).text == "Save(Overwrite=False)\n"
     unverified = deepcopy(template)
     unverified["field_evidence"] = [e for e in unverified["field_evidence"]
                                     if e["field"] != "parameters.Solver.omission"]
