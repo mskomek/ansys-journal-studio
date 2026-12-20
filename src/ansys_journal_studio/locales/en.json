@@ -292,5 +292,7 @@
   "workflow.fluent_init.methods": "Initialization methods",
   "workflow.mapdl.enter": "Exit preprocessing and enter solution",
   "workflow.mapdl.exit": "Exit solution",
-  "workflow.mapdl.history": "Review time history (alternative)"
+  "workflow.mapdl.history": "Review time history (alternative)",
+  "workflow.cfd-post.file_actions": "CFD-Post file input actions",
+  "workflow.cfd-post.file_input": "Load results or replay a session"
 }

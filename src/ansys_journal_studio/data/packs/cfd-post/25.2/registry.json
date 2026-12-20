@@ -352,6 +352,54 @@
           "source_id": "cfd-post-25r2-guide"
         }
       ]
+    },
+    {
+      "id": "cfd-post-25r2-file-actions",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "CFD-Post file input actions",
+      "label_key": "workflow.cfd-post.file_actions",
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-actions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1307879.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "18.1 Overview of Command Actions",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "cfd-post-25r2-load",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319480.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "18.2.1 Loading a Results File",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "cfd-post-25r2-readsession",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1307995.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "18.2.2 Reading Session Files",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "file_input",
+          "label": "Load results or replay a session",
+          "label_key": "workflow.cfd-post.file_input",
+          "source_id": "cfd-post-25r2-actions",
+          "optional": false,
+          "commands": [
+            "cfd-post.25r2.load",
+            "cfd-post.25r2.readsession"
+          ]
+        }
+      ],
+      "edges": []
     }
   ]
 }
