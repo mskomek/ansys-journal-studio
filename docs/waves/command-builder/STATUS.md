@@ -167,3 +167,18 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. `OFFLINE_EDITOR_NO-GO` ve
   `ANSYS_RUNTIME_NO-GO` sürüyor. Sıradaki bağımsız işler kaynaklı imzalar ve
   ürün envanter karşılaştırmalarıdır.
+
+## Güncel durum · 2026-12-20 ICEM geçişi
+
+- W11-C09–C14, ICEM Tcl desteğini ve altı kaynaklı imzayı ekledi. Yedi seçili
+  bölümde 799 başlık eşleşti. Kaynaktaki 1.904 argüman adı ve 558 varsayılan
+  gösterimi salt okunur sunuluyor. 213 biçimde çözümlenmemiş gösterim var.
+- 7.103 kayıt, 71 tam imza, 40 varsayılanlı render ve 4 kısmi satır içi örnek var.
+  7.012 kayıt çözümlenmedi. 29 akışın 17'si kılavuz başvurusu. 225 araştırma
+  paketi açık. Kapsam `W17/coverage-20261220-r18.json` içinde.
+- 270 Windows testi, Ruff, diff, çevrimdışı wheel kurulumu ve plugin export
+  doğrulaması geçti. Denetim `reports/command-builder/W20/AUDIT-20261220-r10.md`.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşme kapsamında `PASS`, W19
+  `BLOCKED`. Gerçek ANSYS `NOT_RUN`. `OFFLINE_EDITOR_NO-GO` ve
+  `ANSYS_RUNTIME_NO-GO` sürüyor. Sıradaki bağımsız işler diğer ürünlerin kaynaklı
+  imzaları ve envanter karşılaştırmalarıdır.
