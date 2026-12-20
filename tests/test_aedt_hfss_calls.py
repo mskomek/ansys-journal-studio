@@ -12,7 +12,7 @@ def test_hfss_native_calls():
     rows = {row["command_path"]: row for row in pack["commands"]}
     assert pack["inventory_status"] == "PARTIAL"
     assert len(rows) == 8
-    assert render_command(rows["oDesktop.NewProject"]).text == "oDesktop.NewProject()\n"
+    assert render_command(rows["oDesktop.NewProject"]).text == "oProject = oDesktop.NewProject()\n"
     assert render_command(rows["oDesktop.OpenProject"], {"FileName": "D:/a.aedt"}).text == (
         "oDesktop.OpenProject('D:/a.aedt')\n"
     )
@@ -25,10 +25,10 @@ def test_hfss_native_calls():
     assert not render_command(insert, {**values, "SolutionType": "Unknown"}).ready
     assert not render_command(rows["oDesktop.OpenProject"]).ready
     assert render_command(rows["oProject.SetActiveDesign"], {"DesignName": "Design1"}).text == (
-        "oProject.SetActiveDesign('Design1')\n"
+        "oDesign = oProject.SetActiveDesign('Design1')\n"
     )
     assert render_command(rows["oDesign.SetActiveEditor"], {"EditorName": "3D Modeler"}).text == (
-        "oDesign.SetActiveEditor('3D Modeler')\n"
+        "oEditor = oDesign.SetActiveEditor('3D Modeler')\n"
     )
     assert render_command(rows["oProject.Save"]).text == "oProject.Save()\n"
     assert render_command(rows["oProject.SaveAs"], {"NewName": "D:/a.aedt", "OverWriteOK": False}).text == (
@@ -37,6 +37,16 @@ def test_hfss_native_calls():
     assert render_command(rows["oProject.AnalyzeAll"]).text == "oProject.AnalyzeAll()\n"
     assert all(row["verification_status"] == "documented" for row in rows.values())
     assert all(_document_dialect(row) == "aedt-python" for row in rows.values())
+
+
+def test_result_binding_requires_evidence_and_a_safe_identifier():
+    row = load_pack("aedt", "25.2")["commands"][0]
+    row["extensions"]["result_binding"] = "x; dangerous()"
+    assert not render_command(row).ready
+    row["extensions"]["result_binding"] = "project"
+    row["field_evidence"] = [item for item in row["field_evidence"]
+                             if item["field"] != "extensions.result_binding"]
+    assert not render_command(row).ready
 
 
 def test_hfss_example_order_and_labels():

@@ -16,13 +16,22 @@
       "workflows": [],
       "extensions": {
         "call_style": "positional",
-        "design_scope": "HFSS"
+        "design_scope": "HFSS",
+        "result_binding": "oProject"
       },
       "sources": [
         {
           "source_id": "aedt-25r2-hfss-newproject",
           "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/NewProject.htm",
           "title": "HFSS Scripting Guide, NewProject",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aedt-25r2-standalone-example",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/Mechanical/Subsystems/Mechanical%20Scripting/Content/StandaloneIronPythonandDesktopIronPython.htm",
+          "title": "Mechanical Scripting Guide, Standalone IronPython example",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
@@ -58,6 +67,12 @@
           "source_id": "aedt-25r2-hfss-newproject",
           "level": "documented",
           "locator": "HFSS Scripting Guide > NewProject > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.result_binding",
+          "source_id": "aedt-25r2-standalone-example",
+          "level": "documented",
+          "locator": "Standalone IronPython > Example Script > project, design and editor assignments"
         }
       ],
       "verification_status": "documented"
@@ -349,13 +364,22 @@
       "workflows": [],
       "extensions": {
         "call_style": "positional",
-        "design_scope": "HFSS"
+        "design_scope": "HFSS",
+        "result_binding": "oDesign"
       },
       "sources": [
         {
           "source_id": "aedt-25r2-hfss-setactivedesign",
           "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/SetActiveDesign.htm",
           "title": "HFSS Scripting Guide, SetActiveDesign",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aedt-25r2-standalone-example",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/Mechanical/Subsystems/Mechanical%20Scripting/Content/StandaloneIronPythonandDesktopIronPython.htm",
+          "title": "Mechanical Scripting Guide, Standalone IronPython example",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
@@ -397,6 +421,12 @@
           "source_id": "aedt-25r2-hfss-setactivedesign",
           "level": "documented",
           "locator": "HFSS Scripting Guide > SetActiveDesign > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.result_binding",
+          "source_id": "aedt-25r2-standalone-example",
+          "level": "documented",
+          "locator": "Standalone IronPython > Example Script > project, design and editor assignments"
         }
       ],
       "verification_status": "documented"
@@ -433,13 +463,22 @@
       "workflows": [],
       "extensions": {
         "call_style": "positional",
-        "design_scope": "HFSS"
+        "design_scope": "HFSS",
+        "result_binding": "oEditor"
       },
       "sources": [
         {
           "source_id": "aedt-25r2-hfss-setactiveeditor",
           "url": "https://ansyshelp.ansys.com/public/views/secured/electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/SetActiveEditor.htm",
           "title": "HFSS Scripting Guide, SetActiveEditor",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aedt-25r2-standalone-example",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/Mechanical/Subsystems/Mechanical%20Scripting/Content/StandaloneIronPythonandDesktopIronPython.htm",
+          "title": "Mechanical Scripting Guide, Standalone IronPython example",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
@@ -481,6 +520,12 @@
           "source_id": "aedt-25r2-hfss-setactiveeditor",
           "level": "documented",
           "locator": "HFSS Scripting Guide > SetActiveEditor > Parameters and Python Syntax"
+        },
+        {
+          "field": "extensions.result_binding",
+          "source_id": "aedt-25r2-standalone-example",
+          "level": "documented",
+          "locator": "Standalone IronPython > Example Script > project, design and editor assignments"
         }
       ],
       "verification_status": "documented"

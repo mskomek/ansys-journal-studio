@@ -3,7 +3,7 @@
 from dataclasses import dataclass, field
 
 from .prompts import has_evidence, resolve_prompts
-from .serializers import serialize
+from .serializers import python_value, serialize
 from .validation import validate_command
 
 
@@ -60,6 +60,11 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     try:
         text = serialize(language, command["command_path"], values, extensions,
                          lambda field: has_evidence(command, field))
+        if "result_binding" in extensions:
+            if language != "python" or not has_evidence(command, "extensions.result_binding"):
+                raise ValueError("result binding is not documented for this language")
+            binding = python_value("reference", extensions["result_binding"])
+            text = f"{binding} = {text}"
     except ValueError as exc:
         return RenderResult(errors=(str(exc),), provenance=provenance)
     warnings = () if command["verification_status"] == "runtime" else (
