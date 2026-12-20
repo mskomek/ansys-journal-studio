@@ -1017,6 +1017,123 @@
           "source_id": "workbench-25r2-guide"
         }
       ]
+    },
+    {
+      "id": "workbench-25r2-cfx-journal",
+      "product_id": "workbench",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "Workbench CFX journal example",
+      "label_key": "workflow.workbench.cfx_journal",
+      "sources": [
+        {
+          "source_id": "workbench-25r2-cfx-journal",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "5.5.5.1.1 Journal of an Operation That Uses CFX-Pre",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "system",
+          "label_key": "workflow.workbench.cfx_system",
+          "source_id": "workbench-25r2-cfx-journal",
+          "optional": false,
+          "commands": [
+            "workbench.25r2.GetTemplate",
+            "workbench.25r2.template1.CreateSystem"
+          ]
+        },
+        {
+          "id": "setup",
+          "label_key": "workflow.workbench.cfx_setup",
+          "source_id": "workbench-25r2-cfx-journal",
+          "optional": false,
+          "commands": [
+            "workbench.25r2.system1.GetContainer",
+            "workbench.25r2.setup1.Edit"
+          ]
+        },
+        {
+          "id": "mesh",
+          "label_key": "workflow.workbench.cfx_mesh",
+          "source_id": "workbench-25r2-cfx-journal",
+          "optional": false,
+          "commands": [
+            "workbench.25r2.setup1.SendCommand"
+          ]
+        },
+        {
+          "id": "inlet",
+          "label_key": "workflow.workbench.cfx_inlet",
+          "source_id": "workbench-25r2-cfx-journal",
+          "optional": false,
+          "commands": [
+            "workbench.25r2.setup1.SendCommand"
+          ]
+        },
+        {
+          "id": "outlet",
+          "label_key": "workflow.workbench.cfx_outlet",
+          "source_id": "workbench-25r2-cfx-journal",
+          "optional": false,
+          "commands": [
+            "workbench.25r2.setup1.SendCommand"
+          ]
+        },
+        {
+          "id": "exit",
+          "label_key": "workflow.workbench.cfx_exit",
+          "source_id": "workbench-25r2-cfx-journal",
+          "optional": false,
+          "commands": [
+            "workbench.25r2.setup1.Exit"
+          ]
+        },
+        {
+          "id": "save",
+          "label_key": "workflow.workbench.cfx_save",
+          "source_id": "workbench-25r2-cfx-journal",
+          "optional": false,
+          "commands": [
+            "workbench.25r2.Save"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "system",
+          "after": "setup",
+          "source_id": "workbench-25r2-cfx-journal"
+        },
+        {
+          "before": "setup",
+          "after": "mesh",
+          "source_id": "workbench-25r2-cfx-journal"
+        },
+        {
+          "before": "mesh",
+          "after": "inlet",
+          "source_id": "workbench-25r2-cfx-journal"
+        },
+        {
+          "before": "inlet",
+          "after": "outlet",
+          "source_id": "workbench-25r2-cfx-journal"
+        },
+        {
+          "before": "outlet",
+          "after": "exit",
+          "source_id": "workbench-25r2-cfx-journal"
+        },
+        {
+          "before": "exit",
+          "after": "save",
+          "source_id": "workbench-25r2-cfx-journal"
+        }
+      ]
     }
   ]
 }

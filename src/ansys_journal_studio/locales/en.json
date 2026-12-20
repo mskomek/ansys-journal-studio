@@ -299,5 +299,13 @@
   "workflow.cfx.pre_system": "Create CFX system",
   "workflow.cfx.pre_mesh": "Import mesh",
   "workflow.cfx.pre_inlet": "Define inlet boundary",
-  "workflow.cfx.pre_outlet": "Define outlet boundary"
+  "workflow.cfx.pre_outlet": "Define outlet boundary",
+  "workflow.workbench.cfx_journal": "Workbench CFX journal example",
+  "workflow.workbench.cfx_system": "Create CFX system",
+  "workflow.workbench.cfx_setup": "Open CFX Setup",
+  "workflow.workbench.cfx_mesh": "Import mesh",
+  "workflow.workbench.cfx_inlet": "Define inlet",
+  "workflow.workbench.cfx_outlet": "Define outlet",
+  "workflow.workbench.cfx_exit": "Exit Setup",
+  "workflow.workbench.cfx_save": "Save project"
 }
