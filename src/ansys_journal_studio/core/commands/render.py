@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 
 from .prompts import has_evidence, resolve_prompts
 from .serializers import python_value, serialize
+from .tui_inline import inline_values
 from .validation import validate_command
 
 
@@ -23,12 +24,24 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     errors = validate_command(command)
     if errors:
         return RenderResult(errors=tuple(errors))
-    if command["kind"] != "executable" or command["parameter_status"] != "complete":
+    if command["kind"] != "executable":
         return RenderResult(errors=("command or signature is unverified",))
     if command["verification_status"] not in ("documented", "runtime"):
         return RenderResult(errors=("command has no verified source evidence",))
     required = ("command_path", "kind", "parameter_status", "prompts")
     missing = [field for field in required if not has_evidence(command, field)]
+    if command["parameter_status"] == "partial" and command.get("extensions", {}).get("tui_inline_form"):
+        if any(not has_evidence(command, field) for field in ("command_path", "kind")):
+            return RenderResult(errors=("inline example evidence missing",))
+        try:
+            values, provenance = inline_values(command, supplied or {})
+            text = serialize(command["language"], command["command_path"], values, {}, lambda _: False)
+        except ValueError as exc:
+            return RenderResult(errors=(str(exc),))
+        return RenderResult(text, warnings=("Documented inline example only. Native prompts and defaults remain unverified.",),
+                            provenance=provenance)
+    if command["parameter_status"] != "complete":
+        return RenderResult(errors=("command or signature is unverified",))
     if missing:
         return RenderResult(errors=("missing evidence: " + ", ".join(missing),))
     language = command["language"]

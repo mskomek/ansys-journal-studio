@@ -20,6 +20,8 @@ def parse_input(parameter, raw):
 
 
 def active_names(command, supplied):
+    if command.get("extensions", {}).get("tui_inline_form") == "example":
+        return [parameter["name"] for parameter in command.get("parameters", [])]
     nodes = {node["id"]: node for node in command.get("prompts", [])}
     parameters = {p["name"]: p for p in command.get("parameters", [])}
     names = []

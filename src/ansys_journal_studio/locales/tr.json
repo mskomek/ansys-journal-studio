@@ -320,6 +320,7 @@
   "workflow.spaceclaim.record.record": "Script Editor içinde eylemleri kaydet",
   "workflow.spaceclaim.record.save": "Betiği kaydet",
   "edit.aqwa_si": "AQWA GLOB değerleri SI birimlerinde olmalıdır. END, kategorinin son kaydını belirtir.",
+  "edit.tui_inline": "Bu belgelenmiş örnek yalnız satır içi girdileri kapsar. Etkileşimli sorular ve varsayılanlar doğrulanmadı.",
   "workflow.aqwa.glob": "AQWA GLOB girdisi",
   "workflow.aqwa.glob.scalars": "İsteğe bağlı GLOB skaler kayıtları"
 }

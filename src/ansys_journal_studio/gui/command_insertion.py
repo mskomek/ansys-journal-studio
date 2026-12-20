@@ -22,7 +22,7 @@ def insert_command(frame, record, edit=False):
                       wx.OK | wx.ICON_WARNING, frame)
         return
     result = render_command(command)
-    if edit or not result.ready:
+    if edit or not result.ready or command.get("parameter_status") == "partial":
         with CommandEditDialog(frame, command) as dialog:
             if dialog.ShowModal() != wx.ID_OK:
                 return

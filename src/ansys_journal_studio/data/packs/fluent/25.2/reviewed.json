@@ -56,6 +56,14 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_startramp.html",
       "accessed_utc": "2026-12-20",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "fluent-25r2-act-tui-examples",
+      "release": "25.2",
+      "title": "ACT Customization Guide for Fluent, TUI examples",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_cust_fluent/ch02s02s02.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -1081,8 +1089,20 @@
       "command_path": "/solve/initialize/hyb-initialization",
       "kind": "executable",
       "mode_scope": "solution",
-      "source_id": "fluent-25r2-solution-solve",
-      "locator": "Part III, Chapter 12, solve/initialize/hyb-initialization"
+      "source_id": "fluent-25r2-act-tui-examples",
+      "locator": "TUI example /solve/initialize/hyb-initialization; inline example only",
+      "parameter_status": "partial",
+      "extensions": {
+        "tui_inline_form": "example"
+      },
+      "parameters": [],
+      "parameter_evidence": [
+        {
+          "field": "extensions.tui_inline_form",
+          "source_id": "fluent-25r2-act-tui-examples",
+          "locator": "TUI example /solve/initialize/hyb-initialization; no inline arguments, prompts unknown"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.9310981510ef",
@@ -1409,6 +1429,70 @@
       "mode_scope": "solution",
       "source_id": "fluent-25r2-solution-mesh",
       "locator": "Part III, Chapter 6, mesh/adapt/manage-criteria/delete"
+    },
+    {
+      "command_id": "fluent.tui.39ab2ac91143",
+      "command_path": "/file/read-case",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "fluent-25r2-start-command",
+      "locator": "Text Command Option, file/read-case file_name.cas; inline example only",
+      "parameter_status": "partial",
+      "extensions": {
+        "tui_inline_form": "example"
+      },
+      "parameters": [
+        {
+          "name": "FileName",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "fluent-25r2-start-command"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.FileName.type",
+          "source_id": "fluent-25r2-start-command",
+          "locator": "Text Command Option, file/read-case file_name.cas; inline value type"
+        }
+      ]
+    },
+    {
+      "command_id": "fluent.tui.b06aef3a29a9",
+      "command_path": "/solve/iterate",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-act-tui-examples",
+      "locator": "TUI example /solve/iterate 50; inline example only",
+      "parameter_status": "partial",
+      "extensions": {
+        "tui_inline_form": "example"
+      },
+      "parameters": [
+        {
+          "name": "Iterations",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "fluent-25r2-act-tui-examples"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Iterations.type",
+          "source_id": "fluent-25r2-act-tui-examples",
+          "locator": "TUI example /solve/iterate 50; inline value type"
+        }
+      ]
     }
   ],
   "workflow_packs": [

@@ -96,7 +96,7 @@ def test_shipped_pack_migrates_offline():
     assert [row["command_path"] for row in pack["commands"] if row["parameter_status"] == "complete"] == [
         "/solve/initialize/initialize-flow"
     ]
-    assert sum(row["parameter_status"] == "partial" for row in pack["commands"]) == 1
+    assert sum(row["parameter_status"] == "partial" for row in pack["commands"]) == 4
 
 
 def test_mapdl_pack_preserves_curated_entries():

@@ -16,4 +16,6 @@ def test_initialization_methods_are_scoped_and_unverified_for_rendering():
     assert render_command(by_path["/solve/initialize/initialize-flow"]).text == (
         "/solve/initialize/initialize-flow\n"
     )
-    assert not render_command(by_path["/solve/initialize/hyb-initialization"]).ready
+    hybrid = by_path["/solve/initialize/hyb-initialization"]
+    assert hybrid["parameter_status"] == "partial"
+    assert render_command(hybrid).warnings

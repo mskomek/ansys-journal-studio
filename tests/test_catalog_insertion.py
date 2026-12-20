@@ -124,3 +124,33 @@ def test_mechanical_insertion_uses_detected_dialect(wx_session, tmp_path, reopen
     finally:
         frame.Close()
         wx_session.Yield()
+
+
+@pytest.mark.parametrize("edit", [False, True])
+def test_fluent_inline_example_requires_review(wx_session, monkeypatch, edit):
+    record = next(row for row in load_pack("fluent", "25.2")["commands"]
+                  if row["command_path"] == "/solve/iterate")
+    dialog_type = command_insertion.CommandEditDialog
+
+    class ExampleDialog(dialog_type):
+        def ShowModal(self):
+            assert not self.insert.IsEnabled()
+            self.fields["Iterations"][2].SetValue(True)
+            self.fields["Iterations"][3].SetValue("10")
+            self._refresh()
+            assert self.insert.IsEnabled()
+            self.result_text = self._result.text
+            return wx.ID_OK
+
+    monkeypatch.setattr(command_insertion, "CommandEditDialog", ExampleDialog)
+    frame = AnsysFrame()
+    editor = frame.new_document(dialect_override="fluent")
+    try:
+        frame._insert_command(record, edit=edit)
+        assert editor.GetText() == "/solve/iterate 10\n"
+        editor.Undo()
+        assert editor.GetText() == ""
+    finally:
+        editor.SetSavePoint()
+        frame.Close()
+        wx_session.Yield()

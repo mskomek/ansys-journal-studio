@@ -1,0 +1,27 @@
+"""Verify documented inline examples without claiming native prompt defaults."""
+
+from ansys_journal_studio.core.commands.packs import load_pack
+from ansys_journal_studio.core.commands.render import render_command
+from ansys_journal_studio.gui.command_edit_model import active_names
+
+
+def test_fluent_inline_examples_require_explicit_values():
+    rows = {r["command_path"]: r for r in load_pack("fluent", "25.2")["commands"]}
+    cases = [
+        ("/file/read-case", {"FileName": "case files/a.cas.h5"}, '/file/read-case "case files/a.cas.h5"\n'),
+        ("/solve/iterate", {"Iterations": 10}, "/solve/iterate 10\n"),
+        ("/solve/initialize/hyb-initialization", {}, "/solve/initialize/hyb-initialization\n"),
+    ]
+    for path, values, expected in cases:
+        row = rows[path]
+        assert row["parameter_status"] == "partial"
+        result = render_command(row, values)
+        assert result.text == expected and result.warnings
+        assert active_names(row, values) == list(values)
+    assert not render_command(rows["/file/read-case"]).ready
+    assert not render_command(rows["/file/read-case"], {"FileName": 'bad"name'}).ready
+    assert not render_command(rows["/solve/iterate"], {"Iterations": 0}).ready
+    assert not render_command(rows["/solve/iterate"], {"Iterations": True}).ready
+    row = rows["/solve/iterate"]
+    row["field_evidence"] = [e for e in row["field_evidence"] if e["field"] != "extensions.tui_inline_form"]
+    assert not render_command(row, {"Iterations": 10}).ready
