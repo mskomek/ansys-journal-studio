@@ -16,3 +16,8 @@ Six schema tests passed, including the MAPDL pack; Ruff passed.
 **PARTIAL**. The pinned 25.2 dictionary supplies 1,370 linked labels. All are present in the 1,375-path catalog. Ten signatures are complete and thirteen are partial. See dictionary-comparison-installed.json. Children 356a679 through e295b14 review selected syntax and defaults.
 
 Five legacy-only paths remain outside the scoped dictionary. Aliases and processor applicability remain unresolved. Source pages support the promoted fields. The Go packet is a candidate, not authority.
+## 2026-12-20 — Mesh and load evidence
+
+**PARTIAL**. W09-C20 promotes MSHAPE and adds source-backed partial
+defaults for BF, BFE and LESIZE plus ESIZE field types. The full signatures
+of those four commands remain open. See `AUDIT-20261220-mesh-load.md`.
