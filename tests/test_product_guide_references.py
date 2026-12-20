@@ -9,8 +9,12 @@ from ansys_journal_studio.gui.browser_views import reference_workflows
 ])
 def test_product_guides_do_not_claim_executable_mappings(product, flow_count):
     pack = load_pack(product, "25.2")
-    assert pack["inventory_status"] == "NOT_RESEARCHED"
-    assert pack["commands"] == []
+    if product == "aqwa":
+        assert pack["inventory_status"] == "PARTIAL"
+        assert {row["command_path"] for row in pack["commands"]} == {"DPTH", "DENS", "ACCG"}
+    else:
+        assert pack["inventory_status"] == "NOT_RESEARCHED"
+        assert pack["commands"] == []
     flows = reference_workflows(pack["workflow_packs"], product, "25.2")
     assert len(flows) == flow_count
     assert all(not stage["commands"] for flow in flows for stage in flow["stages"])

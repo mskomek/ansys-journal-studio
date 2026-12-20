@@ -1,7 +1,608 @@
 {
   "schema_version": 2,
-  "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "commands": [
+    {
+      "command_id": "aqwa.25r2.GLOB.DPTH",
+      "product_id": "aqwa",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "aqwa-record",
+      "command_path": "DPTH",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "End",
+          "type": "boolean",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aqwa-25r2-end"
+          ]
+        },
+        {
+          "name": "UserId",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "none"
+          },
+          "constraints": {
+            "max_length": 2
+          },
+          "source_ids": [
+            "aqwa-25r2-user-id"
+          ]
+        },
+        {
+          "name": "Value",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1000.0
+          },
+          "units": "m",
+          "source_ids": [
+            "aqwa-25r2-dpth",
+            "aqwa-25r2-si"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "End",
+          "parameter": "End",
+          "next": "UserId"
+        },
+        {
+          "id": "UserId",
+          "parameter": "UserId",
+          "next": "Value"
+        },
+        {
+          "id": "Value",
+          "parameter": "Value"
+        }
+      ],
+      "prompt_start": "End",
+      "workflows": [],
+      "sources": [
+        {
+          "source_id": "aqwa-25r2-dpth",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_deck5_dpth.html",
+          "title": "DPTH GLOB data record",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-end",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_end_statement.html",
+          "title": "Data preparation §3.1.3",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-user-id",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_user_id.html",
+          "title": "Data preparation §3.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-defaults",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_field_omiss.html",
+          "title": "Data preparation §3.3.3",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-si",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_default_val.html",
+          "title": "Data preparation §3.3.4",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-format",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_format_req.html",
+          "title": "Data preparation §3.1.4",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aqwa-25r2-dpth",
+          "level": "documented",
+          "locator": "9.3 > record keyword"
+        },
+        {
+          "field": "kind",
+          "source_id": "aqwa-25r2-dpth",
+          "level": "documented",
+          "locator": "9.3 > data record"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aqwa-25r2-dpth",
+          "level": "documented",
+          "locator": "9.3 > column diagram"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aqwa-25r2-dpth",
+          "level": "documented",
+          "locator": "9.3 > column diagram"
+        },
+        {
+          "field": "extensions.record_layout",
+          "source_id": "aqwa-25r2-dpth",
+          "level": "documented",
+          "locator": "9.3 > fixed-column diagram"
+        },
+        {
+          "field": "extensions.zero_uses_default",
+          "source_id": "aqwa-25r2-defaults",
+          "level": "documented",
+          "locator": "§3.3.3 > zero invokes default"
+        },
+        {
+          "field": "parameters.End.type",
+          "source_id": "aqwa-25r2-end",
+          "level": "documented",
+          "locator": "§3.1.3 > END on last record"
+        },
+        {
+          "field": "parameters.UserId.type",
+          "source_id": "aqwa-25r2-user-id",
+          "level": "documented",
+          "locator": "§3.1.1 > optional two-character identifier"
+        },
+        {
+          "field": "parameters.UserId.omission",
+          "source_id": "aqwa-25r2-user-id",
+          "level": "documented",
+          "locator": "§3.1.1 > may be blank"
+        },
+        {
+          "field": "parameters.Value.type",
+          "source_id": "aqwa-25r2-dpth",
+          "level": "documented",
+          "locator": "9.3 > F10.0"
+        },
+        {
+          "field": "parameters.Value.default",
+          "source_id": "aqwa-25r2-dpth",
+          "level": "documented",
+          "locator": "9.3 > documented default"
+        },
+        {
+          "field": "extensions.units",
+          "source_id": "aqwa-25r2-si",
+          "level": "documented",
+          "locator": "§3.3.4 > defaults in SI units"
+        }
+      ],
+      "verification_status": "documented",
+      "extensions": {
+        "record_layout": "glob-f10",
+        "zero_uses_default": true,
+        "units": "SI",
+        "receiver_context": "Place within the GLOB data category; mark only its last record with END."
+      }
+    },
+    {
+      "command_id": "aqwa.25r2.GLOB.DENS",
+      "product_id": "aqwa",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "aqwa-record",
+      "command_path": "DENS",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "End",
+          "type": "boolean",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aqwa-25r2-end"
+          ]
+        },
+        {
+          "name": "UserId",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "none"
+          },
+          "constraints": {
+            "max_length": 2
+          },
+          "source_ids": [
+            "aqwa-25r2-user-id"
+          ]
+        },
+        {
+          "name": "Value",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1025.0
+          },
+          "units": "kg/m³",
+          "source_ids": [
+            "aqwa-25r2-dens",
+            "aqwa-25r2-si"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "End",
+          "parameter": "End",
+          "next": "UserId"
+        },
+        {
+          "id": "UserId",
+          "parameter": "UserId",
+          "next": "Value"
+        },
+        {
+          "id": "Value",
+          "parameter": "Value"
+        }
+      ],
+      "prompt_start": "End",
+      "workflows": [],
+      "sources": [
+        {
+          "source_id": "aqwa-25r2-dens",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_deck5_dens.html",
+          "title": "DENS GLOB data record",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-end",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_end_statement.html",
+          "title": "Data preparation §3.1.3",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-user-id",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_user_id.html",
+          "title": "Data preparation §3.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-defaults",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_field_omiss.html",
+          "title": "Data preparation §3.3.3",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-si",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_default_val.html",
+          "title": "Data preparation §3.3.4",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-format",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_format_req.html",
+          "title": "Data preparation §3.1.4",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aqwa-25r2-dens",
+          "level": "documented",
+          "locator": "9.4 > record keyword"
+        },
+        {
+          "field": "kind",
+          "source_id": "aqwa-25r2-dens",
+          "level": "documented",
+          "locator": "9.4 > data record"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aqwa-25r2-dens",
+          "level": "documented",
+          "locator": "9.4 > column diagram"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aqwa-25r2-dens",
+          "level": "documented",
+          "locator": "9.4 > column diagram"
+        },
+        {
+          "field": "extensions.record_layout",
+          "source_id": "aqwa-25r2-dens",
+          "level": "documented",
+          "locator": "9.4 > fixed-column diagram"
+        },
+        {
+          "field": "extensions.zero_uses_default",
+          "source_id": "aqwa-25r2-defaults",
+          "level": "documented",
+          "locator": "§3.3.3 > zero invokes default"
+        },
+        {
+          "field": "parameters.End.type",
+          "source_id": "aqwa-25r2-end",
+          "level": "documented",
+          "locator": "§3.1.3 > END on last record"
+        },
+        {
+          "field": "parameters.UserId.type",
+          "source_id": "aqwa-25r2-user-id",
+          "level": "documented",
+          "locator": "§3.1.1 > optional two-character identifier"
+        },
+        {
+          "field": "parameters.UserId.omission",
+          "source_id": "aqwa-25r2-user-id",
+          "level": "documented",
+          "locator": "§3.1.1 > may be blank"
+        },
+        {
+          "field": "parameters.Value.type",
+          "source_id": "aqwa-25r2-dens",
+          "level": "documented",
+          "locator": "9.4 > F10.0"
+        },
+        {
+          "field": "parameters.Value.default",
+          "source_id": "aqwa-25r2-dens",
+          "level": "documented",
+          "locator": "9.4 > documented default"
+        },
+        {
+          "field": "extensions.units",
+          "source_id": "aqwa-25r2-si",
+          "level": "documented",
+          "locator": "§3.3.4 > defaults in SI units"
+        }
+      ],
+      "verification_status": "documented",
+      "extensions": {
+        "record_layout": "glob-f10",
+        "zero_uses_default": true,
+        "units": "SI",
+        "receiver_context": "Place within the GLOB data category; mark only its last record with END."
+      }
+    },
+    {
+      "command_id": "aqwa.25r2.GLOB.ACCG",
+      "product_id": "aqwa",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "aqwa-record",
+      "command_path": "ACCG",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "End",
+          "type": "boolean",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aqwa-25r2-end"
+          ]
+        },
+        {
+          "name": "UserId",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "none"
+          },
+          "constraints": {
+            "max_length": 2
+          },
+          "source_ids": [
+            "aqwa-25r2-user-id"
+          ]
+        },
+        {
+          "name": "Value",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 9.81
+          },
+          "units": "m/s²",
+          "source_ids": [
+            "aqwa-25r2-accg",
+            "aqwa-25r2-si"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "End",
+          "parameter": "End",
+          "next": "UserId"
+        },
+        {
+          "id": "UserId",
+          "parameter": "UserId",
+          "next": "Value"
+        },
+        {
+          "id": "Value",
+          "parameter": "Value"
+        }
+      ],
+      "prompt_start": "End",
+      "workflows": [],
+      "sources": [
+        {
+          "source_id": "aqwa-25r2-accg",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_deck5_accg.html",
+          "title": "ACCG GLOB data record",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-end",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_end_statement.html",
+          "title": "Data preparation §3.1.3",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-user-id",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_user_id.html",
+          "title": "Data preparation §3.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-defaults",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_field_omiss.html",
+          "title": "Data preparation §3.3.3",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-si",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_default_val.html",
+          "title": "Data preparation §3.3.4",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "aqwa-25r2-format",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_data_prep_format_req.html",
+          "title": "Data preparation §3.1.4",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aqwa-25r2-accg",
+          "level": "documented",
+          "locator": "9.5 > record keyword"
+        },
+        {
+          "field": "kind",
+          "source_id": "aqwa-25r2-accg",
+          "level": "documented",
+          "locator": "9.5 > data record"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aqwa-25r2-accg",
+          "level": "documented",
+          "locator": "9.5 > column diagram"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aqwa-25r2-accg",
+          "level": "documented",
+          "locator": "9.5 > column diagram"
+        },
+        {
+          "field": "extensions.record_layout",
+          "source_id": "aqwa-25r2-accg",
+          "level": "documented",
+          "locator": "9.5 > fixed-column diagram"
+        },
+        {
+          "field": "extensions.zero_uses_default",
+          "source_id": "aqwa-25r2-defaults",
+          "level": "documented",
+          "locator": "§3.3.3 > zero invokes default"
+        },
+        {
+          "field": "parameters.End.type",
+          "source_id": "aqwa-25r2-end",
+          "level": "documented",
+          "locator": "§3.1.3 > END on last record"
+        },
+        {
+          "field": "parameters.UserId.type",
+          "source_id": "aqwa-25r2-user-id",
+          "level": "documented",
+          "locator": "§3.1.1 > optional two-character identifier"
+        },
+        {
+          "field": "parameters.UserId.omission",
+          "source_id": "aqwa-25r2-user-id",
+          "level": "documented",
+          "locator": "§3.1.1 > may be blank"
+        },
+        {
+          "field": "parameters.Value.type",
+          "source_id": "aqwa-25r2-accg",
+          "level": "documented",
+          "locator": "9.5 > F10.0"
+        },
+        {
+          "field": "parameters.Value.default",
+          "source_id": "aqwa-25r2-accg",
+          "level": "documented",
+          "locator": "9.5 > documented default"
+        },
+        {
+          "field": "extensions.units",
+          "source_id": "aqwa-25r2-si",
+          "level": "documented",
+          "locator": "§3.3.4 > defaults in SI units"
+        }
+      ],
+      "verification_status": "documented",
+      "extensions": {
+        "record_layout": "glob-f10",
+        "zero_uses_default": true,
+        "units": "SI",
+        "receiver_context": "Place within the GLOB data category; mark only its last record with END."
+      }
+    }
+  ],
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "aqwa-25r2-internal",

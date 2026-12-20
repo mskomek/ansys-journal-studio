@@ -49,3 +49,33 @@ def test_unverified_shipped_record_can_only_insert_draft(wx_session, monkeypatch
         editor.SetSavePoint()
         frame.Close()
         wx_session.Yield()
+
+
+@pytest.mark.parametrize("edit", [False, True])
+def test_aqwa_record_insertion_and_undo(wx_session, monkeypatch, edit):
+    record = load_pack("aqwa", "25.2")["commands"][0]
+    dialog_type = command_insertion.CommandEditDialog
+
+    class EndDialog(dialog_type):
+        def ShowModal(self):
+            assert not self.insert.IsEnabled()
+            self.fields["End"][2].SetValue(True)
+            self.fields["End"][3].SetSelection(1)
+            self._refresh()
+            assert self.insert.IsEnabled()
+            self.result_text = self._result.text
+            return wx.ID_OK
+
+    monkeypatch.setattr(command_insertion, "CommandEditDialog", EndDialog)
+    frame = AnsysFrame()
+    editor = frame.new_document(dialect_override="aqwa-input")
+    try:
+        frame._insert_command(record, edit=edit)
+        assert editor.GetText()[1:4] == "END"
+        assert editor.GetText()[6:10] == "DPTH"
+        editor.Undo()
+        assert editor.GetText() == ""
+    finally:
+        editor.SetSavePoint()
+        frame.Close()
+        wx_session.Yield()
