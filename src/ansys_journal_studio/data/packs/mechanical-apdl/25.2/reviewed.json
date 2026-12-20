@@ -1114,10 +1114,70 @@
           "Lab5",
           "Lab6",
           "MESHFLAG"
+        ],
+        "input_policy": "Numeric node and structural labels only; table values, component selection, GUI picking and adaptive mesh flag 1 are excluded.",
+        "contiguous_fields": [
+          "Lab2",
+          "Lab3",
+          "Lab4",
+          "Lab5",
+          "Lab6"
         ]
       },
-      "parameter_status": "partial",
+      "parameter_status": "complete",
       "parameters": [
+        {
+          "name": "Node",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ]
+        },
+        {
+          "name": "Lab",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ],
+          "choices": [
+            "UX",
+            "UY",
+            "UZ",
+            "ROTX",
+            "ROTY",
+            "ROTZ"
+          ]
+        },
+        {
+          "name": "VALUE",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ]
+        },
+        {
+          "name": "VALUE2",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ]
+        },
         {
           "name": "NEND",
           "type": "integer",
@@ -1142,8 +1202,103 @@
           ]
         },
         {
+          "name": "Lab2",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ],
+          "choices": [
+            "UX",
+            "UY",
+            "UZ",
+            "ROTX",
+            "ROTY",
+            "ROTZ"
+          ]
+        },
+        {
+          "name": "Lab3",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ],
+          "choices": [
+            "UX",
+            "UY",
+            "UZ",
+            "ROTX",
+            "ROTY",
+            "ROTZ"
+          ]
+        },
+        {
+          "name": "Lab4",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ],
+          "choices": [
+            "UX",
+            "UY",
+            "UZ",
+            "ROTX",
+            "ROTY",
+            "ROTZ"
+          ]
+        },
+        {
+          "name": "Lab5",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ],
+          "choices": [
+            "UX",
+            "UY",
+            "UZ",
+            "ROTX",
+            "ROTY",
+            "ROTZ"
+          ]
+        },
+        {
+          "name": "Lab6",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-d"
+          ],
+          "choices": [
+            "UX",
+            "UY",
+            "UZ",
+            "ROTX",
+            "ROTY",
+            "ROTZ"
+          ]
+        },
+        {
           "name": "MESHFLAG",
-          "type": "integer",
+          "type": "enum",
           "required": false,
           "default": {
             "kind": "literal",
@@ -1151,41 +1306,197 @@
           },
           "source_ids": [
             "mapdl-25r2-d"
+          ],
+          "choices": [
+            0
           ]
         }
       ],
       "parameter_evidence": [
         {
-          "field": "parameters.NEND.default",
+          "field": "parameters.Node.type",
           "source_id": "mapdl-25r2-d",
-          "locator": "Defaults to Node"
+          "locator": "D > Node description"
+        },
+        {
+          "field": "parameters.Lab.type",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab description"
+        },
+        {
+          "field": "parameters.VALUE.type",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > VALUE description"
+        },
+        {
+          "field": "parameters.VALUE2.type",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > VALUE2 description"
+        },
+        {
+          "field": "parameters.VALUE2.omission",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > VALUE2 optional, default or reserved position"
         },
         {
           "field": "parameters.NEND.type",
           "source_id": "mapdl-25r2-d",
-          "locator": "D field description"
+          "locator": "D > NEND description"
         },
         {
-          "field": "parameters.NINC.default",
+          "field": "parameters.NEND.omission",
           "source_id": "mapdl-25r2-d",
-          "locator": "Defaults to 1"
+          "locator": "D > NEND optional, default or reserved position"
+        },
+        {
+          "field": "parameters.NEND.default",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > NEND documented default"
         },
         {
           "field": "parameters.NINC.type",
           "source_id": "mapdl-25r2-d",
-          "locator": "D field description"
+          "locator": "D > NINC description"
         },
         {
-          "field": "parameters.MESHFLAG.default",
+          "field": "parameters.NINC.omission",
           "source_id": "mapdl-25r2-d",
-          "locator": "Current mesh is the default"
+          "locator": "D > NINC optional, default or reserved position"
+        },
+        {
+          "field": "parameters.NINC.default",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > NINC documented default"
+        },
+        {
+          "field": "parameters.Lab2.type",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab2 description"
+        },
+        {
+          "field": "parameters.Lab2.omission",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab2 optional, default or reserved position"
+        },
+        {
+          "field": "parameters.Lab3.type",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab3 description"
+        },
+        {
+          "field": "parameters.Lab3.omission",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab3 optional, default or reserved position"
+        },
+        {
+          "field": "parameters.Lab4.type",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab4 description"
+        },
+        {
+          "field": "parameters.Lab4.omission",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab4 optional, default or reserved position"
+        },
+        {
+          "field": "parameters.Lab5.type",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab5 description"
+        },
+        {
+          "field": "parameters.Lab5.omission",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab5 optional, default or reserved position"
+        },
+        {
+          "field": "parameters.Lab6.type",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab6 description"
+        },
+        {
+          "field": "parameters.Lab6.omission",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > Lab6 optional, default or reserved position"
         },
         {
           "field": "parameters.MESHFLAG.type",
           "source_id": "mapdl-25r2-d",
-          "locator": "D field description"
+          "locator": "D > MESHFLAG description"
+        },
+        {
+          "field": "parameters.MESHFLAG.omission",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > MESHFLAG optional, default or reserved position"
+        },
+        {
+          "field": "parameters.MESHFLAG.default",
+          "source_id": "mapdl-25r2-d",
+          "locator": "D > MESHFLAG documented default"
         }
-      ]
+      ],
+      "prompts": [
+        {
+          "id": "Node",
+          "parameter": "Node",
+          "next": "Lab"
+        },
+        {
+          "id": "Lab",
+          "parameter": "Lab",
+          "next": "VALUE"
+        },
+        {
+          "id": "VALUE",
+          "parameter": "VALUE",
+          "next": "VALUE2"
+        },
+        {
+          "id": "VALUE2",
+          "parameter": "VALUE2",
+          "next": "NEND"
+        },
+        {
+          "id": "NEND",
+          "parameter": "NEND",
+          "next": "NINC"
+        },
+        {
+          "id": "NINC",
+          "parameter": "NINC",
+          "next": "Lab2"
+        },
+        {
+          "id": "Lab2",
+          "parameter": "Lab2",
+          "next": "Lab3"
+        },
+        {
+          "id": "Lab3",
+          "parameter": "Lab3",
+          "next": "Lab4"
+        },
+        {
+          "id": "Lab4",
+          "parameter": "Lab4",
+          "next": "Lab5"
+        },
+        {
+          "id": "Lab5",
+          "parameter": "Lab5",
+          "next": "Lab6"
+        },
+        {
+          "id": "Lab6",
+          "parameter": "Lab6",
+          "next": "MESHFLAG"
+        },
+        {
+          "id": "MESHFLAG",
+          "parameter": "MESHFLAG"
+        }
+      ],
+      "prompt_start": "Node",
+      "signature_locator": "D syntax and field descriptions"
     },
     {
       "command_id": "mapdl.f67ab10ad4e4c531",
@@ -1202,13 +1513,66 @@
           "VALUE2",
           "NEND",
           "NINC",
-          "-",
-          "-",
+          "Reserved1",
+          "Reserved2",
           "MESHFLAG"
-        ]
+        ],
+        "input_policy": "Numeric node and structural labels only; table values, component selection, GUI picking and adaptive mesh flag 1 are excluded."
       },
-      "parameter_status": "partial",
+      "parameter_status": "complete",
       "parameters": [
+        {
+          "name": "Node",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-f"
+          ]
+        },
+        {
+          "name": "Lab",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-f"
+          ],
+          "choices": [
+            "FX",
+            "FY",
+            "FZ",
+            "MX",
+            "MY",
+            "MZ"
+          ]
+        },
+        {
+          "name": "VALUE",
+          "type": "decimal",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-f"
+          ]
+        },
+        {
+          "name": "VALUE2",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-f"
+          ]
+        },
         {
           "name": "NEND",
           "type": "integer",
@@ -1233,8 +1597,36 @@
           ]
         },
         {
+          "name": "Reserved1",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "none"
+          },
+          "source_ids": [
+            "mapdl-25r2-f"
+          ],
+          "choices": [
+            ""
+          ]
+        },
+        {
+          "name": "Reserved2",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "none"
+          },
+          "source_ids": [
+            "mapdl-25r2-f"
+          ],
+          "choices": [
+            ""
+          ]
+        },
+        {
           "name": "MESHFLAG",
-          "type": "integer",
+          "type": "enum",
           "required": false,
           "default": {
             "kind": "literal",
@@ -1242,41 +1634,152 @@
           },
           "source_ids": [
             "mapdl-25r2-f"
+          ],
+          "choices": [
+            0
           ]
         }
       ],
       "parameter_evidence": [
         {
-          "field": "parameters.NEND.default",
+          "field": "parameters.Node.type",
           "source_id": "mapdl-25r2-f",
-          "locator": "Defaults to Node"
+          "locator": "F > Node description"
+        },
+        {
+          "field": "parameters.Lab.type",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > Lab description"
+        },
+        {
+          "field": "parameters.VALUE.type",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > VALUE description"
+        },
+        {
+          "field": "parameters.VALUE2.type",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > VALUE2 description"
+        },
+        {
+          "field": "parameters.VALUE2.omission",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > VALUE2 optional, default or reserved position"
         },
         {
           "field": "parameters.NEND.type",
           "source_id": "mapdl-25r2-f",
-          "locator": "F field description"
+          "locator": "F > NEND description"
         },
         {
-          "field": "parameters.NINC.default",
+          "field": "parameters.NEND.omission",
           "source_id": "mapdl-25r2-f",
-          "locator": "Defaults to 1"
+          "locator": "F > NEND optional, default or reserved position"
+        },
+        {
+          "field": "parameters.NEND.default",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > NEND documented default"
         },
         {
           "field": "parameters.NINC.type",
           "source_id": "mapdl-25r2-f",
-          "locator": "F field description"
+          "locator": "F > NINC description"
         },
         {
-          "field": "parameters.MESHFLAG.default",
+          "field": "parameters.NINC.omission",
           "source_id": "mapdl-25r2-f",
-          "locator": "Current mesh is the default"
+          "locator": "F > NINC optional, default or reserved position"
+        },
+        {
+          "field": "parameters.NINC.default",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > NINC documented default"
+        },
+        {
+          "field": "parameters.Reserved1.type",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > Reserved1 description"
+        },
+        {
+          "field": "parameters.Reserved1.omission",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > Reserved1 optional, default or reserved position"
+        },
+        {
+          "field": "parameters.Reserved2.type",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > Reserved2 description"
+        },
+        {
+          "field": "parameters.Reserved2.omission",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > Reserved2 optional, default or reserved position"
         },
         {
           "field": "parameters.MESHFLAG.type",
           "source_id": "mapdl-25r2-f",
-          "locator": "F field description"
+          "locator": "F > MESHFLAG description"
+        },
+        {
+          "field": "parameters.MESHFLAG.omission",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > MESHFLAG optional, default or reserved position"
+        },
+        {
+          "field": "parameters.MESHFLAG.default",
+          "source_id": "mapdl-25r2-f",
+          "locator": "F > MESHFLAG documented default"
         }
-      ]
+      ],
+      "prompts": [
+        {
+          "id": "Node",
+          "parameter": "Node",
+          "next": "Lab"
+        },
+        {
+          "id": "Lab",
+          "parameter": "Lab",
+          "next": "VALUE"
+        },
+        {
+          "id": "VALUE",
+          "parameter": "VALUE",
+          "next": "VALUE2"
+        },
+        {
+          "id": "VALUE2",
+          "parameter": "VALUE2",
+          "next": "NEND"
+        },
+        {
+          "id": "NEND",
+          "parameter": "NEND",
+          "next": "NINC"
+        },
+        {
+          "id": "NINC",
+          "parameter": "NINC",
+          "next": "Reserved1"
+        },
+        {
+          "id": "Reserved1",
+          "parameter": "Reserved1",
+          "next": "Reserved2"
+        },
+        {
+          "id": "Reserved2",
+          "parameter": "Reserved2",
+          "next": "MESHFLAG"
+        },
+        {
+          "id": "MESHFLAG",
+          "parameter": "MESHFLAG"
+        }
+      ],
+      "prompt_start": "Node",
+      "signature_locator": "F syntax and field descriptions"
     },
     {
       "command_id": "mapdl.204ac66a8856d0cc",

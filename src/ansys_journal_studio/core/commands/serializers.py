@@ -120,7 +120,7 @@ def serialize(language, path, prompts, extensions, has_evidence):
     if language == "apdl":
         if not re.fullmatch(r"(?:[/*]?[A-Za-z][A-Za-z0-9]*)", path):
             raise ValueError("invalid APDL command")
-        fields = ["" if v is None else apdl_value(p["type"], v) for p, v, _ in prompts]
+        fields = ["" if v is None or v == "" else apdl_value(p["type"], v) for p, v, _ in prompts]
         while fields and not fields[-1]:
             fields.pop()
         return ",".join([path, *fields]) + "\n"
