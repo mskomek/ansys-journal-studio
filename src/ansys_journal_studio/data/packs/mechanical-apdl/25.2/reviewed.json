@@ -184,6 +184,46 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SET.html",
       "accessed_utc": "2026-12-19",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-k",
+      "release": "25.2",
+      "title": "K Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_K.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-l",
+      "release": "25.2",
+      "title": "L Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_L.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-a",
+      "release": "25.2",
+      "title": "A Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_A.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-al",
+      "release": "25.2",
+      "title": "AL Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_AL.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-lstr",
+      "release": "25.2",
+      "title": "LSTR Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSTR.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -1414,6 +1454,157 @@
           "field": "parameters.Lstep.default",
           "source_id": "mapdl-25r2-set",
           "locator": "SET Lstep default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.86be9a55762d316a",
+      "command_path": "K",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-k",
+      "locator": "K syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "NPT",
+          "X",
+          "Y",
+          "Z"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.72dfcfb0c470ac25",
+      "command_path": "L",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-l",
+      "locator": "L syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "P1",
+          "P2",
+          "NDIV",
+          "SPACE",
+          "XV1",
+          "YV1",
+          "ZV1",
+          "XV2",
+          "YV2",
+          "ZV2"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.559aead08264d579",
+      "command_path": "A",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-a",
+      "locator": "A syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P18"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.b7aea05ac84d296a",
+      "command_path": "AL",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-al",
+      "locator": "AL syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6",
+          "L7",
+          "L8",
+          "L9",
+          "L10"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.47599b1ef4a09419",
+      "command_path": "LSTR",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-lstr",
+      "locator": "LSTR syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "P1",
+          "P2"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "P1",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-lstr"
+          ]
+        },
+        {
+          "name": "P2",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-lstr"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.P1.type",
+          "source_id": "mapdl-25r2-lstr",
+          "locator": "P1: keypoint at the beginning of the line; numeric entry"
+        },
+        {
+          "field": "parameters.P1.default",
+          "source_id": "mapdl-25r2-lstr",
+          "locator": "P1: keypoint at the beginning of the line; numeric entry"
+        },
+        {
+          "field": "parameters.P2.type",
+          "source_id": "mapdl-25r2-lstr",
+          "locator": "P2: keypoint at the end of the line; numeric entry"
+        },
+        {
+          "field": "parameters.P2.default",
+          "source_id": "mapdl-25r2-lstr",
+          "locator": "P2: keypoint at the end of the line; numeric entry"
         }
       ]
     }
