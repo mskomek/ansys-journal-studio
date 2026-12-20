@@ -312,5 +312,7 @@
   "workflow.aedt.hfss_create": "Create project",
   "workflow.aedt.hfss_insert": "Insert HFSS design",
   "workflow.aedt.hfss_activate": "Activate design",
-  "workflow.aedt.hfss_editor": "Select editor"
+  "workflow.aedt.hfss_editor": "Select editor",
+  "workflow.mechanical.post.title": "Mechanical result evaluation",
+  "workflow.mechanical.post.evaluate": "Evaluate results"
 }

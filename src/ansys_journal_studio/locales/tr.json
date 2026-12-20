@@ -312,5 +312,7 @@
   "workflow.aedt.hfss_create": "Proje oluştur",
   "workflow.aedt.hfss_insert": "HFSS tasarımı ekle",
   "workflow.aedt.hfss_activate": "Tasarımı etkinleştir",
-  "workflow.aedt.hfss_editor": "Düzenleyici seç"
+  "workflow.aedt.hfss_editor": "Düzenleyici seç",
+  "workflow.mechanical.post.title": "Mechanical sonuç değerlendirmesi",
+  "workflow.mechanical.post.evaluate": "Sonuçları değerlendir"
 }

@@ -46,3 +46,16 @@ def test_formal_mechanical_analysis_methods():
     assert not render_command(solve, {"wait": "True"}).ready
     evaluate = "Model.Analyses[0].Solution.EvaluateAllResults"
     assert render_command(rows[evaluate]).text == evaluate + "()\n"
+
+
+def test_post_processing_example_order():
+    pack = load_pack("mechanical", "25.2")
+    flows, _ = project_workflows(pack["commands"], pack["workflow_packs"])
+    flow = next(item for item in flows if item["id"] == "mechanical-25r2-post-results")
+    assert [stage["id"] for stage in flow["stages"]] == ["results", "evaluate"]
+    assert [row["command_path"].split(".")[-1] for stage in flow["stages"]
+            for row in stage["commands"]] == ["AddTotalDeformation", "AddEquivalentStress", "EvaluateAllResults"]
+    for language in ("en", "tr"):
+        labels = catalog(language)
+        assert flow["label_key"] in labels
+        assert all(stage["label_key"] in labels for stage in flow["stages"])

@@ -1116,6 +1116,51 @@
           "source_id": "mechanical-25r2-static-script"
         }
       ]
+    },
+    {
+      "id": "mechanical-25r2-post-results",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.mechanical.post.title",
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-post-results",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_post2.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Post Processing User Defined Results > insert results and evaluate",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "results",
+          "label_key": "workflow.mechanical.script.results",
+          "source_id": "mechanical-25r2-post-results",
+          "optional": false,
+          "commands": [
+            "mechanical.25r2.Model.Analyses.first.Solution.AddTotalDeformation",
+            "mechanical.25r2.Model.Analyses.first.Solution.AddEquivalentStress"
+          ]
+        },
+        {
+          "id": "evaluate",
+          "label_key": "workflow.mechanical.post.evaluate",
+          "source_id": "mechanical-25r2-post-results",
+          "optional": false,
+          "commands": [
+            "mechanical.25r2.Model.Analyses.first.Solution.EvaluateAllResults"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "results",
+          "after": "evaluate",
+          "source_id": "mechanical-25r2-post-results"
+        }
+      ]
     }
   ]
 }
