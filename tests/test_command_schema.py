@@ -35,6 +35,9 @@ def test_defaults_and_graph_validation():
     assert any("invalid default value" in error for error in validate_command(row))
     row["parameters"][0]["default"] = {"kind": "unknown", "value": 0}
     assert any("cannot carry a value" in error for error in validate_command(row))
+    row = command()
+    row["parameters"][0]["constraints"] = {"integer_ranges": [[4, 2]]}
+    assert any("invalid integer ranges" in error for error in validate_command(row))
     assert any("duplicate command ID" in error for error in validate_registry(
         {"schema_version": 2, "commands": [command(), command()]}))
 
@@ -100,10 +103,11 @@ def test_mapdl_pack_preserves_curated_entries():
     documented = {row["command_path"] for row in pack["commands"]
                   if row["parameter_status"] == "complete"}
     assert documented == {"/PREP7", "FINISH", "/POST1", "SOLVE", "ALLSEL",
-                          "/SOLU", "/POST26", "MAT", "TYPE", "REAL"}
+                          "/SOLU", "/POST26", "MAT", "TYPE", "REAL", "CSYS", "MSHKEY"}
     partial = {row["command_path"] for row in pack["commands"]
                if row["parameter_status"] == "partial"}
     assert partial == {"AMESH", "ET", "N", "D", "F", "MP", "ANTYPE", "NSEL", "ESEL",
-                       "VMESH", "LSWRITE", "LSSOLVE", "SET", "LSTR", "BLC4", "VEXT"}
+                       "VMESH", "LSWRITE", "LSSOLVE", "SET", "LSTR", "BLC4", "VEXT",
+                       "WPCSYS", "LSEL", "ASEL", "VSEL"}
     assert all(row["parameter_status"] == "unknown" for row in pack["commands"]
                if row["command_path"] not in documented | partial)

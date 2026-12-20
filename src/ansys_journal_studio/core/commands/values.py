@@ -19,6 +19,11 @@ def validate_value(parameter: dict, value) -> str | None:
             return "value is below minimum"
         if "max" in limits and value > limits["max"]:
             return "value is above maximum"
+    if kind == "integer" and "integer_ranges" in limits and not any(
+        value >= low and (high is None or value <= high)
+        for low, high in limits["integer_ranges"]
+    ):
+        return "value is outside the documented ranges"
     if kind in {"string", "path", "token", "list", "vector"}:
         if "min_length" in limits and len(value) < limits["min_length"]:
             return "value is too short"

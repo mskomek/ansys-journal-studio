@@ -352,6 +352,134 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_KSEL.html",
       "accessed_utc": "2026-12-20",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-csys",
+      "release": "25.2",
+      "title": "CSYS Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CSYS.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-wpoffs",
+      "release": "25.2",
+      "title": "WPOFFS Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_WPOFFS.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-wprota",
+      "release": "25.2",
+      "title": "WPROTA Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_WPROTA.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-wpcsys",
+      "release": "25.2",
+      "title": "WPCSYS Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_WPCSYS.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-wpave",
+      "release": "25.2",
+      "title": "WPAVE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_WPAVE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-local",
+      "release": "25.2",
+      "title": "LOCAL Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LOCAL.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-cswpla",
+      "release": "25.2",
+      "title": "CSWPLA Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CSWPLA.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-cskp",
+      "release": "25.2",
+      "title": "CSKP Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CSKP.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-esize",
+      "release": "25.2",
+      "title": "ESIZE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ESIZE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-lesize",
+      "release": "25.2",
+      "title": "LESIZE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LESIZE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-mshkey",
+      "release": "25.2",
+      "title": "MSHKEY Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MSHKEY.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-mshape",
+      "release": "25.2",
+      "title": "MSHAPE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MSHAPE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-smrtsize",
+      "release": "25.2",
+      "title": "SMRTSIZE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SMRTSIZE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-lsel",
+      "release": "25.2",
+      "title": "LSEL Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSEL.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-asel",
+      "release": "25.2",
+      "title": "ASEL Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ASEL.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-vsel",
+      "release": "25.2",
+      "title": "VSEL Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VSEL.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -2136,6 +2264,703 @@
           "KABS"
         ]
       }
+    },
+    {
+      "command_id": "mapdl.5546eaf6fa9deee5",
+      "command_path": "CSYS",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-csys",
+      "locator": "CSYS syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "KCN"
+        ]
+      },
+      "parameter_status": "complete",
+      "signature_locator": "CSYS syntax and single field",
+      "parameters": [
+        {
+          "name": "KCN",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "mapdl-25r2-csys"
+          ],
+          "constraints": {
+            "integer_ranges": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                11,
+                null
+              ]
+            ]
+          }
+        }
+      ],
+      "prompts": [
+        {
+          "id": "value",
+          "parameter": "KCN"
+        }
+      ],
+      "prompt_start": "value",
+      "parameter_evidence": [
+        {
+          "field": "parameters.KCN.type",
+          "source_id": "mapdl-25r2-csys",
+          "locator": "KCN value and documented default"
+        },
+        {
+          "field": "parameters.KCN.default",
+          "source_id": "mapdl-25r2-csys",
+          "locator": "KCN value and documented default"
+        },
+        {
+          "field": "parameters.KCN.constraints",
+          "source_id": "mapdl-25r2-csys",
+          "locator": "KCN coordinate system values 0–2, 4–6, and previously defined local systems 11 or greater"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.7f216e3fb85eab23",
+      "command_path": "WPOFFS",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-wpoffs",
+      "locator": "WPOFFS syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "XOFF",
+          "YOFF",
+          "ZOFF"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.45ca9c0f887c029b",
+      "command_path": "WPROTA",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-wprota",
+      "locator": "WPROTA syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "THXY",
+          "THYZ",
+          "THZX"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.83ccc6fa5ff3a91a",
+      "command_path": "WPCSYS",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-wpcsys",
+      "locator": "WPCSYS syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "WN",
+          "KCN"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "WN",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-wpcsys"
+          ]
+        },
+        {
+          "name": "KCN",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-wpcsys"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.WN.type",
+          "source_id": "mapdl-25r2-wpcsys",
+          "locator": "WN parameter description and default"
+        },
+        {
+          "field": "parameters.WN.default",
+          "source_id": "mapdl-25r2-wpcsys",
+          "locator": "WN parameter description and default"
+        },
+        {
+          "field": "parameters.KCN.type",
+          "source_id": "mapdl-25r2-wpcsys",
+          "locator": "KCN parameter description and default"
+        },
+        {
+          "field": "parameters.KCN.default",
+          "source_id": "mapdl-25r2-wpcsys",
+          "locator": "KCN parameter description and default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.abdeb70db6e9e41c",
+      "command_path": "WPAVE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-wpave",
+      "locator": "WPAVE syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "X1",
+          "Y1",
+          "Z1",
+          "X2",
+          "Y2",
+          "Z2",
+          "X3",
+          "Y3",
+          "Z3"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.646c19373ac9e27e",
+      "command_path": "LOCAL",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-local",
+      "locator": "LOCAL syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "KCN",
+          "KCS",
+          "XC",
+          "YC",
+          "ZC",
+          "THXY",
+          "THYZ",
+          "THZX",
+          "PAR1",
+          "PAR2"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.4bfe62b857134f77",
+      "command_path": "CSWPLA",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-cswpla",
+      "locator": "CSWPLA syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "KCN",
+          "KCS",
+          "PAR1",
+          "PAR2"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.83a969cda72d1e6e",
+      "command_path": "CSKP",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-cskp",
+      "locator": "CSKP syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "KCN",
+          "KCS",
+          "PORIG",
+          "PXAXS",
+          "PXYPL",
+          "PAR1",
+          "PAR2"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.034353a428141b14",
+      "command_path": "ESIZE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-esize",
+      "locator": "ESIZE syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "SIZE",
+          "NDIV"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.4cf5e122a6af2e99",
+      "command_path": "LESIZE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-lesize",
+      "locator": "LESIZE syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "NL1",
+          "SIZE",
+          "ANGSIZ",
+          "NDIV",
+          "SPACE",
+          "KFORC",
+          "LAYER1",
+          "LAYER2",
+          "KYNDIV"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.0d3dd46dcd7d2bfc",
+      "command_path": "MSHKEY",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-mshkey",
+      "locator": "MSHKEY syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "KEY"
+        ]
+      },
+      "parameter_status": "complete",
+      "signature_locator": "MSHKEY syntax and single field",
+      "parameters": [
+        {
+          "name": "KEY",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "mapdl-25r2-mshkey"
+          ],
+          "choices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "value",
+          "parameter": "KEY"
+        }
+      ],
+      "prompt_start": "value",
+      "parameter_evidence": [
+        {
+          "field": "parameters.KEY.type",
+          "source_id": "mapdl-25r2-mshkey",
+          "locator": "KEY value and documented default"
+        },
+        {
+          "field": "parameters.KEY.default",
+          "source_id": "mapdl-25r2-mshkey",
+          "locator": "KEY value and documented default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.eca978024289c864",
+      "command_path": "MSHAPE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-mshape",
+      "locator": "MSHAPE syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "KEY",
+          "Dimension"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.db69f568bff8f148",
+      "command_path": "SMRTSIZE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-smrtsize",
+      "locator": "SMRTSIZE syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "SIZLVL",
+          "FAC",
+          "EXPND",
+          "TRANS",
+          "ANGL",
+          "ANGH",
+          "GRATIO",
+          "SMHLC",
+          "SMANC",
+          "MXITR",
+          "SPRX"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.af2596e8fbc469b3",
+      "command_path": "LSEL",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-lsel",
+      "locator": "LSEL syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "Type",
+          "Item",
+          "Comp",
+          "VMIN",
+          "VMAX",
+          "VINC",
+          "KSWP"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Type",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "S"
+          },
+          "source_ids": [
+            "mapdl-25r2-lsel"
+          ]
+        },
+        {
+          "name": "Item",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "LINE"
+          },
+          "source_ids": [
+            "mapdl-25r2-lsel"
+          ]
+        },
+        {
+          "name": "VMAX",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-lsel"
+          ]
+        },
+        {
+          "name": "VINC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-lsel"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Type.type",
+          "source_id": "mapdl-25r2-lsel",
+          "locator": "Type parameter description and default"
+        },
+        {
+          "field": "parameters.Type.default",
+          "source_id": "mapdl-25r2-lsel",
+          "locator": "Type parameter description and default"
+        },
+        {
+          "field": "parameters.Item.type",
+          "source_id": "mapdl-25r2-lsel",
+          "locator": "Item parameter description and default"
+        },
+        {
+          "field": "parameters.Item.default",
+          "source_id": "mapdl-25r2-lsel",
+          "locator": "Item parameter description and default"
+        },
+        {
+          "field": "parameters.VMAX.type",
+          "source_id": "mapdl-25r2-lsel",
+          "locator": "VMAX parameter description and default"
+        },
+        {
+          "field": "parameters.VMAX.default",
+          "source_id": "mapdl-25r2-lsel",
+          "locator": "VMAX parameter description and default"
+        },
+        {
+          "field": "parameters.VINC.type",
+          "source_id": "mapdl-25r2-lsel",
+          "locator": "VINC parameter description and default"
+        },
+        {
+          "field": "parameters.VINC.default",
+          "source_id": "mapdl-25r2-lsel",
+          "locator": "VINC parameter description and default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.da7290c64ac6e209",
+      "command_path": "ASEL",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-asel",
+      "locator": "ASEL syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "Type",
+          "Item",
+          "Comp",
+          "VMIN",
+          "VMAX",
+          "VINC",
+          "KSWP"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Type",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "S"
+          },
+          "source_ids": [
+            "mapdl-25r2-asel"
+          ]
+        },
+        {
+          "name": "Item",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "AREA"
+          },
+          "source_ids": [
+            "mapdl-25r2-asel"
+          ]
+        },
+        {
+          "name": "VMAX",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-asel"
+          ]
+        },
+        {
+          "name": "VINC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-asel"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Type.type",
+          "source_id": "mapdl-25r2-asel",
+          "locator": "Type parameter description and default"
+        },
+        {
+          "field": "parameters.Type.default",
+          "source_id": "mapdl-25r2-asel",
+          "locator": "Type parameter description and default"
+        },
+        {
+          "field": "parameters.Item.type",
+          "source_id": "mapdl-25r2-asel",
+          "locator": "Item parameter description and default"
+        },
+        {
+          "field": "parameters.Item.default",
+          "source_id": "mapdl-25r2-asel",
+          "locator": "Item parameter description and default"
+        },
+        {
+          "field": "parameters.VMAX.type",
+          "source_id": "mapdl-25r2-asel",
+          "locator": "VMAX parameter description and default"
+        },
+        {
+          "field": "parameters.VMAX.default",
+          "source_id": "mapdl-25r2-asel",
+          "locator": "VMAX parameter description and default"
+        },
+        {
+          "field": "parameters.VINC.type",
+          "source_id": "mapdl-25r2-asel",
+          "locator": "VINC parameter description and default"
+        },
+        {
+          "field": "parameters.VINC.default",
+          "source_id": "mapdl-25r2-asel",
+          "locator": "VINC parameter description and default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.ab4660cd2efa5310",
+      "command_path": "VSEL",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-vsel",
+      "locator": "VSEL syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "Type",
+          "Item",
+          "Comp",
+          "VMIN",
+          "VMAX",
+          "VINC",
+          "KSWP"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Type",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "S"
+          },
+          "source_ids": [
+            "mapdl-25r2-vsel"
+          ]
+        },
+        {
+          "name": "Item",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "VOLU"
+          },
+          "source_ids": [
+            "mapdl-25r2-vsel"
+          ]
+        },
+        {
+          "name": "VMAX",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-vsel"
+          ]
+        },
+        {
+          "name": "VINC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-vsel"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Type.type",
+          "source_id": "mapdl-25r2-vsel",
+          "locator": "Type parameter description and default"
+        },
+        {
+          "field": "parameters.Type.default",
+          "source_id": "mapdl-25r2-vsel",
+          "locator": "Type parameter description and default"
+        },
+        {
+          "field": "parameters.Item.type",
+          "source_id": "mapdl-25r2-vsel",
+          "locator": "Item parameter description and default"
+        },
+        {
+          "field": "parameters.Item.default",
+          "source_id": "mapdl-25r2-vsel",
+          "locator": "Item parameter description and default"
+        },
+        {
+          "field": "parameters.VMAX.type",
+          "source_id": "mapdl-25r2-vsel",
+          "locator": "VMAX parameter description and default"
+        },
+        {
+          "field": "parameters.VMAX.default",
+          "source_id": "mapdl-25r2-vsel",
+          "locator": "VMAX parameter description and default"
+        },
+        {
+          "field": "parameters.VINC.type",
+          "source_id": "mapdl-25r2-vsel",
+          "locator": "VINC parameter description and default"
+        },
+        {
+          "field": "parameters.VINC.default",
+          "source_id": "mapdl-25r2-vsel",
+          "locator": "VINC parameter description and default"
+        }
+      ]
     }
   ],
   "workflow_packs": [

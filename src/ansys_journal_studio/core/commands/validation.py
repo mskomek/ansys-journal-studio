@@ -42,6 +42,13 @@ def _constraints(parameter, name, errors):
         "integer", "decimal", "boolean", "string", "path", "token"
     ):
         errors.append(f"{name}: invalid item type")
+    if "integer_ranges" in limits:
+        ranges = limits["integer_ranges"]
+        if (parameter.get("type") != "integer" or not isinstance(ranges, list) or not ranges
+                or any(not isinstance(r, list) or len(r) != 2 or type(r[0]) is not int
+                       or (r[1] is not None and (type(r[1]) is not int or r[1] < r[0]))
+                       for r in ranges)):
+            errors.append(f"{name}: invalid integer ranges")
 
 
 def _parameters(row, errors):
