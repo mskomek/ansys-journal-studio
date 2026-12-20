@@ -16,6 +16,11 @@ def test_turbo_grid_session_actions():
     )
     assert render_command(rows[">tetin"], {"filename": "out.tin"}).text == ">tetin filename=out.tin\n"
     save = rows[">savemesh"]
+    assert save["parameter_status"] == "partial"
+    assert save["extensions"]["documented_fields"][0]["name"] == "onefile"
+    assert any("full signature" in w for w in render_command(
+        save, {"filename": "out.gtm", "solver": "cfx5"}
+    ).warnings)
     assert render_command(save, {"filename": "out.gtm", "solver": "cfx5"}).text == (
         ">savemesh filename=out.gtm, solver=cfx5\n"
     )
@@ -38,3 +43,12 @@ def test_turbo_grid_state_and_session_actions():
         ">savestate mode=overwrite, filename=out.tst\n"
     )
     assert not render_command(state, {"mode": "append"}).ready
+
+
+def test_turbo_documented_subset_remains_unresolved():
+    from ansys_journal_studio.core.commands.coverage import coverage_report
+
+    rows = load_pack("turbo-grid", "25.2")["commands"]
+    report = coverage_report(rows)
+    assert report["scopes"][0]["documented_action_subsets"] == 1
+    assert any(row["command_id"] == "turbo-grid.25r2.savemesh" for row in report["unresolved"])

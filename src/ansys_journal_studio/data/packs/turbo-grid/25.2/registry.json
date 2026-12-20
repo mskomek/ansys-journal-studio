@@ -243,7 +243,7 @@
       "language": "turbo-grid-ccl",
       "command_path": ">savemesh",
       "kind": "executable",
-      "parameter_status": "complete",
+      "parameter_status": "partial",
       "parameters": [
         {
           "name": "filename",
@@ -285,13 +285,28 @@
       ],
       "workflows": [],
       "extensions": {
-        "call_style": "keyword"
+        "call_style": "keyword",
+        "documented_subset": true,
+        "documented_fields": [
+          {
+            "name": "onefile",
+            "value_hint": "On in the batch example; full semantics and default unverified"
+          }
+        ]
       },
       "sources": [
         {
           "source_id": "turbo-grid-25r2-savemesh",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1013493.html",
           "title": "TurboGrid Reference Guide, 3.2.3 Save Mesh Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "turbo-grid-25r2-mesh-example",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/tg_ex_mesh_diff_curve_files.html",
+          "title": "TurboGrid Reference Guide, 5.3.1 Mesh Using Different Curve Files",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
@@ -347,6 +362,18 @@
           "source_id": "turbo-grid-25r2-savemesh",
           "level": "documented",
           "locator": "3.2.3 Save Mesh Files"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "turbo-grid-25r2-mesh-example",
+          "level": "documented",
+          "locator": "5.3.1 Batch example; compare 3.2.3 formal action reference"
+        },
+        {
+          "field": "extensions.documented_fields",
+          "source_id": "turbo-grid-25r2-mesh-example",
+          "level": "documented",
+          "locator": "5.3.1 Batch example; compare 3.2.3 formal action reference"
         }
       ]
     },

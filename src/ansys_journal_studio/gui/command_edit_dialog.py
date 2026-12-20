@@ -102,8 +102,12 @@ class CommandEditDialog(wx.Dialog):
         self._result = result
         ready = result.ready and not errors
         self.insert.Enable(ready)
-        message = result.text if ready else "\n".join(
-            [f"{name}: {error}" for name, error in errors.items()] + list(result.errors))
+        if ready:
+            message = result.text
+            if self.command.get("extensions", {}).get("documented_subset"):
+                message += "\n" + "\n".join(result.warnings)
+        else:
+            message = "\n".join([f"{name}: {error}" for name, error in errors.items()] + list(result.errors))
         self.preview.ChangeValue(message)
 
     def _accept(self, _event):

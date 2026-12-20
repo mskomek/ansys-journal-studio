@@ -35,6 +35,11 @@ def coverage_report(commands: list[dict], official_paths=None) -> dict:
             and row.get("extensions", {}).get("tui_inline_form") == "example"
             and has_evidence(row, "extensions.tui_inline_form") for row in rows
         )
+        action_subsets = sum(
+            row["parameter_status"] == "partial"
+            and row.get("extensions", {}).get("documented_subset") is True
+            and has_evidence(row, "extensions.documented_subset") for row in rows
+        )
         summaries.append({
             "scope": dict(zip(SCOPE, scope, strict=True)), "records": len(rows),
             "unique_non_alias_paths": len(paths), "kinds": dict(sorted(kinds.items())),
@@ -44,6 +49,7 @@ def coverage_report(commands: list[dict], official_paths=None) -> dict:
             "runtime_records": sum(row["verification_status"] == "runtime" for row in rows),
             "default_renderable": ready,
             "documented_inline_examples": inline_examples,
+            "documented_action_subsets": action_subsets,
             "official_denominator": len(universe) if universe is not None else None,
             "missing_official_paths": len(universe - paths) if universe is not None else None,
             "outside_official_paths": len(paths - universe) if universe is not None else None,

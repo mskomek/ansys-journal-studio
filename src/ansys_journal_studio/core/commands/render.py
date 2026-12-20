@@ -40,7 +40,10 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
             return RenderResult(errors=(str(exc),))
         return RenderResult(text, warnings=("Documented inline example only. Native prompts and defaults remain unverified.",),
                             provenance=provenance)
-    if command["parameter_status"] != "complete":
+    documented_subset = (command["language"] == "turbo-grid-ccl"
+                         and command.get("extensions", {}).get("documented_subset") is True
+                         and has_evidence(command, "extensions.documented_subset"))
+    if command["parameter_status"] != "complete" and not documented_subset:
         return RenderResult(errors=("command or signature is unverified",))
     if missing:
         return RenderResult(errors=("missing evidence: " + ", ".join(missing),))
@@ -91,6 +94,8 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     )
     if language == "aqwa-record":
         warnings += ("AQWA scalar values use SI units. END belongs on the last record of the category.",)
+    if documented_subset:
+        warnings += ("Only the documented action form is supported. The full signature remains unverified.",)
     if has_evidence(command, "preconditions"):
         warnings += tuple(command.get("preconditions", ()))
     return RenderResult(text, warnings=warnings, provenance=provenance)
