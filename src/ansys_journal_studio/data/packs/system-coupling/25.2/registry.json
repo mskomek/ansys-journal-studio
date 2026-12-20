@@ -975,6 +975,80 @@
           "source_id": "sysc-25r2-analysis-steps"
         }
       ]
+    },
+    {
+      "id": "system-coupling-25r2-forte-fluent-example",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "Forte and Fluent steady-state example",
+      "label_key": "workflow.sysc.example",
+      "ordering": "documented_example",
+      "sources": [
+        {
+          "source_id": "sysc-25r2-forte-example",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/forte_ug/foug_sec_syscpyscript.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Steady-State Coupled Analysis, Forte and Fluent example",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "participants",
+          "label": "Add participants",
+          "label_key": "workflow.sysc.participants",
+          "source_id": "sysc-25r2-forte-example",
+          "commands": [
+            "system-coupling.25r2.AddParticipant"
+          ]
+        },
+        {
+          "id": "interfaces",
+          "label": "Add interface",
+          "label_key": "workflow.sysc.interfaces",
+          "source_id": "sysc-25r2-forte-example",
+          "commands": [
+            "system-coupling.25r2.AddInterface"
+          ]
+        },
+        {
+          "id": "transfers",
+          "label": "Add data transfers",
+          "label_key": "workflow.sysc.transfers",
+          "source_id": "sysc-25r2-forte-example",
+          "commands": [
+            "system-coupling.25r2.AddDataTransfer"
+          ]
+        },
+        {
+          "id": "run",
+          "label": "Solve",
+          "label_key": "workflow.sysc.run",
+          "source_id": "sysc-25r2-forte-example",
+          "commands": [
+            "system-coupling.25r2.Solve"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "participants",
+          "after": "interfaces",
+          "source_id": "sysc-25r2-forte-example"
+        },
+        {
+          "before": "interfaces",
+          "after": "transfers",
+          "source_id": "sysc-25r2-forte-example"
+        },
+        {
+          "before": "transfers",
+          "after": "run",
+          "source_id": "sysc-25r2-forte-example"
+        }
+      ]
     }
   ]
 }

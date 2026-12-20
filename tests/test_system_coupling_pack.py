@@ -12,6 +12,7 @@ def test_system_coupling_partial_parameters_and_guide_order():
     assert not render_command(transfer).ready
     assert not render_command(rows["AddAerodampingDataTransfers"]).ready
     flows = reference_workflows(pack["workflow_packs"], "system-coupling", "25.2")
+    flows = [flow for flow in flows if flow.get("reference_only")]
     assert len(flows) == 2
     mapping = next(flow for flow in flows if flow["id"].endswith("mapping"))
     stages = [stage["id"] for stage in mapping["stages"]]

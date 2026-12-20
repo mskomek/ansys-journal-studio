@@ -157,6 +157,8 @@
   "workflow.wtm.volume": "Hacim ağını oluştur",
   "workflow.optional": "Koşullu",
   "workflow.reference_only": "Kılavuz başvurusu. TUI komut eşlemesi ve çalışma sırası doğrulanmadı.",
+  "workflow.sysc.example": "Forte ve Fluent kararlı durum örneği",
+  "workflow.sysc.transfers": "Veri aktarımlarını ekle",
   "workflow.sysc.cosim": "System Coupling eş benzetim kılavuzu",
   "workflow.sysc.mapping": "System Coupling eşleme kılavuzu",
   "workflow.sysc.prepare": "Analize hazırlan",

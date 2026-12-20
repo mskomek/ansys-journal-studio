@@ -157,6 +157,8 @@
   "workflow.wtm.volume": "Generate Volume Mesh",
   "workflow.optional": "Conditional",
   "workflow.reference_only": "Guide reference. TUI command mapping and runtime order remain unverified.",
+  "workflow.sysc.example": "Forte and Fluent steady-state example",
+  "workflow.sysc.transfers": "Add data transfers",
   "workflow.sysc.cosim": "System Coupling co-simulation guide",
   "workflow.sysc.mapping": "System Coupling mapping guide",
   "workflow.sysc.prepare": "Prepare for analysis",
