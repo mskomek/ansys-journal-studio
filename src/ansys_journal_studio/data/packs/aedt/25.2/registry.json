@@ -217,8 +217,7 @@
           "type": "enum",
           "required": true,
           "default": {
-            "kind": "literal",
-            "value": ""
+            "kind": "required"
           },
           "source_ids": [
             "aedt-25r2-hfss-insertdesign"
@@ -255,7 +254,7 @@
         "call_style": "positional",
         "design_scope": "HFSS",
         "fixed_arguments": {
-          "EmptyArgument": "Required empty string in HFSS syntax"
+          "EmptyArgument": ""
         }
       },
       "sources": [
@@ -324,10 +323,10 @@
           "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
         },
         {
-          "field": "parameters.EmptyArgument.default",
+          "field": "parameters.EmptyArgument.fixed",
           "source_id": "aedt-25r2-hfss-insertdesign",
           "level": "documented",
-          "locator": "HFSS Scripting Guide > InsertDesign > Parameters and Python Syntax"
+          "locator": "HFSS Scripting Guide > InsertDesign > Python Syntax: final argument is the empty string"
         }
       ],
       "verification_status": "documented"

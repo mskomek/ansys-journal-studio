@@ -17,6 +17,7 @@ def test_hfss_native_calls():
         "oDesktop.OpenProject('D:/a.aedt')\n"
     )
     insert = rows["oProject.InsertDesign"]
+    assert insert["parameters"][-1]["default"] == {"kind": "required"}
     values = {"DesignType": "HFSS", "DesignName": "Design1", "SolutionType": "DrivenModal"}
     assert render_command(insert, values).text == (
         "oProject.InsertDesign('HFSS', 'Design1', 'DrivenModal', '')\n"
@@ -43,6 +44,16 @@ def test_result_binding_requires_evidence_and_a_safe_identifier():
     row = load_pack("aedt", "25.2")["commands"][0]
     row["extensions"]["result_binding"] = "x; dangerous()"
     assert not render_command(row).ready
+
+
+def test_fixed_argument_requires_evidence():
+    row = next(row for row in load_pack("aedt", "25.2")["commands"]
+               if row["command_path"] == "oProject.InsertDesign")
+    row["field_evidence"] = [item for item in row["field_evidence"]
+                             if item["field"] != "parameters.EmptyArgument.fixed"]
+    assert not render_command(row, {
+        "DesignType": "HFSS", "DesignName": "Design1", "SolutionType": "DrivenModal"
+    }).ready
     row["extensions"]["result_binding"] = "project"
     row["field_evidence"] = [item for item in row["field_evidence"]
                              if item["field"] != "extensions.result_binding"]

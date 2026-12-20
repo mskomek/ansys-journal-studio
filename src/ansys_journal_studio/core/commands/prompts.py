@@ -23,7 +23,20 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
         if not has_evidence(command, f"parameters.{name}.type"):
             errors.append(f"{name}: type evidence missing")
             break
-        if name in supplied:
+        fixed = command.get("extensions", {}).get("fixed_arguments", {})
+        if not isinstance(fixed, dict):
+            errors.append("fixed arguments must be an object")
+            break
+        if name in fixed:
+            if not has_evidence(command, f"parameters.{name}.fixed"):
+                errors.append(f"{name}: fixed argument evidence missing")
+                break
+            if name in supplied and (type(supplied[name]) is not type(fixed[name])
+                                     or supplied[name] != fixed[name]):
+                errors.append(f"{name}: value must match the documented fixed argument")
+                break
+            value, origin = fixed[name], "documented fixed argument"
+        elif name in supplied:
             value, origin = supplied[name], "user"
         elif (command["language"] == "apdl" and not parameter["required"]
               and parameter["default"]["kind"] == "none"
