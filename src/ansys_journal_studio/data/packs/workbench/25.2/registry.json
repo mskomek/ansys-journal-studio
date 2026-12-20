@@ -832,8 +832,53 @@
       "language": "python",
       "command_path": "template1.CreateSystem",
       "kind": "executable",
-      "parameter_status": "partial",
+      "parameter_status": "complete",
       "parameters": [
+        {
+          "name": "ComponentsToShare",
+          "type": "list",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "workbench-25r2-template"
+          ],
+          "constraints": {
+            "item_type": "reference",
+            "reference_type": "DataReference"
+          }
+        },
+        {
+          "name": "DataTransferFrom",
+          "type": "list",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "workbench-25r2-template"
+          ],
+          "constraints": {
+            "item_type": "reference",
+            "reference_type": "TransferDataToNewComponentSpec"
+          }
+        },
+        {
+          "name": "DataTransferTo",
+          "type": "list",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "workbench-25r2-template"
+          ],
+          "constraints": {
+            "item_type": "reference",
+            "reference_type": "TransferDataFromNewComponentSpec"
+          }
+        },
         {
           "name": "Name",
           "type": "string",
@@ -847,7 +892,7 @@
         },
         {
           "name": "Position",
-          "type": "token",
+          "type": "enum",
           "required": false,
           "default": {
             "kind": "literal",
@@ -855,10 +900,61 @@
           },
           "source_ids": [
             "workbench-25r2-template"
+          ],
+          "choices": [
+            "Default",
+            "Left",
+            "Right",
+            "Above",
+            "Below"
           ]
+        },
+        {
+          "name": "RelativeTo",
+          "type": "reference",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "workbench-25r2-template"
+          ],
+          "constraints": {
+            "reference_type": "DataReference"
+          }
         }
       ],
-      "prompts": [],
+      "prompts": [
+        {
+          "id": "ComponentsToShare",
+          "parameter": "ComponentsToShare",
+          "next": "DataTransferFrom"
+        },
+        {
+          "id": "DataTransferFrom",
+          "parameter": "DataTransferFrom",
+          "next": "DataTransferTo"
+        },
+        {
+          "id": "DataTransferTo",
+          "parameter": "DataTransferTo",
+          "next": "Name"
+        },
+        {
+          "id": "Name",
+          "parameter": "Name",
+          "next": "Position"
+        },
+        {
+          "id": "Position",
+          "parameter": "Position",
+          "next": "RelativeTo"
+        },
+        {
+          "id": "RelativeTo",
+          "parameter": "RelativeTo"
+        }
+      ],
       "workflows": [],
       "extensions": {
         "signature_fields": [
@@ -877,7 +973,8 @@
           "Name": "string",
           "Position": "PositionType",
           "RelativeTo": "DataReference"
-        }
+        },
+        "call_style": "keyword"
       },
       "sources": [
         {
@@ -892,6 +989,14 @@
           "source_id": "workbench-25r2-cfx-journal",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
           "title": "CFX Introduction 5.5.5.1.1",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        },
+        {
+          "source_id": "workbench-25r2-data-types",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/wb2_js/DataTypes.html",
+          "title": "Workbench Scripting Guide, PositionType",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
@@ -923,31 +1028,116 @@
           "locator": "Template.CreateSystem optional arguments and Position default"
         },
         {
+          "field": "extensions.receiver_context",
+          "source_id": "workbench-25r2-cfx-journal",
+          "level": "documented",
+          "locator": "5.5.5.1.1 CFX-Pre journal receiver assignments"
+        },
+        {
+          "field": "parameters.ComponentsToShare.type",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameters.ComponentsToShare.omission",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameters.DataTransferFrom.type",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameters.DataTransferFrom.omission",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameters.DataTransferTo.type",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameters.DataTransferTo.omission",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
           "field": "parameters.Name.type",
           "source_id": "workbench-25r2-template",
           "level": "documented",
-          "locator": "Template.CreateSystem optional arguments and Position default"
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameters.Name.omission",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
         },
         {
           "field": "parameters.Position.type",
           "source_id": "workbench-25r2-template",
           "level": "documented",
-          "locator": "Template.CreateSystem optional arguments and Position default"
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameters.Position.omission",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
         },
         {
           "field": "parameters.Position.default",
           "source_id": "workbench-25r2-template",
           "level": "documented",
-          "locator": "Template.CreateSystem optional arguments and Position default"
+          "locator": "Template.CreateSystem optional arguments"
         },
         {
-          "field": "extensions.receiver_context",
-          "source_id": "workbench-25r2-cfx-journal",
+          "field": "parameters.Position.choices",
+          "source_id": "workbench-25r2-data-types",
           "level": "documented",
-          "locator": "5.5.5.1.1 CFX-Pre journal receiver assignments"
+          "locator": "PositionType possible values"
+        },
+        {
+          "field": "parameters.RelativeTo.type",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameters.RelativeTo.omission",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "prompts",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "workbench-25r2-template",
+          "level": "documented",
+          "locator": "Template.CreateSystem optional arguments"
         }
       ],
-      "verification_status": "documented"
+      "verification_status": "documented",
+      "prompt_start": "ComponentsToShare"
     }
   ],
   "inventory_status": "PARTIAL",

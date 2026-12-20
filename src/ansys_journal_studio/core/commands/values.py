@@ -1,5 +1,7 @@
 """Validate supplied command values without evaluating expressions."""
 
+import keyword
+
 from .validation import _value_matches
 
 
@@ -9,6 +11,10 @@ def validate_value(parameter: dict, value) -> str | None:
         return "expression rendering is unsupported"
     if not _value_matches(kind, value):
         return f"expected {kind}"
+    if kind == "reference" and (
+        not value.isascii() or not value.isidentifier() or keyword.iskeyword(value)
+    ):
+        return "expected a Python variable name"
     if kind == "enum" and not any(
         type(value) is type(choice) and value == choice for choice in parameter["choices"]
     ):

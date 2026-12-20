@@ -23,11 +23,19 @@ def test_cfx_container_calls():
     )
     assert not render_command(rows["setup1.SendCommand"]).ready
     create = rows["template1.CreateSystem"]
-    assert create["parameter_status"] == "partial"
+    assert create["parameter_status"] == "complete"
     assert create["extensions"]["signature_fields"] == [
         "ComponentsToShare", "DataTransferFrom", "DataTransferTo", "Name", "Position", "RelativeTo"
     ]
-    assert not render_command(create).ready
+    assert render_command(create).text == "template1.CreateSystem()\n"
+    result = render_command(create, {
+        "ComponentsToShare": ["component1", "component2"], "Position": "Left", "RelativeTo": "system1"
+    })
+    assert result.text == ("template1.CreateSystem(ComponentsToShare=[component1, component2], "
+                           "Position='Left', RelativeTo=system1)\n")
+    assert not render_command(create, {"RelativeTo": "system1.delete()"}).ready
+    assert not render_command(create, {"DataTransferFrom": ["x;bad()"]}).ready
+    assert not render_command(create, {"Position": "Unknown"}).ready
 
 
 def test_cfx_journal_workflow_order():

@@ -40,9 +40,22 @@ def apdl_value(kind, value):
 
 
 def python_value(kind, value):
+    if kind == "reference":
+        from .values import validate_value
+
+        problem = validate_value({"type": kind}, value)
+        if problem:
+            raise ValueError(problem)
+        return value
     if kind in {"integer", "decimal", "boolean", "string", "path", "token", "enum"}:
         return repr(value)
     raise ValueError(f"unsupported Python argument type: {kind}")
+
+
+def _python_parameter_value(parameter, value):
+    if parameter["type"] == "list" and parameter.get("constraints", {}).get("item_type") == "reference":
+        return "[" + ", ".join(python_value("reference", item) for item in value) + "]"
+    return python_value(parameter["type"], value)
 
 
 def _python_callable(path):
@@ -118,9 +131,9 @@ def serialize(language, path, prompts, extensions, has_evidence):
                 name = parameter["name"]
                 if not name.isidentifier() or keyword.iskeyword(name):
                     raise ValueError("invalid Python argument name")
-                fields.append(f"{name}={python_value(parameter['type'], value)}")
+                fields.append(f"{name}={_python_parameter_value(parameter, value)}")
             return f"{path}({', '.join(fields)})\n"
-        fields = [python_value(p["type"], v) for p, v, _ in prompts]
+        fields = [_python_parameter_value(p, v) for p, v, _ in prompts]
         return f"{path}({', '.join(fields)})\n"
     if language == "system-coupling":
         if not path.isidentifier() or keyword.iskeyword(path):

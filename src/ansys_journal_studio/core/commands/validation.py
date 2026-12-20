@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 
 KINDS = {"executable", "menu", "alias", "unknown"}
 TYPES = {"integer", "decimal", "enum", "boolean", "token", "string", "path",
-         "list", "vector", "expression"}
+         "list", "vector", "expression", "reference"}
 DEFAULTS = {"literal", "runtime", "context", "suggested", "required", "unknown", "none"}
 FIELDS = {"command_id", "product_id", "version_id", "mode_scope", "language", "command_path",
           "kind", "parameter_status", "parameters", "prompts", "prompt_start", "workflows",
@@ -39,7 +39,7 @@ def _constraints(parameter, name, errors):
         if key in limits and (type(limits[key]) is not int or limits[key] < 0):
             errors.append(f"{name}: invalid {key}")
     if "item_type" in limits and limits["item_type"] not in (
-        "integer", "decimal", "boolean", "string", "path", "token"
+        "integer", "decimal", "boolean", "string", "path", "token", "reference"
     ):
         errors.append(f"{name}: invalid item type")
     if "integer_ranges" in limits:
