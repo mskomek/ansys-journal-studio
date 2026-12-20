@@ -21,7 +21,7 @@ def test_mechanical_product_guides(product, first, last):
         }
     elif product == "mechanical":
         assert pack["inventory_status"] == "PARTIAL"
-        assert len(pack["commands"]) == 6
+        assert len(pack["commands"]) == 11
     else:
         assert pack["inventory_status"] == "NOT_RESEARCHED"
         assert not pack["commands"]

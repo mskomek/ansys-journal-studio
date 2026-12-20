@@ -31,3 +31,16 @@ def test_static_script_workflow_follows_example_sections():
     for language in ("en", "tr"):
         assert flow["label_key"] in catalog(language)
         assert all(stage["label_key"] in catalog(language) for stage in flow["stages"])
+
+
+def test_formal_mechanical_analysis_methods():
+    rows = {row["command_path"]: row for row in load_pack("mechanical", "25.2")["commands"]}
+    for path in ("Model.AddStaticStructuralAnalysis", "Model.AddNamedSelection",
+                 "Model.Analyses[0].AddForce", "Model.Analyses[0].Solution.AddEquivalentStress"):
+        assert render_command(rows[path]).text == path + "()\n"
+        assert "/act_ref/" in rows[path]["sources"][0]["url"]
+    solve = rows["Model.Analyses[0].Solve"]
+    assert not render_command(solve).ready
+    assert render_command(solve, {"wait": True}).text == "Model.Analyses[0].Solve(True)\n"
+    assert render_command(solve, {"wait": False}).text == "Model.Analyses[0].Solve(False)\n"
+    assert not render_command(solve, {"wait": "True"}).ready

@@ -391,6 +391,370 @@
         }
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.AddStaticStructuralAnalysis",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.AddStaticStructuralAnalysis",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Creates a static structural analysis."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-model-addstaticstructuralanalysis",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_ref/item1882424069216143154234147204236693524147254241618317.html",
+          "title": "Model.AddStaticStructuralAnalysis()",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-model-addstaticstructuralanalysis",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddStaticStructuralAnalysis()"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-model-addstaticstructuralanalysis",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddStaticStructuralAnalysis()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-model-addstaticstructuralanalysis",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddStaticStructuralAnalysis()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-model-addstaticstructuralanalysis",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddStaticStructuralAnalysis()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-model-addstaticstructuralanalysis",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddStaticStructuralAnalysis()"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-model-addstaticstructuralanalysis",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddStaticStructuralAnalysis()"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.AddNamedSelection",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.AddNamedSelection",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Set scope and generation criteria separately as needed."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-model-addnamedselection",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_ref/item207112145916215862245218675611394226316158189477.html",
+          "title": "Model.AddNamedSelection()",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-model-addnamedselection",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddNamedSelection()"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-model-addnamedselection",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddNamedSelection()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-model-addnamedselection",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddNamedSelection()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-model-addnamedselection",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddNamedSelection()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-model-addnamedselection",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddNamedSelection()"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-model-addnamedselection",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Model.AddNamedSelection()"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.AddForce",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].AddForce",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Select the intended analysis and set the force location and magnitude separately."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-model-analyses-first-addforce",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_ref/item812518017820841252341499209651214685160442193208.html",
+          "title": "Analysis.AddForce()",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-model-analyses-first-addforce",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.AddForce()"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-model-analyses-first-addforce",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.AddForce()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-model-analyses-first-addforce",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.AddForce()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-model-analyses-first-addforce",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.AddForce()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-model-analyses-first-addforce",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.AddForce()"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-model-analyses-first-addforce",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.AddForce()"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.Solution.AddEquivalentStress",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].Solution.AddEquivalentStress",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Select the intended analysis solution."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-model-analyses-first-solution-addequivalentstress",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_ref/item12399802521542021162787812042001952323993611446239.html",
+          "title": "Solution.AddEquivalentStress()",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-model-analyses-first-solution-addequivalentstress",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Solution.AddEquivalentStress()"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-model-analyses-first-solution-addequivalentstress",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Solution.AddEquivalentStress()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-model-analyses-first-solution-addequivalentstress",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Solution.AddEquivalentStress()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-model-analyses-first-solution-addequivalentstress",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Solution.AddEquivalentStress()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-model-analyses-first-solution-addequivalentstress",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Solution.AddEquivalentStress()"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-model-analyses-first-solution-addequivalentstress",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Solution.AddEquivalentStress()"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.Solve",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].Solve",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "wait",
+          "type": "boolean",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mechanical-25r2-model-analyses-first-solve"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "wait",
+          "parameter": "wait"
+        }
+      ],
+      "prompt_start": "wait",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Select the intended analysis; wait controls whether to wait for completion."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_ref/item160802111913150135212210131950166491718121291645.html",
+          "title": "Analysis.Solve(bool wait)",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.Solve(bool wait)"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.Solve(bool wait)"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.Solve(bool wait)"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.Solve(bool wait)"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.Solve(bool wait)"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.Solve(bool wait)"
+        },
+        {
+          "field": "parameters.wait.type",
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.Solve(bool wait)"
+        },
+        {
+          "field": "parameters.wait.default",
+          "source_id": "mechanical-25r2-model-analyses-first-solve",
+          "level": "documented",
+          "locator": "ACT API Reference Guide > Ansys.ACT.Automation.Mechanical > Analysis.Solve(bool wait)"
+        }
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",
