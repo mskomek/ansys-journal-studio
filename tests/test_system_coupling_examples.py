@@ -48,3 +48,16 @@ def test_solve_bare_form_requires_evidence_and_scope():
     changed = deepcopy(row)
     changed["product_id"] = "other"
     assert not render_command(changed).ready
+
+
+def test_transfer_uses_existing_interface_and_side_variables():
+    row = example("AddDataTransfer")
+    values = {"Interface": "iName", "TargetSide": "One",
+              "SideOneVariable": "heatflow", "SideTwoVariable": "HEATR"}
+    result = render_command(row, values)
+    assert result.text == (
+        "AddDataTransfer(Interface=iName, TargetSide='One', "
+        "SideOneVariable='heatflow', SideTwoVariable='HEATR')\n"
+    )
+    assert not render_command(row, {**values, "TargetSide": "Three"}).ready
+    assert not render_command(row, {**values, "Interface": "get_interface()"}).ready

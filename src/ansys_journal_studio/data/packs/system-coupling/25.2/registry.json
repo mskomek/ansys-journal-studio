@@ -13,13 +13,13 @@
       "parameters": [
         {
           "name": "Interface",
-          "type": "string",
+          "type": "reference",
           "required": true,
           "default": {
             "kind": "required"
           },
           "source_ids": [
-            "sysc-25r2-commands"
+            "sysc-25r2-forte"
           ]
         },
         {
@@ -30,7 +30,7 @@
             "kind": "required"
           },
           "source_ids": [
-            "sysc-25r2-commands"
+            "sysc-25r2-forte"
           ],
           "choices": [
             "One",
@@ -38,122 +38,161 @@
           ]
         },
         {
-          "name": "SourceVariable",
+          "name": "SideOneVariable",
           "type": "string",
-          "required": false,
+          "required": true,
           "default": {
-            "kind": "unknown"
+            "kind": "required"
           },
           "source_ids": [
-            "sysc-25r2-commands"
+            "sysc-25r2-forte"
           ]
         },
         {
-          "name": "TargetVariable",
+          "name": "SideTwoVariable",
           "type": "string",
-          "required": false,
+          "required": true,
           "default": {
-            "kind": "unknown"
+            "kind": "required"
           },
           "source_ids": [
-            "sysc-25r2-commands"
+            "sysc-25r2-forte"
           ]
         }
       ],
-      "prompts": [],
+      "prompts": [
+        {
+          "id": "Interface",
+          "parameter": "Interface",
+          "next": "TargetSide"
+        },
+        {
+          "id": "TargetSide",
+          "parameter": "TargetSide",
+          "next": "SideOneVariable"
+        },
+        {
+          "id": "SideOneVariable",
+          "parameter": "SideOneVariable",
+          "next": "SideTwoVariable"
+        },
+        {
+          "id": "SideTwoVariable",
+          "parameter": "SideTwoVariable"
+        }
+      ],
       "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
       "sources": [
         {
-          "source_id": "sysc-25r2-commands",
-          "url": "https://developer.ansys.com/docs/system-coupling-commands-2025-r2/SyCCommands.md",
-          "title": "System Coupling Commands 2025 R2",
+          "source_id": "sysc-25r2-forte",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/forte_ug/foug_sec_syscpyscript.html",
+          "title": "Forte User\u2019s Guide, System Coupling Python script",
           "release": "25.2",
-          "accessed_utc": "2026-12-19",
+          "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
         }
       ],
+      "verification_status": "documented",
       "field_evidence": [
         {
           "field": "command_path",
-          "source_id": "sysc-25r2-commands",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
           "field": "kind",
-          "source_id": "sysc-25r2-commands",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
           "field": "parameters.Interface.type",
-          "source_id": "sysc-25r2-commands",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
           "field": "parameters.Interface.required",
-          "source_id": "sysc-25r2-commands",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
-        },
-        {
-          "field": "parameters.Interface.default",
-          "source_id": "sysc-25r2-commands",
-          "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
           "field": "parameters.TargetSide.type",
-          "source_id": "sysc-25r2-commands",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
           "field": "parameters.TargetSide.required",
-          "source_id": "sysc-25r2-commands",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
-          "field": "parameters.TargetSide.default",
-          "source_id": "sysc-25r2-commands",
+          "field": "parameters.SideOneVariable.type",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
-          "field": "parameters.TargetSide.choices",
-          "source_id": "sysc-25r2-commands",
+          "field": "parameters.SideOneVariable.required",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
-          "field": "parameters.SourceVariable.type",
-          "source_id": "sysc-25r2-commands",
+          "field": "parameters.SideTwoVariable.type",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         },
         {
-          "field": "parameters.SourceVariable.required",
-          "source_id": "sysc-25r2-commands",
+          "field": "parameters.SideTwoVariable.required",
+          "source_id": "sysc-25r2-forte",
           "level": "documented",
-          "locator": "AddDataTransfer"
-        },
-        {
-          "field": "parameters.TargetVariable.type",
-          "source_id": "sysc-25r2-commands",
-          "level": "documented",
-          "locator": "AddDataTransfer"
-        },
-        {
-          "field": "parameters.TargetVariable.required",
-          "source_id": "sysc-25r2-commands",
-          "level": "documented",
-          "locator": "AddDataTransfer"
+          "locator": "System Coupling Python script, two AddDataTransfer calls"
         }
       ],
-      "verification_status": "documented",
-      "headless_compatibility": "unknown"
+      "preconditions": [
+        "This form uses an existing interface variable and a variable name on each side. Other transfer forms remain unverified."
+      ],
+      "prompt_start": "Interface"
     },
     {
       "command_id": "system-coupling.25r2.AddAerodampingDataTransfers",
