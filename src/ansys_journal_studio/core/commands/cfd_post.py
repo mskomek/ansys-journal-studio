@@ -6,6 +6,9 @@ import re
 def serialize_action(path, prompts):
     if not re.fullmatch(r">[a-z][a-z0-9]*", path):
         raise ValueError("invalid CFD-Post action")
+    names = {parameter["name"] for parameter, _value, _repeat in prompts}
+    if path == ">readstate" and "load" in names and "filename" not in names:
+        raise ValueError("CFD-Post readstate load requires a filename")
     fields = []
     for parameter, value, repeat in prompts:
         name, kind = parameter["name"], parameter["type"]
@@ -17,6 +20,13 @@ def serialize_action(path, prompts):
         elif kind == "integer":
             if type(value) is not int:
                 raise ValueError("invalid CFD-Post integer")
+        elif kind == "boolean":
+            if type(value) is not bool:
+                raise ValueError("invalid CFD-Post boolean")
+            value = "true" if value else "false"
+        elif kind == "enum":
+            if not isinstance(value, str) or not re.fullmatch(r"[a-z]+", value):
+                raise ValueError("invalid CFD-Post option")
         else:
             raise ValueError("unsupported CFD-Post argument type")
         fields.append(f"{name}={value}")

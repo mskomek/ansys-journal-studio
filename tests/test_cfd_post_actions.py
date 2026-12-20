@@ -40,6 +40,14 @@ def test_documented_session_actions():
     )
     assert not render_command(rows[">load"], {"filename": "x\n>exit"}).ready
     assert not render_command(rows[">load"], {"timestep": "3"}).ready
+    assert render_command(rows[">savestate"], {"mode": "none", "filename": "out.cst"}).text == (
+        ">savestate mode=none, filename=out.cst\n"
+    )
+    assert render_command(rows[">readstate"], {
+        "mode": "append", "filename": "in.cst", "load": False
+    }).text == ">readstate mode=append, filename=in.cst, load=false\n"
+    assert not render_command(rows[">readstate"], {"load": True}).ready
+    assert not render_command(rows[">savestate"], {"mode": "invalid"}).ready
     assert all(row["verification_status"] == "documented" for row in rows.values())
 
 

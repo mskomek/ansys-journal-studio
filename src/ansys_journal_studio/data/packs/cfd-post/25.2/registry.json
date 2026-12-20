@@ -213,6 +213,288 @@
         }
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.savestate",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">savestate",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "mode",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "cfd-post-25r2-savestate"
+          ],
+          "choices": [
+            "none",
+            "overwrite"
+          ]
+        },
+        {
+          "name": "filename",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "cfd-post-25r2-savestate"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "mode",
+          "parameter": "mode",
+          "next": "filename"
+        },
+        {
+          "id": "filename",
+          "parameter": "filename"
+        }
+      ],
+      "prompt_start": "mode",
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-savestate",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319499.html",
+          "title": "CFD-Post User Guide, 18.2.3 Saving State Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "parameters.mode.type",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "parameters.mode.omission",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "parameters.mode.choices",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        },
+        {
+          "field": "parameters.filename.omission",
+          "source_id": "cfd-post-25r2-savestate",
+          "level": "documented",
+          "locator": "18.2.3 Saving State Files"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.readstate",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">readstate",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "mode",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "cfd-post-25r2-readstate"
+          ],
+          "choices": [
+            "overwrite",
+            "append"
+          ]
+        },
+        {
+          "name": "filename",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "cfd-post-25r2-readstate"
+          ]
+        },
+        {
+          "name": "load",
+          "type": "boolean",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "cfd-post-25r2-readstate"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "mode",
+          "parameter": "mode",
+          "next": "filename"
+        },
+        {
+          "id": "filename",
+          "parameter": "filename",
+          "next": "load"
+        },
+        {
+          "id": "load",
+          "parameter": "load"
+        }
+      ],
+      "prompt_start": "mode",
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-readstate",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319507.html",
+          "title": "CFD-Post User Guide, 18.2.4 Reading State Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "parameters.mode.type",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "parameters.mode.omission",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "parameters.mode.choices",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "parameters.filename.omission",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "parameters.load.type",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        },
+        {
+          "field": "parameters.load.omission",
+          "source_id": "cfd-post-25r2-readstate",
+          "level": "documented",
+          "locator": "18.2.4 Reading State Files"
+        }
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",
