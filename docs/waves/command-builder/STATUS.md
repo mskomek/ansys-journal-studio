@@ -198,3 +198,19 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. `OFFLINE_EDITOR_NO-GO` ve
   `ANSYS_RUNTIME_NO-GO` sürüyor. Sıradaki bağımsız işler kaynaklı imzalar ve
   ürün envanter karşılaştırmalarıdır.
+## Güncel durum · 2026-12-20 System Coupling geçişi
+
+- W12-C04/C05, 25.2 Forte örneğine dayanan katılımcı, arayüz, aktarım ve
+  çözüm biçimlerini ekledi. Tam imzalar ve varsayılanlar doğrulanmadı.
+- W13-C19, Forte–Fluent örneğinin sırasını eşledi. W12-C06 ve W13-C20
+  kaynak kapsamını denetledi. Eski geliştirici bağlantısı ana sayfaya yönlendi.
+- 7.123 kayıt, 80 tam imza, 45 varsayılanlı render, 4 satır içi örnek,
+  5 belgelenmiş kısmi biçim ve 7.023 çözümlenmemiş kayıt var. 32 akışın
+  17'si kılavuz başvurusu. 226 araştırma paketi açık. W06-C29 ve
+  W17-C26 çıktıları v26 ve r20 dosyalarında.
+- 281 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin doğrulaması geçti.
+  Denetim `reports/command-builder/W20/AUDIT-20261220-r12.md`.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşmede `PASS`, W19
+  `BLOCKED`. Gerçek ANSYS `NOT_RUN`. `OFFLINE_EDITOR_NO-GO` ve
+  `ANSYS_RUNTIME_NO-GO` sürüyor. Sıradaki bağımsız işler kaynaklı
+  ürün imzaları ve envanter karşılaştırmalarıdır.
