@@ -1,7 +1,221 @@
 {
   "schema_version": 2,
-  "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "commands": [
+    {
+      "command_id": "cfd-post.25r2.load",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">load",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "cfd-post-25r2-load"
+          ]
+        },
+        {
+          "name": "timestep",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": -1
+          },
+          "source_ids": [
+            "cfd-post-25r2-load"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "filename",
+          "next": "timestep"
+        },
+        {
+          "id": "timestep",
+          "parameter": "timestep"
+        }
+      ],
+      "prompt_start": "filename",
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-load",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319480.html",
+          "title": "CFD-Post User Guide, 18.2.1 Loading a Results File",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "parameters.filename.omission",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "parameters.timestep.type",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "parameters.timestep.omission",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        },
+        {
+          "field": "parameters.timestep.default",
+          "source_id": "cfd-post-25r2-load",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.1 Loading a Results File"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.readsession",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">readsession",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "cfd-post-25r2-readsession"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "filename"
+        }
+      ],
+      "prompt_start": "filename",
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-readsession",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1307995.html",
+          "title": "CFD-Post User Guide, 18.2.2 Reading Session Files",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-readsession",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.2 Reading Session Files"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-readsession",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.2 Reading Session Files"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "cfd-post-25r2-readsession",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.2 Reading Session Files"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-readsession",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.2 Reading Session Files"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-readsession",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.2 Reading Session Files"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "cfd-post-25r2-readsession",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.2 Reading Session Files"
+        },
+        {
+          "field": "parameters.filename.omission",
+          "source_id": "cfd-post-25r2-readsession",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.2 Reading Session Files"
+        }
+      ],
+      "verification_status": "documented"
+    }
+  ],
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "cfd-post-25r2-guide",

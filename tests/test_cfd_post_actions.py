@@ -3,6 +3,8 @@
 import pytest
 
 from ansys_journal_studio.core.commands.cfd_post import serialize_action
+from ansys_journal_studio.core.commands.packs import load_pack
+from ansys_journal_studio.core.commands.render import render_command
 
 
 def test_action_arguments():
@@ -25,3 +27,24 @@ def test_action_and_argument_names_are_validated():
         serialize_action(">load\n>exit", [])
     with pytest.raises(ValueError):
         serialize_action(">load", [({"name": "filename=bad", "type": "path"}, "x", False)])
+
+
+def test_documented_session_actions():
+    rows = {row["command_path"]: row for row in load_pack("cfd-post", "25.2")["commands"]}
+    assert render_command(rows[">load"]).text == ">load\n"
+    result = render_command(rows[">load"], {"filename": "run.res", "timestep": 3})
+    assert result.text == ">load filename=run.res, timestep=3\n"
+    assert render_command(rows[">load"], {"timestep": 4}).text == ">load timestep=4\n"
+    assert render_command(rows[">readsession"], {"filename": "run.cse"}).text == (
+        ">readsession filename=run.cse\n"
+    )
+    assert not render_command(rows[">load"], {"filename": "x\n>exit"}).ready
+    assert not render_command(rows[">load"], {"timestep": "3"}).ready
+    assert all(row["verification_status"] == "documented" for row in rows.values())
+
+
+def test_cfd_post_document_dialect():
+    from ansys_journal_studio.gui.command_insertion import _document_dialect
+
+    assert _document_dialect({"language": "cfd-post", "product_id": "cfd-post"}) == "cfd-post-session"
+    assert not _document_dialect({"language": "cfd-post", "product_id": "cfx"})
