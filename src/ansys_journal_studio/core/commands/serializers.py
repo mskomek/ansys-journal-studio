@@ -39,6 +39,8 @@ def apdl_value(kind, value):
     if kind in {"integer", "decimal"}:
         return str(value)
     if kind in {"token", "enum"}:
+        if value in ("2D", "3D"):
+            return value
         return _token(value) if isinstance(value, str) else str(value)
     raise ValueError(f"unsupported APDL field type: {kind}")
 

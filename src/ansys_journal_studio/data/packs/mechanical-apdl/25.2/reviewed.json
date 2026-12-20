@@ -2231,7 +2231,7 @@
         {
           "field": "parameters.C1.omission",
           "source_id": "mapdl-25r2-mp",
-          "locator": "MP > C1–C4 may be blank for constant properties"
+          "locator": "MP > C1\u2013C4 may be blank for constant properties"
         },
         {
           "field": "parameters.C2.type",
@@ -2241,7 +2241,7 @@
         {
           "field": "parameters.C2.omission",
           "source_id": "mapdl-25r2-mp",
-          "locator": "MP > C1–C4 may be blank for constant properties"
+          "locator": "MP > C1\u2013C4 may be blank for constant properties"
         },
         {
           "field": "parameters.C3.type",
@@ -2251,7 +2251,7 @@
         {
           "field": "parameters.C3.omission",
           "source_id": "mapdl-25r2-mp",
-          "locator": "MP > C1–C4 may be blank for constant properties"
+          "locator": "MP > C1\u2013C4 may be blank for constant properties"
         },
         {
           "field": "parameters.C4.type",
@@ -2261,7 +2261,7 @@
         {
           "field": "parameters.C4.omission",
           "source_id": "mapdl-25r2-mp",
-          "locator": "MP > C1–C4 may be blank for constant properties"
+          "locator": "MP > C1\u2013C4 may be blank for constant properties"
         }
       ],
       "prompts": [
@@ -4450,7 +4450,7 @@
         {
           "field": "parameters.KCN.constraints",
           "source_id": "mapdl-25r2-csys",
-          "locator": "KCN coordinate system values 0–2, 4–6, and previously defined local systems 11 or greater"
+          "locator": "KCN coordinate system values 0\u20132, 4\u20136, and previously defined local systems 11 or greater"
         }
       ]
     },
@@ -4636,7 +4636,44 @@
           "SIZE",
           "NDIV"
         ]
-      }
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "SIZE",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-esize"
+          ]
+        },
+        {
+          "name": "NDIV",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-esize"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.SIZE.type",
+          "source_id": "mapdl-25r2-esize",
+          "locator": "SIZE: zero or blank uses NDIV"
+        },
+        {
+          "field": "parameters.NDIV.type",
+          "source_id": "mapdl-25r2-esize",
+          "locator": "NDIV: divisions when SIZE is absent"
+        }
+      ]
     },
     {
       "command_id": "mapdl.4cf5e122a6af2e99",
@@ -4657,7 +4694,78 @@
           "LAYER2",
           "KYNDIV"
         ]
-      }
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "SPACE",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1.0
+          },
+          "source_ids": [
+            "mapdl-25r2-lesize"
+          ]
+        },
+        {
+          "name": "LAYER1",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0.0
+          },
+          "source_ids": [
+            "mapdl-25r2-lesize"
+          ]
+        },
+        {
+          "name": "LAYER2",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0.0
+          },
+          "source_ids": [
+            "mapdl-25r2-lesize"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.SPACE.type",
+          "source_id": "mapdl-25r2-lesize",
+          "locator": "SPACE: ratio defaults to 1.0"
+        },
+        {
+          "field": "parameters.SPACE.default",
+          "source_id": "mapdl-25r2-lesize",
+          "locator": "SPACE: ratio defaults to 1.0"
+        },
+        {
+          "field": "parameters.LAYER1.type",
+          "source_id": "mapdl-25r2-lesize",
+          "locator": "LAYER1: default 0.0"
+        },
+        {
+          "field": "parameters.LAYER1.default",
+          "source_id": "mapdl-25r2-lesize",
+          "locator": "LAYER1: default 0.0"
+        },
+        {
+          "field": "parameters.LAYER2.type",
+          "source_id": "mapdl-25r2-lesize",
+          "locator": "LAYER2: default 0.0"
+        },
+        {
+          "field": "parameters.LAYER2.default",
+          "source_id": "mapdl-25r2-lesize",
+          "locator": "LAYER2: default 0.0"
+        }
+      ]
     },
     {
       "command_id": "mapdl.0d3dd46dcd7d2bfc",
@@ -4724,7 +4832,75 @@
           "KEY",
           "Dimension"
         ]
-      }
+      },
+      "parameter_status": "complete",
+      "signature_locator": "MSHAPE syntax and Command Default table",
+      "parameters": [
+        {
+          "name": "KEY",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "choices": [
+            0,
+            1
+          ],
+          "source_ids": [
+            "mapdl-25r2-mshape"
+          ]
+        },
+        {
+          "name": "Dimension",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "choices": [
+            "2D",
+            "3D"
+          ],
+          "source_ids": [
+            "mapdl-25r2-mshape"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "key",
+          "parameter": "KEY",
+          "next": "dimension"
+        },
+        {
+          "id": "dimension",
+          "parameter": "Dimension"
+        }
+      ],
+      "prompt_start": "key",
+      "parameter_evidence": [
+        {
+          "field": "parameters.KEY.type",
+          "source_id": "mapdl-25r2-mshape",
+          "locator": "KEY and Command Default"
+        },
+        {
+          "field": "parameters.KEY.omission",
+          "source_id": "mapdl-25r2-mshape",
+          "locator": "KEY and Command Default"
+        },
+        {
+          "field": "parameters.Dimension.type",
+          "source_id": "mapdl-25r2-mshape",
+          "locator": "Dimension and Command Default"
+        },
+        {
+          "field": "parameters.Dimension.omission",
+          "source_id": "mapdl-25r2-mshape",
+          "locator": "Dimension and Command Default"
+        }
+      ]
     },
     {
       "command_id": "mapdl.db69f568bff8f148",
@@ -5945,7 +6121,34 @@
           "VAL6",
           "MESHFLAG"
         ]
-      }
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "MESHFLAG",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "mapdl-25r2-bf"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.MESHFLAG.type",
+          "source_id": "mapdl-25r2-bf",
+          "locator": "MESHFLAG: current mesh default; nonlinear adaptivity restriction"
+        },
+        {
+          "field": "parameters.MESHFLAG.default",
+          "source_id": "mapdl-25r2-bf",
+          "locator": "MESHFLAG: current mesh default; nonlinear adaptivity restriction"
+        }
+      ]
     },
     {
       "command_id": "mapdl.428d4b8e0e3f0cf2",
@@ -5964,7 +6167,34 @@
           "VAL3",
           "VAL4"
         ]
-      }
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "STLOC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-bfe"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.STLOC.type",
+          "source_id": "mapdl-25r2-bfe",
+          "locator": "STLOC: starting location defaults to 1"
+        },
+        {
+          "field": "parameters.STLOC.default",
+          "source_id": "mapdl-25r2-bfe",
+          "locator": "STLOC: starting location defaults to 1"
+        }
+      ]
     },
     {
       "command_id": "mapdl.a9f51566bd6705f7",
