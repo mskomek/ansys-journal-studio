@@ -239,3 +239,17 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `reports/command-builder/W20/AUDIT-20261220-r14.md`.
 - W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşmede `PASS`, W19
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Her iki hazır olma kapısı `NO-GO`.
+## Güncel durum · 2026-12-20 MAPDL sözlük dizini
+
+- W09-C22/C23, 1.370 resmî sözlük bağlantısını açtı. 1.346 sözdizimi
+  satırında 5.702 alan girdisi ayrıştırıldı. 24 biçim çözümlenemedi.
+  1.320 eksik imzalı kayıt alan adlarını salt okunur sunuyor.
+- W16-C02, 7.128 kayıtlı wx kataloğunu ölçtü. Filtre p95 değerleri
+  66,81–111,06 ms. Elle erişilebilirlik ve DPI kabulü açık.
+- W06 v29 ve W17 r23 kapsamında 81 tam imza, 46 varsayılanlı render,
+  4 satır içi örnek, 10 belgelenmiş kısmi biçim ve 7.027 çözümlenmemiş
+  kayıt var. 32 akışın 17'si kılavuz başvurusu. 226 paket açık.
+- 290 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin doğrulaması geçti.
+  Denetim `reports/command-builder/W20/AUDIT-20261220-r15.md`.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşmede `PASS`, W19
+  `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Her iki hazır olma kapısı `NO-GO`.
