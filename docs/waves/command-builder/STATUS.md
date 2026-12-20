@@ -226,3 +226,16 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   Denetim `reports/command-builder/W20/AUDIT-20261220-r13.md`.
 - W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşmede `PASS`, W19
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Her iki hazır olma kapısı `NO-GO`.
+## Güncel durum · 2026-12-20 MAPDL ağ ve yük
+
+- W09-C20/C21, MSHAPE imzasını ve BF, BFE, ESIZE, LESIZE kısmi
+  alanlarını kaynakla doğruladı. Bağlamsal varsayılanlar sayısal değere
+  dönüştürülmedi.
+- 7.128 kayıt, 81 tam imza, 46 varsayılanlı render, 4 satır içi örnek,
+  10 belgelenmiş kısmi biçim ve 7.027 çözümlenmemiş kayıt var. 32 akışın
+  17'si kılavuz başvurusu. 226 araştırma paketi açık. W06 v28 ve W17 r22.
+- 288 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin doğrulaması geçti.
+  İlk testte eski katalog beklentisi düzeltildi. Denetim
+  `reports/command-builder/W20/AUDIT-20261220-r14.md`.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşmede `PASS`, W19
+  `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Her iki hazır olma kapısı `NO-GO`.
