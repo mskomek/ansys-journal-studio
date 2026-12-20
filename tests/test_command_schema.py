@@ -107,7 +107,7 @@ def test_mapdl_pack_preserves_curated_entries():
                   if row["parameter_status"] == "complete"}
     assert documented == {"/PREP7", "FINISH", "/POST1", "SOLVE", "ALLSEL",
                           "/SOLU", "/POST26", "MAT", "TYPE", "REAL", "CSYS", "MSHKEY", "NLGEOM",
-                          "N", "K", "L", "E", "A", "MP", "D", "F", "ET"}
+                          "N", "K", "L", "E", "A", "MP", "D", "F", "ET", "CMSEL"}
     partial = {row["command_path"] for row in pack["commands"]
                if row["parameter_status"] == "partial"}
     assert partial == {"AMESH", "ANTYPE", "NSEL", "ESEL",

@@ -6,6 +6,7 @@ import re
 
 from .aqwa import serialize_glob_record
 from .cfd_post import serialize_action
+from .mapdl_components import validate_component_selection
 
 
 def _quoted(value):
@@ -123,6 +124,7 @@ def serialize(language, path, prompts, extensions, has_evidence):
     if language == "apdl":
         if not re.fullmatch(r"(?:[/*]?[A-Za-z][A-Za-z0-9]*)", path):
             raise ValueError("invalid APDL command")
+        validate_component_selection(path, prompts, extensions, has_evidence)
         fields = ["" if v is None or v == "" else apdl_value(p["type"], v) for p, v, _ in prompts]
         while fields and not fields[-1]:
             fields.pop()
