@@ -604,6 +604,80 @@
           "source_id": "mechanical-25r2-guide"
         }
       ]
+    },
+    {
+      "id": "mechanical-25r2-static-script",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.mechanical.script.title",
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-static-script",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_static_struct.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Static Structural Analysis, Scripts Illustrated, Sections 5–11",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "mesh",
+          "label_key": "workflow.mechanical.script.mesh",
+          "source_id": "mechanical-25r2-static-script",
+          "optional": false,
+          "commands": [
+            "mechanical.25r2.Model.Mesh.GenerateMesh"
+          ]
+        },
+        {
+          "id": "supports",
+          "label_key": "workflow.mechanical.script.supports",
+          "source_id": "mechanical-25r2-static-script",
+          "optional": false,
+          "commands": [
+            "mechanical.25r2.Model.Analyses.first.AddFixedSupport"
+          ]
+        },
+        {
+          "id": "results",
+          "label_key": "workflow.mechanical.script.results",
+          "source_id": "mechanical-25r2-static-script",
+          "optional": false,
+          "commands": [
+            "mechanical.25r2.Model.Analyses.first.Solution.AddDirectionalDeformation",
+            "mechanical.25r2.Model.Analyses.first.Solution.AddTotalDeformation",
+            "mechanical.25r2.Model.Analyses.first.Solution.AddForceReaction"
+          ]
+        },
+        {
+          "id": "solve",
+          "label_key": "workflow.mechanical.script.solve",
+          "source_id": "mechanical-25r2-static-script",
+          "optional": false,
+          "commands": [
+            "mechanical.25r2.Model.Analyses.first.Solution.Solve"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "mesh",
+          "after": "supports",
+          "source_id": "mechanical-25r2-static-script"
+        },
+        {
+          "before": "supports",
+          "after": "results",
+          "source_id": "mechanical-25r2-static-script"
+        },
+        {
+          "before": "results",
+          "after": "solve",
+          "source_id": "mechanical-25r2-static-script"
+        }
+      ]
     }
   ]
 }

@@ -4,6 +4,8 @@ from copy import deepcopy
 
 from ansys_journal_studio.core.commands.packs import load_pack
 from ansys_journal_studio.core.commands.render import render_command
+from ansys_journal_studio.core.commands.workflows import project_workflows
+from ansys_journal_studio.gui.i18n import catalog
 
 
 def test_static_structural_script_calls():
@@ -18,3 +20,14 @@ def test_static_structural_script_calls():
         row = deepcopy(rows[path])
         row["command_path"] = invalid
         assert not render_command(row).ready
+
+
+def test_static_script_workflow_follows_example_sections():
+    pack = load_pack("mechanical", "25.2")
+    flows, _ = project_workflows(pack["commands"], pack["workflow_packs"])
+    flow = next(f for f in flows if f["id"] == "mechanical-25r2-static-script")
+    assert [s["id"] for s in flow["stages"]] == ["mesh", "supports", "results", "solve"]
+    assert [len(s["commands"]) for s in flow["stages"]] == [1, 1, 3, 1]
+    for language in ("en", "tr"):
+        assert flow["label_key"] in catalog(language)
+        assert all(stage["label_key"] in catalog(language) for stage in flow["stages"])
