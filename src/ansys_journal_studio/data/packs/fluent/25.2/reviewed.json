@@ -1139,6 +1139,126 @@
       "mode_scope": "solution",
       "source_id": "fluent-25r2-solution-solve",
       "locator": "Part III, Chapter 12, solve/initialize/mp-localized-turb-init/enable?"
+    },
+    {
+      "command_id": "fluent.tui.a206810d0940",
+      "command_path": "/mesh/auto-mesh",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-meshing-mesh",
+      "locator": "Part II, mesh/, mesh/auto-mesh"
+    },
+    {
+      "command_id": "fluent.tui.f3a69be1ebb2",
+      "command_path": "/mesh/check",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/check"
+    },
+    {
+      "command_id": "fluent.tui.088272cba9e2",
+      "command_path": "/mesh/modify-zones/",
+      "kind": "menu",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/modify-zones/"
+    },
+    {
+      "command_id": "fluent.tui.6433535cacf3",
+      "command_path": "/mesh/quality",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/quality"
+    },
+    {
+      "command_id": "fluent.tui.de0f2eda7ef8",
+      "command_path": "/mesh/scale",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/scale"
+    },
+    {
+      "command_id": "fluent.tui.156935eb14d4",
+      "command_path": "/mesh/adapt/adapt-mesh",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/adapt-mesh"
+    },
+    {
+      "command_id": "fluent.tui.ad944a2b4634",
+      "command_path": "/mesh/adapt/cell-registers/add",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/cell-registers/add"
+    },
+    {
+      "command_id": "fluent.tui.b5030c3188d6",
+      "command_path": "/mesh/adapt/cell-registers/coarsen",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/cell-registers/coarsen"
+    },
+    {
+      "command_id": "fluent.tui.fde9413bd3f2",
+      "command_path": "/mesh/adapt/cell-registers/delete",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/cell-registers/delete"
+    },
+    {
+      "command_id": "fluent.tui.2198a9cb7b66",
+      "command_path": "/mesh/adapt/cell-registers/display",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/cell-registers/display"
+    },
+    {
+      "command_id": "fluent.tui.6be64eeb684c",
+      "command_path": "/mesh/adapt/cell-registers/edit",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/cell-registers/edit"
+    },
+    {
+      "command_id": "fluent.tui.98df1cbc9540",
+      "command_path": "/mesh/adapt/cell-registers/list",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/cell-registers/list"
+    },
+    {
+      "command_id": "fluent.tui.03c846de9ca2",
+      "command_path": "/mesh/adapt/cell-registers/list-properties",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/cell-registers/list-properties"
+    },
+    {
+      "command_id": "fluent.tui.9abf600dc6a7",
+      "command_path": "/mesh/adapt/cell-registers/refine",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/cell-registers/refine"
+    },
+    {
+      "command_id": "fluent.tui.5899885a4339",
+      "command_path": "/mesh/adapt/display-adaption-cells",
+      "kind": "executable",
+      "mode_scope": "solution",
+      "source_id": "fluent-25r2-solution-mesh",
+      "locator": "Part III, mesh/, mesh/adapt/display-adaption-cells"
     }
   ],
   "workflow_packs": [

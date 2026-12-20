@@ -12,10 +12,13 @@ from ansys_journal_studio.core.commands.reviewed import apply_reviewed
 def test_reviewed_fluent_paths_keep_unknown_signatures():
     rows = load_pack("fluent", "25.2")["commands"]
     reviewed = [row for row in rows if row["verification_status"] == "documented"]
-    assert len(reviewed) == 129
-    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 95
-    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 34
-    assert sum(row["kind"] == "menu" for row in reviewed) == 14
+    assert len(reviewed) == 144
+    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 96
+    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 48
+    assert sum(row["kind"] == "menu" for row in reviewed) == 15
+    mesh_check = next(row for row in reviewed if row["command_path"] == "/mesh/check")
+    assert mesh_check["mode_scope"] == "solution"
+    assert mesh_check["parameter_status"] == "unknown"
     assert all(row["parameter_status"] in ("unknown", "partial") and not render_command(row).ready
                for row in reviewed)
     compression = next(row for row in reviewed if row["command_path"].endswith("/compression-level"))
