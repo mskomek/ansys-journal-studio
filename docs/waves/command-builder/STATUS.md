@@ -90,3 +90,11 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - 6.269 kayıt içinde 23 tam imza ve 19 varsayılanlarla render edilebilir kayıt var. 6.226 kayıt çözümlenmedi. 21 iş akışının 16'sı yalnızca kılavuz başvurusu.
 - Ayrıntılar `reports/command-builder/W20/AUDIT-20261220.md`, `W17/coverage-20261220.json` ve `W06/research-packet-index-v8.json` içinde. Tam kapsam OFFLINE_EDITOR_NO-GO ve ANSYS_RUNTIME_NO-GO.
 - Sıradaki işler W06/W07 ve W09–W12 için kaynak destekli imzalar ve eksik ürün envanterleri. Yerel lisans ve kullanım izni doğrulanmadan W19 çalıştırılmayacak. Kaynak hakları açık.
+
+## Güncel durum · 2026-12-20 ikinci geçiş
+
+- Son uygulama `78f1dad`. Tam native Windows testinde 222 geçti. Ruff, diff, çevrimdışı wheel ve plugin export kontrolleri geçti.
+- W11 CFD-Post için dört belgelenmiş işlem, CFX-Pre için üç imzası eksik referans ekledi. W10 Workbench CFX çağrılarını ve türlenmiş `CreateSystem` başvurularını ekledi. W13 örnek akışları eşledi.
+- 6.281 kayıtta 33 tam imza ve 27 varsayılanlarla render edilebilir kayıt var. 6.228 kayıt çözümlenmedi. 24 iş akışının 16'sı kılavuz başvurusu. 199 araştırma paketi açık.
+- W06–W17 ve W20 PARTIAL, W18 uygulanan sözleşme kapsamında PASS, W19 BLOCKED. Yerel lisans ve izin doğrulanmadı, gerçek ANSYS NOT_RUN. Tam kapsam OFFLINE_EDITOR_NO-GO ve ANSYS_RUNTIME_NO-GO.
+- Ayrıntılar `reports/command-builder/W20/AUDIT-20261220-r2.md`, `W17/coverage-20261220-r5.json` ve `W06/research-packet-index-v12.json` içinde. Sıradaki işler W06/W07 ve W09–W12 için kaynak destekli imzalar ve ürün envanterleri.
