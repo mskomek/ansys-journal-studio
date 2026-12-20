@@ -9,7 +9,7 @@ def format_record(path="DPTH", end=True, user_id=None, value=1000.0, evidence=Tr
     prompts = [({"name": name}, item, False) for name, item in (
         ("End", end), ("UserId", user_id), ("Value", value)
     )]
-    return serialize_glob_record(path, prompts, {"record_layout": "glob-f10", "zero_uses_default": True},
+    return serialize_glob_record(path, prompts, {"record_layout": "glob-f10", "zero_uses_default": True, "units": "SI"},
                                  lambda _field: evidence)
 
 

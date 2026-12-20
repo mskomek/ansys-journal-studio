@@ -8,8 +8,19 @@ claim of complete Aqwa API validation (see docs/coverage.md).
 from __future__ import annotations
 
 from ..jscript import lint_jscript
-from ..model import Diagnostic, LintOptions
+from ..model import Diagnostic, LintOptions, Severity
 from ..rules_common import scan_path_literal
+
+
+def lint_input(text: str, options: LintOptions, *, file_path: str = "") -> list[Diagnostic]:
+    """Report the current coverage boundary for native AQWA input."""
+    return [Diagnostic(
+        code="AQWA_INPUT_COVERAGE", severity=Severity.INFO,
+        message="Native AQWA input validation is not available.",
+        product="aqwa", dialect="aqwa-input", file_path=file_path,
+        detected_version=options.target_version,
+        suggested_fix="Check the complete input with the matching AQWA release.",
+    )]
 
 
 def lint(

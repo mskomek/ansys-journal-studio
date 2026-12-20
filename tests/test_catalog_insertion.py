@@ -79,3 +79,21 @@ def test_aqwa_record_insertion_and_undo(wx_session, monkeypatch, edit):
         editor.SetSavePoint()
         frame.Close()
         wx_session.Yield()
+
+
+def test_reopen_aqwa_record(wx_session, tmp_path):
+    from ansys_journal_studio.core.commands.render import render_command
+
+    record = load_pack("aqwa", "25.2")["commands"][0]
+    result = render_command(record, {"End": True})
+    path = tmp_path / "input.txt"
+    path.write_text(result.text, encoding="utf-8")
+    frame = AnsysFrame()
+    try:
+        frame.open_file(path)
+        editor = frame._active_editor()
+        assert editor.dialect == "aqwa-input"
+        assert editor.GetText() == result.text
+    finally:
+        frame.Close()
+        wx_session.Yield()

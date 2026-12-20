@@ -6,6 +6,8 @@ import re
 def serialize_glob_record(path, prompts, extensions, has_evidence):
     if (extensions.get("record_layout") != "glob-f10"
             or not has_evidence("extensions.record_layout")
+            or extensions.get("units") != "SI"
+            or not has_evidence("extensions.units")
             or not has_evidence("extensions.zero_uses_default")
             or extensions.get("zero_uses_default") is not True):
         raise ValueError("AQWA record layout and default behavior require evidence")

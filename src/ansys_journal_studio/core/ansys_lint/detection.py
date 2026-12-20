@@ -93,6 +93,23 @@ def _mapdl_boost(signature_text: str) -> tuple[float, list[str]]:
     return boost, [f"{known} catalogued MAPDL commands"]
 
 
+def _aqwa_glob_signature(text: str) -> bool:
+    """Recognize the documented fixed-column GLOB scalar subset."""
+    lines = text.splitlines()
+    header = any(line[10:14] == "GLOB" for line in lines)
+    for line in lines:
+        if len(line) < 20 or line[0] != " " or line[1:4] not in ("   ", "END"):
+            continue
+        if line[6:10] not in ("DPTH", "DENS", "ACCG") or line[20:].strip():
+            continue
+        if not re.fullmatch(r"[A-Za-z0-9 ]{2}", line[4:6]):
+            continue
+        if re.fullmatch(r"[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[Ee][+-]?\d+)?", line[10:20].strip()):
+            if header or line[1:4] == "END":
+                return True
+    return False
+
+
 def detect(file_name: str, text: str, launch_command: str = "") -> DetectionOutcome:
     lowered_name = (file_name or "").lower()
 
@@ -207,6 +224,8 @@ def detect(file_name: str, text: str, launch_command: str = "") -> DetectionOutc
         Candidate("aedt-python", min(0.99, aedt_base + py_base * 0.5), tuple(aedt_evidence)),
         Candidate("motion-xml", motion_base, tuple(motion_evidence)),
     ]
+    if _aqwa_glob_signature(signature_text):
+        candidates.insert(0, Candidate("aqwa-input", 0.99, ("AQWA GLOB fixed-column scalar record",)))
 
     # CCL family: pick the concrete variant by extension.
     ccl_variant = {
@@ -269,6 +288,7 @@ def detect(file_name: str, text: str, launch_command: str = "") -> DetectionOutc
         "aedt-python": "aedt",
         "aedt-vbscript": "aedt",
         "aqwa-jscript": "aqwa",
+        "aqwa-input": "aqwa",
         "motion-xml": "motion",
         "meshing-sendcommand": "meshing",
         "__generic_python__": "unknown",

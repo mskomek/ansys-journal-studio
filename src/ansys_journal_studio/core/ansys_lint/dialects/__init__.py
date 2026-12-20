@@ -47,6 +47,7 @@ DIALECT_LABELS: dict[str, str] = {
     "aedt-python": "Electronics Desktop script (Python)",
     "aedt-vbscript": "Electronics Desktop script (VBScript)",
     "aqwa-jscript": "Aqwa journal (embedded JScript)",
+    "aqwa-input": "AQWA native input (limited detection)",
     "motion-xml": "Motion journal (.dfjnl XML)",
 }
 
@@ -73,6 +74,7 @@ LINTERS: dict[str, Callable[..., list]] = {
     "aedt-python": partial(aedt.lint, kind="python"),
     "aedt-vbscript": partial(aedt.lint, kind="vbscript"),
     "aqwa-jscript": aqwa.lint,
+    "aqwa-input": aqwa.lint_input,
     "motion-xml": motion.lint,
 }
 
