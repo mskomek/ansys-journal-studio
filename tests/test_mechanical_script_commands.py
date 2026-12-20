@@ -44,3 +44,5 @@ def test_formal_mechanical_analysis_methods():
     assert render_command(solve, {"wait": True}).text == "Model.Analyses[0].Solve(True)\n"
     assert render_command(solve, {"wait": False}).text == "Model.Analyses[0].Solve(False)\n"
     assert not render_command(solve, {"wait": "True"}).ready
+    evaluate = "Model.Analyses[0].Solution.EvaluateAllResults"
+    assert render_command(rows[evaluate]).text == evaluate + "()\n"

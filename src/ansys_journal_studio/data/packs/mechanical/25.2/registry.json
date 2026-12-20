@@ -755,6 +755,80 @@
         }
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "mechanical.25r2.Model.Analyses.first.Solution.EvaluateAllResults",
+      "product_id": "mechanical",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "Model.Analyses[0].Solution.EvaluateAllResults",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "receiver_context": "Use the intended analysis solution with an already solved model.",
+        "signature_scope": "No-argument invocation in the documented example."
+      },
+      "sources": [
+        {
+          "source_id": "mechanical-25r2-post-results",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/act_script/act_script_demo_post2.html",
+          "title": "Mechanical Scripting Guide, Post Processing User Defined Results",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "mechanical-25r2-post-results",
+          "level": "documented",
+          "locator": "Post Processing User Defined Results > section 6 > SOLUTION.EvaluateAllResults()"
+        },
+        {
+          "field": "kind",
+          "source_id": "mechanical-25r2-post-results",
+          "level": "documented",
+          "locator": "Post Processing User Defined Results > section 6 > SOLUTION.EvaluateAllResults()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "mechanical-25r2-post-results",
+          "level": "documented",
+          "locator": "Post Processing User Defined Results > section 6 > SOLUTION.EvaluateAllResults()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "mechanical-25r2-post-results",
+          "level": "documented",
+          "locator": "Post Processing User Defined Results > section 6 > SOLUTION.EvaluateAllResults()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "mechanical-25r2-post-results",
+          "level": "documented",
+          "locator": "Post Processing User Defined Results > section 6 > SOLUTION.EvaluateAllResults()"
+        },
+        {
+          "field": "extensions.receiver_context",
+          "source_id": "mechanical-25r2-post-results",
+          "level": "documented",
+          "locator": "Post Processing User Defined Results > section 6 > SOLUTION.EvaluateAllResults()"
+        },
+        {
+          "field": "extensions.signature_scope",
+          "source_id": "mechanical-25r2-post-results",
+          "level": "documented",
+          "locator": "Post Processing User Defined Results > section 6 > SOLUTION.EvaluateAllResults()"
+        }
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",
