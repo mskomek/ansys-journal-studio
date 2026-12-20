@@ -137,3 +137,18 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W06–W17 ve W20 `PARTIAL`, W18 uygulanan paketleme sözleşmesi kapsamında `PASS`. W19 `BLOCKED`, gerçek ANSYS `NOT_RUN`. Yerel lisans ve kurulum doğrulanmadı.
 - 260 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin export geçti. Audit `reports/command-builder/W20/AUDIT-20261220-r7.md`, kapsam `W17/coverage-20261220-r15.json`, araştırma dizini `W06/research-packet-index-v21.json`.
 - Tam kapsam `OFFLINE_EDITOR_NO-GO` ve `ANSYS_RUNTIME_NO-GO`. Sıradaki bağımsız işler W06/W07 kaynak incelemesi ve diğer ürünlerin envanter karşılaştırmalarıdır.
+
+## Güncel durum · 2026-12-20 Meshing geçişi
+
+- W06-C23 rapid-octree için üç kısmi ayar kaydetti. Ortak günlük sürümü örneği
+  25.2 ile sınırlandı. Tam prompt ve varsayılanlar doğrulanmadı.
+- 6.298 kayıt, 63 tam imza, 39 varsayılanlı render ve 4 kısmi satır içi örnek var.
+  6.215 kayıt çözümlenmedi. 29 akışın 17'si kılavuz başvurusu, 199 araştırma
+  paketi açık. W17 dökümü `W17/coverage-20261220-r16.json`.
+- 261 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin export geçti.
+  Audit `reports/command-builder/W20/AUDIT-20261220-r8.md`, araştırma dizini
+  `W06/research-packet-index-v22.json`.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşme kapsamında `PASS`, W19
+  `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Tam kapsam `OFFLINE_EDITOR_NO-GO` ve
+  `ANSYS_RUNTIME_NO-GO`. Sıradaki bağımsız işler diğer kaynaklı imzalar ve
+  ürün envanter karşılaştırmalarıdır.
