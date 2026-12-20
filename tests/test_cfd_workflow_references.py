@@ -18,7 +18,7 @@ def test_cfd_guide_references_remain_unmapped(product, first, last):
     elif product == "cfd-post":
         assert pack["inventory_status"] == "PARTIAL"
         assert {row["command_path"] for row in pack["commands"]} == {
-            ">load", ">readsession", ">savestate", ">readstate"
+            ">load", ">readsession", ">savestate", ">readstate", ">print"
         }
     else:
         assert pack["inventory_status"] == "NOT_RESEARCHED"

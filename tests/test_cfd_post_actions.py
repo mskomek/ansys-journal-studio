@@ -56,3 +56,17 @@ def test_cfd_post_document_dialect():
 
     assert _document_dialect({"language": "cfd-post", "product_id": "cfd-post"}) == "cfd-post-session"
     assert not _document_dialect({"language": "cfd-post", "product_id": "cfx"})
+
+
+def test_documented_print_action():
+    row = next(row for row in load_pack("cfd-post", "25.2")["commands"]
+               if row["command_path"] == ">print")
+    omitted = render_command(row)
+    assert omitted.text == ">print\n"
+    assert omitted.provenance == {"filename": "omitted"}
+    assert "HARDCOPY must exist before printing." in omitted.warnings
+    assert render_command(row, {"filename": "out/image.jpg"}).text == ">print out/image.jpg\n"
+    assert not render_command(row, {"filename": "out.jpg\n>exit"}).ready
+    assert not render_command(row, {"filename": "a b.jpg"}).ready
+    with pytest.raises(ValueError, match="positional"):
+        serialize_action(">load", [], "positional")

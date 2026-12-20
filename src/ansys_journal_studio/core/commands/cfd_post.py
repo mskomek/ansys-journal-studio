@@ -3,9 +3,21 @@
 import re
 
 
-def serialize_action(path, prompts):
+def serialize_action(path, prompts, style="keyword"):
     if not re.fullmatch(r">[a-z][a-z0-9]*", path):
         raise ValueError("invalid CFD-Post action")
+    if style == "positional":
+        if path != ">print" or len(prompts) > 1:
+            raise ValueError("unsupported CFD-Post positional action")
+        if not prompts:
+            return path + "\n"
+        parameter, value, repeat = prompts[0]
+        if (parameter["name"] != "filename" or parameter["type"] != "path" or repeat
+                or not isinstance(value, str) or not re.fullmatch(r"[A-Za-z0-9_./:-]+", value)):
+            raise ValueError("unsupported CFD-Post filename")
+        return f"{path} {value}\n"
+    if style != "keyword":
+        raise ValueError("unsupported CFD-Post action style")
     names = {parameter["name"] for parameter, _value, _repeat in prompts}
     if path == ">readstate" and "load" in names and "filename" not in names:
         raise ValueError("CFD-Post readstate load requires a filename")

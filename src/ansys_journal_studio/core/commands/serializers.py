@@ -93,9 +93,10 @@ def serialize(language, path, prompts, extensions, has_evidence):
     if language == "aqwa-record":
         return serialize_glob_record(path, prompts, extensions, has_evidence)
     if language == "cfd-post":
-        if extensions.get("call_style") != "keyword" or not has_evidence("extensions.call_style"):
+        style = extensions.get("call_style")
+        if style not in ("keyword", "positional") or not has_evidence("extensions.call_style"):
             raise ValueError("CFD-Post action syntax is not documented")
-        return serialize_action(path, prompts)
+        return serialize_action(path, prompts, style)
     if language == "tui":
         if not re.fullmatch(r"/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", path):
             raise ValueError("invalid executable TUI path")

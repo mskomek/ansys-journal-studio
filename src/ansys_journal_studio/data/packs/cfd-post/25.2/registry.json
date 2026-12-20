@@ -495,6 +495,104 @@
         }
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.print",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">print",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "cfd-post-25r2-print"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "filename"
+        }
+      ],
+      "prompt_start": "filename",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-print",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319515.html",
+          "title": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-print",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-print",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "cfd-post-25r2-print",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-print",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-print",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "cfd-post-25r2-print",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy"
+        },
+        {
+          "field": "parameters.filename.omission",
+          "source_id": "cfd-post-25r2-print",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "cfd-post-25r2-print",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.6 Creating a Hardcopy"
+        }
+      ],
+      "preconditions": [
+        "HARDCOPY must exist before printing."
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",

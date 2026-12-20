@@ -87,4 +87,6 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     )
     if language == "aqwa-record":
         warnings += ("AQWA scalar values use SI units. END belongs on the last record of the category.",)
+    if has_evidence(command, "preconditions"):
+        warnings += tuple(command.get("preconditions", ()))
     return RenderResult(text, warnings=warnings, provenance=provenance)
