@@ -114,3 +114,13 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W06–W17 ve W20 PARTIAL. W18 uygulanan sözleşme kapsamında PASS. W19 BLOCKED, gerçek ANSYS NOT_RUN. Yerel lisans ve kullanım izni doğrulanmadı.
 - 229 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin export kontrolleri geçti. Audit `reports/command-builder/W20/AUDIT-20261220-r4.md`, kapsam `W17/coverage-20261220-r10.json`, araştırma dizini `W06/research-packet-index-v16.json`.
 - Tam kapsam OFFLINE_EDITOR_NO-GO ve ANSYS_RUNTIME_NO-GO. Sıradaki bağımsız işler W06/W09–W12 kaynak destekli imzalar ve resmî envanter karşılaştırmaları.
+
+## Güncel durum · 2026-12-20 AQWA ve çözüm ayarları
+
+- W10/W13 Mechanical çağrıları ve sonuç akışı eklendi. SpaceClaim kılavuzları doğrulandı. Sürümle eşleşen yerel sınıf kitaplığı veya kayıt oturumu bulunamadığı için çalıştırılabilir imza eklenmedi.
+- W04/W12 AQWA DPTH, DENS ve ACCG GLOB kayıtlarını sabit sütunlarda biçimlendiriyor. W13 isteğe bağlı GLOB grubu eklendi. Yeniden açma tanıması sınırlı, yerel AQWA lint doğrulaması yok.
+- W09 CMSEL alt kümesi ve PSTRES, ERESX, TREF çağrıları eklendi. CM, CP, CE, DDELE, FDELE, LUMPM, TUNIF, RSYS ve EQSLV kısmi. SSTIF aktif başvuruda bulunamadı.
+- 6.298 kayıt, 63 tam imza ve varsayılanlarla 39 render sonucu var. 6.215 kayıt çözümlenmedi. 28 akışın 17'si kılavuz başvurusu. 199 araştırma paketi açık. Tüm resmî paydalar ve kaynak kullanım hakları doğrulanmadı.
+- W06–W17 ve W20 `PARTIAL`. W18 uygulanan paketleme sözleşmesi kapsamında `PASS`. W19 `BLOCKED`, gerçek ANSYS `NOT_RUN`. İzinli yerel lisans ve kurulum doğrulanmadı.
+- 251 native Windows testi, Ruff, diff, çevrimdışı wheel kurulumu ve plugin export doğrulaması geçti. Audit `reports/command-builder/W20/AUDIT-20261220-r5.md`, kapsam `W17/coverage-20261220-r14.json`, araştırma dizini `W06/research-packet-index-v20.json`.
+- Tam kapsam `OFFLINE_EDITOR_NO-GO` ve `ANSYS_RUNTIME_NO-GO`. Sıradaki bağımsız işler W06/W09–W12 kaynak incelemesi ve resmî envanter karşılaştırmalarıdır. W19 izinli yerel kurulum ve lisans kanıtını bekliyor.
