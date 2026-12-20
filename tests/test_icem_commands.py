@@ -1,9 +1,12 @@
 """Check documented ICEM geometry Tcl without running ICEM."""
 
+import json
+
 import pytest
 
 from ansys_journal_studio.core.commands.icem import serialize_icem
-from ansys_journal_studio.core.commands.packs import load_pack
+from ansys_journal_studio.core.commands.icem_inventory import inventory_paths
+from ansys_journal_studio.core.commands.packs import DATA_ROOT, load_pack
 from ansys_journal_studio.core.commands.render import render_command
 from ansys_journal_studio.gui.command_insertion import _document_dialect
 from ansys_journal_studio.gui.document_dialects import product_for_dialect
@@ -30,3 +33,17 @@ def test_icem_serializer_rejects_unsafe_words():
         serialize_icem("ic_geo_new_family;exit", [])
     with pytest.raises(ValueError):
         serialize_icem("ic_geo_new_family", [({"type": "token"}, "$x", False)])
+
+
+def test_icem_reference_inventory_preserves_unknown_signatures():
+    index = json.loads((DATA_ROOT / "packs/icem/25.2/inventory.json").read_text(encoding="utf-8"))
+    paths = inventory_paths(index)
+    assert len(paths) == 799
+    rows = {row["command_path"]: row for row in load_pack("icem", "25.2")["commands"]}
+    assert paths <= rows.keys()
+    assert rows["ic_geo_new_family"]["parameter_status"] == "complete"
+    assert rows["ic_create_output"]["kind"] == "unknown"
+    assert not render_command(rows["ic_create_output"]).ready
+    index["pages"][0]["names"].append("bad name")
+    with pytest.raises(ValueError, match="names"):
+        inventory_paths(index)

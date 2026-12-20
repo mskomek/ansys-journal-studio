@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from ansys_journal_studio.core.commands.coverage import coverage_report
+from ansys_journal_studio.core.commands.icem_inventory import inventory_paths, REFERENCE_ROOT
 from ansys_journal_studio.core.commands.packs import DATA_ROOT, available_packs, load_pack
 
 
@@ -19,7 +20,9 @@ def main():
     dictionary = json.loads((DATA_ROOT / "packs/mechanical-apdl/25.2/dictionary.json")
                             .read_text(encoding="utf-8"))
     scope = ("mechanical-apdl", "25.2", "unknown", "apdl")
-    report = coverage_report(rows, {scope: dictionary["labels"]})
+    icem_index = json.loads((DATA_ROOT / "packs/icem/25.2/inventory.json").read_text(encoding="utf-8"))
+    icem_scope = ("icem", "25.2", "unknown", "icem-tcl")
+    report = coverage_report(rows, {scope: dictionary["labels"], icem_scope: inventory_paths(icem_index)})
     for summary in report["scopes"]:
         if tuple(summary["scope"].values()) == scope:
             summary["denominator_basis"] = {
@@ -27,6 +30,13 @@ def main():
                 "source_url": dictionary["source_url"],
                 "source_sha256": dictionary["source_sha256"],
                 "limitations": "Excludes external links and nonmatching labels; aliases unresolved.",
+            }
+        elif tuple(summary["scope"].values()) == icem_scope:
+            summary["denominator_basis"] = {
+                "scope": "Unique command-shaped headings in seven selected Programmer's Guide pages",
+                "source_root": REFERENCE_ROOT,
+                "pages": [{"page": page["page"], "sha256": page["sha256"]} for page in icem_index["pages"]],
+                "limitations": "Matches formatted paragraph headings only; aliases, obsolete entries and other pages remain unclassified.",
             }
     unresolved = report.pop("unresolved")
     report["unresolved_count"] = len(unresolved)
@@ -41,7 +51,7 @@ def main():
                  "inventory_status": loaded[product, release].get("inventory_status", "PARTIAL"),
                  "workflow_count": len(flows),
                  "guide_reference_count": sum(bool(flow.get("reference_only")) for flow in flows)}
-        for key in ("reviewed_sha256", "dictionary_sha256"):
+        for key in ("reviewed_sha256", "dictionary_sha256", "inventory_sha256"):
             if key in manifest:
                 entry[key] = manifest[key]
         report["packs"].append(entry)

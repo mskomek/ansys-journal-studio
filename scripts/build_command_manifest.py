@@ -33,6 +33,10 @@ def main():
             "source": registry_path.relative_to(root).as_posix(),
             "sha256": hashlib.sha256(registry_path.read_bytes()).hexdigest(),
         }
+        inventory = registry_path.parent / "inventory.json"
+        if inventory.exists():
+            manifest["inventory_source"] = inventory.relative_to(root).as_posix()
+            manifest["inventory_sha256"] = hashlib.sha256(inventory.read_bytes()).hexdigest()
         (registry_path.parent / "manifest.json").write_text(
             json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n"
         )
