@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "spaceclaim-25r2-guide",
@@ -69,5 +69,38 @@
         }
       ]
     }
-  ]
+  ],
+  "inventory_evidence": {
+    "scope": "SpaceClaim 2025 R2 native scripting and recording",
+    "native_command_denominator": null,
+    "verified_native_signatures": 0,
+    "limitations": [
+      "The version-matched public guide directs readers to the installed class library.",
+      "Recorder output and installed V252 API documentation are unavailable in the checked environment.",
+      "Discovery scripting and Workbench journals are separate API surfaces."
+    ],
+    "sources": [
+      {
+        "source_id": "spaceclaim-25r2-scripting",
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/scripting.html",
+        "release": "25.2",
+        "locator": "Scripting > installed class library and script entry",
+        "accessed_utc": "2026-12-20"
+      },
+      {
+        "source_id": "spaceclaim-25r2-editor",
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/design/r_script_editor.html",
+        "release": "25.2",
+        "locator": "Script Editor > Record, Save Script",
+        "accessed_utc": "2026-12-20"
+      },
+      {
+        "source_id": "spaceclaim-25r2-recording",
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/recording_overview.html",
+        "release": "25.2",
+        "locator": "Recording Modes > Block Recording and Script Recording",
+        "accessed_utc": "2026-12-20"
+      }
+    ]
+  }
 }

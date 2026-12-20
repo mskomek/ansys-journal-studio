@@ -22,6 +22,13 @@ def test_mechanical_product_guides(product, first, last):
     elif product == "mechanical":
         assert pack["inventory_status"] == "PARTIAL"
         assert len(pack["commands"]) == 12
+    elif product == "spaceclaim":
+        assert pack["inventory_status"] == "PARTIAL"
+        assert not pack["commands"]
+        evidence = pack["inventory_evidence"]
+        assert evidence["native_command_denominator"] is None
+        assert evidence["verified_native_signatures"] == 0
+        assert all(source["release"] == "25.2" for source in evidence["sources"])
     else:
         assert pack["inventory_status"] == "NOT_RESEARCHED"
         assert not pack["commands"]
