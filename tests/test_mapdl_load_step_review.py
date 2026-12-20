@@ -25,3 +25,14 @@ def test_large_deflection_key():
     assert render_command(rows["NLGEOM"]).text == "NLGEOM,OFF\n"
     assert render_command(rows["NLGEOM"], {"Key": "ON"}).text == "NLGEOM,ON\n"
     assert not render_command(rows["NLGEOM"], {"Key": "INVALID"}).ready
+
+
+def test_complex_reference_signatures_remain_unrenderable():
+    rows = {row["command_path"]: row for row in load_pack("mechanical-apdl", "25.2")["commands"]}
+    for name in ("NROPT", "EQSLV", "CP", "CE", "OUTRES", "MODOPT", "MXPAND", "SF", "SFE", "BF", "BFE"):
+        row = rows[name]
+        assert row["sources"][0]["url"].endswith(f"/v252/en/ans_cmd/Hlp_C_{name}.html")
+        assert row["extensions"]["signature_fields"]
+        assert not render_command(row).ready
+    assert rows["MODOPT"]["parameters"][0]["default"] == {"kind": "required"}
+    assert rows["SFE"]["parameters"][0]["default"] == {"kind": "literal", "value": 1}

@@ -520,6 +520,94 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TIME.html",
       "accessed_utc": "2026-12-20",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-nropt",
+      "release": "25.2",
+      "title": "NROPT Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NROPT.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-eqslv",
+      "release": "25.2",
+      "title": "EQSLV Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_EQSLV.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-cp",
+      "release": "25.2",
+      "title": "CP Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CP.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-ce",
+      "release": "25.2",
+      "title": "CE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-outres",
+      "release": "25.2",
+      "title": "OUTRES Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-modopt",
+      "release": "25.2",
+      "title": "MODOPT Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MODOPT.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-mxpand",
+      "release": "25.2",
+      "title": "MXPAND Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MXPAND.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-sf",
+      "release": "25.2",
+      "title": "SF Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-sfe",
+      "release": "25.2",
+      "title": "SFE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-bf",
+      "release": "25.2",
+      "title": "BF Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_BF.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-bfe",
+      "release": "25.2",
+      "title": "BFE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_BFE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -3323,6 +3411,419 @@
           "locator": "TIME TIME argument description"
         }
       ]
+    },
+    {
+      "command_id": "mapdl.689b5b0f5b76c6eb",
+      "command_path": "NROPT",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-nropt",
+      "locator": "NROPT command syntax",
+      "extensions": {
+        "signature_fields": [
+          "Option1",
+          "Option2",
+          "Optval"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Option1",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "AUTO"
+          },
+          "source_ids": [
+            "mapdl-25r2-nropt"
+          ],
+          "choices": [
+            "AUTO",
+            "FULL",
+            "MODI",
+            "INIT",
+            "UNSYM"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Option1.type",
+          "source_id": "mapdl-25r2-nropt",
+          "locator": "NROPT Option1 argument description"
+        },
+        {
+          "field": "parameters.Option1.default",
+          "source_id": "mapdl-25r2-nropt",
+          "locator": "NROPT Option1 argument description"
+        },
+        {
+          "field": "parameters.Option1.choices",
+          "source_id": "mapdl-25r2-nropt",
+          "locator": "NROPT Option1 argument description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.be65246be2f84e73",
+      "command_path": "EQSLV",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-eqslv",
+      "locator": "EQSLV command syntax",
+      "extensions": {
+        "signature_fields": [
+          "Lab",
+          "TOLER",
+          "MULT",
+          "--",
+          "KeepFile"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.e4918de4024a9f13",
+      "command_path": "CP",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-cp",
+      "locator": "CP command syntax",
+      "extensions": {
+        "signature_fields": [
+          "NSET",
+          "Lab",
+          "NODE1",
+          "NODE2",
+          "NODE3",
+          "NODE4",
+          "NODE5",
+          "NODE6",
+          "NODE7",
+          "NODE8",
+          "NODE9",
+          "NODE10",
+          "NODE11",
+          "NODE12",
+          "NODE13",
+          "NODE14",
+          "NODE15",
+          "NODE16",
+          "NODE17"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.d68956cd067ac773",
+      "command_path": "CE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-ce",
+      "locator": "CE command syntax",
+      "extensions": {
+        "signature_fields": [
+          "NEQN",
+          "CONST",
+          "NODE1",
+          "Lab1",
+          "C1",
+          "NODE2",
+          "Lab2",
+          "C2",
+          "NODE3",
+          "Lab3",
+          "C3"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.8e8fa1710a89796d",
+      "command_path": "OUTRES",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-outres",
+      "locator": "OUTRES command syntax",
+      "extensions": {
+        "signature_fields": [
+          "Item",
+          "Freq",
+          "Cname",
+          "--",
+          "NSVAR",
+          "DSUBres"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.aed887bfb8159135",
+      "command_path": "MODOPT",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-modopt",
+      "locator": "MODOPT command syntax",
+      "extensions": {
+        "signature_fields": [
+          "Method",
+          "NMODE",
+          "FREQB",
+          "FREQE",
+          "Cpxmod",
+          "Nrmkey",
+          "ModType",
+          "BlockSize",
+          "--",
+          "--",
+          "--",
+          "FREQMOD"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "NMODE",
+          "type": "integer",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "mapdl-25r2-modopt"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.NMODE.type",
+          "source_id": "mapdl-25r2-modopt",
+          "locator": "MODOPT NMODE argument description"
+        },
+        {
+          "field": "parameters.NMODE.default",
+          "source_id": "mapdl-25r2-modopt",
+          "locator": "MODOPT NMODE argument description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.0e731689d5303c07",
+      "command_path": "MXPAND",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-mxpand",
+      "locator": "MXPAND command syntax",
+      "extensions": {
+        "signature_fields": [
+          "NMODE",
+          "FREQB",
+          "FREQE",
+          "Elcalc",
+          "SIGNIF",
+          "MSUPkey",
+          "ModeSelMethod",
+          "EngCalc"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Elcalc",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "NO"
+          },
+          "source_ids": [
+            "mapdl-25r2-mxpand"
+          ],
+          "choices": [
+            "NO",
+            "YES"
+          ]
+        },
+        {
+          "name": "EngCalc",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "NO"
+          },
+          "source_ids": [
+            "mapdl-25r2-mxpand"
+          ],
+          "choices": [
+            "NO",
+            "YES"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Elcalc.type",
+          "source_id": "mapdl-25r2-mxpand",
+          "locator": "MXPAND Elcalc argument description"
+        },
+        {
+          "field": "parameters.Elcalc.default",
+          "source_id": "mapdl-25r2-mxpand",
+          "locator": "MXPAND Elcalc argument description"
+        },
+        {
+          "field": "parameters.Elcalc.choices",
+          "source_id": "mapdl-25r2-mxpand",
+          "locator": "MXPAND Elcalc argument description"
+        },
+        {
+          "field": "parameters.EngCalc.type",
+          "source_id": "mapdl-25r2-mxpand",
+          "locator": "MXPAND EngCalc argument description"
+        },
+        {
+          "field": "parameters.EngCalc.default",
+          "source_id": "mapdl-25r2-mxpand",
+          "locator": "MXPAND EngCalc argument description"
+        },
+        {
+          "field": "parameters.EngCalc.choices",
+          "source_id": "mapdl-25r2-mxpand",
+          "locator": "MXPAND EngCalc argument description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.6612396204354eb1",
+      "command_path": "SF",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-sf",
+      "locator": "SF command syntax",
+      "extensions": {
+        "signature_fields": [
+          "Nlist",
+          "Lab",
+          "VALUE",
+          "VALUE2",
+          "--",
+          "MESHFLAG"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Nlist",
+          "type": "token",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "ALL"
+          },
+          "source_ids": [
+            "mapdl-25r2-sf"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Nlist.type",
+          "source_id": "mapdl-25r2-sf",
+          "locator": "SF Nlist argument description"
+        },
+        {
+          "field": "parameters.Nlist.default",
+          "source_id": "mapdl-25r2-sf",
+          "locator": "SF Nlist argument description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.77c1dc77d084ac06",
+      "command_path": "SFE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-sfe",
+      "locator": "SFE command syntax",
+      "extensions": {
+        "signature_fields": [
+          "Elem",
+          "LKEY",
+          "Lab",
+          "KVAL",
+          "VALUE1",
+          "VALUE2",
+          "VALUE3",
+          "VALUE4",
+          "MESHFLAG"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "LKEY",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-sfe"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.LKEY.type",
+          "source_id": "mapdl-25r2-sfe",
+          "locator": "SFE LKEY argument description"
+        },
+        {
+          "field": "parameters.LKEY.default",
+          "source_id": "mapdl-25r2-sfe",
+          "locator": "SFE LKEY argument description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.567d6942cf5211b4",
+      "command_path": "BF",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-bf",
+      "locator": "BF command syntax",
+      "extensions": {
+        "signature_fields": [
+          "Node",
+          "Lab",
+          "VAL1",
+          "VAL2",
+          "VAL3",
+          "VAL4",
+          "VAL5",
+          "VAL6",
+          "MESHFLAG"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.428d4b8e0e3f0cf2",
+      "command_path": "BFE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-bfe",
+      "locator": "BFE command syntax",
+      "extensions": {
+        "signature_fields": [
+          "Elem",
+          "Lab",
+          "STLOC",
+          "VAL1",
+          "VAL2",
+          "VAL3",
+          "VAL4"
+        ]
+      }
     }
   ],
   "workflow_packs": [
