@@ -10,6 +10,7 @@ from ansys_journal_studio.core.commands.packs import DATA_ROOT, load_pack
 from ansys_journal_studio.core.commands.render import render_command
 from ansys_journal_studio.gui.command_insertion import _document_dialect
 from ansys_journal_studio.gui.document_dialects import product_for_dialect
+from ansys_journal_studio.gui.browser_views import reference_form_labels, search_text
 
 
 def test_icem_geometry_actions():
@@ -44,6 +45,10 @@ def test_icem_reference_inventory_preserves_unknown_signatures():
     assert rows["ic_geo_new_family"]["parameter_status"] == "complete"
     assert rows["ic_create_output"]["kind"] == "unknown"
     assert not render_command(rows["ic_create_output"]).ready
+    save = rows["ic_save_tetin"]
+    assert "only_visible [0]" in reference_form_labels(save)[0]
+    assert "clear_undo" in search_text(save)
+    assert not render_command(save).ready
     index["pages"][0]["names"].append("bad name")
     with pytest.raises(ValueError, match="names"):
         inventory_paths(index)

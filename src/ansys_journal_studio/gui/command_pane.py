@@ -7,7 +7,8 @@ import wx
 from . import i18n
 from .command_tree_actions import CommandTreeActions
 from .browser_views import (
-    browser_entries, documented_fields, reference_workflows, search_text, workflow_group_labels,
+    browser_entries, documented_fields, reference_form_labels, reference_workflows, search_text,
+    workflow_group_labels,
 )
 
 
@@ -280,8 +281,11 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
                    f"{i18n.text('command.verification')}: {command.get('verification_status', 'unknown')}"]
         if command.get("parameters"):
             details.append(f"{i18n.text('command.parameters')}: {', '.join(map(str, command['parameters']))}")
+        forms = reference_form_labels(command)
         fields = documented_fields(command)
-        if fields:
+        if forms:
+            details.append(f"{i18n.text('command.reference_forms')}:\n" + "\n".join(forms))
+        elif fields:
             names = ", ".join(field["name"] for field in fields)
             details.append(f"{i18n.text('command.partial_fields')}: {names}")
         if command.get("preconditions"):

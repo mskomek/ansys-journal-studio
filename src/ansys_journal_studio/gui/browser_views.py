@@ -57,9 +57,25 @@ def search_text(row):
 
 def documented_fields(row):
     """Return source-described fields whose complete signatures remain unknown."""
+    forms = row.get("extensions", {}).get("documented_forms", [])
+    if forms:
+        return [field for form in forms for field in form["fields"]]
     if row.get("parameter_status") != "partial":
         return []
     return row.get("extensions", {}).get("documented_fields", [])
+
+
+def reference_form_labels(row):
+    """Format reference-only argument names and literal notation by variant."""
+    labels = []
+    for form in row.get("extensions", {}).get("documented_forms", []):
+        fields = [field["name"] + (f" [{field['default_text']}]" if "default_text" in field else "")
+                  for field in form["fields"]]
+        if form["unparsed"]:
+            fields.append("…")
+        if fields:
+            labels.append(" ".join(fields))
+    return labels
 
 
 def reference_workflows(packs, product=None, release=None, mode=None):

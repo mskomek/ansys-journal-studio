@@ -35,6 +35,8 @@ def main():
             summary["denominator_basis"] = {
                 "scope": "Unique command-shaped headings in seven selected Programmer's Guide pages",
                 "source_root": REFERENCE_ROOT,
+                "notation_source": REFERENCE_ROOT + "ipguide_convention.html",
+                "notation_sha256": icem_index["convention_sha256"],
                 "pages": [{"page": page["page"], "sha256": page["sha256"]} for page in icem_index["pages"]],
                 "limitations": "Matches formatted paragraph headings only; aliases, obsolete entries and other pages remain unclassified.",
             }

@@ -114,6 +114,7 @@
   "command.verification": "Verification",
   "command.parameters": "Parameters",
   "command.partial_fields": "Documented fields (signature incomplete)",
+  "command.reference_forms": "Reference argument notation (unverified signature)",
   "command.preconditions": "Preconditions",
   "toolbar.lint": "Lint",
   "action.new": "New Document",
