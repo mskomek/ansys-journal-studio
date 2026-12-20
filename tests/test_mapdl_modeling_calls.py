@@ -21,3 +21,14 @@ def test_modeling_calls_and_omitted_fields():
     assert not render_command(rows["N"], {"X": 1, "Y": 2, "Z": 3}).ready
     assert not render_command(rows["A"], {"P1": 1, "P2": 2, "P3": 3, "P5": 5}).ready
     assert not render_command(rows["E"], {"I": 1, "K": 3}).ready
+
+
+def test_numeric_material_properties():
+    rows = {row["command_path"]: row for row in load_pack("mechanical-apdl", "25.2")["commands"]}
+    mp = rows["MP"]
+    assert render_command(mp, {"Lab": "EX", "C0": 200}).text == "MP,EX,,200\n"
+    assert render_command(mp, {"Lab": "DENS", "MAT": 2, "C0": 7, "C1": 1}).text == (
+        "MP,DENS,2,7,1\n"
+    )
+    assert not render_command(mp, {"Lab": "EX", "C0": 200, "C2": 1}).ready
+    assert not render_command(mp, {"Lab": "INVALID", "C0": 200}).ready
