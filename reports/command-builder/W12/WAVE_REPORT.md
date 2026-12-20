@@ -12,3 +12,12 @@ No alternate model was used. No command, default or workflow order was inferred.
 **PARTIAL**. Children c337e62, 2e28406 and 9035947 added System Coupling, AEDT, AQWA and Motion references and two System Coupling records. One keyword signature is complete.
 
 The complete signature requires an explicit interface. Other product command inventories and full coverage remain unresolved.
+
+## 2026-12-20 — System Coupling continuation
+
+**PARTIAL**. W12-C04/C05 added four scoped example forms across three
+new records and the existing transfer record. The full signatures and
+defaults remain unknown. The original developer reference redirected
+during verification. See `AUDIT-20261220-system-coupling.md` for the
+versioned primary sources and research limitations. W13-C19 maps the
+Forte and Fluent example. The full System Coupling inventory remains open.
