@@ -76,3 +76,19 @@ Luna opened the [migration chapter](https://ansyshelp.ansys.com/public/Views/Sec
 and [journal guide](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_file.html).
 `59e222d` refreshes the packet index. Native prompts and runtime verification
 remain open. No full meshing denominator is claimed.
+
+## 2026-12-20 — CFD-Post action reference
+
+**PARTIAL**. OpenCode Go `opencode-go/hy4-flash` completed 32 web fetches and
+6 searches. Its event log SHA-256 is
+`2f3d506abebfc33e5036864e6c70072244b5030b47f6232e2b6d51647bedc3d6`.
+Luna opened the 25.2 [hardcopy](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319515.html),
+[chart](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/CJAJJBJC.html),
+[import](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319592.html),
+[export](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319596.html),
+[calculate](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1308227.html)
+and [delete](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/CJAEDGGB.html)
+pages. Print and chart syntax is documented. Export and calculate depend on
+singletons whose complete inline fields were not established. Import and delete
+remain partial. `research-packet-index-v23.json` contains 200 open packets.
+No runtime verification or official full-product denominator is claimed.
