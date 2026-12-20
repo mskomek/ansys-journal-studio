@@ -26,3 +26,18 @@ The official 25.2 sources and research log are listed in W06. CFD-Post now has
 unknown. Singleton settings, full import and deletion semantics, other products
 and runtime behavior remain unverified. `pytest-cfdpartial-ui.log` passed 265
 tests. Ruff and diff checks passed. See `AUDIT-20261220-cfdpost.md`.
+
+## 2026-12-20 — ICEM continuation
+
+**PARTIAL**. W11-C09 added geometry Tcl serialization and two documented
+geometry actions. W11-C10 indexed 799 headings from seven selected 25.2
+Programmer's Guide pages. W11-C11 exposed source argument notation and bracket
+defaults as read-only reference details. W11-C12/C13 added geometry and
+unstructured mesh file actions.
+
+Six signatures are complete within the supported Tcl value subset. Paths must
+be absolute and use forward slashes. Tcl interpolation and unsupported quoting
+are rejected. Positional omissions must be trailing. The remaining 793 heading
+records have no verified executable signatures. Export and blocking semantics,
+aliases and obsolete entries require further review. No ICEM runtime was run.
+See `AUDIT-20261220-icem.md` and W06/W17 for source scope and counts.
