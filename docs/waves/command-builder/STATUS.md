@@ -82,3 +82,11 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - Sıradaki işler W06/W07 ve W09–W12 için kaynakla doğrulanmış
   imzalar ve eksik envanterler. W19 için izinli yerel lisans kanıtı gerekiyor.
   Araştırma paketi dizini `reports/command-builder/W06/research-packet-index-v7.json`.
+
+## Güncel durum · 2026-12-20
+
+- Uygulama `9f6ca04` üzerinde 205 native Windows testi geçti. Ruff, diff, çevrimdışı wheel ve plugin export kontrolleri geçti.
+- W06/W07, W09/W10 ve W13 kaynak destekli yeni kayıtlarla ilerledi. W06–W17 ve W20 PARTIAL. W18 uygulanan sözleşme kapsamında PASS. W19 BLOCKED, gerçek ANSYS NOT_RUN.
+- 6.269 kayıt içinde 23 tam imza ve 19 varsayılanlarla render edilebilir kayıt var. 6.226 kayıt çözümlenmedi. 21 iş akışının 16'sı yalnızca kılavuz başvurusu.
+- Ayrıntılar `reports/command-builder/W20/AUDIT-20261220.md`, `W17/coverage-20261220.json` ve `W06/research-packet-index-v8.json` içinde. Tam kapsam OFFLINE_EDITOR_NO-GO ve ANSYS_RUNTIME_NO-GO.
+- Sıradaki işler W06/W07 ve W09–W12 için kaynak destekli imzalar ve eksik ürün envanterleri. Yerel lisans ve kullanım izni doğrulanmadan W19 çalıştırılmayacak. Kaynak hakları açık.
