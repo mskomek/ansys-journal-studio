@@ -624,6 +624,30 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CMSEL.html",
       "accessed_utc": "2026-12-20",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-cm",
+      "release": "25.2",
+      "title": "CM Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CM.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-ddele",
+      "release": "25.2",
+      "title": "DDELE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DDELE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-fdele",
+      "release": "25.2",
+      "title": "FDELE Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FDELE.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -5432,7 +5456,60 @@
           "NODE16",
           "NODE17"
         ]
-      }
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "NSET",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-cp"
+          ]
+        },
+        {
+          "name": "Lab",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-cp"
+          ]
+        },
+        {
+          "name": "NODE1",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-cp"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.NSET.type",
+          "source_id": "mapdl-25r2-cp",
+          "locator": "CP > NSET > Set number, HIGH or NEXT; default depends on Lab"
+        },
+        {
+          "field": "parameters.Lab.type",
+          "source_id": "mapdl-25r2-cp",
+          "locator": "CP > Lab > Degree of freedom; may be ALL or previously defined"
+        },
+        {
+          "field": "parameters.NODE1.type",
+          "source_id": "mapdl-25r2-cp",
+          "locator": "CP > NODE1 > Node, ALL, P or component name"
+        }
+      ]
     },
     {
       "command_id": "mapdl.d68956cd067ac773",
@@ -5455,7 +5532,82 @@
           "Lab3",
           "C3"
         ]
-      }
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "NEQN",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "HIGH"
+          },
+          "source_ids": [
+            "mapdl-25r2-ce"
+          ]
+        },
+        {
+          "name": "CONST",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-ce"
+          ]
+        },
+        {
+          "name": "NODE1",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-ce"
+          ]
+        },
+        {
+          "name": "C1",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-ce"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.NEQN.type",
+          "source_id": "mapdl-25r2-ce",
+          "locator": "CE > NEQN > Set number, HIGH or NEXT; default HIGH"
+        },
+        {
+          "field": "parameters.NEQN.default",
+          "source_id": "mapdl-25r2-ce",
+          "locator": "CE > NEQN > Set number, HIGH or NEXT; default HIGH"
+        },
+        {
+          "field": "parameters.CONST.type",
+          "source_id": "mapdl-25r2-ce",
+          "locator": "CE > CONST > Constant term"
+        },
+        {
+          "field": "parameters.NODE1.type",
+          "source_id": "mapdl-25r2-ce",
+          "locator": "CE > NODE1 > First node; negative deletes term"
+        },
+        {
+          "field": "parameters.C1.type",
+          "source_id": "mapdl-25r2-ce",
+          "locator": "CE > C1 > First coefficient; zero ignores term"
+        }
+      ]
     },
     {
       "command_id": "mapdl.8e8fa1710a89796d",
@@ -6110,6 +6262,392 @@
       "extensions": {
         "apdl_rule": "component-selection"
       }
+    },
+    {
+      "command_id": "mapdl.9ee3b7c03a22b0eb",
+      "command_path": "CM",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-cm",
+      "locator": "CM command reference",
+      "extensions": {
+        "signature_fields": [
+          "Cname",
+          "Entity",
+          "--",
+          "KOPT"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "Cname",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-cm"
+          ]
+        },
+        {
+          "name": "Entity",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-cm"
+          ],
+          "choices": [
+            "VOLU",
+            "AREA",
+            "LINE",
+            "KP",
+            "ELEM",
+            "NODE"
+          ]
+        },
+        {
+          "name": "KOPT",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "mapdl-25r2-cm"
+          ],
+          "choices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Cname.type",
+          "source_id": "mapdl-25r2-cm",
+          "locator": "CM > Cname > Component name"
+        },
+        {
+          "field": "parameters.Entity.type",
+          "source_id": "mapdl-25r2-cm",
+          "locator": "CM > Entity > Entity types"
+        },
+        {
+          "field": "parameters.Entity.choices",
+          "source_id": "mapdl-25r2-cm",
+          "locator": "CM > Entity > Entity types"
+        },
+        {
+          "field": "parameters.KOPT.type",
+          "source_id": "mapdl-25r2-cm",
+          "locator": "CM > KOPT > Remeshing update; default 0"
+        },
+        {
+          "field": "parameters.KOPT.default",
+          "source_id": "mapdl-25r2-cm",
+          "locator": "CM > KOPT > Remeshing update; default 0"
+        },
+        {
+          "field": "parameters.KOPT.choices",
+          "source_id": "mapdl-25r2-cm",
+          "locator": "CM > KOPT > Remeshing update; default 0"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.e07fd15c2aef11af",
+      "command_path": "DDELE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-ddele",
+      "locator": "DDELE command reference",
+      "extensions": {
+        "signature_fields": [
+          "NODE",
+          "Lab",
+          "NEND",
+          "NINC",
+          "Rkey",
+          "IRSTRTFLAG"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "NODE",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-ddele"
+          ]
+        },
+        {
+          "name": "Lab",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-ddele"
+          ]
+        },
+        {
+          "name": "NEND",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-ddele"
+          ]
+        },
+        {
+          "name": "NINC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-ddele"
+          ]
+        },
+        {
+          "name": "Rkey",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "OFF"
+          },
+          "source_ids": [
+            "mapdl-25r2-ddele"
+          ],
+          "choices": [
+            "OFF",
+            "ON",
+            "FORCE"
+          ]
+        },
+        {
+          "name": "IRSTRTFLAG",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "mapdl-25r2-ddele"
+          ],
+          "choices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.NODE.type",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > NODE > Node, ALL, P or component name"
+        },
+        {
+          "field": "parameters.Lab.type",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > Lab > Degree of freedom label or ALL"
+        },
+        {
+          "field": "parameters.NEND.type",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > NEND > End node defaults to NODE"
+        },
+        {
+          "field": "parameters.NEND.default",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > NEND > End node defaults to NODE"
+        },
+        {
+          "field": "parameters.NINC.type",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > NINC > Increment defaults to 1"
+        },
+        {
+          "field": "parameters.NINC.default",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > NINC > Increment defaults to 1"
+        },
+        {
+          "field": "parameters.Rkey.type",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > Rkey > Ramping; default OFF"
+        },
+        {
+          "field": "parameters.Rkey.default",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > Rkey > Ramping; default OFF"
+        },
+        {
+          "field": "parameters.Rkey.choices",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > Rkey > Ramping; default OFF"
+        },
+        {
+          "field": "parameters.IRSTRTFLAG.type",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > IRSTRTFLAG > Restart handling; default 0"
+        },
+        {
+          "field": "parameters.IRSTRTFLAG.default",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > IRSTRTFLAG > Restart handling; default 0"
+        },
+        {
+          "field": "parameters.IRSTRTFLAG.choices",
+          "source_id": "mapdl-25r2-ddele",
+          "locator": "DDELE > IRSTRTFLAG > Restart handling; default 0"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.07084cfd08e3fcf1",
+      "command_path": "FDELE",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-fdele",
+      "locator": "FDELE command reference",
+      "extensions": {
+        "signature_fields": [
+          "NODE",
+          "Lab",
+          "NEND",
+          "NINC",
+          "Lkey"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "NODE",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-fdele"
+          ]
+        },
+        {
+          "name": "Lab",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-fdele"
+          ]
+        },
+        {
+          "name": "NEND",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-fdele"
+          ]
+        },
+        {
+          "name": "NINC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-fdele"
+          ]
+        },
+        {
+          "name": "Lkey",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": ""
+          },
+          "source_ids": [
+            "mapdl-25r2-fdele"
+          ],
+          "choices": [
+            "",
+            "FIXED"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.NODE.type",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > NODE > Node, ALL, P or component name"
+        },
+        {
+          "field": "parameters.Lab.type",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > Lab > Force label or ALL"
+        },
+        {
+          "field": "parameters.NEND.type",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > NEND > End node defaults to NODE"
+        },
+        {
+          "field": "parameters.NEND.default",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > NEND > End node defaults to NODE"
+        },
+        {
+          "field": "parameters.NINC.type",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > NINC > Increment defaults to 1"
+        },
+        {
+          "field": "parameters.NINC.default",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > NINC > Increment defaults to 1"
+        },
+        {
+          "field": "parameters.Lkey.type",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > Lkey > Lock key; blank by default"
+        },
+        {
+          "field": "parameters.Lkey.default",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > Lkey > Lock key; blank by default"
+        },
+        {
+          "field": "parameters.Lkey.choices",
+          "source_id": "mapdl-25r2-fdele",
+          "locator": "FDELE > Lkey > Lock key; blank by default"
+        }
+      ]
     }
   ],
   "workflow_packs": [
