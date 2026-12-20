@@ -224,6 +224,134 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSTR.html",
       "accessed_utc": "2026-12-20",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-larc",
+      "release": "25.2",
+      "title": "LARC Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LARC.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-bsplin",
+      "release": "25.2",
+      "title": "BSPLIN Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_BSPLIN.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-blc4",
+      "release": "25.2",
+      "title": "BLC4 Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_BLC4.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-cyl4",
+      "release": "25.2",
+      "title": "CYL4 Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CYL4.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-rectng",
+      "release": "25.2",
+      "title": "RECTNG Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_RECTNG.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-v",
+      "release": "25.2",
+      "title": "V Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_V.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-va",
+      "release": "25.2",
+      "title": "VA Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VA.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-vext",
+      "release": "25.2",
+      "title": "VEXT Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VEXT.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-vrotat",
+      "release": "25.2",
+      "title": "VROTAT Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VROTAT.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-vadd",
+      "release": "25.2",
+      "title": "VADD Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VADD.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-aadd",
+      "release": "25.2",
+      "title": "AADD Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_AADD.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-kgen",
+      "release": "25.2",
+      "title": "KGEN Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_KGEN.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-lgen",
+      "release": "25.2",
+      "title": "LGEN Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LGEN.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-agen",
+      "release": "25.2",
+      "title": "AGEN Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_AGEN.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-vgen",
+      "release": "25.2",
+      "title": "VGEN Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VGEN.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-ksel",
+      "release": "25.2",
+      "title": "KSEL Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_KSEL.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -1607,6 +1735,407 @@
           "locator": "P2: keypoint at the end of the line; numeric entry"
         }
       ]
+    },
+    {
+      "command_id": "mapdl.8a73beed38ad1526",
+      "command_path": "LARC",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-larc",
+      "locator": "LARC syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "P1",
+          "P2",
+          "PC",
+          "RAD"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.1ff53ac87affa3ef",
+      "command_path": "BSPLIN",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-bsplin",
+      "locator": "BSPLIN syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "XV1",
+          "YV1",
+          "ZV1",
+          "XV6",
+          "YV6",
+          "ZV6"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.3d623c30ab1e6be0",
+      "command_path": "BLC4",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-blc4",
+      "locator": "BLC4 syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "XCORNER",
+          "YCORNER",
+          "WIDTH",
+          "HEIGHT",
+          "DEPTH"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 0
+          },
+          "source_ids": [
+            "mapdl-25r2-blc4"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.DEPTH.type",
+          "source_id": "mapdl-25r2-blc4",
+          "locator": "DEPTH parameter description and default"
+        },
+        {
+          "field": "parameters.DEPTH.default",
+          "source_id": "mapdl-25r2-blc4",
+          "locator": "DEPTH parameter description and default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.34aced382cabfb5a",
+      "command_path": "CYL4",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-cyl4",
+      "locator": "CYL4 syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "XCENTER",
+          "YCENTER",
+          "RAD1",
+          "THETA1",
+          "RAD2",
+          "THETA2",
+          "DEPTH"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.ab0f25fd53fe008c",
+      "command_path": "RECTNG",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-rectng",
+      "locator": "RECTNG syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "X1",
+          "X2",
+          "Y1",
+          "Y2"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.de5a6f78116eca62",
+      "command_path": "V",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-v",
+      "locator": "V syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.851ae1d02366f569",
+      "command_path": "VA",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-va",
+      "locator": "VA syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7",
+          "A8",
+          "A9",
+          "A10"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.dfc3a0f8c052a731",
+      "command_path": "VEXT",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-vext",
+      "locator": "VEXT syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "NA1",
+          "NA2",
+          "NINC",
+          "DX",
+          "DY",
+          "DZ",
+          "RX",
+          "RY",
+          "RZ"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "NA2",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-vext"
+          ]
+        },
+        {
+          "name": "NINC",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": 1
+          },
+          "source_ids": [
+            "mapdl-25r2-vext"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.NA2.type",
+          "source_id": "mapdl-25r2-vext",
+          "locator": "NA2 parameter description and default"
+        },
+        {
+          "field": "parameters.NA2.default",
+          "source_id": "mapdl-25r2-vext",
+          "locator": "NA2 parameter description and default"
+        },
+        {
+          "field": "parameters.NINC.type",
+          "source_id": "mapdl-25r2-vext",
+          "locator": "NINC parameter description and default"
+        },
+        {
+          "field": "parameters.NINC.default",
+          "source_id": "mapdl-25r2-vext",
+          "locator": "NINC parameter description and default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.15cf0d901c2be7e6",
+      "command_path": "VROTAT",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-vrotat",
+      "locator": "VROTAT syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "NA1",
+          "NA2",
+          "NA3",
+          "NA4",
+          "NA5",
+          "NA6",
+          "PAX1",
+          "PAX2",
+          "ARC",
+          "NSEG"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.a29bff6243b49a0d",
+      "command_path": "VADD",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-vadd",
+      "locator": "VADD syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "NV1",
+          "NV2",
+          "NV3",
+          "NV4",
+          "NV5",
+          "NV6",
+          "NV7",
+          "NV8",
+          "NV9"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.26e4ed1021f13c32",
+      "command_path": "AADD",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-aadd",
+      "locator": "AADD syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "NA1",
+          "NA2",
+          "NA3",
+          "NA4",
+          "NA5",
+          "NA6",
+          "NA7",
+          "NA8",
+          "NA9"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.8550cc1973c692ba",
+      "command_path": "KGEN",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-kgen",
+      "locator": "KGEN syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "ITIME",
+          "NP1",
+          "NP2",
+          "NINC",
+          "DX",
+          "DY",
+          "DZ",
+          "KINC",
+          "NOELEM",
+          "IMOVE"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.aae0cac566a1de9d",
+      "command_path": "LGEN",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-lgen",
+      "locator": "LGEN syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "ITIME",
+          "NL1",
+          "NL2",
+          "NINC",
+          "DX",
+          "DY",
+          "DZ",
+          "KINC",
+          "NOELEM",
+          "IMOVE"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.f956dfde79e7a26b",
+      "command_path": "AGEN",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-agen",
+      "locator": "AGEN syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "ITIME",
+          "NA1",
+          "NA2",
+          "NINC",
+          "DX",
+          "DY",
+          "DZ",
+          "KINC",
+          "NOELEM",
+          "IMOVE"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.9588f8ae4e8c4774",
+      "command_path": "VGEN",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-vgen",
+      "locator": "VGEN syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "ITIME",
+          "NV1",
+          "NV2",
+          "NINC",
+          "DX",
+          "DY",
+          "DZ",
+          "KINC",
+          "NOELEM",
+          "IMOVE"
+        ]
+      }
+    },
+    {
+      "command_id": "mapdl.11409d288a12f17b",
+      "command_path": "KSEL",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-ksel",
+      "locator": "KSEL syntax and parameter descriptions",
+      "extensions": {
+        "signature_fields": [
+          "Type",
+          "Item",
+          "Comp",
+          "VMIN",
+          "VMAX",
+          "VINC",
+          "KABS"
+        ]
+      }
     }
   ],
   "workflow_packs": [

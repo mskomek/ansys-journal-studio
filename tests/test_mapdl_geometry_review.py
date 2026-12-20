@@ -20,3 +20,7 @@ def test_geometry_reference_fields_and_partial_signature():
         assert row["parameter_status"] in {"unknown", "partial"}
         assert not render_command(row).ready
     assert [p["name"] for p in rows["LSTR"]["parameters"]] == ["P1", "P2"]
+    assert rows["BLC4"]["parameters"][0]["default"] == {"kind": "literal", "value": 0}
+    assert rows["VEXT"]["parameters"][0]["default"] == {"kind": "context"}
+    assert rows["VEXT"]["parameters"][1]["default"] == {"kind": "literal", "value": 1}
+    assert rows["KSEL"]["extensions"]["signature_fields"][-1] == "KABS"
