@@ -214,3 +214,15 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. `OFFLINE_EDITOR_NO-GO` ve
   `ANSYS_RUNTIME_NO-GO` sürüyor. Sıradaki bağımsız işler kaynaklı
   ürün imzaları ve envanter karşılaştırmalarıdır.
+## Güncel durum · 2026-12-20 etkileşimli çözüm
+
+- W12-C07/C08, beş System Coupling etkileşimli çağrısını kaynakla doğruladı.
+  Tam anahtar argüman kümeleri doğrulanmadı. W06-C30 ve W17-C27
+  kapsamı güncelledi.
+- 7.128 kayıt, 80 tam imza, 45 varsayılanlı render, 4 satır içi örnek,
+  10 belgelenmiş kısmi biçim ve 7.028 çözümlenmemiş kayıt var. 32 akışın
+  17'si kılavuz başvurusu. 226 araştırma paketi açık. Kapsam r21, indeks v27.
+- 286 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin doğrulaması geçti.
+  Denetim `reports/command-builder/W20/AUDIT-20261220-r13.md`.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşmede `PASS`, W19
+  `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Her iki hazır olma kapısı `NO-GO`.
