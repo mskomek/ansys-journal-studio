@@ -2278,6 +2278,185 @@
           "source_id": "mapdl-results"
         }
       ]
+    },
+    {
+      "id": "mapdl-25r2-geometry-keypoints",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.geometry.title_keypoints",
+      "label_key": "workflow.geometry.title_keypoints",
+      "sources": [
+        {
+          "source_id": "mapdl-25r2-prep7",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PREP7.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "/PREP7 command reference",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "mapdl-25r2-k",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_K.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "K command reference",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "mapdl-25r2-a",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_A.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "A command reference",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "enter",
+          "label": "workflow.geometry.enter",
+          "label_key": "workflow.geometry.enter",
+          "source_id": "mapdl-25r2-prep7",
+          "optional": false,
+          "commands": [
+            "mapdl.b5b3588e8385dbe5"
+          ]
+        },
+        {
+          "id": "keypoints",
+          "label": "workflow.geometry.keypoints",
+          "label_key": "workflow.geometry.keypoints",
+          "source_id": "mapdl-25r2-k",
+          "optional": false,
+          "commands": [
+            "mapdl.86be9a55762d316a"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "workflow.geometry.area_keypoints",
+          "label_key": "workflow.geometry.area_keypoints",
+          "source_id": "mapdl-25r2-a",
+          "optional": false,
+          "commands": [
+            "mapdl.559aead08264d579"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "enter",
+          "after": "keypoints",
+          "source_id": "mapdl-25r2-k"
+        },
+        {
+          "before": "keypoints",
+          "after": "area",
+          "source_id": "mapdl-25r2-a"
+        }
+      ]
+    },
+    {
+      "id": "mapdl-25r2-geometry-lines",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.geometry.title_lines",
+      "label_key": "workflow.geometry.title_lines",
+      "sources": [
+        {
+          "source_id": "mapdl-25r2-prep7",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PREP7.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "/PREP7 command reference",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "mapdl-25r2-k",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_K.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "K command reference",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "mapdl-25r2-l",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_L.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "L command reference",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "mapdl-25r2-al",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_AL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "AL command reference",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "enter",
+          "label": "workflow.geometry.enter",
+          "label_key": "workflow.geometry.enter",
+          "source_id": "mapdl-25r2-prep7",
+          "optional": false,
+          "commands": [
+            "mapdl.b5b3588e8385dbe5"
+          ]
+        },
+        {
+          "id": "keypoints",
+          "label": "workflow.geometry.keypoints",
+          "label_key": "workflow.geometry.keypoints",
+          "source_id": "mapdl-25r2-k",
+          "optional": false,
+          "commands": [
+            "mapdl.86be9a55762d316a"
+          ]
+        },
+        {
+          "id": "lines",
+          "label": "workflow.geometry.lines",
+          "label_key": "workflow.geometry.lines",
+          "source_id": "mapdl-25r2-l",
+          "optional": false,
+          "commands": [
+            "mapdl.72dfcfb0c470ac25"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "workflow.geometry.area_lines",
+          "label_key": "workflow.geometry.area_lines",
+          "source_id": "mapdl-25r2-al",
+          "optional": false,
+          "commands": [
+            "mapdl.b7aea05ac84d296a"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "enter",
+          "after": "keypoints",
+          "source_id": "mapdl-25r2-k"
+        },
+        {
+          "before": "keypoints",
+          "after": "lines",
+          "source_id": "mapdl-25r2-l"
+        },
+        {
+          "before": "lines",
+          "after": "area",
+          "source_id": "mapdl-25r2-al"
+        }
+      ]
     }
   ]
 }

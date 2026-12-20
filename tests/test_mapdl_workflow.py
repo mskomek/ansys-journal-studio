@@ -17,7 +17,7 @@ def test_mapdl_selected_commands_follow_basic_analysis_guide():
     mapped = [row["command_path"] for groups, row in entries
               if groups[0][0][2] == "mapdl-25r2-basic-analysis"]
     assert mapped == ["/PREP7", "FINISH", "/SOLU", "SOLVE", "FINISH", "/POST1", "/POST26"]
-    assert len(entries) == len(pack["commands"]) + 1
+    assert len(entries) == len(pack["commands"]) + 4
     labels = workflow_group_labels(pack["workflow_packs"])
     assert labels[("group", "workflow", "mapdl-25r2-basic-analysis", "build")] == "workflow.mapdl.build"
 
