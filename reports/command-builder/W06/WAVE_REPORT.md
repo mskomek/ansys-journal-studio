@@ -60,3 +60,19 @@ Response log SHA-256
 **PARTIAL**. Fluent 25.2 meshing has 95 documented paths and no complete signatures. The selected file, mesh and solve chapter comparison covers 1,305 unique headings. See chapter-comparison-solve.json and the current packet index.
 
 Path and mode evidence does not establish prompt order. No full Fluent denominator is claimed. OpenCode Go replaced the rate-limited Free transport with explicit user authorization.
+
+## 2026-12-20 — Rapid-octree and journal version
+
+**PARTIAL**. `05025a8` records three meshing settings from the 25.2 migration
+manual. Volume specification may open a context menu. Boundary optimization
+requires Projection. The recorded values are documented examples, and prompt
+order and defaults remain unknown. The shared `/file/set-tui-version` example
+accepts only the selected release, 25.2, and remains a partial signature.
+
+OpenCode Go `opencode-go/hy4-flash` research SHA-256
+`807a53341cca0bb89ce1b8427726bfe97540c6e0329e9fcd214579f73aceabc4`.
+Luna opened the [migration chapter](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/flu_mig_chp_tui.html),
+[meshing command list](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html)
+and [journal guide](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/tgd_user_file.html).
+`59e222d` refreshes the packet index. Native prompts and runtime verification
+remain open. No full meshing denominator is claimed.
