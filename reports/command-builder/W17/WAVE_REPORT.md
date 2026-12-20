@@ -30,6 +30,19 @@ and zero outside paths. This comparison excludes unrecognized heading formats
 and other guide pages. It does not establish full-product coverage. No ICEM
 record renders without user input. Runtime records remain zero.
 
+## 2026-12-20 — TurboGrid and example workflows
+
+**PARTIAL**. `coverage-20261220-r19.json` records 7,120 paths, 80 complete
+signatures, 45 default-renderable records, 4 documented inline examples,
+1 documented action subset and 7,020 unresolved records. The 31 workflows
+include 17 guide-only references. Example order is scoped to the cited examples.
+
+ICEM has 803 records. The selected seven-page heading scope has 799 paths,
+zero missing and four outside paths taken from the parametric replay example.
+TurboGrid has 13 action records, 9 complete signatures and one partial action
+subset. Its full object and command denominator is unknown. No runtime
+records are verified.
+
 ## Continuation evidence — 2026-12-19
 
 **PARTIAL**. coverage-final.json records 6,259 paths, 11 complete signatures, 10 default-renderable records and 6,234 unresolved records. The MAPDL dictionary scope is explicitly defined. The v7 research index contains 197 packets.
