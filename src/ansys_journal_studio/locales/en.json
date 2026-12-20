@@ -314,5 +314,9 @@
   "workflow.aedt.hfss_activate": "Activate design",
   "workflow.aedt.hfss_editor": "Select editor",
   "workflow.mechanical.post.title": "Mechanical result evaluation",
-  "workflow.mechanical.post.evaluate": "Evaluate results"
+  "workflow.mechanical.post.evaluate": "Evaluate results",
+  "workflow.spaceclaim.record.title": "SpaceClaim script recording",
+  "workflow.spaceclaim.record.create": "Create script with File > New > Script",
+  "workflow.spaceclaim.record.record": "Record actions in the Script Editor",
+  "workflow.spaceclaim.record.save": "Save the script"
 }

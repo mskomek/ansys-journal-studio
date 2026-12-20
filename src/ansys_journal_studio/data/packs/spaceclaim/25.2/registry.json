@@ -68,6 +68,68 @@
           "source_id": "spaceclaim-25r2-guide"
         }
       ]
+    },
+    {
+      "id": "spaceclaim-25r2-script-recording",
+      "product_id": "spaceclaim",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.spaceclaim.record.title",
+      "reference_only": true,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "spaceclaim-25r2-scripting",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/scripting.html",
+          "release": "25.2",
+          "locator": "Scripting > installed class library and script entry",
+          "accessed_utc": "2026-12-20",
+          "level": "documented"
+        },
+        {
+          "source_id": "spaceclaim-25r2-editor",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/design/r_script_editor.html",
+          "release": "25.2",
+          "locator": "Script Editor > Record, Save Script",
+          "accessed_utc": "2026-12-20",
+          "level": "documented"
+        }
+      ],
+      "stages": [
+        {
+          "id": "create",
+          "label_key": "workflow.spaceclaim.record.create",
+          "source_id": "spaceclaim-25r2-scripting",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "record",
+          "label_key": "workflow.spaceclaim.record.record",
+          "source_id": "spaceclaim-25r2-editor",
+          "optional": false,
+          "commands": []
+        },
+        {
+          "id": "save",
+          "label_key": "workflow.spaceclaim.record.save",
+          "source_id": "spaceclaim-25r2-editor",
+          "optional": false,
+          "commands": []
+        }
+      ],
+      "edges": [
+        {
+          "before": "create",
+          "after": "record",
+          "source_id": "spaceclaim-25r2-scripting"
+        },
+        {
+          "before": "record",
+          "after": "save",
+          "source_id": "spaceclaim-25r2-editor"
+        }
+      ]
     }
   ],
   "inventory_evidence": {
@@ -85,21 +147,24 @@
         "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/scripting.html",
         "release": "25.2",
         "locator": "Scripting > installed class library and script entry",
-        "accessed_utc": "2026-12-20"
+        "accessed_utc": "2026-12-20",
+        "level": "documented"
       },
       {
         "source_id": "spaceclaim-25r2-editor",
         "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/design/r_script_editor.html",
         "release": "25.2",
         "locator": "Script Editor > Record, Save Script",
-        "accessed_utc": "2026-12-20"
+        "accessed_utc": "2026-12-20",
+        "level": "documented"
       },
       {
         "source_id": "spaceclaim-25r2-recording",
         "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/spaceclaim/Discovery/user_manual/recording_overview.html",
         "release": "25.2",
         "locator": "Recording Modes > Block Recording and Script Recording",
-        "accessed_utc": "2026-12-20"
+        "accessed_utc": "2026-12-20",
+        "level": "documented"
       }
     ]
   }

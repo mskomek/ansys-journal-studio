@@ -314,5 +314,9 @@
   "workflow.aedt.hfss_activate": "Tasarımı etkinleştir",
   "workflow.aedt.hfss_editor": "Düzenleyici seç",
   "workflow.mechanical.post.title": "Mechanical sonuç değerlendirmesi",
-  "workflow.mechanical.post.evaluate": "Sonuçları değerlendir"
+  "workflow.mechanical.post.evaluate": "Sonuçları değerlendir",
+  "workflow.spaceclaim.record.title": "SpaceClaim betik kaydı",
+  "workflow.spaceclaim.record.create": "File > New > Script ile betik oluştur",
+  "workflow.spaceclaim.record.record": "Script Editor içinde eylemleri kaydet",
+  "workflow.spaceclaim.record.save": "Betiği kaydet"
 }
