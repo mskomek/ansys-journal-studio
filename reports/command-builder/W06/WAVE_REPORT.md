@@ -107,3 +107,18 @@ The index matches 799 unique command-shaped paragraph headings. It records
 are retained. These counts cover the selected heading format and pages only.
 Aliases, obsolete commands, type semantics and other pages require review.
 `research-packet-index-v24.json` contains 225 open packets.
+
+## 2026-12-20 — TurboGrid action reference
+
+**PARTIAL**. OpenCode Go `opencode-go/hy4-flash` completed 60 web fetches and
+14 searches, with five fetch errors. Event log SHA-256
+`f661df6836944119e975de4e14458ad013bff03c4fc37f849ce8f1d0d9c61fec`.
+Luna opened the 25.2 [action reference](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1000287.html),
+[mesh](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/tg_creating_mesh.html),
+[mesh export](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/i1013493.html),
+[batch example](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/tg_ex_mesh_diff_curve_files.html)
+and the individual state, session, print, chart and delete pages.
+The batch example includes `onefile`, absent from the formal `savemesh`
+signature. Its default and full semantics remain unknown. The documented
+action subset stays partial. The reference guide does not provide a complete
+CCL object/parameter inventory. Index v25 has 226 open research packets.
