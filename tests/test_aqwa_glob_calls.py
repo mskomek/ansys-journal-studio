@@ -2,6 +2,7 @@
 
 from ansys_journal_studio.core.commands.packs import load_pack
 from ansys_journal_studio.core.commands.render import render_command
+from ansys_journal_studio.core.commands.workflows import project_workflows
 from ansys_journal_studio.gui.command_insertion import _document_dialect
 
 
@@ -22,3 +23,13 @@ def test_glob_records_use_documented_defaults_and_columns():
         assert not render_command(row, {"End": True, "UserId": "A\n"}).ready
     result = render_command(rows["DPTH"], {"End": False, "UserId": "01", "Value": 12.5})
     assert result.text == "    01DPTH      12.5\n"
+
+
+def test_glob_scalars_are_optional_workflow_members():
+    pack = load_pack("aqwa", "25.2")
+    flows, _ = project_workflows(pack["commands"], pack["workflow_packs"])
+    flow = next(item for item in flows if item["id"] == "aqwa-25r2-glob-scalars")
+    stage, = flow["stages"]
+    assert stage["optional"]
+    assert {row["command_path"] for row in stage["commands"]} == {"DPTH", "DENS", "ACCG"}
+    assert not flow["edges"]

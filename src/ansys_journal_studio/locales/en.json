@@ -319,5 +319,7 @@
   "workflow.spaceclaim.record.create": "Create script with File > New > Script",
   "workflow.spaceclaim.record.record": "Record actions in the Script Editor",
   "workflow.spaceclaim.record.save": "Save the script",
-  "edit.aqwa_si": "AQWA GLOB values must use SI units. END marks the last record in the category."
+  "edit.aqwa_si": "AQWA GLOB values must use SI units. END marks the last record in the category.",
+  "workflow.aqwa.glob": "AQWA GLOB input",
+  "workflow.aqwa.glob.scalars": "Optional GLOB scalar records"
 }

@@ -891,6 +891,55 @@
           "source_id": "aqwa-25r2-guide"
         }
       ]
+    },
+    {
+      "id": "aqwa-25r2-glob-scalars",
+      "product_id": "aqwa",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.aqwa.glob",
+      "reference_only": false,
+      "ordering": "guide",
+      "sources": [
+        {
+          "source_id": "aqwa-25r2-dpth",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_deck5_dpth.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "AQWA Reference Manual, GLOB > DPTH",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "aqwa-25r2-dens",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_deck5_dens.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "AQWA Reference Manual, GLOB > DENS",
+          "accessed_utc": "2026-12-20"
+        },
+        {
+          "source_id": "aqwa-25r2-accg",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/aqwa_ref/aqwaref_deck5_accg.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "AQWA Reference Manual, GLOB > ACCG",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "scalars",
+          "label_key": "workflow.aqwa.glob.scalars",
+          "source_id": "aqwa-25r2-dpth",
+          "optional": true,
+          "commands": [
+            "aqwa.25r2.GLOB.DPTH",
+            "aqwa.25r2.GLOB.DENS",
+            "aqwa.25r2.GLOB.ACCG"
+          ]
+        }
+      ],
+      "edges": []
     }
   ]
 }
