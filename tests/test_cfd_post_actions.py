@@ -81,3 +81,25 @@ def test_documented_chart_action():
     assert "The named Chart object must exist." in result.warnings
     for name in ("Chart 1", "Chart1\n>exit", "Chart1,foo"):
         assert not render_command(row, {"objectname": name}).ready
+
+
+def test_partial_actions_do_not_render():
+    rows = {row["command_path"]: row for row in load_pack("cfd-post", "25.2")["commands"]}
+    for path in (">import", ">export", ">calculate", ">delete"):
+        assert rows[path]["parameter_status"] == "partial"
+        assert not render_command(rows[path]).ready
+    fields = rows[">import"]["extensions"]["documented_fields"]
+    assert fields[0] == {"name": "type", "choices": ["Ansys", "Generic"]}
+    assert {field["name"] for field in fields} == {
+        "type", "filename", "object name", "boundary", "conserve flux"
+    }
+
+
+def test_partial_fields_are_searchable():
+    from ansys_journal_studio.gui.browser_views import documented_fields, search_text
+
+    row = next(row for row in load_pack("cfd-post", "25.2")["commands"]
+               if row["command_path"] == ">import")
+    assert "conserve flux" in search_text(row)
+    assert documented_fields(row)[0]["choices"] == ["Ansys", "Generic"]
+    assert documented_fields({"parameter_status": "complete"}) == []

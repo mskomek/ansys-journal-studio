@@ -51,7 +51,15 @@ def search_text(row):
               row.get("description", legacy.get("summary", ""))]
     values.extend(parameter.get("name", "") if isinstance(parameter, dict) else str(parameter)
                   for parameter in row.get("parameters", []))
+    values.extend(field.get("name", "") for field in documented_fields(row))
     return " ".join(str(value) for value in values).casefold()
+
+
+def documented_fields(row):
+    """Return source-described fields whose complete signatures remain unknown."""
+    if row.get("parameter_status") != "partial":
+        return []
+    return row.get("extensions", {}).get("documented_fields", [])
 
 
 def reference_workflows(packs, product=None, release=None, mode=None):

@@ -685,6 +685,239 @@
         "The named Chart object must exist."
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.import",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">import",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "documented_fields": [
+          {
+            "name": "type",
+            "choices": [
+              "Ansys",
+              "Generic"
+            ]
+          },
+          {
+            "name": "filename"
+          },
+          {
+            "name": "object name"
+          },
+          {
+            "name": "boundary"
+          },
+          {
+            "name": "conserve flux",
+            "value_type": "boolean"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-import",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319592.html",
+          "title": "CFD-Post User Guide, 18.2.7 Importing External File Formats",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.7 Importing External File Formats"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.7 Importing External File Formats"
+        },
+        {
+          "field": "extensions.documented_fields",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.7 Importing External File Formats"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.export",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">export",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "documented_fields": [],
+        "context_object": "EXPORT"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-export",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319596.html",
+          "title": "CFD-Post User Guide, 18.2.8 Exporting Data",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-export",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.8 Exporting Data"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-export",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.8 Exporting Data"
+        },
+        {
+          "field": "extensions.documented_fields",
+          "source_id": "cfd-post-25r2-export",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.8 Exporting Data"
+        },
+        {
+          "field": "extensions.context_object",
+          "source_id": "cfd-post-25r2-export",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.2.8 Exporting Data"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.calculate",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">calculate",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "documented_fields": [
+          {
+            "name": "function name",
+            "value_form": "positional; arguments depend on function"
+          }
+        ],
+        "context_object": "CALCULATOR"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-calculate",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1308227.html",
+          "title": "CFD-Post User Guide, 18.3 Quantitative Calculations",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-calculate",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.3 Quantitative Calculations"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-calculate",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.3 Quantitative Calculations"
+        },
+        {
+          "field": "extensions.documented_fields",
+          "source_id": "cfd-post-25r2-calculate",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.3 Quantitative Calculations"
+        },
+        {
+          "field": "extensions.context_object",
+          "source_id": "cfd-post-25r2-calculate",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.3 Quantitative Calculations"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.delete",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "cfd-post",
+      "command_path": ">delete",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "documented_fields": [
+          {
+            "name": "objectnamelist",
+            "value_form": "comma-separated object names"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-delete",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/CJAEDGGB.html",
+          "title": "CFD-Post User Guide, 18.4.1 Deleting Objects",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-delete",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.1 Deleting Objects"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-delete",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.1 Deleting Objects"
+        },
+        {
+          "field": "extensions.documented_fields",
+          "source_id": "cfd-post-25r2-delete",
+          "level": "documented",
+          "locator": "CFD-Post User Guide, 18.4.1 Deleting Objects"
+        }
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",

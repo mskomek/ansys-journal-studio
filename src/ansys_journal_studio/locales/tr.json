@@ -113,6 +113,7 @@
   "command.mode": "Mod",
   "command.verification": "Doğrulama",
   "command.parameters": "Parametreler",
+  "command.partial_fields": "Belgelenen alanlar (imza eksik)",
   "command.preconditions": "Ön koşullar",
   "toolbar.lint": "Lint",
   "action.new": "Yeni Belge",
