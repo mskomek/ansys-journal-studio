@@ -6,6 +6,7 @@ from pathlib import Path
 
 from .migration import migrate_mapdl_catalog, migrate_registry
 from .mapdl_dictionary import add_dictionary_names
+from .mapdl_notation import add_mapdl_notation
 from .icem_inventory import add_icem_inventory
 from .reviewed import apply_reviewed
 from .validation import validate_registry
@@ -54,7 +55,8 @@ def load_pack(product: str, release: str, data_root: Path = DATA_ROOT) -> dict:
         dictionary_raw = _inside(data_root, manifest["dictionary_source"]).read_bytes()
         if hashlib.sha256(dictionary_raw).hexdigest() != manifest["dictionary_sha256"]:
             raise ValueError("dictionary checksum mismatch")
-        registry = add_dictionary_names(registry, json.loads(dictionary_raw))
+        dictionary = json.loads(dictionary_raw)
+        registry = add_dictionary_names(registry, dictionary)
     if "inventory_source" in manifest:
         if (product, release, manifest["format"]) != ("icem", "25.2", "registry-v2"):
             raise ValueError("unsupported command inventory")
@@ -68,6 +70,14 @@ def load_pack(product: str, release: str, data_root: Path = DATA_ROOT) -> dict:
         if hashlib.sha256(review_raw).hexdigest() != manifest.get("reviewed_sha256"):
             raise ValueError("reviewed overlay checksum mismatch")
         registry = apply_reviewed(registry, json.loads(review_raw))
+    if "notation_source" in manifest:
+        if ((product, release, manifest["format"]) != ("mechanical-apdl", "25.2", "mapdl-core-v1")
+                or "dictionary_source" not in manifest):
+            raise ValueError("unsupported notation inventory")
+        notation_raw = _inside(data_root, manifest["notation_source"]).read_bytes()
+        if hashlib.sha256(notation_raw).hexdigest() != manifest.get("notation_sha256"):
+            raise ValueError("notation checksum mismatch")
+        registry = add_mapdl_notation(registry, json.loads(notation_raw), dictionary)
     errors = validate_registry(registry)
     if errors:
         raise ValueError("invalid command pack: " + "; ".join(errors[:5]))

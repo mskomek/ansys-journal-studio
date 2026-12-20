@@ -53,7 +53,7 @@ def main():
                  "inventory_status": loaded[product, release].get("inventory_status", "PARTIAL"),
                  "workflow_count": len(flows),
                  "guide_reference_count": sum(bool(flow.get("reference_only")) for flow in flows)}
-        for key in ("reviewed_sha256", "dictionary_sha256", "inventory_sha256"):
+        for key in ("reviewed_sha256", "dictionary_sha256", "inventory_sha256", "notation_sha256"):
             if key in manifest:
                 entry[key] = manifest[key]
         report["packs"].append(entry)

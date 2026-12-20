@@ -60,7 +60,7 @@ def documented_fields(row):
     forms = row.get("extensions", {}).get("documented_forms", [])
     if forms:
         return [field for form in forms for field in form["fields"]]
-    if row.get("parameter_status") != "partial":
+    if row.get("parameter_status") not in ("partial", "unknown"):
         return []
     return row.get("extensions", {}).get("documented_fields", [])
 

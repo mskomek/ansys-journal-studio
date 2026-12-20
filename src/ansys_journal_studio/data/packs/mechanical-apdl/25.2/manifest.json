@@ -8,6 +8,8 @@
   "sha256": "876e590995e7c2a87eeb90747c336799d87efabff2fa104377fef6eff492a5a3",
   "dictionary_source": "packs/mechanical-apdl/25.2/dictionary.json",
   "dictionary_sha256": "014d327a9575561562826e22a6794a31616df5cf25e09f3208ef668ccdc32503",
+  "notation_source": "packs/mechanical-apdl/25.2/notation.json",
+  "notation_sha256": "1921f550665aafd0199991d812f5550103c039a08977a5df50e7691c94b6bd2e",
   "reviewed_source": "packs/mechanical-apdl/25.2/reviewed.json",
   "reviewed_sha256": "bc8bf19b38d7caf9181845b67746277abddebed34c62d815e7f444f3a78a8156"
 }
