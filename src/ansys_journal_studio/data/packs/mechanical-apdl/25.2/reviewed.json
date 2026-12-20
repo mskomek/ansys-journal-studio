@@ -480,6 +480,46 @@
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VSEL.html",
       "accessed_utc": "2026-12-20",
       "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-acel",
+      "release": "25.2",
+      "title": "ACEL Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-kbc",
+      "release": "25.2",
+      "title": "KBC Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_KBC.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-nlgeom",
+      "release": "25.2",
+      "title": "NLGEOM Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NLGEOM.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-nsubst",
+      "release": "25.2",
+      "title": "NSUBST Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NSUBST.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
+    },
+    {
+      "source_id": "mapdl-25r2-time",
+      "release": "25.2",
+      "title": "TIME Command Reference",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TIME.html",
+      "accessed_utc": "2026-12-20",
+      "rights_status": "unverified"
     }
   ],
   "records": [
@@ -2959,6 +2999,328 @@
           "field": "parameters.VINC.default",
           "source_id": "mapdl-25r2-vsel",
           "locator": "VINC parameter description and default"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.c78fa12bdd4976ea",
+      "command_path": "ACEL",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-acel",
+      "locator": "ACEL syntax and argument descriptions",
+      "extensions": {
+        "signature_fields": [
+          "ACEL_X",
+          "ACEL_Y",
+          "ACEL_Z"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "ACEL_X",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-acel"
+          ]
+        },
+        {
+          "name": "ACEL_Y",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-acel"
+          ]
+        },
+        {
+          "name": "ACEL_Z",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "mapdl-25r2-acel"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.ACEL_X.type",
+          "source_id": "mapdl-25r2-acel",
+          "locator": "ACEL ACEL_X argument description"
+        },
+        {
+          "field": "parameters.ACEL_Y.type",
+          "source_id": "mapdl-25r2-acel",
+          "locator": "ACEL ACEL_Y argument description"
+        },
+        {
+          "field": "parameters.ACEL_Z.type",
+          "source_id": "mapdl-25r2-acel",
+          "locator": "ACEL ACEL_Z argument description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.1f49837967740693",
+      "command_path": "KBC",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-kbc",
+      "locator": "KBC syntax and argument descriptions",
+      "extensions": {
+        "signature_fields": [
+          "KEY",
+          "OMGSQRDKEY"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "KEY",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-kbc"
+          ],
+          "choices": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "OMGSQRDKEY",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-kbc"
+          ],
+          "choices": [
+            0,
+            1
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.KEY.type",
+          "source_id": "mapdl-25r2-kbc",
+          "locator": "KBC KEY argument description"
+        },
+        {
+          "field": "parameters.KEY.choices",
+          "source_id": "mapdl-25r2-kbc",
+          "locator": "KBC KEY argument description"
+        },
+        {
+          "field": "parameters.OMGSQRDKEY.type",
+          "source_id": "mapdl-25r2-kbc",
+          "locator": "KBC OMGSQRDKEY argument description"
+        },
+        {
+          "field": "parameters.OMGSQRDKEY.choices",
+          "source_id": "mapdl-25r2-kbc",
+          "locator": "KBC OMGSQRDKEY argument description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.daacf543073e89cf",
+      "command_path": "NLGEOM",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-nlgeom",
+      "locator": "NLGEOM syntax and argument descriptions",
+      "extensions": {
+        "signature_fields": [
+          "Key"
+        ]
+      },
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "Key",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "OFF"
+          },
+          "source_ids": [
+            "mapdl-25r2-nlgeom"
+          ],
+          "choices": [
+            "OFF",
+            "ON"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.Key.type",
+          "source_id": "mapdl-25r2-nlgeom",
+          "locator": "NLGEOM Key argument description"
+        },
+        {
+          "field": "parameters.Key.default",
+          "source_id": "mapdl-25r2-nlgeom",
+          "locator": "NLGEOM Key argument description"
+        },
+        {
+          "field": "parameters.Key.choices",
+          "source_id": "mapdl-25r2-nlgeom",
+          "locator": "NLGEOM Key argument description"
+        }
+      ],
+      "signature_locator": "NLGEOM syntax and Key OFF/ON; OFF is default",
+      "prompts": [
+        {
+          "id": "key",
+          "parameter": "Key"
+        }
+      ],
+      "prompt_start": "key"
+    },
+    {
+      "command_id": "mapdl.beccbf58d6d71e43",
+      "command_path": "NSUBST",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-nsubst",
+      "locator": "NSUBST syntax and argument descriptions",
+      "extensions": {
+        "signature_fields": [
+          "NSBSTP",
+          "NSBMX",
+          "NSBMN",
+          "Carry"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "NSBSTP",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-nsubst"
+          ]
+        },
+        {
+          "name": "NSBMX",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-nsubst"
+          ]
+        },
+        {
+          "name": "NSBMN",
+          "type": "integer",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-nsubst"
+          ]
+        },
+        {
+          "name": "Carry",
+          "type": "enum",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-nsubst"
+          ],
+          "choices": [
+            "OFF",
+            "ON"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.NSBSTP.type",
+          "source_id": "mapdl-25r2-nsubst",
+          "locator": "NSUBST NSBSTP argument description"
+        },
+        {
+          "field": "parameters.NSBMX.type",
+          "source_id": "mapdl-25r2-nsubst",
+          "locator": "NSUBST NSBMX argument description"
+        },
+        {
+          "field": "parameters.NSBMN.type",
+          "source_id": "mapdl-25r2-nsubst",
+          "locator": "NSUBST NSBMN argument description"
+        },
+        {
+          "field": "parameters.Carry.type",
+          "source_id": "mapdl-25r2-nsubst",
+          "locator": "NSUBST Carry argument description"
+        },
+        {
+          "field": "parameters.Carry.choices",
+          "source_id": "mapdl-25r2-nsubst",
+          "locator": "NSUBST Carry argument description"
+        }
+      ]
+    },
+    {
+      "command_id": "mapdl.5888675d99b95617",
+      "command_path": "TIME",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "mapdl-25r2-time",
+      "locator": "TIME syntax and argument descriptions",
+      "extensions": {
+        "signature_fields": [
+          "TIME"
+        ]
+      },
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "TIME",
+          "type": "decimal",
+          "required": false,
+          "default": {
+            "kind": "context"
+          },
+          "source_ids": [
+            "mapdl-25r2-time"
+          ]
+        }
+      ],
+      "parameter_evidence": [
+        {
+          "field": "parameters.TIME.type",
+          "source_id": "mapdl-25r2-time",
+          "locator": "TIME TIME argument description"
         }
       ]
     }
