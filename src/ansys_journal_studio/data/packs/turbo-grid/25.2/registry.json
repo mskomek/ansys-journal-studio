@@ -723,6 +723,52 @@
           "source_id": "turbo-grid-25r2-guide"
         }
       ]
+    },
+    {
+      "id": "turbo-grid-25r2-mesh-example",
+      "product_id": "turbo-grid",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "TurboGrid batch mesh example",
+      "label_key": "workflow.turbo-grid.mesh_example",
+      "ordering": "documented_example",
+      "sources": [
+        {
+          "source_id": "turbo-grid-25r2-batch-example",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/tg_ex_mesh_diff_curve_files.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "5.3.1 Mesh Using Different Curve Files, batch example",
+          "accessed_utc": "2026-12-20"
+        }
+      ],
+      "stages": [
+        {
+          "id": "mesh",
+          "label": "Create mesh",
+          "label_key": "workflow.turbo-grid.mesh",
+          "source_id": "turbo-grid-25r2-batch-example",
+          "commands": [
+            "turbo-grid.25r2.mesh"
+          ]
+        },
+        {
+          "id": "save",
+          "label": "Save mesh",
+          "label_key": "workflow.turbo-grid.save",
+          "source_id": "turbo-grid-25r2-batch-example",
+          "commands": [
+            "turbo-grid.25r2.savemesh"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "mesh",
+          "after": "save",
+          "source_id": "turbo-grid-25r2-batch-example"
+        }
+      ]
     }
   ]
 }

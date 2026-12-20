@@ -1502,7 +1502,7 @@
       "workflows": [],
       "sources": [
         {
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_user/iuser_replay_usingvar.html",
           "release": "25.2",
           "title": "ICEM CFD User\u2019s Manual, Making Parametric Changes to the Geometry",
@@ -1512,9 +1512,9 @@
       "field_evidence": [
         {
           "field": "command_path",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "level": "documented",
-          "locator": "Making Parametric Changes to the Geometry, recorded example"
+          "locator": "Making Parametric Changes to the Geometry, example"
         }
       ],
       "verification_status": "documented"
@@ -1533,7 +1533,7 @@
       "workflows": [],
       "sources": [
         {
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_user/iuser_replay_usingvar.html",
           "release": "25.2",
           "title": "ICEM CFD User\u2019s Manual, Making Parametric Changes to the Geometry",
@@ -1543,9 +1543,9 @@
       "field_evidence": [
         {
           "field": "command_path",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "level": "documented",
-          "locator": "Making Parametric Changes to the Geometry, recorded example"
+          "locator": "Making Parametric Changes to the Geometry, example"
         }
       ],
       "verification_status": "documented"
@@ -1564,7 +1564,7 @@
       "workflows": [],
       "sources": [
         {
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_user/iuser_replay_usingvar.html",
           "release": "25.2",
           "title": "ICEM CFD User\u2019s Manual, Making Parametric Changes to the Geometry",
@@ -1574,9 +1574,9 @@
       "field_evidence": [
         {
           "field": "command_path",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "level": "documented",
-          "locator": "Making Parametric Changes to the Geometry, recorded example"
+          "locator": "Making Parametric Changes to the Geometry, example"
         }
       ],
       "verification_status": "documented"
@@ -1595,7 +1595,7 @@
       "workflows": [],
       "sources": [
         {
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_user/iuser_replay_usingvar.html",
           "release": "25.2",
           "title": "ICEM CFD User\u2019s Manual, Making Parametric Changes to the Geometry",
@@ -1605,9 +1605,9 @@
       "field_evidence": [
         {
           "field": "command_path",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "level": "documented",
-          "locator": "Making Parametric Changes to the Geometry, recorded example"
+          "locator": "Making Parametric Changes to the Geometry, example"
         }
       ],
       "verification_status": "documented"
@@ -1752,20 +1752,20 @@
       ]
     },
     {
-      "id": "icem-25r2-recorded-replay",
+      "id": "icem-25r2-parametric-replay",
       "product_id": "icem",
       "version_id": "25.2",
       "mode_scope": "unknown",
       "label": "ICEM parametric replay example",
       "label_key": "workflow.icem.replay_title",
-      "ordering": "recorded_example",
+      "ordering": "documented_example",
       "sources": [
         {
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_user/iuser_replay_usingvar.html",
           "release": "25.2",
           "level": "documented",
-          "locator": "Making Parametric Changes to the Geometry, recorded example",
+          "locator": "Making Parametric Changes to the Geometry, example",
           "accessed_utc": "2026-12-20"
         }
       ],
@@ -1774,7 +1774,7 @@
           "id": "load",
           "label": "Load geometry",
           "label_key": "workflow.icem.replay_load",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "commands": [
             "icem.25r2.ic_load_tetin"
           ]
@@ -1783,7 +1783,7 @@
           "id": "blocking",
           "label": "Prepare blocking",
           "label_key": "workflow.icem.replay_blocking",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "commands": [
             "icem.ref.2326c5f3a6c329d3",
             "icem.25r2.ic_geo_new_family",
@@ -1794,7 +1794,7 @@
           "id": "parameters",
           "label": "Set mesh parameters",
           "label_key": "workflow.icem.replay_parameters",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "commands": [
             "icem.25r2.replay.ic_hex_set_mesh"
           ]
@@ -1803,7 +1803,7 @@
           "id": "mesh",
           "label": "Create mesh",
           "label_key": "workflow.icem.replay_mesh",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "commands": [
             "icem.25r2.replay.ic_hex_create_mesh"
           ]
@@ -1812,7 +1812,7 @@
           "id": "write",
           "label": "Write mesh file",
           "label_key": "workflow.icem.replay_write",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "commands": [
             "icem.25r2.replay.ic_hex_write_file"
           ]
@@ -1821,7 +1821,7 @@
           "id": "reload",
           "label": "Load unstructured mesh",
           "label_key": "workflow.icem.replay_reload",
-          "source_id": "icem-25r2-recorded-replay",
+          "source_id": "icem-25r2-parametric-example",
           "commands": [
             "icem.25r2.ic_uns_load"
           ]
@@ -1831,27 +1831,27 @@
         {
           "before": "load",
           "after": "blocking",
-          "source_id": "icem-25r2-recorded-replay"
+          "source_id": "icem-25r2-parametric-example"
         },
         {
           "before": "blocking",
           "after": "parameters",
-          "source_id": "icem-25r2-recorded-replay"
+          "source_id": "icem-25r2-parametric-example"
         },
         {
           "before": "parameters",
           "after": "mesh",
-          "source_id": "icem-25r2-recorded-replay"
+          "source_id": "icem-25r2-parametric-example"
         },
         {
           "before": "mesh",
           "after": "write",
-          "source_id": "icem-25r2-recorded-replay"
+          "source_id": "icem-25r2-parametric-example"
         },
         {
           "before": "write",
           "after": "reload",
-          "source_id": "icem-25r2-recorded-replay"
+          "source_id": "icem-25r2-parametric-example"
         }
       ]
     }
