@@ -40,7 +40,7 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
             return RenderResult(errors=(str(exc),))
         return RenderResult(text, warnings=("Documented inline example only. Native prompts and defaults remain unverified.",),
                             provenance=provenance)
-    documented_subset = (command["language"] == "turbo-grid-ccl"
+    documented_subset = (command["language"] in ("turbo-grid-ccl", "system-coupling")
                          and command.get("extensions", {}).get("documented_subset") is True
                          and has_evidence(command, "extensions.documented_subset"))
     if command["parameter_status"] != "complete" and not documented_subset:

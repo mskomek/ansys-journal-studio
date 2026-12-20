@@ -299,6 +299,415 @@
       "extensions": {
         "call_style": "keyword"
       }
+    },
+    {
+      "command_id": "system-coupling.25r2.AddParticipant",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "AddParticipant",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "InputFile",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "sysc-25r2-participant"
+          ]
+        },
+        {
+          "name": "PythonScript",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "unknown"
+          },
+          "source_ids": [
+            "sysc-25r2-participant"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "InputFile",
+          "parameter": "InputFile",
+          "next": "PythonScript"
+        },
+        {
+          "id": "PythonScript",
+          "parameter": "PythonScript"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
+      "sources": [
+        {
+          "source_id": "sysc-25r2-participant",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_userinterfaces_analysis_create_loadparts_cli.html",
+          "title": "System Coupling User\u2019s Guide, Adding a Participant in the CLI",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "parameters.InputFile.type",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "parameters.InputFile.required",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "parameters.PythonScript.type",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "parameters.PythonScript.required",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        },
+        {
+          "field": "parameters.PythonScript.omission",
+          "source_id": "sysc-25r2-participant",
+          "level": "documented",
+          "locator": "Examples 1 and 4: input file, optionally with Python script"
+        }
+      ],
+      "preconditions": [
+        "This form uses an input file. Other documented participant forms are outside this subset."
+      ],
+      "prompt_start": "InputFile"
+    },
+    {
+      "command_id": "system-coupling.25r2.AddInterface",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "AddInterface",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [
+        {
+          "name": "SideOneParticipant",
+          "type": "reference",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "sysc-25r2-forte"
+          ]
+        },
+        {
+          "name": "SideOneRegions",
+          "type": "list",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "sysc-25r2-forte"
+          ],
+          "constraints": {
+            "item_type": "string"
+          }
+        },
+        {
+          "name": "SideTwoParticipant",
+          "type": "reference",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "sysc-25r2-forte"
+          ]
+        },
+        {
+          "name": "SideTwoRegions",
+          "type": "list",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "sysc-25r2-forte"
+          ],
+          "constraints": {
+            "item_type": "string"
+          }
+        }
+      ],
+      "prompts": [
+        {
+          "id": "SideOneParticipant",
+          "parameter": "SideOneParticipant",
+          "next": "SideOneRegions"
+        },
+        {
+          "id": "SideOneRegions",
+          "parameter": "SideOneRegions",
+          "next": "SideTwoParticipant"
+        },
+        {
+          "id": "SideTwoParticipant",
+          "parameter": "SideTwoParticipant",
+          "next": "SideTwoRegions"
+        },
+        {
+          "id": "SideTwoRegions",
+          "parameter": "SideTwoRegions"
+        }
+      ],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
+      "sources": [
+        {
+          "source_id": "sysc-25r2-forte",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/forte_ug/foug_sec_syscpyscript.html",
+          "title": "Forte User\u2019s Guide, System Coupling Python script",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameters.SideOneParticipant.type",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameters.SideOneParticipant.required",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameters.SideOneRegions.type",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameters.SideOneRegions.required",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameters.SideTwoParticipant.type",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameters.SideTwoParticipant.required",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameters.SideTwoRegions.type",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        },
+        {
+          "field": "parameters.SideTwoRegions.required",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, AddInterface call"
+        }
+      ],
+      "preconditions": [
+        "Participant variables must already exist. This form specifies regions on both sides."
+      ],
+      "prompt_start": "SideOneParticipant"
+    },
+    {
+      "command_id": "system-coupling.25r2.Solve",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "Solve",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
+      "sources": [
+        {
+          "source_id": "sysc-25r2-forte",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/forte_ug/foug_sec_syscpyscript.html",
+          "title": "Forte User\u2019s Guide, System Coupling Python script",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, Solve()"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, Solve()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, Solve()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, Solve()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, Solve()"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, Solve()"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-forte",
+          "level": "documented",
+          "locator": "System Coupling Python script, Solve()"
+        }
+      ],
+      "preconditions": [
+        "Starts the coupled simulation. Only the documented bare call is supported."
+      ]
     }
   ],
   "workflow_packs": [
