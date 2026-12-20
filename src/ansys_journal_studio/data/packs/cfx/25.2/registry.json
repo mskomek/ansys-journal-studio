@@ -1,7 +1,139 @@
 {
   "schema_version": 2,
-  "commands": [],
-  "inventory_status": "NOT_RESEARCHED",
+  "commands": [
+    {
+      "command_id": "cfx.25r2.load",
+      "product_id": "cfx",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "ccl",
+      "command_path": ">load",
+      "kind": "executable",
+      "parameter_status": "unknown",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {},
+      "sources": [
+        {
+          "source_id": "cfx-25r2-load",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_pre/Pre_PlaySessionDialog.html",
+          "title": "CFX-Pre User Guide 5.3 Play Session Command",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfx-25r2-load",
+          "level": "documented",
+          "locator": "CFX-Pre User Guide 5.3 Play Session Command"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfx-25r2-load",
+          "level": "documented",
+          "locator": "CFX-Pre User Guide 5.3 Play Session Command"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "cfx.25r2.delete",
+      "product_id": "cfx",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "ccl",
+      "command_path": ">delete",
+      "kind": "executable",
+      "parameter_status": "unknown",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {},
+      "sources": [
+        {
+          "source_id": "cfx-25r2-delete",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_pre/i1323193.html",
+          "title": "CFX-Pre User Guide 43.2 Performing Command Actions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfx-25r2-delete",
+          "level": "documented",
+          "locator": "CFX-Pre User Guide 43.2 Performing Command Actions"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfx-25r2-delete",
+          "level": "documented",
+          "locator": "CFX-Pre User Guide 43.2 Performing Command Actions"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "cfx.25r2.gtmImport",
+      "product_id": "cfx",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "ccl",
+      "command_path": ">gtmImport",
+      "kind": "executable",
+      "parameter_status": "unknown",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "observed_argument_names": [
+          "filename",
+          "type",
+          "genOpt",
+          "units",
+          "nameStrategy"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "cfx-25r2-gtmImport",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfx_intr/sect_js_cfx.html",
+          "title": "CFX Introduction 5.5.5.1.1 Journal of an Operation That Uses CFX-Pre",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfx-25r2-gtmImport",
+          "level": "documented",
+          "locator": "CFX Introduction 5.5.5.1.1 Journal of an Operation That Uses CFX-Pre"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfx-25r2-gtmImport",
+          "level": "documented",
+          "locator": "CFX Introduction 5.5.5.1.1 Journal of an Operation That Uses CFX-Pre"
+        },
+        {
+          "field": "extensions.observed_argument_names",
+          "source_id": "cfx-25r2-gtmImport",
+          "level": "documented",
+          "locator": "CFX Introduction 5.5.5.1.1 Journal of an Operation That Uses CFX-Pre"
+        }
+      ],
+      "verification_status": "documented"
+    }
+  ],
+  "inventory_status": "PARTIAL",
   "workflow_packs": [
     {
       "id": "cfx-25r2-guide",

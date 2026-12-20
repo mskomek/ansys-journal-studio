@@ -12,7 +12,10 @@ from ansys_journal_studio.gui.browser_views import reference_workflows
 ])
 def test_cfd_guide_references_remain_unmapped(product, first, last):
     pack = load_pack(product, "25.2")
-    if product == "cfd-post":
+    if product == "cfx":
+        assert pack["inventory_status"] == "PARTIAL"
+        assert {row["command_path"] for row in pack["commands"]} == {">load", ">delete", ">gtmImport"}
+    elif product == "cfd-post":
         assert pack["inventory_status"] == "PARTIAL"
         assert {row["command_path"] for row in pack["commands"]} == {
             ">load", ">readsession", ">savestate", ">readstate"

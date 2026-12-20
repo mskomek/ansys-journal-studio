@@ -38,7 +38,8 @@ def insert_command(frame, record, edit=False):
         if answer != wx.YES:
             return
         editor = frame.new_document(dialect_override=expected)
-    if editor.dialect != expected:
+    compatible_cfx = expected == "cfx-pre-session" and editor.dialect == "ccl"
+    if editor.dialect != expected and not compatible_cfx:
         wx.MessageBox(i18n.text("edit.context_mismatch"), i18n.text("button.insert"),
                       wx.OK | wx.ICON_WARNING, frame)
         return
@@ -47,6 +48,8 @@ def insert_command(frame, record, edit=False):
 
 def _document_dialect(command):
     language = command["language"]
+    if language == "ccl" and command["product_id"] == "cfx":
+        return "cfx-pre-session"
     if language == "cfd-post" and command["product_id"] == "cfd-post":
         return "cfd-post-session"
     if language == "system-coupling" and command["product_id"] == "system-coupling":

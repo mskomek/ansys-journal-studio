@@ -22,7 +22,7 @@ class FrameDocumentsMixin:
             dialect = dialect_override
         extensions = {"fluent": ".jou", "mapdl": ".inp", "ccl": ".ccl",
                       "workbench": ".wbjn", "mechanical": ".py", "spaceclaim": ".py",
-                      "sysc-python": ".py", "cfd-post-session": ".cse"}
+                      "sysc-python": ".py", "cfd-post-session": ".cse", "cfx-pre-session": ".pre"}
         filename = name or f"Untitled-{self._document_sequence}{extensions.get(dialect, '.txt')}"
         used = {editor.document_name for editor in self._editors()}
         while filename in used:
