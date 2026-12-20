@@ -24,3 +24,8 @@ signatures remain non-renderable. TurboGrid save retains its partial warning.
 The 25.2 [ICEM example](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_user/iuser_replay_usingvar.html)
 and [TurboGrid example](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/tg_ref/tg_ex_mesh_diff_curve_files.html)
 establish these specific sequences. The final 276-test suite passed.
+## 2026-12-20 — System Coupling example
+
+**PARTIAL**. W13-C19 maps the documented Forte and Fluent steady-state
+example. The ordering applies to this example only. See
+`AUDIT-20261220-system-coupling.md` for the source and limitations.
