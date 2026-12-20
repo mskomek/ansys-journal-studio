@@ -29,3 +29,12 @@ def test_documented_menus_do_not_require_executable_signatures():
                                     "locator": "fixture"}])
     assert coverage_report(rows)["unresolved"] == []
     assert research_packets(rows) == {}
+
+
+def test_inline_examples_do_not_count_as_default_complete_signatures():
+    from ansys_journal_studio.core.commands.packs import load_pack
+
+    rows = load_pack("fluent", "25.2")["commands"]
+    summaries = coverage_report(rows)["scopes"]
+    assert sum(s["documented_inline_examples"] for s in summaries) == 3
+    assert sum(s["default_renderable"] for s in summaries) == 1
