@@ -747,6 +747,381 @@
       "preconditions": [
         "Starts the coupled simulation. Only the documented bare call is supported."
       ]
+    },
+    {
+      "command_id": "system-coupling.25r2.PrintSetup",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "PrintSetup",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
+      "sources": [
+        {
+          "source_id": "sysc-25r2-interactive-solve",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_userinterfaces_advtasks_advsol.html",
+          "title": "System Coupling User Guide, Using Interactive Solve Commands",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, PrintSetup()"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, PrintSetup()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, PrintSetup()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, PrintSetup()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, PrintSetup()"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, PrintSetup()"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, PrintSetup()"
+        }
+      ],
+      "preconditions": [
+        "Prints the Summary of Coupling Setup to the transcript."
+      ]
+    },
+    {
+      "command_id": "system-coupling.25r2.Initialize",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "Initialize",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
+      "sources": [
+        {
+          "source_id": "sysc-25r2-interactive-solve",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_userinterfaces_advtasks_advsol.html",
+          "title": "System Coupling User Guide, Using Interactive Solve Commands",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Initialize()"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Initialize()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Initialize()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Initialize()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Initialize()"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Initialize()"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Initialize()"
+        }
+      ],
+      "preconditions": [
+        "Prepares the run and starts or connects participants. A concurrent solve can prevent initialization."
+      ]
+    },
+    {
+      "command_id": "system-coupling.25r2.Step",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "Step",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
+      "sources": [
+        {
+          "source_id": "sysc-25r2-interactive-solve",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_userinterfaces_advtasks_advsol.html",
+          "title": "System Coupling User Guide, Using Interactive Solve Commands",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Step()"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Step()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Step()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Step()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Step()"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Step()"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Step()"
+        }
+      ],
+      "preconditions": [
+        "Available for step-based analyses. The bare call runs one coupling step before pausing."
+      ]
+    },
+    {
+      "command_id": "system-coupling.25r2.CreateRestartPoint",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "CreateRestartPoint",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
+      "sources": [
+        {
+          "source_id": "sysc-25r2-interactive-solve",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_userinterfaces_advtasks_advsol.html",
+          "title": "System Coupling User Guide, Using Interactive Solve Commands",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, CreateRestartPoint()"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, CreateRestartPoint()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, CreateRestartPoint()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, CreateRestartPoint()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, CreateRestartPoint()"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, CreateRestartPoint()"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, CreateRestartPoint()"
+        }
+      ],
+      "preconditions": [
+        "Requires an initialized analysis. Some participant restart files appear only after the run resumes."
+      ]
+    },
+    {
+      "command_id": "system-coupling.25r2.Shutdown",
+      "product_id": "system-coupling",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "system-coupling",
+      "command_path": "Shutdown",
+      "kind": "executable",
+      "parameter_status": "partial",
+      "parameters": [],
+      "prompts": [],
+      "workflows": [],
+      "extensions": {
+        "call_style": "keyword",
+        "documented_subset": true
+      },
+      "sources": [
+        {
+          "source_id": "sysc-25r2-interactive-solve",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_userinterfaces_advtasks_advsol.html",
+          "title": "System Coupling User Guide, Using Interactive Solve Commands",
+          "release": "25.2",
+          "accessed_utc": "2026-12-20",
+          "rights_status": "unverified"
+        }
+      ],
+      "verification_status": "documented",
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Shutdown()"
+        },
+        {
+          "field": "kind",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Shutdown()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Shutdown()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Shutdown()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Shutdown()"
+        },
+        {
+          "field": "extensions.documented_subset",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Shutdown()"
+        },
+        {
+          "field": "preconditions",
+          "source_id": "sysc-25r2-interactive-solve",
+          "level": "documented",
+          "locator": "Using Interactive Solve Commands, Shutdown()"
+        }
+      ],
+      "preconditions": [
+        "Shuts down an initialized analysis and requests a restart point. The command affects the active run."
+      ]
     }
   ],
   "workflow_packs": [
