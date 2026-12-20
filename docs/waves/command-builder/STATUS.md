@@ -129,3 +129,11 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 
 - W04-C04/C05 Mechanical yeniden açma ve etkin belge ürün seçimini düzeltti. `f1c3c50` ve `0e4cb72` üzerinde 254 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin export kontrolleri geçti.
 - İkinci geçiş `reports/command-builder/W20/AUDIT-20261220-r6.md` içinde. Kapsam ve engeller r5 ile aynı.
+
+## Güncel durum · 2026-12-20 Fluent başlangıç örneği
+
+- W07-C16 üç belgelenmiş satır içi örneği düzenlenebilir kıldı. Tam prompt ve varsayılanlar bilinmiyor. W13-C15 kaynaklı başlangıç sırasını eşledi.
+- W17-C20 kısmi örnekleri varsayılanlı tam imza sayısından ayırdı. 6.298 kayıt, 63 tam imza, 39 varsayılanlı render, 3 kısmi satır içi örnek ve 6.215 çözümlenmemiş kayıt var. 29 akışın 17'si kılavuz başvurusu. 199 araştırma paketi açık.
+- W06–W17 ve W20 `PARTIAL`, W18 uygulanan paketleme sözleşmesi kapsamında `PASS`. W19 `BLOCKED`, gerçek ANSYS `NOT_RUN`. Yerel lisans ve kurulum doğrulanmadı.
+- 260 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin export geçti. Audit `reports/command-builder/W20/AUDIT-20261220-r7.md`, kapsam `W17/coverage-20261220-r15.json`, araştırma dizini `W06/research-packet-index-v21.json`.
+- Tam kapsam `OFFLINE_EDITOR_NO-GO` ve `ANSYS_RUNTIME_NO-GO`. Sıradaki bağımsız işler W06/W07 kaynak incelemesi ve diğer ürünlerin envanter karşılaştırmalarıdır.
