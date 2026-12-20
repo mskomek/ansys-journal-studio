@@ -4,7 +4,7 @@ import pytest
 
 wx = pytest.importorskip("wx")
 
-from ansys_journal_studio.core.commands.packs import available_packs, load_pack  # noqa: E402
+from ansys_journal_studio.core.commands.packs import load_pack  # noqa: E402
 from ansys_journal_studio.gui import command_insertion  # noqa: E402
 from ansys_journal_studio.gui.command_edit_model import draft_comment  # noqa: E402
 from ansys_journal_studio.gui.frame import AnsysFrame  # noqa: E402
@@ -12,8 +12,11 @@ from ansys_journal_studio.gui.frame import AnsysFrame  # noqa: E402
 
 @pytest.fixture(scope="module")
 def shipped_records():
-    packs = [load_pack(product, release) for product, release in available_packs()]
-    return [pack["commands"][0] for pack in packs if pack["commands"]]
+    return [
+        next(row for row in load_pack(product, "25.2")["commands"]
+             if row["verification_status"] == "unknown" and row["parameter_status"] == "unknown")
+        for product in ("fluent", "mechanical-apdl")
+    ]
 
 
 @pytest.mark.parametrize("index", [0, 1])
