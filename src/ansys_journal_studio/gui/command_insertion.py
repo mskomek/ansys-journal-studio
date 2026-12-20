@@ -47,6 +47,8 @@ def insert_command(frame, record, edit=False):
 
 def _document_dialect(command):
     language = command["language"]
+    if language == "cfd-post" and command["product_id"] == "cfd-post":
+        return "cfd-post-session"
     if language == "system-coupling" and command["product_id"] == "system-coupling":
         return "sysc-python"
     if language == "tui":

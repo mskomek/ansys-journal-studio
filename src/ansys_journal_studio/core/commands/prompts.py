@@ -37,6 +37,12 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
             provenance[name] = "omitted"
             cursor = node.get("next")
             continue
+        elif (command["language"] == "cfd-post" and not parameter["required"]
+              and has_evidence(command, f"parameters.{name}.omission")
+              and not node.get("branches")):
+            provenance[name] = "omitted"
+            cursor = node.get("next")
+            continue
         elif (command["language"] == "python"
               and command.get("extensions", {}).get("call_style") == "keyword"
               and not parameter["required"] and not node.get("branches")

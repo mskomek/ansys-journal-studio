@@ -51,7 +51,7 @@ def active_names(command, supplied):
 def draft_comment(command):
     language = command.get("language")
     prefix = {"tui": ";", "scheme": ";", "apdl": "!", "python": "#",
-              "system-coupling": "#"}.get(language)
+              "system-coupling": "#", "cfd-post": "#"}.get(language)
     path = command.get("command_path", "")
     if not prefix or not path or any(ord(char) < 32 for char in path):
         return None

@@ -37,6 +37,8 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     if language == "apdl" and command["product_id"] not in ("mapdl", "mechanical-apdl"):
         return RenderResult(errors=("APDL adapter requires MAPDL",))
     extensions = command.get("extensions", {})
+    if language == "cfd-post" and command["product_id"] != "cfd-post":
+        return RenderResult(errors=("CFD-Post adapter requires CFD-Post",))
     if language == "system-coupling" and (
         command["product_id"] != "system-coupling"
         or extensions.get("call_style") != "keyword"

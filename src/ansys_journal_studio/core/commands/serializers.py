@@ -4,6 +4,8 @@ import json
 import keyword
 import re
 
+from .cfd_post import serialize_action
+
 
 def _quoted(value):
     if not isinstance(value, str) or any(ord(char) < 32 or char in '"\\' for char in value):
@@ -73,6 +75,10 @@ def scheme_value(kind, value):
 
 
 def serialize(language, path, prompts, extensions, has_evidence):
+    if language == "cfd-post":
+        if extensions.get("call_style") != "keyword" or not has_evidence("extensions.call_style"):
+            raise ValueError("CFD-Post action syntax is not documented")
+        return serialize_action(path, prompts)
     if language == "tui":
         if not re.fullmatch(r"/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", path):
             raise ValueError("invalid executable TUI path")
