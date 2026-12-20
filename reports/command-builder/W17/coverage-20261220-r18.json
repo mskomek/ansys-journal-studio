@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "scopes": [
+    {
+      "scope": {
+        "product_id": "aedt",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "python"
+      },
+      "records": 8,
+      "unique_non_alias_paths": 8,
+      "kinds": {
+        "executable": 8
+      },
+      "complete_signatures": 8,
+      "parameters": 9,
+      "documented_literal_defaults": 0,
+      "documented_records": 8,
+      "runtime_records": 0,
+      "default_renderable": 3,
+      "documented_inline_examples": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "aqwa",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "aqwa-record"
+      },
+      "records": 3,
+      "unique_non_alias_paths": 3,
+      "kinds": {
+        "executable": 3
+      },
+      "complete_signatures": 3,
+      "parameters": 9,
+      "documented_literal_defaults": 3,
+      "documented_records": 3,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "documented_inline_examples": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "cfd-post",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "cfd-post"
+      },
+      "records": 10,
+      "unique_non_alias_paths": 10,
+      "kinds": {
+        "executable": 10
+      },
+      "complete_signatures": 6,
+      "parameters": 10,
+      "documented_literal_defaults": 1,
+      "documented_records": 10,
+      "runtime_records": 0,
+      "default_renderable": 5,
+      "documented_inline_examples": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "cfx",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "ccl"
+      },
+      "records": 3,
+      "unique_non_alias_paths": 3,
+      "kinds": {
+        "executable": 3
+      },
+      "complete_signatures": 0,
+      "parameters": 0,
+      "documented_literal_defaults": 0,
+      "documented_records": 3,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "documented_inline_examples": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "fluent",
+        "version_id": "25.2",
+        "mode_scope": "meshing",
+        "language": "tui"
+      },
+      "records": 99,
+      "unique_non_alias_paths": 99,
+      "kinds": {
+        "executable": 90,
+        "menu": 9
+      },
+      "complete_signatures": 0,
+      "parameters": 3,
+      "documented_literal_defaults": 0,
+      "documented_records": 99,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "documented_inline_examples": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "fluent",
+        "version_id": "25.2",
+        "mode_scope": "solution",
+        "language": "tui"
+      },
+      "records": 65,
+      "unique_non_alias_paths": 65,
+      "kinds": {
+        "executable": 54,
+        "menu": 11
+      },
+      "complete_signatures": 1,
+      "parameters": 2,
+      "documented_literal_defaults": 1,
+      "documented_records": 65,
+      "runtime_records": 0,
+      "default_renderable": 1,
+      "documented_inline_examples": 2,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "fluent",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "tui"
+      },
+      "records": 4718,
+      "unique_non_alias_paths": 4718,
+      "kinds": {
+        "executable": 2,
+        "unknown": 4716
+      },
+      "complete_signatures": 0,
+      "parameters": 2,
+      "documented_literal_defaults": 0,
+      "documented_records": 2,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "documented_inline_examples": 2,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "icem",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "icem-tcl"
+      },
+      "records": 799,
+      "unique_non_alias_paths": 799,
+      "kinds": {
+        "executable": 6,
+        "unknown": 793
+      },
+      "complete_signatures": 6,
+      "parameters": 31,
+      "documented_literal_defaults": 23,
+      "documented_records": 799,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "documented_inline_examples": 0,
+      "official_denominator": 799,
+      "missing_official_paths": 0,
+      "outside_official_paths": 0,
+      "denominator_basis": {
+        "scope": "Unique command-shaped headings in seven selected Programmer's Guide pages",
+        "source_root": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/",
+        "notation_source": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_convention.html",
+        "notation_sha256": "a76e8a80516b01f01dec1fdbfe0fb9b7ddbf07d15e650cd148c52010e01af849",
+        "pages": [
+          {
+            "page": "ipguide_scripting_commands.html",
+            "sha256": "3fead3e658ba6beffbf9a32bee0a0a8da88462c5c9216cfddbd4dd89c779d9d1"
+          },
+          {
+            "page": "ipguide_extcommands_geomfn.html",
+            "sha256": "3dedb31afeb4367b1356082a83bd562e84d84c8f843fd8e6b81d49cd05a018b6"
+          },
+          {
+            "page": "ipguide_blocking_commands.html",
+            "sha256": "26ecaa53bd3eae21b0989c4d9abfaf2d41827ef9922056561d647047a01c3b83"
+          },
+          {
+            "page": "ipguide_meshdir_meshfn.html",
+            "sha256": "6d373d9e613ec24d1a639dfafdbfca7d3bc1b5b5ecbadee989a44100706c4204"
+          },
+          {
+            "page": "ipguide_meshdir_unstructmedfn.html",
+            "sha256": "e91b4cb7c5425c5a995aed6757f19b3280cb1b7fceae2f86ef940516600aa73d"
+          },
+          {
+            "page": "ipguide_meshdir_strmedfn.html",
+            "sha256": "5c14295b0ed7e226c4710f1201f64d6335a16056849aad140e1393b3262c6aed"
+          },
+          {
+            "page": "ipguide_meshdir_outputfn.html",
+            "sha256": "13a3ee21f1bc1ccf360d111c5d0763e7148119c3d535acbee2ad3dfb938a065a"
+          }
+        ],
+        "limitations": "Matches formatted paragraph headings only; aliases, obsolete entries and other pages remain unclassified."
+      }
+    },
+    {
+      "scope": {
+        "product_id": "mechanical",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "python"
+      },
+      "records": 12,
+      "unique_non_alias_paths": 12,
+      "kinds": {
+        "executable": 12
+      },
+      "complete_signatures": 11,
+      "parameters": 1,
+      "documented_literal_defaults": 0,
+      "documented_records": 12,
+      "runtime_records": 0,
+      "default_renderable": 10,
+      "documented_inline_examples": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "mechanical-apdl",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "apdl"
+      },
+      "records": 1375,
+      "unique_non_alias_paths": 1375,
+      "kinds": {
+        "executable": 87,
+        "unknown": 1288
+      },
+      "complete_signatures": 26,
+      "parameters": 176,
+      "documented_literal_defaults": 53,
+      "documented_records": 87,
+      "runtime_records": 0,
+      "default_renderable": 17,
+      "documented_inline_examples": 0,
+      "official_denominator": 1370,
+      "missing_official_paths": 0,
+      "outside_official_paths": 5,
+      "denominator_basis": {
+        "scope": "Unique uppercase command-shaped dictionary links",
+        "source_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CmdTOC.html",
+        "source_sha256": "837787e9a0b95612fd8aba84e33d9dc6c200488d973dd2e1d5d861ed1899f8ff",
+        "limitations": "Excludes external links and nonmatching labels; aliases unresolved."
+      }
+    },
+    {
+      "scope": {
+        "product_id": "system-coupling",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "system-coupling"
+      },
+      "records": 2,
+      "unique_non_alias_paths": 2,
+      "kinds": {
+        "executable": 2
+      },
+      "complete_signatures": 1,
+      "parameters": 6,
+      "documented_literal_defaults": 0,
+      "documented_records": 2,
+      "runtime_records": 0,
+      "default_renderable": 0,
+      "documented_inline_examples": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    },
+    {
+      "scope": {
+        "product_id": "workbench",
+        "version_id": "25.2",
+        "mode_scope": "unknown",
+        "language": "python"
+      },
+      "records": 9,
+      "unique_non_alias_paths": 9,
+      "kinds": {
+        "executable": 9
+      },
+      "complete_signatures": 9,
+      "parameters": 15,
+      "documented_literal_defaults": 2,
+      "documented_records": 9,
+      "runtime_records": 0,
+      "default_renderable": 4,
+      "documented_inline_examples": 0,
+      "official_denominator": null,
+      "missing_official_paths": null,
+      "outside_official_paths": null
+    }
+  ],
+  "unresolved_count": 7012,
+  "packs": [
+    {
+      "product": "aedt",
+      "release": "25.2",
+      "source_sha256": "ba4538040fc0bfce3f78743ec4b17a59e8c2f105d5f6cc7793bb9d619a654c69",
+      "source_license_review": "unverified",
+      "record_count": 8,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 2,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "aqwa",
+      "release": "25.2",
+      "source_sha256": "7f787ee7b364e3f82596bbe76299c48afcb962aa3ee77197f796a88aab767ca4",
+      "source_license_review": "unverified",
+      "record_count": 3,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 3,
+      "guide_reference_count": 2
+    },
+    {
+      "product": "cfd-post",
+      "release": "25.2",
+      "source_sha256": "23b1dbf975cb52956fe3e32e6f6af34ac1f60c36be89eadf8e1dc9a35527dbfc",
+      "source_license_review": "unverified",
+      "record_count": 10,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 2,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "cfx",
+      "release": "25.2",
+      "source_sha256": "2f88ab81acfa212ae8c8c52b1fcf77e48ca67b05202bff07d1f0940f93d64168",
+      "source_license_review": "unverified",
+      "record_count": 3,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 2,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "designmodeler",
+      "release": "25.2",
+      "source_sha256": "94d541657f4cb88315cf4ea6c75f2663647dca53bb90f0e36b49b046b1151051",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "fluent",
+      "release": "25.2",
+      "source_sha256": "12721072690cf5d5539d3dfbde9b018c686220978fbc006964b143460c3e6566",
+      "source_license_review": "unverified",
+      "record_count": 4882,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 4,
+      "guide_reference_count": 2,
+      "reviewed_sha256": "beed51a6fdcccb9922d8afeee67bdf04b43eb0d98aa2f6fd592123dff9d1f6c7"
+    },
+    {
+      "product": "icem",
+      "release": "25.2",
+      "source_sha256": "b9cb6188314cf4649500eedca280a29508b2fc1d429ad54b00889493d2e973c2",
+      "source_license_review": "unverified",
+      "record_count": 799,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 1,
+      "guide_reference_count": 1,
+      "inventory_sha256": "c54ad083ce2ad553a6ad0df58e0bdd1444af57036fefa29d9230fb11270b651a"
+    },
+    {
+      "product": "mechanical",
+      "release": "25.2",
+      "source_sha256": "017e0e825627e7529249287eb4e52aab6bc7fdadf7581b7f8b9010d32e9bd7a2",
+      "source_license_review": "unverified",
+      "record_count": 12,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 3,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "mechanical-apdl",
+      "release": "25.2",
+      "source_sha256": "876e590995e7c2a87eeb90747c336799d87efabff2fa104377fef6eff492a5a3",
+      "source_license_review": "unverified",
+      "record_count": 1375,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 3,
+      "guide_reference_count": 0,
+      "reviewed_sha256": "0ddf5aec8afc27a3598899899ad5fdd7b4cccf2fea3407c916e952c047e60f80",
+      "dictionary_sha256": "014d327a9575561562826e22a6794a31616df5cf25e09f3208ef668ccdc32503"
+    },
+    {
+      "product": "motion",
+      "release": "25.2",
+      "source_sha256": "99cc48ab002b4ff70308f5ca9b7f2f1b2c50e20d96cbe7e76c6dc7b4489b1e26",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "spaceclaim",
+      "release": "25.2",
+      "source_sha256": "7c92c4ab6240d59c124fd380b70eb46877f493a24ced561d35f548ac786fe186",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 2,
+      "guide_reference_count": 2
+    },
+    {
+      "product": "system-coupling",
+      "release": "25.2",
+      "source_sha256": "577f2be360de2754b998b6ea36ef5cc17edfa39912f52ced6ebd06e3ba7c9305",
+      "source_license_review": "unverified",
+      "record_count": 2,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 2,
+      "guide_reference_count": 2
+    },
+    {
+      "product": "turbo-grid",
+      "release": "25.2",
+      "source_sha256": "8d2b4da1d95d6a8783f6e2e227c3c6dbb4dfddae0e1bdbc4390b8e28f24673d3",
+      "source_license_review": "unverified",
+      "record_count": 0,
+      "inventory_status": "NOT_RESEARCHED",
+      "workflow_count": 1,
+      "guide_reference_count": 1
+    },
+    {
+      "product": "workbench",
+      "release": "25.2",
+      "source_sha256": "95ebf4a85202b222c05c29f284f74801021b174df55daedca89e5815591b89d6",
+      "source_license_review": "unverified",
+      "record_count": 9,
+      "inventory_status": "PARTIAL",
+      "workflow_count": 2,
+      "guide_reference_count": 1
+    }
+  ]
+}
