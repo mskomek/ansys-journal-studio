@@ -106,3 +106,11 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W06–W17 ve W20 PARTIAL. W18 uygulanan sözleşme kapsamında PASS. W19 BLOCKED ve gerçek ANSYS NOT_RUN. Yerel lisans ve kullanım izni doğrulanmadı.
 - 225 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin export kontrolleri geçti. Audit `reports/command-builder/W20/AUDIT-20261220-r3.md`, kapsam `W17/coverage-20261220-r7.json`, araştırma dizini `W06/research-packet-index-v13.json`.
 - Tam kapsam OFFLINE_EDITOR_NO-GO ve ANSYS_RUNTIME_NO-GO. Sıradaki işler W09 MAPDL modelleme imzaları ve diğer ürünlerin resmî envanterleri.
+
+## Güncel durum · 2026-12-20 MAPDL geçişi
+
+- W09-C13–C16: N, K, L, E, A, MP, D, F ve ET sayısal çağrıları belgelendi. Yapısal yükler, malzeme etiketleri ve eleman seçeneklerinde desteklenen alt küme sınırlı.
+- 6.289 kayıt, 50 tam imza, varsayılanlarla render edilebilen 30 kayıt var. 6.219 kayıt çözümlenmedi. 25 iş akışının 16'sı kılavuz başvurusu. 199 araştırma paketi açık.
+- W06–W17 ve W20 PARTIAL. W18 uygulanan sözleşme kapsamında PASS. W19 BLOCKED, gerçek ANSYS NOT_RUN. Yerel lisans ve kullanım izni doğrulanmadı.
+- 229 Windows testi, Ruff, diff, çevrimdışı wheel ve plugin export kontrolleri geçti. Audit `reports/command-builder/W20/AUDIT-20261220-r4.md`, kapsam `W17/coverage-20261220-r10.json`, araştırma dizini `W06/research-packet-index-v16.json`.
+- Tam kapsam OFFLINE_EDITOR_NO-GO ve ANSYS_RUNTIME_NO-GO. Sıradaki bağımsız işler W06/W09–W12 kaynak destekli imzalar ve resmî envanter karşılaştırmaları.
