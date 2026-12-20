@@ -4,6 +4,7 @@ import json
 import keyword
 import re
 
+from .aqwa import serialize_glob_record
 from .cfd_post import serialize_action
 
 
@@ -88,6 +89,8 @@ def scheme_value(kind, value):
 
 
 def serialize(language, path, prompts, extensions, has_evidence):
+    if language == "aqwa-record":
+        return serialize_glob_record(path, prompts, extensions, has_evidence)
     if language == "cfd-post":
         if extensions.get("call_style") != "keyword" or not has_evidence("extensions.call_style"):
             raise ValueError("CFD-Post action syntax is not documented")

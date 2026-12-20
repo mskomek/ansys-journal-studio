@@ -42,6 +42,13 @@ def resolve_prompts(command: dict, supplied: dict) -> tuple[list, dict, list[str
             value, origin = fixed[name], "documented fixed argument"
         elif name in supplied:
             value, origin = supplied[name], "user"
+        elif (command["language"] == "aqwa-record" and not parameter["required"]
+              and parameter["default"]["kind"] == "none"
+              and has_evidence(command, f"parameters.{name}.omission") and not node.get("branches")):
+            provenance[name] = "omitted"
+            values.append((parameter, None, False))
+            cursor = node.get("next")
+            continue
         elif (command["language"] == "apdl" and not parameter["required"]
               and has_evidence(command, f"parameters.{name}.omission")
               and not node.get("branches")):

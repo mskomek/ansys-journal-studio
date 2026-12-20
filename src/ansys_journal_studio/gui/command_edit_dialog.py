@@ -19,6 +19,8 @@ class CommandEditDialog(wx.Dialog):
         self.fields = {}
         root = wx.BoxSizer(wx.VERTICAL)
         root.Add(wx.StaticText(self, label=command.get("command_path", "")), 0, wx.ALL, 8)
+        if command.get("language") == "aqwa-record":
+            root.Add(wx.StaticText(self, label=i18n.text("edit.aqwa_si")), 0, wx.LEFT | wx.RIGHT, 8)
         self.scroll = wx.ScrolledWindow(self, style=wx.VSCROLL)
         self.scroll.SetScrollRate(0, 12)
         self.rows = wx.BoxSizer(wx.VERTICAL)

@@ -318,5 +318,6 @@
   "workflow.spaceclaim.record.title": "SpaceClaim betik kaydı",
   "workflow.spaceclaim.record.create": "File > New > Script ile betik oluştur",
   "workflow.spaceclaim.record.record": "Script Editor içinde eylemleri kaydet",
-  "workflow.spaceclaim.record.save": "Betiği kaydet"
+  "workflow.spaceclaim.record.save": "Betiği kaydet",
+  "edit.aqwa_si": "AQWA GLOB değerleri SI birimlerinde olmalıdır. END, kategorinin son kaydını belirtir."
 }

@@ -48,6 +48,8 @@ def insert_command(frame, record, edit=False):
 
 def _document_dialect(command):
     language = command["language"]
+    if language == "aqwa-record" and command["product_id"] == "aqwa":
+        return "aqwa-input"
     if language == "ccl" and command["product_id"] == "cfx":
         return "cfx-pre-session"
     if language == "cfd-post" and command["product_id"] == "cfd-post":

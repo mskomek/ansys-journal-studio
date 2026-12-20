@@ -32,6 +32,8 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     if missing:
         return RenderResult(errors=("missing evidence: " + ", ".join(missing),))
     language = command["language"]
+    if language == "aqwa-record" and command["product_id"] != "aqwa":
+        return RenderResult(errors=("AQWA record adapter requires AQWA",))
     if language == "tui" and command["product_id"] != "fluent":
         return RenderResult(errors=("TUI adapter is limited to Fluent",))
     if language == "apdl" and command["product_id"] not in ("mapdl", "mechanical-apdl"):
@@ -70,4 +72,6 @@ def render_command(command: dict, supplied: dict | None = None) -> RenderResult:
     warnings = () if command["verification_status"] == "runtime" else (
         "Documented syntax has not been verified in a runtime session.",
     )
+    if language == "aqwa-record":
+        warnings += ("AQWA scalar values use SI units. END belongs on the last record of the category.",)
     return RenderResult(text, warnings=warnings, provenance=provenance)
