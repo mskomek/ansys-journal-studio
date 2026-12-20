@@ -92,3 +92,18 @@ pages. Print and chart syntax is documented. Export and calculate depend on
 singletons whose complete inline fields were not established. Import and delete
 remain partial. `research-packet-index-v23.json` contains 200 open packets.
 No runtime verification or official full-product denominator is claimed.
+
+## 2026-12-20 — ICEM programmer reference
+
+**PARTIAL**. OpenCode Go `opencode-go/hy4-flash` completed 16 web fetches and
+6 searches. Event log SHA-256
+`1c521fea70dce94543687d1f212c624bc97fda95cd44bbf5bfb69cc8aec8884f`.
+Luna opened the seven selected 25.2 Programmer's Guide pages listed in
+`src/ansys_journal_studio/data/packs/icem/25.2/inventory.json` and the
+[notation convention](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/icm_pguide/ipguide_convention.html).
+The index matches 799 unique command-shaped paragraph headings. It records
+1,904 marked argument names and 558 bracketed default strings across 804 forms.
+213 forms contain unparsed notation. Source hashes and the extraction script
+are retained. These counts cover the selected heading format and pages only.
+Aliases, obsolete commands, type semantics and other pages require review.
+`research-packet-index-v24.json` contains 225 open packets.
