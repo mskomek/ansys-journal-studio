@@ -354,3 +354,47 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W08 `PARTIAL`; W06–W17 ve W20 `PARTIAL`; W18 paketleme sözleşmesinde `PASS`;
   W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`. Push, PR, merge, release/tag,
   cluster, SSH veya lisans işlemi yapılmadı.
+
+## Güncel durum · 2026-12-21 Tur 5 W09–W12 çoklu sürüm/API
+
+- Tur 5 başlangıç HEAD'i `7453a0a9150f8b31c05d49253d4df27d93b1fe90`, dal
+  `codex/ansys-command-builder-waves`; başlangıç çalışma ağacı temizdi.
+  Dört çocuk ayrı yerel commit aldı: W09-C24
+  `f6eca749659ec89da5e1186ba1d84ecaefa74ffa`, W10-C25
+  `3bdb82118560842bc2a1d8a838e7c77d40082edc`, W11-C26
+  `5dd3cd33b261d394d8da8381ac0caf207ca6726a`, W12-C27
+  `da3ba898faa90865130f3ad56f16d366dba40802`.
+- W09 MAPDL Command Reference TOC'ları 24.2/25.1/25.2/26.1 için HTTP 200
+  verdi. Sözlük paydaları 1.366/1.368/1.370/1.371; komut imzası veya varsayılan
+  farkı çıkarılmadı. PyMAPDL stable docs 0.74 ve PyPI paketi 0.74.1; tam MAPDL
+  release eşleme tablosu bulunmadı.
+- W10 için 16 ürün/sürüm kılavuz adayı login/401 veya 404 verdi; native guide
+  erişimi `BLOCKED`. PyMechanical 0.13.5, PyAnsys Geometry 0.18.5 ve PyWorkbench
+  0.15.0 resmî paket/dokümanları açıldı. Geometry tablosundaki Discovery ve
+  SpaceClaim hücreleri boş; DesignModeler API'si yok diye bir iddia kurulmadı.
+- W11 için CFX/CFD-Post/ICEM/TurboGrid 16 ürün/sürüm satırında seçili sürüm
+  eşleşen kılavuzlar açıldı. PyCFX `0.6.0` için açık floor CFX 25.2 SP3+;
+  PyTurboGrid `0.9.7` için genel eşleme TurboGrid 2023 R2+. Release-note
+  farklılıkları GUI/ürün kapsamıyla sınırlı, CCL imza farkı değil.
+- W12 için AEDT/AQWA/Motion/System Coupling 16 ürün/sürüm satırı kaydedildi.
+  PyAEDT 1.12.0 tablosu AEDT 24.2/25.1 gRPC satırlarını listeliyor; 25.2
+  PyEDB gRPC kapsamı, 26.1 genel kurulum/sürüm bağlamı ayrı kaydedildi.
+  PySystemCoupling 0.13.1 dokümanı System Coupling 2023 R1+, API referansında
+  2026 R1 ve 24R2 SP5/25R1 SP4/25R2 SP3 launch eşiklerini veriyor. AQWA ve
+  Motion API paketleri aranan kaynaklarda doğrulanmadı.
+- W17 `unresolved.jsonl` SHA-256
+  `b5d67202c1ac8db2f62b246c6fc2d31eee4219d109e3a1ad1681c3c4cf40bcb5`, coverage
+  r24 SHA-256 `6c23118d0f322e61542cbae2050aa10888915b220041d1413f4be8d254b3ff95`;
+  ikisi de başlangıç Git blob'larıyla byte-identical kaldı.
+- Son native Windows `.venv` tam suite 313, W09–W12 hedefli suite 9 test
+  geçti. Ruff ve `git diff --check` geçti; 191 izlenen first-party Python
+  dosyasının hiçbiri 450 satırı aşmıyor. Sistem Python 3.12.4 ile `--no-index`
+  wheel build ve izole kurulum geçti. Wheel'deki 128 paket dosyası kaynak ve
+  izole kurulumla aynı hash'e sahip. Plugin API 2
+  `org.hpcclient.ansyslint` export manifestindeki 38 dosyanın hash'i doğrulandı.
+- Log ve tutulan HTTP/PDF/wheel/plugin kanıt hash'leri
+  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round5\SHA256SUMS.txt`;
+  bağımsız ikinci geçiş `reports/command-builder/W20/AUDIT-20261221-r20.md`.
+  W09–W12 ürün komut kapsamı `PARTIAL`; W17 ve W20 `PARTIAL`; W18 paketleme
+  sözleşmesi `PASS`; W19 `BLOCKED`, gerçek ANSYS `NOT_RUN`. Push, PR, merge,
+  release/tag, cluster, SSH veya lisans işlemi yapılmadı.
