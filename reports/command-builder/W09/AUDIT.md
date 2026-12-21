@@ -17,3 +17,20 @@ Five legacy-only paths remain outside the scoped dictionary. Aliases and process
 No TUI/APDL signature or default change was inferred from TOC label or description differences. The PyMAPDL docs and PyPI records are separate version namespaces; the checked official sources do not establish a full package-to-MAPDL release matrix. Release-note candidate paths returned 404 and remain blocked candidates. No MAPDL runtime was run.
 
 Targeted evidence regression: 2 passed. Complete command signature/default coverage and runtime validation remain open.
+
+## 2026-12-21 Tur 8 — W09-C34 same-agent second pass
+
+**PASS for W09-C34; W09 remains PARTIAL.** The 16 promoted commands each have
+a directly fetched 25.2 command page, HTTP 200, an unchanged final URL, a body
+SHA-256 and a locator-backed field map. The reviewed manifest hash matches the
+overlay. Prompt field order matches each official syntax line. Enum choices
+have field evidence, literal defaults are limited to explicit reference values,
+and analysis/physics-dependent values remain contextual or unknown.
+
+The MAPDL complete count rises from 27 to 43; no command is claimed runtime
+verified. Five new commands join the default-render golden, and `/TITLE` now
+renders supplied safe text within the documented length. SAVE/RESUME string
+paths remain signed but non-renderable in the existing APDL serializer; tests
+record that boundary. The combined W04/W09 focused suite passed 26 tests. No
+high or critical finding remains in this child; official full-signature
+denominator and actual MAPDL execution remain open.

@@ -28,3 +28,8 @@ rejects line breaks, command separators, parameter-expansion markers, quotes,
 non-ASCII input and strings longer than the documented 72 characters. Other
 APDL string/path fields remain unsupported. The serializer unit regression
 passed; actual MAPDL execution remains `NOT_RUN`.
+
+The W09 round-8 overlay adds 16 MAPDL signatures. The shipped catalog now has
+97 complete signatures; 51 render from documented defaults, including five
+new MAPDL golden outputs. Other complete signatures still require explicit
+values or use unsupported string/path fields.

@@ -26,3 +26,7 @@ focused serializer test passed for accepted text and rejected overlength,
 comma, comment, command separator, expansion marker, quote and line-break
 inputs. General APDL string and path fields remain unsupported. No runtime
 claim is made.
+
+The W09 round-8 golden update was checked against the loaded catalog: 97
+complete signatures and 51 default-renderable outputs, with exact text,
+provenance and source IDs for the five new default-renderable MAPDL commands.

@@ -58,10 +58,14 @@ def test_attribute_pointer_defaults(path, name):
     assert render_command(row, {name: 4}).text == f"{path},4\n"
 
 
-def test_partial_mapdl_defaults_do_not_enable_rendering():
+def test_complete_amesh_signature_keeps_contextual_fields_unrenderable():
     commands = load_pack("mechanical-apdl", "25.2")["commands"]
     row = next(item for item in commands if item["command_path"] == "AMESH")
     defaults = {item["name"]: item["default"] for item in row["parameters"]}
-    assert defaults == {"NA2": {"kind": "context"}, "NINC": {"kind": "literal", "value": 1}}
-    assert row["extensions"]["signature_fields"] == ["NA1", "NA2", "NINC"]
+    assert defaults == {
+        "NA1": {"kind": "unknown"},
+        "NA2": {"kind": "context"},
+        "NINC": {"kind": "literal", "value": 1},
+    }
+    assert row["parameter_status"] == "complete"
     assert not render_command(row).ready

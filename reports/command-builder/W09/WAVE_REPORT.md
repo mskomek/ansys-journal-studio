@@ -37,3 +37,34 @@ Etiket paydaları sırasıyla 1.366, 1.368, 1.370 ve 1.371’dir. Ardışık far
 Sürüm başına altı muhtemel MAPDL release-notes yolu doğrudan 404 verdi; bu deneme dışındaki olası yayınları dışlamaz. PyMAPDL resmi docs sürüm seçicisi stable 0.74’ü, PyPI JSON `ansys-mapdl-core` 0.74.1’i gösterdi. Paket sürümü ile MAPDL hedef sürümü ayrı tutuldu. İncelenen resmî sayfalarda 24.2/25.1/25.2/26.1’e eşleyen tam uyumluluk tablosu bulunmadı; eşleme `UNKNOWN` kaldı.
 
 Hedefli regresyon: `tests/test_mapdl_version_evidence.py` iki testi kapsar. Genel W09 imza/envanter kapsamı **PARTIAL** ve gerçek MAPDL çalıştırması **NOT_RUN**.
+
+## 2026-12-21 Tur 8 — MAPDL 25.2 çekirdek imzaları
+
+**PASS for W09-C34; W09 remains PARTIAL.** The official 25.2 command pages for
+16 previously incomplete signatures were fetched directly over HTTP. All 16
+returned 200 at the requested URL, with no redirect or login marker. Their
+response body sizes and SHA-256 values are stored with the source entries in
+the reviewed overlay. The complete HTTP evidence ledger is retained at
+`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round8\mapdl-25.2-http-evidence.json`.
+
+New complete signatures: `/CLEAR`, `/TITLE`, `/UNITS`, `AUTOTS`, `KBC`,
+`TIME`, `DELTIM`, `NSUBST`, `EPLOT`, `NPLOT`, `SAVE`, `RESUME`, `AMESH`,
+`VMESH`, `LMESH`, and `NUMCMP`. MAPDL 25.2 complete signatures increased from
+27 to 43. Only defaults stated in the reference are literal; TIME-step and
+physics-dependent defaults remain contextual, and unspecified defaults remain
+unknown. The KBC, AUTOTS, unit, selection and save-mode choices carry
+field-level source locators.
+
+The APDL renderer produces reviewed output for documented literal defaults
+such as `/CLEAR`, `/UNITS`, `AUTOTS`, `KBC`, and `EPLOT`. `/TITLE` accepts safe
+single-line text up to the documented 72-character limit. `SAVE` and `RESUME`
+are complete signatures but remain non-renderable because the current APDL
+serializer does not support their documented string/path fields. No runtime
+behavior is claimed.
+
+Focused W04/W09 validation passed 26 tests across the shipped golden renderer,
+the new signature coverage, and MAPDL review regressions. The first focused run
+found one missing evidence locator for the unused `--` field on SAVE/RESUME;
+the field was tied to the documented blank-slot syntax and the corrected run
+passed. W09 remains **PARTIAL** because the 1,370-command official inventory is
+not a full-signature denominator and actual MAPDL execution is **NOT_RUN**.

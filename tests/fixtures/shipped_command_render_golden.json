@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "command_count": 46,
+  "command_count": 51,
   "commands": [
     {
       "command_id": "aedt.25r2.oDesktop.NewProject",
@@ -620,6 +620,83 @@
         "workbench-25r2-template",
         "workbench-25r2-cfx-journal",
         "workbench-25r2-data-types"
+      ]
+    },
+    {
+      "command_id": "mapdl.c2183b4fb2baeb1d",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "language": "apdl",
+      "command_path": "/CLEAR",
+      "text": "/CLEAR,START\n",
+      "provenance": {
+        "Read": "documented literal"
+      },
+      "source_ids": [
+        "mapdl-25r2-clear"
+      ]
+    },
+    {
+      "command_id": "mapdl.bb03d0af078c05d1",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "language": "apdl",
+      "command_path": "/UNITS",
+      "text": "/UNITS,USER,1,1,1,1,0,1,1,1\n",
+      "provenance": {
+        "Label": "documented literal",
+        "LENFACT": "documented literal",
+        "MASSFACT": "documented literal",
+        "TIMEFACT": "documented literal",
+        "TEMPFACT": "documented literal",
+        "TOFFST": "documented literal",
+        "CHARGEFACT": "documented literal",
+        "FORCEFACT": "documented literal",
+        "HEATFACT": "documented literal"
+      },
+      "source_ids": [
+        "mapdl-25r2-units"
+      ]
+    },
+    {
+      "command_id": "mapdl.4db5e4c0080d112e",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "language": "apdl",
+      "command_path": "AUTOTS",
+      "text": "AUTOTS,ON\n",
+      "provenance": {
+        "Key": "documented literal"
+      },
+      "source_ids": [
+        "mapdl-25r2-autots"
+      ]
+    },
+    {
+      "command_id": "mapdl.1f49837967740693",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "language": "apdl",
+      "command_path": "KBC",
+      "text": "KBC,0,0\n",
+      "provenance": {
+        "KEY": "documented literal",
+        "OMGSQRDKEY": "documented literal"
+      },
+      "source_ids": [
+        "mapdl-25r2-kbc"
+      ]
+    },
+    {
+      "command_id": "mapdl.dde6eb07b0b236e8",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "language": "apdl",
+      "command_path": "EPLOT",
+      "text": "EPLOT\n",
+      "provenance": {},
+      "source_ids": [
+        "mapdl-25r2-eplot"
       ]
     }
   ]

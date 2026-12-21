@@ -6,18 +6,26 @@ from ansys_journal_studio.core.commands.render import render_command
 
 def test_load_step_reference_fields():
     rows = {row["command_path"]: row for row in load_pack("mechanical-apdl", "25.2")["commands"]}
+    partial = {"ACEL": ["ACEL_X", "ACEL_Y", "ACEL_Z"]}
+    for name, fields in partial.items():
+        row = rows[name]
+        assert row["extensions"]["signature_fields"] == fields
+        assert row["sources"][0]["url"].endswith(f"/v252/en/ans_cmd/Hlp_C_{name}.html")
+        assert row["parameter_status"] == "partial"
+
     expected = {
-        "ACEL": ["ACEL_X", "ACEL_Y", "ACEL_Z"],
         "KBC": ["KEY", "OMGSQRDKEY"],
+        "DELTIM": ["DTIME", "DTMIN", "DTMAX", "Carry", "ForceKey"],
         "NSUBST": ["NSBSTP", "NSBMX", "NSBMN", "Carry"],
         "TIME": ["TIME"],
     }
     for name, fields in expected.items():
         row = rows[name]
-        assert row["extensions"]["signature_fields"] == fields
+        assert [item["name"] for item in row["parameters"]] == fields
         assert row["sources"][0]["url"].endswith(f"/v252/en/ans_cmd/Hlp_C_{name}.html")
-        assert row["parameter_status"] == "partial"
-        assert not render_command(row).ready
+        assert row["parameter_status"] == "complete"
+
+    assert render_command(rows["KBC"]).text == "KBC,0,0\n"
 
 
 def test_large_deflection_key():
