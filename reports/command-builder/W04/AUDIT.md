@@ -59,3 +59,11 @@ test now checks exact SAVE and RESUME output rather than the former unsupported
 string error. The focused renderer and MAPDL signature selection passed **53
 tests**; Ruff passed. The initial full-suite failure is retained as evidence;
 final full-suite status is reported by W20.
+
+## Tur 9 follow-up — W04-C42 unsafe extension audit
+
+**PASS.** The negative input matrix now exercises the shared delimiter,
+comment, parameter-substitution, quote and control-character rules through
+both filename and extension fields on SAVE and RESUME. The focused renderer
+and MAPDL signature selection passed **69 tests**; Ruff passed. No serializer
+or catalog data changed.

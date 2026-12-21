@@ -48,3 +48,11 @@ exact newly supported output for each command. The combined focused renderer
 and MAPDL core-signature selection passed **53 tests**; Ruff passed. The
 original full-suite failure log is retained in the round 9 evidence folder;
 the final full-suite rerun is recorded by W20.
+
+## 2026-12-21 Tur 9 follow-up — unsafe extension cases (W04-C42)
+
+The second-pass review expanded the negative matrix to run comma, `!`, `$`,
+`%`, quotes, line breaks, controls and separators through both `Fname` and
+`Ext` on both commands. The focused renderer and MAPDL core-signature selection
+passed **69 tests**; Ruff passed. No production behavior changed in this
+follow-up.
