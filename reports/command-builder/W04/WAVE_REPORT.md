@@ -1,15 +1,19 @@
-# W04 — Prompt rendering
+# W04 — Parametre, prompt ve journal render motoru
 
-Status **PARTIAL**. Starting commit `29239aa`, implementation `30e5363`.
+Status **PASS** for the shipped offline render scope. Starting HEAD
+`6118c6ff26c8a1743177df497453700e521517ce`. The independent child closure
+commit is recorded in the Tur 6 W20 audit.
 
-The offline renderer resolves typed values and conditional prompt graphs,
-records provenance and blocks missing evidence. Conservative TUI, APDL numeric
-and token, Python and Scheme positional serializers are available.
-Synthetic golden tests cover zero, false, branching, repetition, invalid input
-and unsupported syntax. Full suite 116 passed; Ruff and diff checks passed.
+The checksum-validated shipped catalog contains 7,128 command records. It has
+81 complete signatures with source evidence; 46 render from documented defaults
+and 35 correctly require explicit values. `tests/fixtures/shipped_command_render_golden.json`
+records exact output, resolved-value provenance and source IDs for all 46
+default-renderable commands. Native renderer tests check deterministic output,
+no record mutation, signature evidence and fail-closed behavior for incomplete
+or unresolved signatures. Documented partial examples remain separately
+classified and do not count as complete signatures.
 
-The official 2025 R2 Fluent prompt and MAPDL /BATCH pages were checked for
-general syntax. No shipped command has a verified complete signature, so
-real-command golden or runtime acceptance remains blocked on research.
-APDL string fields, expression serialization and additional dialects remain
-unsupported pending evidence.
+Focused Windows `.venv` renderer and coverage tests: **10 passed**. Ruff and
+`git diff --check` passed for this child. No ANSYS process was run; that remains
+the W19 gate. Expression rendering, APDL string fields and any unsupported
+serializer remain rejected until their syntax has source evidence.
