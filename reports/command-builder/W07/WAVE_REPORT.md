@@ -60,3 +60,25 @@ The source describes generic prompt syntax and selected inline examples; it
 does not establish native prompt sequences for the remaining Solution paths.
 No runtime evidence was produced. Full product denominator, source rights and
 the other 4,718 unknown-mode paths remain unresolved.
+
+
+## 2026-12-21 — Tur 7 Solution/shared devamı (W07-C18)
+
+**PARTIAL genel durum; PASS resmi Solution TUI yol paydası ve mode-scope eşlemesi.**
+22 Solution TUI bölümünde 3.750 benzersiz yol; bunların 338'i Meshing ile
+ortak. Başlangıç kataloğunda Solution sayfa yollarının 3.684'ü vardı, 66'sı
+katalogda yoktu. Bu 66 yol doğrudan resmi 25.2 sayfa başlığına bağlanarak
+katalog kaynağına eklendi ve `verification_status: documented` oldu;
+`parameter_status: unknown` kaldı. Her iki modda bulunan 338 yol `mode_scope:
+all` ve iki ayrı resmi bölüm kaynağıyla kaydedildi.
+
+Final Fluent 25.2 katalog dağılımı: `meshing` 1.033, `solution` 3.412,
+`all` 338, resmi TUI ağacı dışında `unknown` 165. Böylece 4.783 benzersiz
+resmi yoldan 4.783'ü katalogda bulunuyor; resmi eksik 0, indeks dışı 165.
+İmza sayıları değişmedi: bir tam imza, sekiz kısmi kayıt; eklenen 66 yolun
+hiçbirinde parametre veya prompt uydurulmadı.
+
+`all` kayıtları mode filtrelerinde iki Fluent modunda görünür; kaynaklı
+workflow eşlemesi shared komutları kabul eder. Native Windows W07 hedefli
+suite: **PASS, 26 passed** (10 test modülü, xdist bulunmadığı için seri;
+`test_gui_smoke.py` içindeki 4 test dahil).

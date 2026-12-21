@@ -23,14 +23,35 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
         source = sources.get(fact["source_id"])
         if not source or source.get("release") != original["version_id"]:
             raise ValueError("reviewed source release mismatch")
-        allowed_modes = {"meshing", "solution", "unknown"}
+        allowed_modes = {"meshing", "solution", "all", "unknown"}
         if fact["kind"] not in ("executable", "menu") or fact["mode_scope"] not in allowed_modes:
             raise ValueError("invalid reviewed classification")
+        mode_evidence = fact.get("mode_scope_evidence", [])
+        if fact["mode_scope"] == "all":
+            modes = set()
+            if not isinstance(mode_evidence, list):
+                raise ValueError("shared mode requires source evidence for both modes")
+            for item in mode_evidence:
+                mode_source = sources.get(item.get("source_id")) if isinstance(item, dict) else None
+                mode = mode_source.get("mode_scope") if mode_source else None
+                if (mode not in {"meshing", "solution"} or mode in modes
+                        or not isinstance(item.get("locator"), str) or not item["locator"]
+                        or mode_source.get("release") != original["version_id"]):
+                    raise ValueError("shared mode requires distinct meshing and solution evidence")
+                modes.add(mode)
+            if modes != {"meshing", "solution"}:
+                raise ValueError("shared mode requires source evidence for both modes")
+        elif mode_evidence:
+            raise ValueError("single-mode classification cannot use shared mode evidence")
         row = deepcopy(original)
         row.update(kind=fact["kind"], mode_scope=fact["mode_scope"],
                    verification_status="documented", sources=[deepcopy(source)])
+        for item in mode_evidence:
+            mode_source = sources[item["source_id"]]
+            if all(existing["source_id"] != mode_source["source_id"] for existing in row["sources"]):
+                row["sources"].append(deepcopy(mode_source))
         fields = ["command_path", "kind"]
-        if fact["mode_scope"] != "unknown":
+        if fact["mode_scope"] not in ("unknown", "all"):
             fields.append("mode_scope")
         if fact.get("extensions"):
             row["extensions"] = deepcopy(fact["extensions"])
@@ -39,6 +60,10 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
             {"field": field, "source_id": fact["source_id"], "level": "documented",
              "locator": fact["locator"]} for field in fields
         ]
+        row["field_evidence"].extend(
+            {"field": "mode_scope", "source_id": item["source_id"], "level": "documented",
+             "locator": item["locator"]} for item in mode_evidence
+        )
         if "parameters" in fact:
             status = fact.get("parameter_status")
             if status == "complete" and fact["parameters"] == []:
@@ -79,7 +104,10 @@ def apply_reviewed(registry: dict, review: dict) -> dict:
             if any(ident not in sources or sources[ident].get("release") != original["version_id"]
                    for ident in source_ids):
                 raise ValueError("reviewed parameter source release mismatch")
-            row["sources"].extend(deepcopy(sources[ident]) for ident in sorted(source_ids - {fact["source_id"]}))
+            existing_source_ids = {item["source_id"] for item in row["sources"]}
+            row["sources"].extend(
+                deepcopy(sources[ident]) for ident in sorted(source_ids - existing_source_ids)
+            )
             row["parameters"] = deepcopy(fact["parameters"])
             row["parameter_status"] = "partial"
             row["field_evidence"].extend(

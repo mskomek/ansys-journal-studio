@@ -85,8 +85,14 @@ def reference_workflows(packs, product=None, release=None, mode=None):
         for pack in packs
         if pack.get("reference_only") and (not product or pack["product_id"] == product)
         and (not release or pack["version_id"] == release)
-        and (not mode or pack["mode_scope"] == mode)
+        and mode_matches(pack["mode_scope"], mode)
     ]
+
+
+def mode_matches(scope, selected):
+    """Treat an explicitly shared command scope as valid in either Fluent mode."""
+    return (not selected or scope == selected
+            or (scope == "all" and selected in ("meshing", "solution")))
 
 
 def workflow_group_labels(packs):

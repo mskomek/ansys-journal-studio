@@ -12,11 +12,12 @@ from ansys_journal_studio.core.commands.reviewed import apply_reviewed
 def test_reviewed_fluent_paths_keep_unknown_signatures():
     rows = load_pack("fluent", "25.2")["commands"]
     reviewed = [row for row in rows if row["verification_status"] == "documented"]
-    assert len(reviewed) == 1100
+    assert len(reviewed) == 4783
     assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 1033
-    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 65
-    assert sum(row["mode_scope"] == "unknown" for row in reviewed) == 2
-    assert sum(row["kind"] == "menu" for row in reviewed) == 112
+    assert sum(row["mode_scope"] == "solution" for row in reviewed) == 3412
+    assert sum(row["mode_scope"] == "all" for row in reviewed) == 338
+    assert sum(row["mode_scope"] == "unknown" for row in reviewed) == 0
+    assert sum(row["kind"] == "menu" for row in reviewed) == 647
     mesh_check = next(row for row in reviewed if row["command_path"] == "/mesh/check")
     assert mesh_check["mode_scope"] == "solution"
     assert mesh_check["parameter_status"] == "unknown"
@@ -43,7 +44,10 @@ def test_reviewed_fluent_paths_keep_unknown_signatures():
     method = next(row for row in reviewed if row["command_path"].endswith("/remove-slivers/method"))
     assert method["extensions"]["documented_default_token"] == "fast"
     shared = next(row for row in rows if row["command_path"] == "/file/read-case")
-    assert shared["mode_scope"] == "unknown"
+    assert shared["mode_scope"] == "all"
+    assert {source["mode_scope"] for source in shared["sources"] if source.get("mode_scope")} == {
+        "meshing", "solution",
+    }
 
 
 def test_overlay_rejects_wrong_path_and_preserves_input():
@@ -62,3 +66,33 @@ def test_overlay_rejects_wrong_path_and_preserves_input():
     result = apply_reviewed(registry, review)
     assert result["commands"][0]["kind"] == "menu"
     assert registry == before
+
+
+def test_shared_mode_requires_and_keeps_both_source_records():
+    registry = {"schema_version": 2, "commands": [{
+        "command_id": "shared", "command_path": "/shared/run", "mode_scope": "unknown",
+        "version_id": "25.2", "parameter_status": "unknown", "verification_status": "unknown",
+    }]}
+    review = {
+        "schema_version": 1,
+        "sources": [
+            {"source_id": "mesh", "release": "25.2", "mode_scope": "meshing"},
+            {"source_id": "solution", "release": "25.2", "mode_scope": "solution"},
+        ],
+        "records": [{
+            "command_id": "shared", "command_path": "/shared/run", "kind": "executable",
+            "mode_scope": "all", "source_id": "mesh", "locator": "Meshing path",
+            "mode_scope_evidence": [
+                {"source_id": "mesh", "locator": "Meshing path"},
+                {"source_id": "solution", "locator": "Solution path"},
+            ],
+        }],
+    }
+    row = apply_reviewed(registry, review)["commands"][0]
+    assert row["mode_scope"] == "all" and row["parameter_status"] == "unknown"
+    assert {source["mode_scope"] for source in row["sources"]} == {"meshing", "solution"}
+    assert {item["source_id"] for item in row["field_evidence"]
+            if item["field"] == "mode_scope"} == {"mesh", "solution"}
+    review["records"][0]["mode_scope_evidence"] = review["records"][0]["mode_scope_evidence"][:1]
+    with pytest.raises(ValueError, match="both modes"):
+        apply_reviewed(registry, review)

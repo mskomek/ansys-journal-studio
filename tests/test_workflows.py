@@ -60,3 +60,6 @@ def test_shared_command_requires_explicit_sourced_membership():
     stage["source_id"] = "missing"
     with pytest.raises(ValueError, match="source"):
         project_workflows(commands, [pack])
+    commands[0]["mode_scope"] = "all"
+    stage["source_id"] = "test"
+    assert project_workflows(commands, [pack])[0][0]["stages"][0]["commands"][0] == commands[0]

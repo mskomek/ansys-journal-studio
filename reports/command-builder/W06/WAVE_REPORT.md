@@ -181,7 +181,7 @@ W06, önceki `mode_scope: unknown` olan 934 Meshing-exclusive yerel yolu
 resmî bölüm URL'si ve gövde SHA-256'sı ile `documented` yaptı. Mevcut 99
 Meshing kaydı ile birlikte Meshing kapsamı 1.033 belgelenmiş yol oldu.
 Parametre/promptsuz imza iddiası eklenmedi; bu 934 yolun imza durumu
-`unknown` kaldı. Shared ve Solution sınıflandırması W07 adımında tamamlanacak.
+`unknown` kaldı. W07 devam adımında 3.412 Solution-exclusive ve 338 shared yol da sınıflandırıldı; 64/64 resmi yol başlangıç kataloğunda veya eklenen 66 yol kaydında temsil ediliyor. Tamamlayıcı sonuç `reports/command-builder/W07/AUDIT-20261221-r7.md` içindedir.
 
 Başlangıç kataloğunun iki-mod toplamı 4.783 benzersiz resmî yol; 4.717 yerel
 eşleşme, 66 Solution yolu eksik ve 165 yerel yol resmî TUI indeksinin dışındaydı.

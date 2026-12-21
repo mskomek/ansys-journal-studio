@@ -42958,5 +42958,36 @@
     "http_200": 64,
     "redirects": 0,
     "login_forms": 0
+  },
+  "post_catalog_update": {
+    "starting_catalog_paths": 4882,
+    "official_path_records_added": 66,
+    "official_unique_paths": 4783,
+    "final_catalog_paths": 4948,
+    "official_paths_matching_final_catalog": 4783,
+    "official_paths_missing_final_catalog": 0,
+    "final_local_paths_outside_official": 165,
+    "official_only_rows_verification_status": {
+      "documented": 66
+    },
+    "official_only_rows_parameter_status": {
+      "unknown": 66
+    },
+    "final_mode_scope_counts": {
+      "all": 338,
+      "meshing": 1033,
+      "solution": 3412,
+      "unknown": 165
+    },
+    "final_parameter_status_counts": {
+      "complete": 1,
+      "partial": 8,
+      "unknown": 4939
+    },
+    "source_registry_sha256": "91644bea609965173dbd389f6fe0244168171cd9f802a734388dfffdcb11ed13",
+    "reviewed_overlay_sha256": "d707894b7ae60c8e0876d41ad42ce944e341bc3b774f12d232e473792f70c076",
+    "fluent_pack_manifest_sha256": "43c979b9a4afb5b491a8e11eafeacc37f74482b96fadbaed10435896c069478e",
+    "shared_paths_with_both_page_sources": 338,
+    "new_complete_signatures_from_tui_pages": 0
   }
 }

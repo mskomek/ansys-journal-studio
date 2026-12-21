@@ -38,7 +38,7 @@ def test_startup_example_preserves_shared_mode_and_order():
     assert [r["command_path"] for r in rows] == [
         "/file/read-case", "/solve/initialize/initialize-flow", "/solve/iterate",
     ]
-    assert rows[0]["mode_scope"] == "unknown"
+    assert rows[0]["mode_scope"] == "all"
     assert flow["stages"][0]["shared_commands"] == [rows[0]["command_id"]]
 
 

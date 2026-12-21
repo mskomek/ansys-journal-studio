@@ -7,7 +7,7 @@ import wx
 from . import i18n
 from .command_tree_actions import CommandTreeActions
 from .browser_views import (
-    browser_entries, documented_fields, reference_form_labels, reference_workflows, search_text,
+    browser_entries, documented_fields, mode_matches, reference_form_labels, reference_workflows, search_text,
     workflow_group_labels,
 )
 
@@ -187,7 +187,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         items = [(groups, row) for groups, row in entries
                  if (not product or row.get("product_id") == product)
                  and (not release or row.get("version_id") == release)
-                 and (not self._mode or row.get("mode_scope") == self._mode)
+                 and mode_matches(row.get("mode_scope"), self._mode)
                  and (not query or query in self._search_index[self._command_key(row)])]
         self._total = len(items)
         self._last_page = max(0, (len(items) - 1) // self.PAGE_SIZE)

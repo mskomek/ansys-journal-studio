@@ -4,7 +4,7 @@
   "version_id": "25.2",
   "format": "legacy-v1",
   "source": "command_registry.json",
-  "sha256": "12721072690cf5d5539d3dfbde9b018c686220978fbc006964b143460c3e6566",
+  "sha256": "91644bea609965173dbd389f6fe0244168171cd9f802a734388dfffdcb11ed13",
   "reviewed_source": "packs/fluent/25.2/reviewed.json",
-  "reviewed_sha256": "bfe08377ac084ef38375a6f560fdcda8619e447c3ba44ce54841586de56debb2"
+  "reviewed_sha256": "d707894b7ae60c8e0876d41ad42ce944e341bc3b774f12d232e473792f70c076"
 }

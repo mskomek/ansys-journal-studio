@@ -128,7 +128,7 @@ def project_workflows(commands: list[dict], packs: list[dict]) -> tuple[list[dic
                     raise ValueError("unknown workflow command")
                 row = by_id[ident]
                 same_product = all(row.get(key) == pack.get(key) for key in ("product_id", "version_id"))
-                shared = row.get("mode_scope") == "unknown" and ident in stage.get("shared_commands", [])
+                shared = row.get("mode_scope") in ("unknown", "all") and ident in stage.get("shared_commands", [])
                 if ident in stage.get("shared_commands", []) and not shared:
                     raise ValueError("shared workflow command requires unknown mode scope")
                 if not same_product or (row.get("mode_scope") != pack.get("mode_scope") and not shared):
