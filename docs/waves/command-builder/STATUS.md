@@ -275,3 +275,25 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   Gerçek ANSYS `NOT_RUN`; offline editor ve runtime readiness `NO-GO`. Sıradaki
   bağımsız iş W06/W17 kapsamlarında resmî ürün paydaları ve eşleşmeyen yolların
   denetimi.
+
+## Güncel durum · 2026-12-21 Tur 2 W17-C28
+
+- W17-C28, coverage r24 ve `unresolved.jsonl` çıktısını güncel paketlerden
+  yeniden üretti. 7.128 kayıt, 13 kapsam, 1.124 belgelenmiş kayıt, 81 tam
+  imza, 46 varsayılanlı render, 4 satır içi örnek, 10 belgelenmiş eylem alt
+  kümesi, 7.027 çözümlenmemiş kayıt ve sıfır runtime kaydı var. W06 index v29
+  byte-identical kaldı: 226 paket girdisi.
+- Seçili ICEM heading kapsamı 799/0 eksik/4 kapsam dışı; MAPDL sözlük kapsamı
+  1.370/0 eksik/5 kapsam dışı. Bunlar tam ürün paydaları değildir. HY4 Flash
+  `opencode-go/hy4-flash` resmi ICEM 25.2 sayfasında dört yol bildirdi; sayfa
+  doğrudan açılamayıp giriş ekranına yönlendiği için bağımsız kaynak doğrulaması
+  `BLOCKED` kaldı ve hiçbir imza terfi ettirilmedi.
+- W17-C28 commit’i `7aae7b6e33ddec3535dc668435e85f2e2f89ee57`. Native Windows
+  `.venv` tam test paketi 295 geçti; hedefli testler 9 geçti; Ruff, satır sınırı,
+  çevrimdışı wheel/izole kurulum, Plugin API 2 export ve hash denetimleri geçti.
+  Ayrıntılı kanıt `reports/command-builder/W20/AUDIT-20261221-r17.md` içinde.
+- W17-C28 `PASS`; W06–W17 ve W20 genel durumları `PARTIAL`; W18 uygulanan
+  paketleme sözleşmesinde `PASS`; W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`.
+  Offline editor ve runtime readiness `NO-GO`. Sıradaki bağımsız dilim
+  W06/W07 Fluent 25.2 resmî payda ve eşleşmeyen yol denetimi; doğrudan kaynak
+  erişimi olmadan envanter veya imza artırımı yapılmamalı.

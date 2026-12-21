@@ -72,3 +72,5 @@ and 5 outside paths. The local ICEM registry maps its four outside paths to the
 parametric replay workflow. Direct re-open of that official 25.2 example page
 was blocked by the site sign-in redirect, so the HY4 result remains candidate
 evidence only and no signature or broader denominator claim was promoted.
+
+W17-C28 implementation commit: `7aae7b6e33ddec3535dc668435e85f2e2f89ee57`.
