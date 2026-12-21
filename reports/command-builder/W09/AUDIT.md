@@ -9,3 +9,11 @@ its checksum and scope. Full official inventory reconciliation remains open.
 **PARTIAL**. The pinned 25.2 dictionary supplies 1,370 linked labels. All are present in the 1,375-path catalog. Ten signatures are complete and thirteen are partial. See dictionary-comparison-installed.json. Children 356a679 through e295b14 review selected syntax and defaults.
 
 Five legacy-only paths remain outside the scoped dictionary. Aliases and processor applicability remain unresolved. Source pages support the promoted fields. The Go packet is a candidate, not authority.
+
+## 2026-12-21 Tur 5 — bağımsız ikinci geçiş
+
+**PASS for source-diff artifact integrity; W09 overall remains PARTIAL.** Luna independently checked the four release metadata tags, status 200, dictionary-label counts, exact adjacent added/removed sets, and short-description deltas in `official-source-diff.json`. The parser label sets reconcile with the existing `dictionary_labels()` scope; the 25.2 local pack contains every one of its 1,370 labels and five extra paths.
+
+No TUI/APDL signature or default change was inferred from TOC label or description differences. The PyMAPDL docs and PyPI records are separate version namespaces; the checked official sources do not establish a full package-to-MAPDL release matrix. Release-note candidate paths returned 404 and remain blocked candidates. No MAPDL runtime was run.
+
+Targeted evidence regression: 2 passed. Complete command signature/default coverage and runtime validation remain open.
