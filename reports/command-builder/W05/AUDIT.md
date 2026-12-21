@@ -1,8 +1,18 @@
-# W05 — Second-pass audit
+# W05 — Tur 6 independent second-pass audit
 
-- High: unknown legacy paths must not be inserted as executable commands.
-  They now require an explicit draft-comment action.
-- High: mismatched document dialect or release blocks insertion.
-- Medium: preview and insertion share the renderer; invalid input disables
-  insertion. Native tests cover preview and undo.
-- Medium: no licensed ANSYS execution has been verified.
+**Decision: PASS** for shipped-command GUI insertion. Starting HEAD:
+`9de5fd9a3593f56ab20ed581d14d8f886ad4588b`.
+
+| Severity | Finding | Evidence and disposition |
+| --- | --- | --- |
+| High — closed | Acceptance could cover only synthetic rows or unresolved legacy entries. | Native wx tests cover every one of the 46 default-renderable shipped commands in both insertion modes. A source-backed ICEM signature with a supplied value and the shipped Fluent solve/initialize example are also exercised. |
+| High — closed | Invalid user values could be inserted or produce text changes. | A shipped MAPDL integer field receives invalid text; the dialog displays the validation error, disables Insert and leaves the journal unchanged after cancel. |
+| High — closed | A rendered insert might be undoable only in multiple steps. | Each accepted shipped insertion is undone once and the editor returns to its empty state. |
+| High — closed | Unknown shipped commands might be inserted as executable text. | Existing native tests verify draft-comment fallback for unresolved Fluent and MAPDL records through both button paths; executable insertion remains disabled. |
+| Medium — retained | Manual DPI and screen-reader acceptance is not established by automated GUI tests. | Recorded under W16; these manual checks remain open. |
+| Medium — retained | GUI insertion does not establish ANSYS runtime behavior. | No ANSYS process was run. W19 remains `BLOCKED`; runtime is `NOT_RUN`. |
+
+Native Windows Python 3.12.4 / wxPython 4.4.0 focused suite:
+`tests/test_catalog_insertion.py` **18 passed**. Same-agent second pass reviewed
+the test paths, command data and report claims. Child closure commit is listed
+by the W20 audit.
