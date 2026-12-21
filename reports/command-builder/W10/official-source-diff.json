@@ -1,0 +1,1246 @@
+{
+  "schema": "official-source-version-evidence/v1",
+  "wave": "W10",
+  "status": "PARTIAL",
+  "access_date_utc": "2026-12-21",
+  "research": {
+    "model": "opencode-go/hy4-flash",
+    "research_output_sha256": "7ef42291670304e160fd086c32145162e34c9f1398984238b0422d5c34f4aa80",
+    "research_log_sha256": "3af5c02a9058c33880f3312e6dea1eaf92db9c68e8c874fa4bfb47006e386ed3",
+    "output_is_research_lead_only": true,
+    "luna_direct_http_verification": true
+  },
+  "version_matrix": [
+    {
+      "product": "Mechanical",
+      "ansys_release": "24.2",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "Mechanical",
+      "ansys_release": "25.1",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "Mechanical",
+      "ansys_release": "25.2",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "version-root-or-guide-candidate",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "Mechanical",
+      "ansys_release": "26.1",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "Workbench",
+      "ansys_release": "24.2",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "Workbench",
+      "ansys_release": "25.1",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "Workbench",
+      "ansys_release": "25.2",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "version-root-or-guide-candidate",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "Workbench",
+      "ansys_release": "26.1",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "SpaceClaim/Discovery",
+      "ansys_release": "24.2",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "SpaceClaim/Discovery",
+      "ansys_release": "25.1",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "SpaceClaim/Discovery",
+      "ansys_release": "25.2",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "version-root-or-guide-candidate",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "SpaceClaim/Discovery",
+      "ansys_release": "26.1",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "DesignModeler",
+      "ansys_release": "24.2",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "DesignModeler",
+      "ansys_release": "25.1",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "DesignModeler",
+      "ansys_release": "25.2",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "version-root-or-guide-candidate",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    },
+    {
+      "product": "DesignModeler",
+      "ansys_release": "26.1",
+      "ansys_help_candidate_urls_unverified": [
+        "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/"
+      ],
+      "direct_checks": [
+        {
+          "family": "direct-api-or-root-body",
+          "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+          "http_status": 401,
+          "redirect_target_without_query": null,
+          "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+          "title": "Redirecting",
+          "product_id": null,
+          "product_version": null,
+          "content_type": null,
+          "body_bytes": 455,
+          "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+          "access_class": "BLOCKED_AUTH"
+        }
+      ],
+      "status": "BLOCKED",
+      "scope_limit": "Candidate product guide paths were not established as canonical. Version-specific Ansys Help roots and tested candidate paths were auth-gated; no command guide contents or command signatures are claimed."
+    }
+  ],
+  "official_api_versions": [
+    {
+      "product_or_surface": "Mechanical / PyMechanical",
+      "official_package": "ansys-mechanical-core",
+      "package_version": "0.13.5",
+      "stable_docs_version": "0.13",
+      "python_requirement": ">=3.12,<4.0",
+      "source_urls": [
+        "https://mechanical.docs.pyansys.com/version/stable/index.html",
+        "https://mechanical.docs.pyansys.com/versions.json",
+        "https://pypi.org/pypi/ansys-mechanical-core/json"
+      ],
+      "directly_supported_mapping": "PyMechanical documentation describes its Python API as targeting Ansys Mechanical 2024 R2 and later; all requested product releases are within that broad floor. No exact package-to-desktop mapping for each of 25.1, 25.2, and 26.1 was found.",
+      "native_guide_mapping": "NOT_VERIFIED: version-matched native guide candidates returned authentication responses."
+    },
+    {
+      "product_or_surface": "SpaceClaim / Discovery / PyAnsys Geometry",
+      "official_package": "ansys-geometry-core",
+      "package_version": "0.18.5",
+      "stable_docs_version": "0.18",
+      "python_requirement": ">=3.12,<4",
+      "source_urls": [
+        "https://geometry.docs.pyansys.com/version/stable/getting_started/compatibility.html",
+        "https://geometry.docs.pyansys.com/version/stable/changelog.html",
+        "https://pypi.org/pypi/ansys-geometry-core/json"
+      ],
+      "directly_supported_mapping": "The official compatibility table lists Geometry Service 0.4.X and 0.5.X for 24R1 onward; the Discovery and SpaceClaim table cells are blank. The table therefore does not establish a per-product or per-release mapping for the requested products.",
+      "release_note": "The 0.18.5 changelog mentions removal of Windows 24.2 from constant testing and deprecation/renaming of run_discovery_script_file; these are library maintenance/API lifecycle notes, not proof of native SpaceClaim or Discovery scripting compatibility."
+    },
+    {
+      "product_or_surface": "Workbench / PyWorkbench",
+      "official_package": "ansys-workbench-core",
+      "package_version": "0.15.0",
+      "stable_docs_version": "0.15",
+      "python_requirement": ">=3.12,<4.0",
+      "source_urls": [
+        "https://workbench.docs.pyansys.com/version/stable/index.html",
+        "https://workbench.docs.pyansys.com/versions.json",
+        "https://pypi.org/pypi/ansys-workbench-core/json"
+      ],
+      "directly_supported_mapping": "Official PyWorkbench documentation and package are published. The checked pages describe a Pythonic interface to the Workbench platform but did not give an exact mapping to desktop releases 24.2/25.1/25.2/26.1 or equate this API with embedded Workbench scripting."
+    },
+    {
+      "product_or_surface": "DesignModeler",
+      "official_package": null,
+      "package_version": null,
+      "status": "NOT_CONFIRMED_IN_SEARCHED_SOURCES",
+      "source_urls": [
+        "https://pypi.org/pypi/ansys-designmodeler-core/json",
+        "https://docs.pyansys.com/version/stable/index.html"
+      ],
+      "directly_supported_mapping": "A PyPI JSON candidate returned 404 and no DesignModeler client listing was identified in the fetched PyAnsys project index. This is not an assertion that no API package exists."
+    }
+  ],
+  "direct_http_checks": [
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/mechanical/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/mechanical/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/workbench/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/workbench/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/spaceclaim/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/spaceclaim/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/designmodeler/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/designmodeler/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/mechanical/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/mechanical/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/workbench/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/workbench/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/spaceclaim/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/spaceclaim/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/designmodeler/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/designmodeler/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/mechanical/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/mechanical/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/workbench/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/workbench/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/spaceclaim/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/spaceclaim/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/designmodeler/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/designmodeler/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/mechanical/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/mechanical/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/workbench/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/workbench/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/spaceclaim/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/spaceclaim/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/designmodeler/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/designmodeler/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/",
+      "http_status": 200,
+      "redirect_target_without_query": "https://ansysaccount.b2clogin.com/ansysaccount.onmicrosoft.com/b2c_1a_ansysid_signup_signin/oauth2/v2.0/authorize",
+      "final_url_without_query": "https://ansysaccount.b2clogin.com/ansysaccount.onmicrosoft.com/b2c_1a_ansysid_signup_signin/oauth2/v2.0/authorize",
+      "title": "Loading...",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 285843,
+      "body_sha256": "72d8897f569facc28df794b362292fad4588be5a2b764eb37b3013ebd41c35f1",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/scripting_in_mechanical/index.html",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/scripting_in_mechanical/index.html",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/public/eng/views/index.html",
+      "http_status": 404,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/public/eng/views/index.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 21760,
+      "body_sha256": "596d2a1714e4ede803fefa724e7eb1fb997b4f7a5f850f955c7b503147beadf3",
+      "access_class": "BLOCKED_NOT_FOUND"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/public/eng/views/v251/index.html",
+      "http_status": 404,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/public/eng/views/v251/index.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 21760,
+      "body_sha256": "2bd18901bcc75b02f784a847cb214411bf393aa2bfb48cfbabd69282d05c006a",
+      "access_class": "BLOCKED_NOT_FOUND"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/public/eng/views/v251/scripting_in_mechanical/index.html",
+      "http_status": 404,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/public/eng/views/v251/scripting_in_mechanical/index.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 21760,
+      "body_sha256": "8da6e1983100ad02a24e8e1a51b4cbe15204dd4dbe3db3e803ec58a719e15fbc",
+      "access_class": "BLOCKED_NOT_FOUND"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://ansyshelp.ansys.com/public/",
+      "http_status": 200,
+      "redirect_target_without_query": "/public/Account/Secured",
+      "final_url_without_query": "https://ansyshelp.ansys.com/public/Account/Secured",
+      "title": "Ansys Help |",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 27358,
+      "body_sha256": "a6912ecf3f6d3d354358da185c3fac8f8cb8b6ede910a47d86a007417fbe733e",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://mechanical.docs.pyansys.com/version/stable/index.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://mechanical.docs.pyansys.com/version/stable/index.html",
+      "title": "PyMechanical &#8212; PyMechanical",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 55544,
+      "body_sha256": "243715101db1a5597f67d607967785756937c6821c4b87db9ac715377bcddffc",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://mechanical.docs.pyansys.com/versions.json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://mechanical.docs.pyansys.com/versions.json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 588,
+      "body_sha256": "fdb27dc4ad9527443804738055d783f136f69775984f5f1aa7b4f8b0d5a78bb6",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://mechanical.docs.pyansys.com/version/stable/changelog.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://mechanical.docs.pyansys.com/version/stable/changelog.html",
+      "title": "Release notes &#8212; PyMechanical",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 315881,
+      "body_sha256": "fa6e5b604c92bb24b28e516f6b755e845c8d97b0099ade86a74b134d16be8ae1",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://mechanical.docs.pyansys.com/version/stable/getting_started/compatibility.html",
+      "http_status": 404,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://mechanical.docs.pyansys.com/version/stable/getting_started/compatibility.html",
+      "title": "Page not found &middot; GitHub Pages",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 9379,
+      "body_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "access_class": "BLOCKED_NOT_FOUND"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://pypi.org/pypi/ansys-mechanical-core/json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://pypi.org/pypi/ansys-mechanical-core/json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 136005,
+      "body_sha256": "f4b8609880f92f63fc370cbc549f7a2d468a185bbaac8652651ea1a76baed485",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://geometry.docs.pyansys.com/version/stable/index.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://geometry.docs.pyansys.com/version/stable/index.html",
+      "title": "PyAnsys Geometry &#8212; PyAnsys Geometry",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 30281,
+      "body_sha256": "538a254b1f404ff1dc005eb878832fe8940c9f8e54b9d926678edb1acec206a9",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://geometry.docs.pyansys.com/versions.json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://geometry.docs.pyansys.com/versions.json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 578,
+      "body_sha256": "55a5416ef68d79ea36c5d88805fccd25411676303fe03c3c28cd07457f0c917b",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://geometry.docs.pyansys.com/version/stable/changelog.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://geometry.docs.pyansys.com/version/stable/changelog.html",
+      "title": "Release notes &#8212; PyAnsys Geometry",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 478821,
+      "body_sha256": "348b687566c2d6b1fb4363baad0a8dd1dc3dbfc1c022072b9664c00d91289fc8",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://geometry.docs.pyansys.com/version/stable/getting_started/compatibility.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://geometry.docs.pyansys.com/version/stable/getting_started/compatibility.html",
+      "title": "Ansys version compatibility &#8212; PyAnsys Geometry",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 38020,
+      "body_sha256": "98b90872a475672435f625203108cdc80360325e210d26080d992e069736730c",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://pypi.org/pypi/ansys-geometry-core/json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://pypi.org/pypi/ansys-geometry-core/json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 149857,
+      "body_sha256": "a1aa253611f1619f7c35c880f26fa8d295331c889755cef484dcb5120c7df045",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://workbench.docs.pyansys.com/version/stable/index.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://workbench.docs.pyansys.com/version/stable/index.html",
+      "title": "PyWorkbench documentation 0.15.0 &#8212; PyWorkbench",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 29214,
+      "body_sha256": "f86566b4771417b5fabae02ec0fa399dc0be3077deb11632ea8fa9ec22c45fc0",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://workbench.docs.pyansys.com/versions.json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://workbench.docs.pyansys.com/versions.json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 583,
+      "body_sha256": "08246f45c8d2a3707355a65ae980b1a978e1aebebe868de6921e21612ebcdc12",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://pypi.org/pypi/ansys-workbench-core/json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://pypi.org/pypi/ansys-workbench-core/json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 26838,
+      "body_sha256": "443d7a3f6aa3578b77eb78a0cba1ac57542aee4a071fca6d964341a915803d25",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://docs.pyansys.com/version/stable/index.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://docs.pyansys.com/version/stable/index.html",
+      "title": "PyAnsys &#8212; PyAnsys",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 92674,
+      "body_sha256": "9679c368fe52795c798b7600dcd28be67105a6392f1c3b0c45ee22f4b89163a7",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "version-root-or-guide-candidate",
+      "requested_url": "https://pypi.org/pypi/ansys-designmodeler-core/json",
+      "http_status": 404,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://pypi.org/pypi/ansys-designmodeler-core/json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 24,
+      "body_sha256": "b82014934f66beeb9e05a37f65357c4b50db0349d25d68d818ed0319dd4feb40",
+      "access_class": "BLOCKED_NOT_FOUND"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v242/en/",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v251/en/",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v252/en/",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+      "http_status": 401,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://ansyshelp.ansys.com/Views/Secured/corp/v261/en/",
+      "title": "Redirecting",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 455,
+      "body_sha256": "989c1a14a678bc5c49210326c43612882b1a19e3754448f73644f10552dc5cc5",
+      "access_class": "BLOCKED_AUTH"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://mechanical.docs.pyansys.com/version/stable/index.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://mechanical.docs.pyansys.com/version/stable/index.html",
+      "title": "PyMechanical &#8212; PyMechanical",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 55544,
+      "body_sha256": "243715101db1a5597f67d607967785756937c6821c4b87db9ac715377bcddffc",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://mechanical.docs.pyansys.com/versions.json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://mechanical.docs.pyansys.com/versions.json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 588,
+      "body_sha256": "fdb27dc4ad9527443804738055d783f136f69775984f5f1aa7b4f8b0d5a78bb6",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://mechanical.docs.pyansys.com/version/stable/changelog.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://mechanical.docs.pyansys.com/version/stable/changelog.html",
+      "title": "Release notes &#8212; PyMechanical",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 315881,
+      "body_sha256": "fa6e5b604c92bb24b28e516f6b755e845c8d97b0099ade86a74b134d16be8ae1",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://pypi.org/pypi/ansys-mechanical-core/json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://pypi.org/pypi/ansys-mechanical-core/json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 136005,
+      "body_sha256": "f4b8609880f92f63fc370cbc549f7a2d468a185bbaac8652651ea1a76baed485",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://geometry.docs.pyansys.com/version/stable/index.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://geometry.docs.pyansys.com/version/stable/index.html",
+      "title": "PyAnsys Geometry &#8212; PyAnsys Geometry",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 30281,
+      "body_sha256": "538a254b1f404ff1dc005eb878832fe8940c9f8e54b9d926678edb1acec206a9",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://geometry.docs.pyansys.com/versions.json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://geometry.docs.pyansys.com/versions.json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 578,
+      "body_sha256": "55a5416ef68d79ea36c5d88805fccd25411676303fe03c3c28cd07457f0c917b",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://geometry.docs.pyansys.com/version/stable/changelog.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://geometry.docs.pyansys.com/version/stable/changelog.html",
+      "title": "Release notes &#8212; PyAnsys Geometry",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 478821,
+      "body_sha256": "348b687566c2d6b1fb4363baad0a8dd1dc3dbfc1c022072b9664c00d91289fc8",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://geometry.docs.pyansys.com/version/stable/getting_started/compatibility.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://geometry.docs.pyansys.com/version/stable/getting_started/compatibility.html",
+      "title": "Ansys version compatibility &#8212; PyAnsys Geometry",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 38020,
+      "body_sha256": "98b90872a475672435f625203108cdc80360325e210d26080d992e069736730c",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://pypi.org/pypi/ansys-geometry-core/json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://pypi.org/pypi/ansys-geometry-core/json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 149857,
+      "body_sha256": "a1aa253611f1619f7c35c880f26fa8d295331c889755cef484dcb5120c7df045",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://workbench.docs.pyansys.com/version/stable/index.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://workbench.docs.pyansys.com/version/stable/index.html",
+      "title": "PyWorkbench documentation 0.15.0 &#8212; PyWorkbench",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 29214,
+      "body_sha256": "f86566b4771417b5fabae02ec0fa399dc0be3077deb11632ea8fa9ec22c45fc0",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://workbench.docs.pyansys.com/versions.json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://workbench.docs.pyansys.com/versions.json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 583,
+      "body_sha256": "08246f45c8d2a3707355a65ae980b1a978e1aebebe868de6921e21612ebcdc12",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://pypi.org/pypi/ansys-workbench-core/json",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://pypi.org/pypi/ansys-workbench-core/json",
+      "title": "",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 26838,
+      "body_sha256": "443d7a3f6aa3578b77eb78a0cba1ac57542aee4a071fca6d964341a915803d25",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    },
+    {
+      "family": "direct-api-or-root-body",
+      "requested_url": "https://docs.pyansys.com/version/stable/index.html",
+      "http_status": 200,
+      "redirect_target_without_query": null,
+      "final_url_without_query": "https://docs.pyansys.com/version/stable/index.html",
+      "title": "PyAnsys &#8212; PyAnsys",
+      "product_id": null,
+      "product_version": null,
+      "content_type": null,
+      "body_bytes": 92674,
+      "body_sha256": "9679c368fe52795c798b7600dcd28be67105a6392f1c3b0c45ee22f4b89163a7",
+      "access_class": "PASS_PUBLIC_CONTENT"
+    }
+  ],
+  "limitations": [
+    "Ansys Help root and sampled secured candidate paths returned 401/auth redirects.",
+    "404 candidate URLs are recorded as inaccessible paths only and do not prove the product/API is absent.",
+    "No command inventories, argument defaults, prompts or runtime claims were added."
+  ]
+}
