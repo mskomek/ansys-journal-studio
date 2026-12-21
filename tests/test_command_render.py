@@ -1,5 +1,6 @@
 from copy import deepcopy
 
+from ansys_journal_studio.core.commands.serializers import serialize
 from ansys_journal_studio.core.commands.render import render_command
 
 
@@ -81,3 +82,20 @@ def test_tui_list_requires_documented_termination():
     })
     assert render_command(row, {"count": [1, 2]}).text == "/example/set 1 2 () no\n"
     assert not render_command(row, {"count": [True]}).ready
+
+
+def test_mapdl_title_serializes_safe_text_without_inventing_quotes():
+    parameter = {"name": "Title", "type": "string"}
+
+    def render(value):
+        return serialize("apdl", "/TITLE", [(parameter, value, False)], {}, lambda _field: True)
+
+    assert render("Load case 1") == "/TITLE,Load case 1\n"
+    assert render("Test-1: modal") == "/TITLE,Test-1: modal\n"
+    for unsafe in ("x" * 73, "a,b", "a!b", "a$b", "a%b", "a\nb", "a\"b"):
+        try:
+            render(unsafe)
+        except ValueError as exc:
+            assert "MAPDL title" in str(exc)
+        else:
+            raise AssertionError("unsafe title was serialized")

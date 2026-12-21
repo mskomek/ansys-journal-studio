@@ -45,6 +45,13 @@ def apdl_value(kind, value):
     raise ValueError(f"unsupported APDL field type: {kind}")
 
 
+def _apdl_title(value):
+    if (not isinstance(value, str) or len(value) > 72 or not value.isascii()
+            or any(char in value for char in ",!$%\r\n\"'")):
+        raise ValueError("MAPDL title must be a single safe line of at most 72 characters")
+    return value
+
+
 def python_value(kind, value):
     if kind == "reference":
         from .values import validate_value
@@ -139,7 +146,12 @@ def serialize(language, path, prompts, extensions, has_evidence):
         if not re.fullmatch(r"(?:[/*]?[A-Za-z][A-Za-z0-9]*)", path):
             raise ValueError("invalid APDL command")
         validate_component_selection(path, prompts, extensions, has_evidence)
-        fields = ["" if v is None or v == "" else apdl_value(p["type"], v) for p, v, _ in prompts]
+        fields = [
+            "" if value is None or value == "" else
+            _apdl_title(value) if path == "/TITLE" and parameter["name"] == "Title"
+            and parameter["type"] == "string" else apdl_value(parameter["type"], value)
+            for parameter, value, _ in prompts
+        ]
         while fields and not fields[-1]:
             fields.pop()
         return ",".join([path, *fields]) + "\n"

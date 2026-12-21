@@ -15,3 +15,14 @@ Focused native Windows `.venv` command-render and coverage tests: **10 passed**.
 Ruff and `git diff --check` passed. Same-agent second pass reviewed the data
 counts, test assertions, exact golden contents and scope claims independently
 from the implementation edits. Child closure commit is listed by the W20 audit.
+
+## 2026-12-21 Tur 8 — `/TITLE` serializer second pass
+
+**PASS for W04-C34.** The 25.2 reference documents `/TITLE, Title`, a 72
+character limit, and parameter substitution with `%` markers. The new adapter
+emits safe single-line text directly and rejects delimiters and expansion
+markers instead of inventing quoting or escaping. Spaces are preserved. A
+focused serializer test passed for accepted text and rejected overlength,
+comma, comment, command separator, expansion marker, quote and line-break
+inputs. General APDL string and path fields remain unsupported. No runtime
+claim is made.
