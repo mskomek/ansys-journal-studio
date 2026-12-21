@@ -97,11 +97,13 @@ remains at 226 packets because no new command-ID batch was created.
 
 **PASS for r25 generation and the evidenced Fluent 25.2 TUI path denominators;
 W17 remains PARTIAL.** The inventory reconciles the 37 Meshing and Solution TUI
-chapter pages linked from the official `flu_tcl.html` index. Its official path
-union is 4,783: 1,371 Meshing-only, 3,412 Solution-only and 338 shared. The
-local catalog contains all 4,783 paths; there are zero missing official paths
-and 165 catalog paths outside this TUI index. The 165 out-of-index paths remain
-`mode_scope: unknown` and are excluded from mode denominators.
+chapter pages linked from the official `flu_tcl.html` index. The unique mode
+heading totals are 1,371 Meshing and 3,750 Solution; each includes the 338
+shared paths. The disjoint union is 4,783: 1,033 Meshing-only, 3,412
+Solution-only and 338 shared. The local catalog contains all 4,783 paths; there
+are zero missing official paths and 165 catalog paths outside this TUI index.
+The 165 out-of-index paths remain `mode_scope: unknown` and are excluded from
+mode denominators.
 
 Coverage r25 contains 7,194 records across 14 scopes, 5,741 documented records,
 81 complete signatures, 46 default-renderable records, 4 inline examples and
