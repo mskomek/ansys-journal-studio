@@ -32,3 +32,14 @@ checks remain open. No real ANSYS execution occurred; W19 is BLOCKED and runtime
 execution is NOT_RUN.
 
 See [AUDIT.md](AUDIT.md) for findings, source references and regression scope.
+
+## 2026-12-21 Tur 8 — MAPDL source-backed choices
+
+**PASS for W15-C03; W15 remains PARTIAL.** New complete MAPDL signatures add
+source-backed enum choices for `/CLEAR`, `/UNITS`, `AUTOTS`, `KBC`, `NPLOT`,
+`DELTIM`, `NSUBST`, `SAVE`, `RESUME`, and `NUMCMP`. Regression tests show
+documented literals pass, numeric literals outside documented choices produce
+source-linked advisory warnings, and symbolic identifiers are skipped. The
+existing linter eligibility rule still requires complete signatures and
+field-level choice evidence. Focused MAPDL/linter tests passed 70 tests. Unknown
+alphabetic words remain ambiguous with symbolic parameters and are skipped.

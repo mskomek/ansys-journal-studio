@@ -35,3 +35,13 @@ wxPython 4.4.0. Ruff and `git diff --check` passed. Exact log paths and hashes a
 
 **C02 decision: PASS after correction. W15 overall: PARTIAL.** Remaining dialect,
 scope and runtime work is open; actual ANSYS execution remains NOT_RUN.
+
+## 2026-12-21 Tur 8 — W15-C03 second pass
+
+**PASS for W15-C03; W15 remains PARTIAL.** New complete MAPDL records expose
+choices only where the 25.2 command page documents them, and each choices field
+has matching field evidence. Tests cover valid documented values, invalid
+numeric values, source URLs in diagnostics, and symbolic identifiers that must
+be skipped. A misspelled alphabetic word cannot be distinguished from a MAPDL
+symbolic parameter by this static pass and remains unreported. The focused
+MAPDL/linter suite passed 70 tests; no linter API or diagnostic code changed.

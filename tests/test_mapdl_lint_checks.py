@@ -54,3 +54,35 @@ def test_opt_in_mapdl_integration():
         mode="all", file_name="model.dat",
     )
     assert any(d.code == "COMMAND_VALUE_INVALID" for d in registered.diagnostics)
+
+
+def test_round8_valid_choice_literals_are_accepted():
+    records = load_pack("mechanical-apdl", "25.2")["commands"]
+    text = ("/CLEAR,NOSTART\n/UNITS,SI\nAUTOTS,ON\nKBC,1,0\n"
+            "NPLOT,1\nNUMCMP,NODE\n")
+    assert not check_mapdl_lines(text, records, version="25.2")
+
+
+def test_round8_invalid_numeric_choice_literals_are_reported():
+    records = load_pack("mechanical-apdl", "25.2")["commands"]
+    text = ("/CLEAR,1\n/UNITS,99\nAUTOTS,42\nKBC,2,0\nNPLOT,2\n"
+            "NUMCMP,2\nDELTIM,,,,,1\nNSUBST,10,20,2,2\n"
+            "RESUME,case,db,,2,1\n")
+    findings = check_mapdl_lines(text, records, version="25.2")
+    assert [finding.line for finding in findings] == list(range(1, 10))
+    assert all(finding.code == "COMMAND_VALUE_INVALID" for finding in findings)
+    assert all(finding.source_url.endswith(
+        f"Hlp_C_{finding.source_id.removeprefix('mapdl-25r2-').upper()}.html"
+    ) for finding in findings)
+    assert {finding.source_id for finding in findings} == {
+        "mapdl-25r2-clear", "mapdl-25r2-units", "mapdl-25r2-autots", "mapdl-25r2-kbc",
+        "mapdl-25r2-nplot", "mapdl-25r2-numcmp", "mapdl-25r2-deltim",
+        "mapdl-25r2-nsubst", "mapdl-25r2-resume",
+    }
+
+
+def test_round8_symbolic_choice_values_are_skipped():
+    records = load_pack("mechanical-apdl", "25.2")["commands"]
+    text = ("/CLEAR,read_mode\n/UNITS,unit_system\nAUTOTS,time_mode\n"
+            "KBC,ramp_key,omega_key\nNPLOT,node_key\nNUMCMP,entity_label\n")
+    assert not check_mapdl_lines(text, records, version="25.2")
