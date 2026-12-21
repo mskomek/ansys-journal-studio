@@ -430,6 +430,58 @@
     "/surface/list-surfaces": {
       "menu": "surface",
       "summary": "List defined surfaces."
+    },
+    "/mesh/rapid-octree/mesh-sizing/mesh-coarsening-exponent": {
+      "menu": "mesh/rapid-octree/mesh-sizing",
+      "summary": "Removed in Fluent 24.2; use volume-transition-exponent.",
+      "removed": "24.2",
+      "replaced_by": "/mesh/rapid-octree/mesh-sizing/volume-transition-exponent",
+      "availability_source_id": "ansys-fluent-tui-changes-24r2"
+    },
+    "/mesh/rapid-octree/mesh-sizing/volume-transition-exponent": {
+      "menu": "mesh/rapid-octree/mesh-sizing",
+      "summary": "Transition exponent for volume mesh sizing.",
+      "introduced": "24.2",
+      "availability_source_id": "ansys-fluent-tui-changes-24r2"
+    },
+    "/mesh/rapid-octree/mesh-sizing/feature-angle-refinement": {
+      "menu": "mesh/rapid-octree/mesh-sizing",
+      "summary": "Removed in Fluent 25.1; angular refinement moved to add-surface-sizing.",
+      "removed": "25.1",
+      "replaced_by": "/mesh/rapid-octree/mesh-sizing/add-surface-sizing",
+      "availability_source_id": "ansys-fluent-tui-changes-25r1"
+    },
+    "/mesh/rapid-octree/mesh-sizing/smooth-mesh-coarsening?": {
+      "menu": "mesh/rapid-octree/mesh-sizing",
+      "summary": "Enable or disable smooth mesh coarsening.",
+      "introduced": "25.1",
+      "availability_source_id": "ansys-fluent-tui-changes-25r1"
+    },
+    "/file/read-case-settings": {
+      "menu": "file",
+      "summary": "Removed in Fluent 25.2 and replaced by read-case-lightweight.",
+      "removed": "25.2",
+      "replaced_by": "/file/read-case-lightweight",
+      "availability_source_id": "ansys-fluent-tui-changes-25r2"
+    },
+    "/file/read-case-lightweight": {
+      "menu": "file",
+      "summary": "Read case settings or lightweight mesh data without reading full mesh data.",
+      "introduced": "25.2",
+      "availability_source_id": "ansys-fluent-tui-changes-25r2"
+    },
+    "/solve/animate/playback/stored-view?": {
+      "menu": "solve/animate/playback",
+      "summary": "Removed in Fluent 26.1 and replaced by view-mode.",
+      "removed": "26.1",
+      "replaced_by": "/solve/animate/playback/view-mode",
+      "availability_source_id": "ansys-fluent-tui-changes-26r1"
+    },
+    "/solve/animate/playback/view-mode": {
+      "menu": "solve/animate/playback",
+      "summary": "Select the view used for animation playback.",
+      "introduced": "26.1",
+      "availability_source_id": "ansys-fluent-tui-changes-26r1"
     }
   },
   "gui_prefixes": {

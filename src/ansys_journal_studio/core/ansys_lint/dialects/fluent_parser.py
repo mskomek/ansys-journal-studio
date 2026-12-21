@@ -6,6 +6,7 @@ import re
 from ..model import Confidence, CoordMapper, Diagnostic, LintOptions, Severity
 from ..rules_common import case_insensitive_duplicates, scan_path_literal
 from ..textlines import LineIndex
+from .fluent_availability import check_catalog_availability
 from .fluent_catalog import (EXPORT_PREFIX, READ_COMMANDS, SOLVE_COMMANDS,
                               TUI_TOKEN_RE, WRITE_COMMANDS, FluentContext, _add,
                               _catalog_lookup, _version_index, default_version,
@@ -152,42 +153,7 @@ def parse_journal_text(
 
         # Catalog-backed availability checks against the selected pack.
         if entry is not None:
-            introduced = entry.get("introduced")
-            removed = entry.get("removed")
-            replaced_by = entry.get("replaced_by")
-            if introduced is not None and introduced in order:
-                intro_idx = order.index(introduced)
-                if ctx.version_index < intro_idx:
-                    _add(
-                        ctx,
-                        lines,
-                        code="FLUENT_TUI_ADDED_LATER",
-                        severity=Severity.WARNING,
-                        message=f"'{cmd}' was introduced in {introduced} but the journal targets {ctx.version}.",
-                        line=index,
-                        explanation="The selected version pack does not provide this command yet.",
-                        suggested_fix=f"Target {introduced} or later via /file/set-tui-version, or avoid '{cmd}'.",
-                        confidence=Confidence.HIGH,
-                        is_heuristic=False,
-                        source_id=str(load_tui_catalog()["source_id"]),
-                    )
-            if removed is not None and removed in order:
-                removed_idx = order.index(removed)
-                if ctx.version_index >= removed_idx:
-                    fix = f"Use '{replaced_by}' instead." if replaced_by else "Check the migration manual for the replacement."
-                    _add(
-                        ctx,
-                        lines,
-                        code="FLUENT_TUI_REMOVED",
-                        severity=Severity.ERROR,
-                        message=f"'{cmd}' was removed in {removed} (journal targets {ctx.version}).",
-                        line=index,
-                        explanation="The selected version pack marks this command as removed.",
-                        suggested_fix=fix,
-                        confidence=Confidence.HIGH,
-                        is_heuristic=False,
-                        source_id="ansys-fluent-tui-changes-25r2",
-                    )
+            check_catalog_availability(ctx, lines, cmd, entry, order, index)
 
         # Unknown commands: honest low-confidence note, aggregated per unique
         # command so a catalog-partial file does not flood the report.
