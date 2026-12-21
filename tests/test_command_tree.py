@@ -86,6 +86,52 @@ def test_views_and_context_filter(pane):
     assert pane._total == 0
 
 
+def test_native_keyboard_focus_traversal_and_tree_key_delivery(pane):
+    from ansys_journal_studio.gui import i18n
+
+    previous_language = i18n.language()
+    try:
+        i18n.set_language("en")
+        pane.set_language()
+        pane.set_commands([
+            {"command_id": "first", "product_id": "fluent", "version_id": "25.2",
+             "category": "Same", "command_path": "/same/first"},
+            {"command_id": "second", "product_id": "fluent", "version_id": "25.2",
+             "category": "Same", "command_path": "/same/second"},
+        ])
+        pane.set_view("tree")
+        pane._expand_all()
+        frame = pane.GetParent()
+        frame.Show()
+        frame.Raise()
+        pane.Layout()
+        wx.Yield()
+
+        assert pane.search.GetName() == i18n.text("field.command_search")
+        assert pane.tree.GetName() == i18n.text("access.command_browser")
+        pane.search.SetFocus()
+        wx.Yield()
+        assert wx.Window.FindFocus() is pane.search
+
+        assert pane.search.Navigate(wx.NavigationKeyEvent.IsForward)
+        wx.Yield()
+        assert wx.Window.FindFocus() is pane.tree
+        assert pane.tree.Navigate(wx.NavigationKeyEvent.IsBackward)
+        wx.Yield()
+        assert wx.Window.FindFocus() is pane.search
+
+        keycodes = []
+        pane.tree.Bind(wx.EVT_KEY_DOWN, lambda event: keycodes.append(event.GetKeyCode()))
+        pane.tree.SetFocus()
+        event = wx.KeyEvent(wx.EVT_KEY_DOWN.typeId)
+        event.SetKeyCode(wx.WXK_DOWN)
+        assert pane.tree.GetEventHandler().ProcessEvent(event)
+        assert keycodes == [wx.WXK_DOWN]
+    finally:
+        i18n.set_language(previous_language)
+        pane.set_language()
+
+
 @pytest.mark.parametrize("size", [10_000, 50_000])
 def test_large_catalog_is_searchable_and_paged(pane, size):
     pane.set_commands([

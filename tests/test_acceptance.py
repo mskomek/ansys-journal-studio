@@ -25,6 +25,16 @@ def test_locale_catalogs_have_matching_translated_keys():
     turkish = json.loads((ROOT / "src/ansys_journal_studio/locales/tr.json").read_text(encoding="utf-8"))
     assert english.keys() == turkish.keys()
     assert len(english) >= 50
+    assert all(isinstance(value, str) and value.strip() for value in english.values())
+    assert all(isinstance(value, str) and value.strip() for value in turkish.values())
+
+    referenced = set()
+    pattern = re.compile(r"\bi18n\.text\(\s*([\"'])([^\"']+)\1")
+    for path in (ROOT / "src/ansys_journal_studio/gui").rglob("*.py"):
+        referenced.update(pattern.findall(path.read_text(encoding="utf-8")))
+    referenced = {key for _quote, key in referenced}
+    assert referenced <= english.keys(), sorted(referenced - english.keys())
+
     i18n.set_language("tr")
     assert i18n.text("app.title") == turkish["app.title"]
     i18n.set_language("en")

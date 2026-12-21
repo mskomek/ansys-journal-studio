@@ -1,10 +1,23 @@
-# W16 — Browser performance
+# W16 — Büyük katalog performansı, erişilebilirlik, i18n ve offline
 
-Status **PARTIAL**. Implementation `299ff87` replaces truncation with
-250-entry pages, indexes search text, caches projections, debounces search and
-disables stale insertion while filtering. Every record remains searchable.
+Status **PARTIAL**. Tur 6 started at
+`3b4960d7b3e823268b0fe97dae4a38e8b02c2325`; the child commit is recorded in
+the W20 audit. Existing 250-entry pages, indexed search, cached projections,
+debounce and stale-selection guard remain in place.
 
-Native Windows measurements, 20 filter samples per run
+EN/TR locale tests now require identical keys, non-empty string values and
+definitions for every literal `i18n.text(...)` key in the GUI source. The scan
+found and fixed three missing accessibility/view labels: `access.diagnostics`,
+`view.selector` and `view.mode_selector`. Native wx tests check Command Browser
+search/tree accessible names, keyboard focus and forward/backward focus
+traversal, plus delivery of a tree key event.
+
+Focused locale and native browser keyboard/focus tests: **2 passed**. Manual
+high-DPI layout and screen-reader acceptance remain open and were not run, so
+W16 remains PARTIAL.
+
+Previously recorded native Windows measurements (20 filter samples per run)
+remain the performance evidence; they were not repeated in Tur 6.
 
 | Dataset | Index and first page | Filter p95 |
 | --- | ---: | ---: |
@@ -13,11 +26,5 @@ Native Windows measurements, 20 filter samples per run
 | Synthetic 50,000 | 165.17 ms | 29.00 ms |
 | Synthetic 50,000, tree view | 258.66 ms | 35.55 ms |
 
-The W00 synchronous filter/tree p95 was 3481.04 ms. The new measurement includes
-one page of results. A separate tracemalloc run peaked at 33,639,169 Python
-bytes for 50,000 synthetic records, excluding native allocations.
-Use `scripts/benchmark_command_browser.py` with a private profile path to repeat.
-
-Full suite 129 passed; Ruff and diff checks passed. Synthetic tests cover
-last-record search, pagination and search clearing. Manual DPI and screen-reader
-acceptance remain unverified.
+The old synchronous shipped filter/tree p95 was 3481.04 ms. The 50,000-row
+tracemalloc peak was 33,639,169 Python bytes and excludes native allocations.
