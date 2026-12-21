@@ -297,3 +297,29 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   Offline editor ve runtime readiness `NO-GO`. Sıradaki bağımsız dilim
   W06/W07 Fluent 25.2 resmî payda ve eşleşmeyen yol denetimi; doğrudan kaynak
   erişimi olmadan envanter veya imza artırımı yapılmamalı.
+
+## Güncel durum · 2026-12-21 Tur 3 W06/W07/W17
+
+- W06-C31 seçili Fluent 25.2 Meshing kaynaklarını ve karşılaştırmayı doğruladı:
+  446 resmî başlık, 446 yerel eşleşme, 0 eksik. W07-C17 seçili Solution
+  bölümlerinde 873/873 eşleşmeyi doğruladı ve mevcut
+  `solve/initialize/initialize-flow` sıfır parametreli imzasını kaynakla tekrar
+  teyit etti. Beş bölümde toplam 1.305 benzersiz yol var; tam ürün paydası değil.
+- Dokuz resmî Ansys 25.2 Fluent sayfası doğrudan HTTP 200 verdi; yönlendirme
+  veya sign-in formu yok. PyFluent `/version/25.2/` 404, stable sayfası 0.45.0.
+  Tur 3 kaynak ve model kanıtı `reports/command-builder/W06` ile
+  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round3\` altında.
+- Fluent katalog kapsamı 4.882 kayıt: 99 Meshing, 65 Solution, 4.718 mode
+  unknown; Fluent unresolved ledger 4.861. W06 index v29 226 packet olarak
+  kaldı. Coverage r24 (7.128 kayıt, 7.027 unresolved) ve `unresolved.jsonl`
+  değişmedi. r25 üretilmedi; seçili bölümler tüm TUI paydası değil.
+- W06-C31 `73e04ef71f5319d0196f1811f0f0bcf37fdc9d54`, W07-C17
+  `c730bb1af8b861d66e88b406ce9ed41d120fbb1f`, W17-C29
+  `1d4de5b944a2727cc0eb509ad0763caedaf8b4ff` yerel commit’leri alındı.
+- Native Windows `.venv` tam testi 295 geçti; Ruff ve 450 satır denetimi
+  geçti (168 Python dosyası, en uzunu 448 satır). Offline wheel ve izole
+  kurulum, 14 pack/7.128 kayıt yükleme, API 2 plugin export ve 127 dosyanın
+  kaynak-wheel-kurulum hash eşleşmesi geçti. Rapor ve log SHA’ları
+  `reports/command-builder/W20/AUDIT-20261221-r18.md` içindedir.
+- W06–W17 ve W20 `PARTIAL`; W18 paketleme sözleşmesinde `PASS`; W19 `BLOCKED`.
+  Gerçek ANSYS `NOT_RUN`; kaynak hakları ve tam Fluent TUI paydası açık.
