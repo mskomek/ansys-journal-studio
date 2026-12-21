@@ -165,3 +165,30 @@ a whole-product denominator. Research-packet index v29 remains at 226 packets
 because no command-ID batch or catalog record was added. The official PyFluent
 `/version/25.2/` URL returned 404; its stable 0.45.0 docs are not used as
 Fluent 25.2 TUI evidence.
+
+
+## 2026-12-21 — Tur 7: tam Fluent 25.2 Meshing TUI envanteri (W06-C32)
+
+**PARTIAL genel durum; PASS tam resmî Meshing TUI paydası ve kaynak eşlemesi.**
+`flu_tcl.html` HTTP 200, yönlendirme/login formu olmadan açıldı. İndeksteki
+64 Meshing/Solution ve alt bağlantısının tamamı doğrudan açıldı; her yanıtın
+HTTP durumu, byte sayısı ve gövde SHA-256'sı
+`fluent-tcl-inventory-20261221.json` içindedir. 15 Meshing TUI bölümünde 1.371
+benzersiz resmî yol bulundu; başlangıçtaki 4.882 yerel yolun 1.371'i eşleşti,
+Meshing paydasında eksik yok. 338 yol iki modda da yayımlandı.
+
+W06, önceki `mode_scope: unknown` olan 934 Meshing-exclusive yerel yolu
+resmî bölüm URL'si ve gövde SHA-256'sı ile `documented` yaptı. Mevcut 99
+Meshing kaydı ile birlikte Meshing kapsamı 1.033 belgelenmiş yol oldu.
+Parametre/promptsuz imza iddiası eklenmedi; bu 934 yolun imza durumu
+`unknown` kaldı. Shared ve Solution sınıflandırması W07 adımında tamamlanacak.
+
+Başlangıç kataloğunun iki-mod toplamı 4.783 benzersiz resmî yol; 4.717 yerel
+eşleşme, 66 Solution yolu eksik ve 165 yerel yol resmî TUI indeksinin dışındaydı.
+Bu sayıların ayrıntısı ve 64 HTTP yanıt kanıtı yukarıdaki envanter JSON'undadır.
+Kaynak kullanım hakları `unverified`, gerçek ANSYS `NOT_RUN`.
+
+W06 focused regression: **PASS, 9 passed**. `pytest-xdist` kurulu olmadığı için
+bu beş test modülü tek seri çağrıda çalıştırıldı. İlk çağrıda eski 20-menu
+beklentisi yeni 112 sayısına göre güncellendi; başarılı tekrarın logu Tur 7
+temp klasöründedir.
