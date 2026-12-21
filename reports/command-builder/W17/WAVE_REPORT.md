@@ -4,8 +4,10 @@ Status **PARTIAL**. The deterministic report validates packs, reconciles scoped
 counts and emits an unresolved ID ledger. Current coverage is in
 `coverage-20261221-r24.json`; it records 7,128 paths, 81 complete signatures,
 46 default-renderable records, 7,027 unresolved records and zero runtime-verified
-records. Official denominators remain available for two selected scopes only;
-source rights remain unverified.
+records. Tur 3 adds a separate selected-chapter Fluent comparison: 446 Meshing
+and 873 Solution paths, all present in the local catalog. These are not full
+mode denominators, so Fluent's full-product denominator remains null. Source
+rights remain unverified.
 
 Run `python scripts/report_command_coverage.py --out <file> --unresolved <file>`.
 Two independent runs produced identical SHA-256 hashes for both outputs.
@@ -74,3 +76,19 @@ was blocked by the site sign-in redirect, so the HY4 result remains candidate
 evidence only and no signature or broader denominator claim was promoted.
 
 W17-C28 implementation commit: `7aae7b6e33ddec3535dc668435e85f2e2f89ee57`.
+
+## 2026-12-21 — Tur 3 Fluent selected-source reconciliation
+
+**PARTIAL.** The direct source check resolved the previous access uncertainty
+for selected Fluent 25.2 pages. The fresh W06 comparison reports 1,305 unique
+headings across five selected pages: 446 in the Meshing pages and 873 in the
+Solution pages. All selected paths match the current Fluent catalog; missing
+official paths are zero within these selected pages.
+
+Coverage r24 remains the latest generated full-pack report. No r25 file was
+created because the new comparison is explicitly a five-page subset, not the
+complete Fluent TUI reference. Setting its counts in the full mode-level
+`official_denominator` fields would claim a complete denominator and would
+misstate the 4,718 unknown-mode catalog paths. `unresolved.jsonl` remains
+consistent at 7,027 entries because no catalog records changed. W06 index v29
+remains at 226 packets because no new command-ID batch was created.
