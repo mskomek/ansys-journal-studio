@@ -1,9 +1,11 @@
 # W17 — Coverage quality gate
 
 Status **PARTIAL**. The deterministic report validates packs, reconciles scoped
-counts and emits an unresolved ID ledger. `coverage.json` pins source hashes.
-The two packs contain 5,044 unresolved records and zero verified signatures.
-Official denominators and license review remain unknown.
+counts and emits an unresolved ID ledger. Current coverage is in
+`coverage-20261221-r24.json`; it records 7,128 paths, 81 complete signatures,
+46 default-renderable records, 7,027 unresolved records and zero runtime-verified
+records. Official denominators remain available for two selected scopes only;
+source rights remain unverified.
 
 Run `python scripts/report_command_coverage.py --out <file> --unresolved <file>`.
 Two independent runs produced identical SHA-256 hashes for both outputs.
@@ -48,3 +50,25 @@ records are verified.
 **PARTIAL**. coverage-final.json records 6,259 paths, 11 complete signatures, 10 default-renderable records and 6,234 unresolved records. The MAPDL dictionary scope is explicitly defined. The v7 research index contains 197 packets.
 
 No full official denominator is known for Fluent or other products. Source rights remain unverified. Documented menus are excluded from the unresolved signature ledger.
+
+## 2026-12-21 — W17-C28 coverage output refresh
+
+**PASS for W17-C28; W17 remains PARTIAL.** The current pack set was regenerated
+with `scripts/report_command_coverage.py`. Coverage r24 updates the stale MAPDL
+`reviewed_sha256` from `bc8bf19b...` to the current `e25a2fd2...`. The machine
+counts remain 7,128 records across 13 scopes, 1,124 documented records, 81
+complete signatures, 46 default-renderable records, 4 inline examples, 10
+documented action subsets, 7,027 unresolved records and zero runtime records.
+
+The shared `unresolved.jsonl` was stale at 5,044 lines. It now contains 7,027
+entries and agrees with r24. Both outputs reproduce byte-identically from the
+same current pack data. W06 research-packet index v29 was regenerated to a
+temporary output and remained byte-identical at 226 packets; no W06 index
+revision was needed.
+
+ICEM's selected seven-page heading denominator remains 799, with 0 missing and
+4 outside paths; MAPDL's dictionary denominator remains 1,370, with 0 missing
+and 5 outside paths. The local ICEM registry maps its four outside paths to the
+parametric replay workflow. Direct re-open of that official 25.2 example page
+was blocked by the site sign-in redirect, so the HY4 result remains candidate
+evidence only and no signature or broader denominator claim was promoted.
