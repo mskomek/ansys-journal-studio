@@ -48,6 +48,13 @@ def _validate_shape(pack: dict) -> None:
                 or len(set(shared)) != len(shared) or not set(shared) <= set(stage.get("commands", []))
                 or (shared and stage.get("source_id") not in source_ids)):
             raise ValueError("shared commands require stage membership and source evidence")
+        command_sources = stage.get("command_sources", {})
+        if (not isinstance(command_sources, dict)
+                or any(not isinstance(ident, str) or not isinstance(source, str)
+                       for ident, source in command_sources.items())
+                or not set(command_sources) <= set(stage.get("commands", []))
+                or not set(command_sources.values()) <= source_ids):
+            raise ValueError("command source requires stage membership and source evidence")
         for prerequisite in stage.get("prerequisites", []):
             if (not isinstance(prerequisite, dict)
                     or not isinstance(prerequisite.get("alternatives"), list)

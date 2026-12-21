@@ -63,3 +63,17 @@ def test_shared_command_requires_explicit_sourced_membership():
     commands[0]["mode_scope"] = "all"
     stage["source_id"] = "test"
     assert project_workflows(commands, [pack])[0][0]["stages"][0]["commands"][0] == commands[0]
+
+
+def test_command_source_map_requires_a_member_and_pack_source():
+    _, pack = fixture()
+    stage = pack["stages"][0]
+    stage["command_sources"] = {"b": "test"}
+    assert ordered_stages(pack)[-1]["command_sources"] == {"b": "test"}
+
+    stage["command_sources"] = {"unknown": "test"}
+    with pytest.raises(ValueError, match="command source"):
+        ordered_stages(pack)
+    stage["command_sources"] = {"b": "missing"}
+    with pytest.raises(ValueError, match="command source"):
+        ordered_stages(pack)

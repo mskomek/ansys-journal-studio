@@ -307,6 +307,8 @@
   "workflow.mapdl.enter": "Ön işlemciden çık ve çözüme gir",
   "workflow.mapdl.exit": "Çözüm işlemcisinden çık",
   "workflow.mapdl.history": "Zaman geçmişini incele (alternatif)",
+  "workflow.mapdl.database.title": "MAPDL veritabanı işlemleri",
+  "workflow.mapdl.database": "MAPDL veritabanını kaydet veya sürdür",
   "workflow.cfd-post.file_actions": "CFD-Post dosya giriş işlemleri",
   "workflow.cfd-post.file_input": "Sonuç yükle veya oturumu yürüt",
   "workflow.cfx.pre_journal": "CFX-Pre journal örneği",

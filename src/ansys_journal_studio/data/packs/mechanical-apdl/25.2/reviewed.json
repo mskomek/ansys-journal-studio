@@ -8660,7 +8660,12 @@
           "release": "25.2",
           "level": "documented",
           "locator": "Basic Analysis Guide 1.1",
-          "accessed_utc": "2026-12-19"
+          "accessed_utc": "2026-12-19",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_bas/Hlp_G_BAS1_2.html",
+          "body_bytes": 30683,
+          "body_sha256": "5725ea5f69181c0464fac9e96b03d4daf404195953fab925dbc4c45e0252710e",
+          "login_marker": false
         },
         {
           "source_id": "mapdl-load",
@@ -8668,7 +8673,12 @@
           "release": "25.2",
           "level": "documented",
           "locator": "Basic Analysis Guide 1.2",
-          "accessed_utc": "2026-12-19"
+          "accessed_utc": "2026-12-19",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_bas/a8YRsq29bldm.html",
+          "body_bytes": 21009,
+          "body_sha256": "ff64ab4edd6b176241da8189678b9ab63ffe888fb2ec9b60db8c9ffe6957ab42",
+          "login_marker": false
         },
         {
           "source_id": "mapdl-results",
@@ -8676,7 +8686,12 @@
           "release": "25.2",
           "level": "documented",
           "locator": "Basic Analysis Guide 1.3",
-          "accessed_utc": "2026-12-19"
+          "accessed_utc": "2026-12-19",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_bas/afbRsqe0ldm.html",
+          "body_bytes": 12331,
+          "body_sha256": "15a7388ec1a2a042f4497ddd37cb6c1ce2d0fcec97b5a6b8184f0a8b99da8a95",
+          "login_marker": false
         },
         {
           "source_id": "mapdl-solu-entry",
@@ -8693,6 +8708,188 @@
           "level": "documented",
           "locator": "FINISH processor exit",
           "accessed_utc": "2026-12-19"
+        },
+        {
+          "source_id": "mapdl-25r2-clear",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CLEAR.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "/CLEAR: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CLEAR.html",
+          "body_bytes": 15368,
+          "body_sha256": "38256c46cf0155bad3c1b6112f877978338f718276ed51ffb05621c035fb2e43",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-title",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TITLE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "/TITLE: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TITLE.html",
+          "body_bytes": 12544,
+          "body_sha256": "ee2faec78f375962fce607d671262077aee6e84b559c1efb329164c981b0533d",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-units",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_UNITS.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "/UNITS: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_UNITS.html",
+          "body_bytes": 20142,
+          "body_sha256": "53feb9eeca705e5618bed44acbe5e7abd2578baef8d3cb96e51a9fe99ef53dcc",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-amesh",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_AMESH.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "AMESH: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_AMESH.html",
+          "body_bytes": 15517,
+          "body_sha256": "822b17f7c6c53b1d6e0832f9c89d786bfb91bbd66b70e42123308cea21f288b4",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-vmesh",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VMESH.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "VMESH: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VMESH.html",
+          "body_bytes": 15132,
+          "body_sha256": "f328a20e8bd45edab7ac87b3aed3097eed300ffd38250569b864ef4a511bf700",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-lmesh",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LMESH.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "LMESH: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LMESH.html",
+          "body_bytes": 13257,
+          "body_sha256": "2415b6018f15cf96b8923a2dc00ca6e104517e8897fc237798d6c6093e391954",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-eplot",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_EPLOT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "EPLOT: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_EPLOT.html",
+          "body_bytes": 13737,
+          "body_sha256": "0ce98a239c28f173bdf47c30d2ba6d26b2501e9cd7ec1964684a6cd6d7e61c9b",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-nplot",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NPLOT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "NPLOT: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NPLOT.html",
+          "body_bytes": 13513,
+          "body_sha256": "7d467ecba4cc0ce4bd760599f3bce16255285ce4cdf2abfdf874a402d9b9bc30",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-numcmp",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NUMCMP.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "NUMCMP: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NUMCMP.html",
+          "body_bytes": 16722,
+          "body_sha256": "635994a823bd92ec33ae276c0c1ec759f44c6745111534b3ab480b0878a107c7",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-autots",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_AUTOTS.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "AUTOTS: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_AUTOTS.html",
+          "body_bytes": 15752,
+          "body_sha256": "99679762d7779b54e0f10134ef505c8b2e013bcac32f7ef51f211472e1167b80",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-kbc",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_KBC.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "KBC: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_KBC.html",
+          "body_bytes": 20024,
+          "body_sha256": "400eac090490aeaab7bb008b3ef2fc8c9b4189aee0c26d2054bdb62cee27cb91",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-time",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TIME.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "TIME: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TIME.html",
+          "body_bytes": 14811,
+          "body_sha256": "975831ac8f26efea3df39beae2a470478c7b62865775949c8ada313fc6e54853",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-deltim",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DELTIM.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "DELTIM: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DELTIM.html",
+          "body_bytes": 19243,
+          "body_sha256": "cdaf805473757db2e6562e73db0cd67e6e6d96b543bcfa27de3222b14ee40f71",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-nsubst",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NSUBST.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "NSUBST: command purpose and processor applicability",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NSUBST.html",
+          "body_bytes": 18017,
+          "body_sha256": "9a6139afc0e2ae291aa547d2e6acaf1974b2d7636ffdde1a0a1b5a09118afcbb",
+          "login_marker": false
         }
       ],
       "stages": [
@@ -8703,8 +8900,28 @@
           "source_id": "mapdl-build",
           "optional": false,
           "commands": [
-            "mapdl.b5b3588e8385dbe5"
-          ]
+            "mapdl.b5b3588e8385dbe5",
+            "mapdl.c2183b4fb2baeb1d",
+            "mapdl.6c34ca6b940018e8",
+            "mapdl.bb03d0af078c05d1",
+            "mapdl.b77cd8fb8f452e22",
+            "mapdl.673a3108650df422",
+            "mapdl.4a53392d3c55be06",
+            "mapdl.dde6eb07b0b236e8",
+            "mapdl.0ec944bb9c8a91b6",
+            "mapdl.e3d94a9972f2fec1"
+          ],
+          "command_sources": {
+            "mapdl.c2183b4fb2baeb1d": "mapdl-25r2-clear",
+            "mapdl.6c34ca6b940018e8": "mapdl-25r2-title",
+            "mapdl.bb03d0af078c05d1": "mapdl-25r2-units",
+            "mapdl.b77cd8fb8f452e22": "mapdl-25r2-amesh",
+            "mapdl.673a3108650df422": "mapdl-25r2-vmesh",
+            "mapdl.4a53392d3c55be06": "mapdl-25r2-lmesh",
+            "mapdl.dde6eb07b0b236e8": "mapdl-25r2-eplot",
+            "mapdl.0ec944bb9c8a91b6": "mapdl-25r2-nplot",
+            "mapdl.e3d94a9972f2fec1": "mapdl-25r2-numcmp"
+          }
         },
         {
           "id": "enter",
@@ -8724,8 +8941,20 @@
           "source_id": "mapdl-load",
           "optional": false,
           "commands": [
+            "mapdl.beccbf58d6d71e43",
+            "mapdl.31c60acd2443fef4",
+            "mapdl.5888675d99b95617",
+            "mapdl.1f49837967740693",
+            "mapdl.4db5e4c0080d112e",
             "mapdl.849ccc49965988f1"
-          ]
+          ],
+          "command_sources": {
+            "mapdl.4db5e4c0080d112e": "mapdl-25r2-autots",
+            "mapdl.1f49837967740693": "mapdl-25r2-kbc",
+            "mapdl.5888675d99b95617": "mapdl-25r2-time",
+            "mapdl.31c60acd2443fef4": "mapdl-25r2-deltim",
+            "mapdl.beccbf58d6d71e43": "mapdl-25r2-nsubst"
+          }
         },
         {
           "id": "exit",
@@ -8964,6 +9193,59 @@
           "source_id": "mapdl-25r2-al"
         }
       ]
+    },
+    {
+      "id": "mapdl-25r2-database-operations",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.mapdl.database.title",
+      "label_key": "workflow.mapdl.database.title",
+      "sources": [
+        {
+          "source_id": "mapdl-25r2-save",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SAVE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SAVE command database save mode",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SAVE.html",
+          "body_bytes": 17394,
+          "body_sha256": "3541f86e74d7b1a9307842045aaaad89a910551e446443b5c3dd6353bf4834bc",
+          "login_marker": false
+        },
+        {
+          "source_id": "mapdl-25r2-resume",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_RESUME.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "RESUME command database restore options",
+          "accessed_utc": "2026-12-21",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_RESUME.html",
+          "body_bytes": 17731,
+          "body_sha256": "fd1109c9c6f9dcdf446da7042ef7d9ff41c4b3ac66823e93d13290a186c4096c",
+          "login_marker": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "database",
+          "label": "workflow.mapdl.database",
+          "label_key": "workflow.mapdl.database",
+          "source_id": "mapdl-25r2-save",
+          "commands": [
+            "mapdl.c210bfdf28cec3d9",
+            "mapdl.0747c96a23dbfa58"
+          ],
+          "command_sources": {
+            "mapdl.c210bfdf28cec3d9": "mapdl-25r2-save",
+            "mapdl.0747c96a23dbfa58": "mapdl-25r2-resume"
+          }
+        }
+      ],
+      "edges": []
     }
   ]
 }
