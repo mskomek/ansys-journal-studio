@@ -82,3 +82,8 @@ hiçbirinde parametre veya prompt uydurulmadı.
 workflow eşlemesi shared komutları kabul eder. Native Windows W07 hedefli
 suite: **PASS, 26 passed** (10 test modülü, xdist bulunmadığı için seri;
 `test_gui_smoke.py` içindeki 4 test dahil).
+
+After the 66 official-only Solution paths brought the shipped pack to 4,948
+records, the offline migration schema guard was updated from the 4,882-record
+pre-change baseline. The combined W06/W07/W17/Fluent regression passed **32
+tests** with the refreshed shipped-pack count.
