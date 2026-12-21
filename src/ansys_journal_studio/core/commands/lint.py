@@ -5,6 +5,7 @@ from functools import lru_cache
 
 from ansys_journal_studio.core.ansys_lint.api import lint_text
 from ansys_journal_studio.core.ansys_lint.model import Confidence, Diagnostic, Severity
+from .mapdl_lint import check_mapdl_lines
 from .packs import load_pack
 from .prompts import has_evidence
 from .values import validate_value
@@ -125,6 +126,10 @@ def lint_with_registry(text, *, options, records, mode, file_name=""):
         result.diagnostics.extend(check_command_lines(
             text, records, version=options.target_version, mode=mode, file_path=file_name
         ))
+    elif result.detection.dialect == "mapdl":
+        result.diagnostics.extend(check_mapdl_lines(
+            text, records, version=options.target_version, file_path=file_name
+        ))
     return result
 
 
@@ -136,9 +141,21 @@ def _fluent_records(version):
         return []
 
 
+@lru_cache(maxsize=4)
+def _mapdl_records(version):
+    try:
+        return load_pack("mechanical-apdl", version)["commands"]
+    except FileNotFoundError:
+        return []
+
+
 def apply_shipped_checks(result, text, *, version, mode="all"):
     if result.detection.dialect == "fluent":
         result.diagnostics.extend(check_command_lines(
             text, _fluent_records(version), version=version, mode=mode, file_path=result.file_path
+        ))
+    elif result.detection.dialect == "mapdl":
+        result.diagnostics.extend(check_mapdl_lines(
+            text, _mapdl_records(version), version=version, file_path=result.file_path
         ))
     return result
