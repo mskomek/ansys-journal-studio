@@ -1,0 +1,1918 @@
+{
+  "schema_version": 1,
+  "status": "PARTIAL",
+  "as_of": "2026-12-21",
+  "scope": "Official Fluent TUI selected five chapter pages per release, selected migration events in file/, mesh/ and solve/ roots, release-note page availability, and PyFluent API version identifiers. Path headings and migration labels do not establish native TUI prompt signatures or a full product denominator.",
+  "comparison_summary": {
+    "24.2": {
+      "selected_path_label_count": 1340,
+      "chapter_counts": {
+        "meshing-file": 74,
+        "meshing-mesh": 443,
+        "solution-file": 204,
+        "solution-mesh": 119,
+        "solution-solve": 500
+      },
+      "migration_event_counts": {
+        "new": 10,
+        "deleted": 2,
+        "changed": 7
+      }
+    },
+    "25.1": {
+      "selected_path_label_count": 1277,
+      "chapter_counts": {
+        "meshing-file": 74,
+        "meshing-mesh": 365,
+        "solution-file": 204,
+        "solution-mesh": 119,
+        "solution-solve": 515
+      },
+      "migration_event_counts": {
+        "new": 12,
+        "deleted": 1,
+        "changed": 4
+      },
+      "adjacent_delta": {
+        "added_path_labels": 17,
+        "removed_path_labels": 80,
+        "description_changed_paths": 15
+      }
+    },
+    "25.2": {
+      "selected_path_label_count": 1319,
+      "chapter_counts": {
+        "meshing-file": 74,
+        "meshing-mesh": 372,
+        "solution-file": 214,
+        "solution-mesh": 137,
+        "solution-solve": 522
+      },
+      "migration_event_counts": {
+        "new": 19,
+        "deleted": 10,
+        "changed": 5
+      },
+      "adjacent_delta": {
+        "added_path_labels": 49,
+        "removed_path_labels": 7,
+        "description_changed_paths": 31
+      }
+    },
+    "26.1": {
+      "selected_path_label_count": 1344,
+      "chapter_counts": {
+        "meshing-file": 74,
+        "meshing-mesh": 376,
+        "solution-file": 215,
+        "solution-mesh": 137,
+        "solution-solve": 542
+      },
+      "migration_event_counts": {
+        "new": 22,
+        "deleted": 1,
+        "changed": 1
+      },
+      "adjacent_delta": {
+        "added_path_labels": 27,
+        "removed_path_labels": 2,
+        "description_changed_paths": 7
+      }
+    }
+  },
+  "versions": {
+    "24.2": {
+      "release_id": "24.2",
+      "member": "FluentVersion.v242",
+      "value": "24.2.0",
+      "selected_chapters": {
+        "meshing-file": {
+          "label": "Meshing file/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/tgd_tcl_tui_file.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/tgd_tcl_tui_file.html",
+          "title": "Chapter 6: file/",
+          "body_bytes": 48245,
+          "body_sha256": "b2ddc004b0bfaa992c7c6ecda4511c8f47ca919e5bcb5af90f3aebc68d9dfe7c",
+          "path_label_count": 74,
+          "normalized_path_sha256": "8d857359a59bb8dc9562ca9c0033b5e46dbfa615038db34d403ff535e43b46c2",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        },
+        "meshing-mesh": {
+          "label": "Meshing mesh/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/tgd_tcl_tui_mesh.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/tgd_tcl_tui_mesh.html",
+          "title": "Chapter 8: mesh/",
+          "body_bytes": 147690,
+          "body_sha256": "cef893262acbc4c20923752095f15a112c1f436e962a9973fd243a6655f6aa3e",
+          "path_label_count": 443,
+          "normalized_path_sha256": "492a429f7a2e7c49596b8dcd66a27e64a563a5fa65ad24a1b3d57a4b5ff95a56",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        },
+        "solution-file": {
+          "label": "Solution file/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-50005.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-50005.html",
+          "title": "Chapter 5: file/",
+          "body_bytes": 54320,
+          "body_sha256": "abcf34217c51ae742b5a91247944ecbac04de3b640f778b6295d51eb36bd7ba9",
+          "path_label_count": 204,
+          "normalized_path_sha256": "b93503e615e93552c0bb9a6dbdd7ca271531f078d94026a1ce99feb89138da80",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        },
+        "solution-mesh": {
+          "label": "Solution mesh/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-60006.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-60006.html",
+          "title": "Chapter 6: mesh/",
+          "body_bytes": 58044,
+          "body_sha256": "962c4dd4d541087026ad015c41f0c15d83e53eb6afa08264d88ba64b02b5e948",
+          "path_label_count": 119,
+          "normalized_path_sha256": "e3c8e2aa6887ce66224aeb017ea9fb1f624f0f6a0b1c1edfc9048b897b7cb211",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        },
+        "solution-solve": {
+          "label": "Solution solve/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-1000010.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-1000010.html",
+          "title": "Chapter 13: solve/",
+          "body_bytes": 197907,
+          "body_sha256": "b0f96202fd8272c0741b369eb6110edf8fe621ba5c6285232632e320dffd350b",
+          "path_label_count": 500,
+          "normalized_path_sha256": "cf56abc182e7e2bb944760062e98e5579fd137696e0608045df75b46c135cbff",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        }
+      },
+      "migration": {
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/flu_mig_chp_tui.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/flu_mig_chp_tui.html",
+        "title": "Chapter 5: Text Command Changes in Ansys Fluent 2024 R2",
+        "body_sha256": "fa93efc8a022f1fdb1180ea2e1fce0adba7efdeb1fd8102d6672211c93906fe6",
+        "selected_root_scope": [
+          "file/",
+          "mesh/",
+          "solve/"
+        ],
+        "event_counts": {
+          "new": 10,
+          "deleted": 2,
+          "changed": 7
+        },
+        "events": [
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/mesh-coarsening-exponent",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/surface-coarsening-layers",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/surface-transition-layers",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/volume-transition-exponent",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/export/settings/cgns-familyname",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/export/settings/cgns-separate-cellzones",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/write-selected-defined-profiles",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/adapt/cell-registers/add",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/adapt/cell-registers/edit",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/adapt/predefined-criteria/aerodynamics/error-based/combined-hessian-indicator",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/adapt/predefined-criteria/aerodynamics/error-based/mach-hessian-indicator",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/geometry/add",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/geometry/edit",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/delete-cell-by-mark",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/cell-registers/add",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/cell-registers/edit",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/energy/phasic-wall-heat-flux-form?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/nb-gradient-improved-symmetry-periodic?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/transient-controls/solid-time-step-size",
+            "change": "changed"
+          }
+        ]
+      },
+      "release_notes": {
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/fluent_releasenotes.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/fluent_releasenotes.html",
+        "title": "Chapter 2: Fluent",
+        "body_sha256": "5e0016122a846aae9e116cd625ac404755f955b95f9bee2587986129ca0a4647"
+      }
+    },
+    "25.1": {
+      "release_id": "25.1",
+      "member": "FluentVersion.v251",
+      "value": "25.1.0",
+      "selected_chapters": {
+        "meshing-file": {
+          "label": "Meshing file/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/tgd_tcl_tui_file.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/tgd_tcl_tui_file.html",
+          "title": "Chapter 6: file/",
+          "body_bytes": 47383,
+          "body_sha256": "3a07fe362539bdb833e2d1b790b75b579d96a0dd7daf5bb65d257611d14de46c",
+          "path_label_count": 74,
+          "normalized_path_sha256": "76b6b79be2c65a0fc43011ab3e9609ce284a796a65e7f083a5a21f50ab591f9d",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": [
+            "file/write-options"
+          ]
+        },
+        "meshing-mesh": {
+          "label": "Meshing mesh/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/tgd_tcl_tui_mesh.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/tgd_tcl_tui_mesh.html",
+          "title": "Chapter 8: mesh/",
+          "body_bytes": 126486,
+          "body_sha256": "c5d5727bfddd1185f007ecb98b8f86f4d3132f91c9cc9bd550ba53cc21e3b565",
+          "path_label_count": 365,
+          "normalized_path_sha256": "9136eec538e762ef0afd2a466b95eaf142adcf7a1320e68d90b725ef68ad8778",
+          "added_vs_previous_release": [
+            "mesh/rapid-octree/mesh-sizing/smooth-mesh-coarsening?"
+          ],
+          "removed_vs_previous_release": [
+            "mesh/cutcell/",
+            "mesh/cutcell/create",
+            "mesh/cutcell/create-prism",
+            "mesh/cutcell/modify/",
+            "mesh/cutcell/modify/auto-node-move",
+            "mesh/cutcell/modify/cavity-remeshing",
+            "mesh/cutcell/modify/post-morph-improve",
+            "mesh/cutcell/modify/rezone-multi-connected-faces",
+            "mesh/cutcell/modify/split-boundary",
+            "mesh/cutcell/objects/",
+            "mesh/cutcell/objects/change-object-type",
+            "mesh/cutcell/objects/check-mesh",
+            "mesh/cutcell/objects/create",
+            "mesh/cutcell/objects/create-and-activate-domain",
+            "mesh/cutcell/objects/create-groups",
+            "mesh/cutcell/objects/create-intersection-loops",
+            "mesh/cutcell/objects/create-multiple",
+            "mesh/cutcell/objects/create-new-mesh-object/",
+            "mesh/cutcell/objects/create-new-mesh-object/remesh",
+            "mesh/cutcell/objects/create-new-mesh-object/wrap",
+            "mesh/cutcell/objects/delete",
+            "mesh/cutcell/objects/delete-all",
+            "mesh/cutcell/objects/delete-all-geom",
+            "mesh/cutcell/objects/delete-unreferenced-faces-and-edges",
+            "mesh/cutcell/objects/extract-edges",
+            "mesh/cutcell/objects/improve-feature-capture",
+            "mesh/cutcell/objects/improve-object-quality",
+            "mesh/cutcell/objects/join-intersect/",
+            "mesh/cutcell/objects/list",
+            "mesh/cutcell/objects/merge",
+            "mesh/cutcell/objects/merge-edges",
+            "mesh/cutcell/objects/merge-nodes",
+            "mesh/cutcell/objects/merge-voids",
+            "mesh/cutcell/objects/merge-walls",
+            "mesh/cutcell/objects/remove-gaps/",
+            "mesh/cutcell/objects/rotate",
+            "mesh/cutcell/objects/scale",
+            "mesh/cutcell/objects/separate-faces-by-angle",
+            "mesh/cutcell/objects/separate-faces-by-seed",
+            "mesh/cutcell/objects/set/",
+            "mesh/cutcell/objects/set/set-edge-feature-angle",
+            "mesh/cutcell/objects/set/show-edge-zones?",
+            "mesh/cutcell/objects/set/show-face-zones?",
+            "mesh/cutcell/objects/translate",
+            "mesh/cutcell/objects/update",
+            "mesh/cutcell/objects/wrap/",
+            "mesh/cutcell/set/",
+            "mesh/cutcell/set/auto-delete-dead-zones?",
+            "mesh/cutcell/set/auto-delete-solid-zones?",
+            "mesh/cutcell/set/create-material-point",
+            "mesh/cutcell/set/delete-all-material-points",
+            "mesh/cutcell/set/delete-material-point",
+            "mesh/cutcell/set/list-material-points",
+            "mesh/cutcell/set/max-initial-cells",
+            "mesh/cutcell/set/set-cutcell-quality-method",
+            "mesh/cutcell/set/set-post-morph-parameters",
+            "mesh/cutcell/set/set-post-snap-parameters",
+            "mesh/cutcell/set/set-thin-cut-edge-zones",
+            "mesh/cutcell/set/set-thin-cut-face-zones",
+            "mesh/cutcell/size-functions/",
+            "mesh/cutcell/size-functions/compute",
+            "mesh/cutcell/size-functions/contours/",
+            "mesh/cutcell/size-functions/contours/draw",
+            "mesh/cutcell/size-functions/contours/set/refine-facets?",
+            "mesh/cutcell/size-functions/create",
+            "mesh/cutcell/size-functions/create-defaults",
+            "mesh/cutcell/size-functions/delete",
+            "mesh/cutcell/size-functions/delete-all",
+            "mesh/cutcell/size-functions/list",
+            "mesh/cutcell/size-functions/list-periodicity-filter",
+            "mesh/cutcell/size-functions/reset-global-controls",
+            "mesh/cutcell/size-functions/set-global-controls",
+            "mesh/cutcell/size-functions/set-periodicity-filter",
+            "mesh/cutcell/size-functions/set-prox-gap-tolerance",
+            "mesh/cutcell/size-functions/set-scaling-filter",
+            "mesh/cutcell/size-functions/triangulate-quad-faces?",
+            "mesh/cutcell/size-functions/un-set-periodicity-filter",
+            "mesh/cutcell/size-functions/use-cad-imported-curvature?",
+            "mesh/rapid-octree/mesh-sizing/feature-angle-refinement"
+          ],
+          "description_changed_paths_vs_previous_release": [
+            "mesh/check-mesh",
+            "mesh/rapid-octree/mesh-sizing/",
+            "mesh/rapid-octree/mesh-sizing/add-surface-sizing"
+          ]
+        },
+        "solution-file": {
+          "label": "Solution file/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-50005.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-50005.html",
+          "title": "Chapter 5: file/",
+          "body_bytes": 54326,
+          "body_sha256": "69d54100d53406386b4e002860b4b6864592f414f9a9a73d31e519158d3ef1f6",
+          "path_label_count": 204,
+          "normalized_path_sha256": "507df4cf688cca147fad7f45f61e41745012ecb5537d3e29c67aead60dc23619",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": [
+            "file/convert-hanging-nodes-during-read?"
+          ]
+        },
+        "solution-mesh": {
+          "label": "Solution mesh/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-60006.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-60006.html",
+          "title": "Chapter 6: mesh/",
+          "body_bytes": 58057,
+          "body_sha256": "6880fad9f837057fff526710b99422a94e402414af84befa67181b2d42ce5f56",
+          "path_label_count": 119,
+          "normalized_path_sha256": "54fca0e2639f97b6184f4407b133452c2ea91460f8382dc56d3d6ba29399adaa",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": [
+            "mesh/adapt/predefined-criteria/overset",
+            "mesh/adapt/set/minimum-cell-quality",
+            "mesh/polyhedra/convert-domain",
+            "mesh/polyhedra/convert-hanging-nodes",
+            "mesh/polyhedra/convert-skewed-cells"
+          ]
+        },
+        "solution-solve": {
+          "label": "Solution solve/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-1000010.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-1000010.html",
+          "title": "Chapter 12: solve/",
+          "body_bytes": 203860,
+          "body_sha256": "884c691788535b058c03502e165b1e86874b9ccbe934c65e464aeaed822e4932",
+          "path_label_count": 515,
+          "normalized_path_sha256": "dac5aefd4be9eb3bf6a992e26acf15004c69732b822820c3e08e094c4831b70f",
+          "added_vs_previous_release": [
+            "solve/set/advanced/continuity-transient-term-linearization/",
+            "solve/set/advanced/continuity-transient-term-linearization/linearize?",
+            "solve/set/advanced/continuity-transient-term-linearization/threshold",
+            "solve/set/advanced/enthalpy-reference-temperature",
+            "solve/set/axisymmetric/",
+            "solve/set/axisymmetric/axis-stabilization?",
+            "solve/set/multiphase-numerics/interphase-interactions/",
+            "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/",
+            "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/limiting-function",
+            "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/limiting-function/vof-lower-limit",
+            "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/limiting-function/vof-upper-limit",
+            "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/transition-function",
+            "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/transition-function/vof-lower-limit",
+            "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/transition-function/vof-upper-limit",
+            "solve/set/previous-defaults/undo-2024r2-default-changes?",
+            "solve/set/previous-defaults/undo-2025r1-default-changes?"
+          ],
+          "removed_vs_previous_release": [
+            "solve/set/amg-options/amg-gpgpu-options/"
+          ],
+          "description_changed_paths_vs_previous_release": [
+            "solve/animate/keyframe-animation/read-animation",
+            "solve/set/amg-options/",
+            "solve/set/multiphase-numerics/boiling-parameters/thin-film",
+            "solve/set/multiphase-numerics/heat-mass-transfer/cavitation/schnerr-cond-coeff",
+            "solve/set/multiphase-numerics/heat-mass-transfer/cavitation/schnerr-evap-coeff"
+          ]
+        }
+      },
+      "migration": {
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/flu_mig_chp_tui.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/flu_mig_chp_tui.html",
+        "title": "Chapter 5: Text Command Changes in Ansys Fluent 2025 R1",
+        "body_sha256": "cbc4eacff3ac09164704565c1cbad86910d6734d89954249e9f1f9f04f791866",
+        "selected_root_scope": [
+          "file/",
+          "mesh/",
+          "solve/"
+        ],
+        "event_counts": {
+          "new": 12,
+          "deleted": 1,
+          "changed": 4
+        },
+        "events": [
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/feature-angle-refinement",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/smooth-mesh-coarsening?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/convert-hanging-nodes-during-read?",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/adapt/predefined-criteria/overset",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/adapt/set/method",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/copy-cell-zones-by-delta",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/copy-cell-zones-by-offsets",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/delete-cell-by-mark",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/advanced/enthalpy-reference-temperature",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/axisymmetric/axis-stabilization?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/limiting-function",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/limiting-function/vof-lower-limit",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/limiting-function/vof-upper-limit",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/transition-function",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/transition-function/vof-lower-limit",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/transition-function/vof-upper-limit",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/previous-defaults/undo-2025r1-default-changes?",
+            "change": "new"
+          }
+        ]
+      },
+      "release_notes": {
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/fluent_releasenotes.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/fluent_releasenotes.html",
+        "title": "Chapter 2: Fluent",
+        "body_sha256": "3965c561a9d2b4daf2047b35e2f67bb140f13eed676a67da8c6a1ce83805e3b9"
+      }
+    },
+    "25.2": {
+      "release_id": "25.2",
+      "member": "FluentVersion.v252",
+      "value": "25.2.0",
+      "selected_chapters": {
+        "meshing-file": {
+          "label": "Meshing file/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_file.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_file.html",
+          "title": "Chapter 6: file/",
+          "body_bytes": 47373,
+          "body_sha256": "8a7d4e10133b584b6020e7b3c89854cf507c2b0431bb582af0510d9a8b1c52e0",
+          "path_label_count": 74,
+          "normalized_path_sha256": "76b6b79be2c65a0fc43011ab3e9609ce284a796a65e7f083a5a21f50ab591f9d",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        },
+        "meshing-mesh": {
+          "label": "Meshing mesh/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+          "title": "Chapter 8: mesh/",
+          "body_bytes": 130381,
+          "body_sha256": "90d3dff8f9c0f09172d418979d7f5ce8cf854c8a38f2d8623fd206ec42aef0a8",
+          "path_label_count": 372,
+          "normalized_path_sha256": "a84967f34260fede23daccb08577e3e30b8bbc9f330ba64158ddac35a1ecb9ff",
+          "added_vs_previous_release": [
+            "mesh/prime-meshing?",
+            "mesh/rapid-octree/boundary-mesh-optimization",
+            "mesh/rapid-octree/geometry/",
+            "mesh/rapid-octree/geometry/bounding-box",
+            "mesh/rapid-octree/geometry/distribute-geometry?",
+            "mesh/rapid-octree/geometry/input-object",
+            "mesh/rapid-octree/geometry/reference-size",
+            "mesh/rapid-octree/geometry/reset-bounding-box",
+            "mesh/rapid-octree/geometry/volume-specification",
+            "mesh/scoped-thin-volume/",
+            "mesh/scoped-thin-volume/create",
+            "mesh/scoped-thin-volume/delete",
+            "mesh/scoped-thin-volume/global-params"
+          ],
+          "removed_vs_previous_release": [
+            "mesh/rapid-octree/boundary-mesh-optimization?",
+            "mesh/rapid-octree/bounding-box",
+            "mesh/rapid-octree/distribute-geometry?",
+            "mesh/rapid-octree/flow-volume",
+            "mesh/rapid-octree/geometry",
+            "mesh/rapid-octree/reset-bounding-box"
+          ],
+          "description_changed_paths_vs_previous_release": [
+            "mesh/rapid-octree/mesh-sizing/",
+            "mesh/rapid-octree/mesh-sizing/add-surface-sizing",
+            "mesh/scoped-prisms/list"
+          ]
+        },
+        "solution-file": {
+          "label": "Solution file/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
+          "title": "Chapter 5: file/",
+          "body_bytes": 59100,
+          "body_sha256": "8cab2e0c323808a68acf6cd72f6d6b545df9e95e5197d54dc4070b4da4062065",
+          "path_label_count": 214,
+          "normalized_path_sha256": "c889357c520bcc0bf3e0be8ba42d42b7226816fb403f2c10b3699c8d05157de4",
+          "added_vs_previous_release": [
+            "file/export/ensight-dvs",
+            "file/export/ensight-dvs-combined",
+            "file/export/outline-view-settings",
+            "file/read-case-lightweight",
+            "file/transient-export/",
+            "file/transient-export/common-fluids-format-post",
+            "file/transient-export/ensight-dvs",
+            "file/transient-export/ensight-dvs-combined",
+            "file/transient-export/ensight-dvs-surfaces",
+            "file/transient-export/ensight-dvs-volume",
+            "file/transient-export/tecplot"
+          ],
+          "removed_vs_previous_release": [
+            "file/read-case-settings"
+          ],
+          "description_changed_paths_vs_previous_release": [
+            "file/transient-export/abaqus",
+            "file/transient-export/ascii",
+            "file/transient-export/cdat-for-cfd-post-&-ensight",
+            "file/transient-export/cgns",
+            "file/transient-export/delete",
+            "file/transient-export/dx",
+            "file/transient-export/edit",
+            "file/transient-export/ensight-gold-parallel-surfaces",
+            "file/transient-export/ensight-gold-parallel-volume",
+            "file/transient-export/ensight-gold-transient",
+            "file/transient-export/fast",
+            "file/transient-export/fast-solution",
+            "file/transient-export/fieldview-unstruct",
+            "file/transient-export/fieldview-unstruct-data",
+            "file/transient-export/fieldview-unstruct-mesh",
+            "file/transient-export/fieldview-unstruct-surfaces",
+            "file/transient-export/mechanical-apdl-input",
+            "file/transient-export/nastran",
+            "file/transient-export/taitherm"
+          ]
+        },
+        "solution-mesh": {
+          "label": "Solution mesh/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+          "title": "Chapter 6: mesh/",
+          "body_bytes": 76399,
+          "body_sha256": "9fe508186d45d5912ba2efe05ed24e3b77129e345d2c9cb89f7ea4fdae5cb9db",
+          "path_label_count": 137,
+          "normalized_path_sha256": "a5d4f0549053024d1a4c4610033cf3333556dc8cd26c2f9624a6b92219ec76a7",
+          "added_vs_previous_release": [
+            "boundary",
+            "color",
+            "cylinder",
+            "display-options",
+            "draw-mesh?",
+            "field-value",
+            "filled?",
+            "hexahedron",
+            "limiters",
+            "marker-size",
+            "marker-symbol",
+            "marker?",
+            "name",
+            "residual",
+            "sphere",
+            "type",
+            "volume",
+            "wireframe?"
+          ],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": [
+            "mesh/adapt/cell-registers/edit",
+            "mesh/check-verbosity"
+          ]
+        },
+        "solution-solve": {
+          "label": "Solution solve/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html",
+          "title": "Chapter 12: solve/",
+          "body_bytes": 208735,
+          "body_sha256": "32c1534819f530a030dff356238b6f1fd864fd070d6a668fd9e3a6f55f578b31",
+          "path_label_count": 522,
+          "normalized_path_sha256": "cef8b26b6439eac8d2502af44aef51b91ac9ba74d214db23b8f212cb78c2d8e1",
+          "added_vs_previous_release": [
+            "solve/initialize/enable-profile-memory-flushing",
+            "solve/set/advanced/low-diffusion-central/",
+            "solve/set/advanced/low-diffusion-central/diffusion-coefficient",
+            "solve/set/advanced/low-diffusion-central/shield-bl-distance",
+            "solve/set/advanced/specified-zero-shear-alternative-treatment?",
+            "solve/set/advanced/transient-frame-motion-numerics",
+            "solve/set/set-optimized-les-numerics"
+          ],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": [
+            "solve/set/courant-number",
+            "solve/set/multiphase-numerics/advanced-stability-controls/anti-diffusion/set-dynamic-strength-exponent",
+            "solve/set/multiphase-numerics/advanced-stability-controls/anti-diffusion/set-maximum-dynamic-strength",
+            "solve/set/multiphase-numerics/boiling-parameters/thin-film",
+            "solve/set/multiphase-numerics/heat-mass-transfer/boiling/show-expert-options?",
+            "solve/set/multiphase-numerics/heat-mass-transfer/cavitation/schnerr-cond-coeff",
+            "solve/set/multiphase-numerics/heat-mass-transfer/cavitation/schnerr-evap-coeff"
+          ]
+        }
+      },
+      "migration": {
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/flu_mig_chp_tui.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/flu_mig_chp_tui.html",
+        "title": "Chapter 5: Text Command Changes in Ansys Fluent 2025 R2",
+        "body_sha256": "2011649d7dbb0199f5438e251adcd42ee67854a913c1221d2e08b4f1fc113b64",
+        "selected_root_scope": [
+          "file/",
+          "mesh/",
+          "solve/"
+        ],
+        "event_counts": {
+          "new": 19,
+          "deleted": 10,
+          "changed": 5
+        },
+        "events": [
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/boundary-mesh-optimization",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/boundary-mesh-optimization?",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/bounding-box",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/distribute-geometry?",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/flow-volume",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/geometry",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/geometry/bounding-box",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/geometry/distribute-geometry?",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/geometry/input-object",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/geometry/reference-size",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/geometry/reset-bounding-box",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/geometry/volume-specification",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/input-object",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/add-surface-sizing",
+            "change": "changed"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/change-surface-sizing",
+            "change": "changed"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/refinement-regions/add",
+            "change": "changed"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/refinement-regions/edit",
+            "change": "changed"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/reset-bounding-box",
+            "change": "deleted"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/volume-specification",
+            "change": "deleted"
+          },
+          {
+            "mode": "solution",
+            "path": "file/export/ensight-dvs",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/export/ensight-dvs-combined",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/export/outline-view-settings",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/read-case-lightweight",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/read-case-settings",
+            "change": "deleted"
+          },
+          {
+            "mode": "solution",
+            "path": "file/transient-export/ensight-dvs",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "file/transient-export/ensight-dvs-combined",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/disconnect-cell-zones",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/fuse-face-zones",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/slit-interior-between-diff-materials",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/slit-interior-between-diff-solids",
+            "change": "deleted"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/advanced/low-diffusion-central/diffusion-coefficient",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/advanced/low-diffusion-central/shield-bl-distance",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/advanced/specified-zero-shear-alternative-treatment?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/advanced/transient-frame-motion-numerics",
+            "change": "new"
+          }
+        ]
+      },
+      "release_notes": {
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/fluent_releasenotes.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/fluent_releasenotes.html",
+        "title": "Chapter 2: Fluent",
+        "body_sha256": "4ae67e6520756db6c75810bda42fa1b8a4c199ca6b2b6a9e8396fe4f2aa0526c"
+      }
+    },
+    "26.1": {
+      "release_id": "26.1",
+      "member": "FluentVersion.v261",
+      "value": "26.1.0",
+      "selected_chapters": {
+        "meshing-file": {
+          "label": "Meshing file/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/tgd_tcl_tui_file.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/tgd_tcl_tui_file.html",
+          "title": "Chapter 6: file/",
+          "body_bytes": 47208,
+          "body_sha256": "fbeadb9adb2488632292d546d1c0c88aea960fcbff61bc2f6f19ad4ec4dd38c1",
+          "path_label_count": 74,
+          "normalized_path_sha256": "76b6b79be2c65a0fc43011ab3e9609ce284a796a65e7f083a5a21f50ab591f9d",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        },
+        "meshing-mesh": {
+          "label": "Meshing mesh/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/tgd_tcl_tui_mesh.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/tgd_tcl_tui_mesh.html",
+          "title": "Chapter 8: mesh/",
+          "body_bytes": 133377,
+          "body_sha256": "ebd36517ed3768257c6b58b9ce2f442f01707fc28aa3fd5b0cd76a98aa34ed54",
+          "path_label_count": 376,
+          "normalized_path_sha256": "e29bbc5416d04918f584c2d020c41f8597aa96a62d39edb3cbb5e88b3c97a896",
+          "added_vs_previous_release": [
+            "mesh/rapid-octree/mesh-sizing/curvature-refinement-options/",
+            "mesh/rapid-octree/mesh-sizing/curvature-refinement-options/criterion",
+            "mesh/rapid-octree/mesh-sizing/curvature-refinement-options/maximum-angle-threshold",
+            "mesh/rapid-octree/mesh-sizing/curvature-refinement-options/minimum-angle-threshold",
+            "mesh/rapid-octree/mesh-sizing/default-boundary-cell-size"
+          ],
+          "removed_vs_previous_release": [
+            "mesh/rapid-octree/mesh-sizing/boundary-cell-size"
+          ],
+          "description_changed_paths_vs_previous_release": [
+            "mesh/rapid-octree/geometry/reference-size"
+          ]
+        },
+        "solution-file": {
+          "label": "Solution file/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-50005.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-50005.html",
+          "title": "Chapter 5: file/",
+          "body_bytes": 59080,
+          "body_sha256": "3654b7d3ccfc681b91631b32afabdc684b821aebc3f356cae9d77781bb42c203",
+          "path_label_count": 215,
+          "normalized_path_sha256": "f6d1ae5dd93f9337542f6ac6d2365d6a1c7795194329afbcba2790d33370ebd5",
+          "added_vs_previous_release": [
+            "file/import/turbogrid/"
+          ],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        },
+        "solution-mesh": {
+          "label": "Solution mesh/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-60006.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-60006.html",
+          "title": "Chapter 6: mesh/",
+          "body_bytes": 76234,
+          "body_sha256": "9240671cde84522b677343bb960fea261cf2a720759708ada2e81c274d176585",
+          "path_label_count": 137,
+          "normalized_path_sha256": "a5d4f0549053024d1a4c4610033cf3333556dc8cd26c2f9624a6b92219ec76a7",
+          "added_vs_previous_release": [],
+          "removed_vs_previous_release": [],
+          "description_changed_paths_vs_previous_release": []
+        },
+        "solution-solve": {
+          "label": "Solution solve/",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-1000010.html",
+          "http_status": 200,
+          "redirected": false,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-1000010.html",
+          "title": "Chapter 12: solve/",
+          "body_bytes": 219451,
+          "body_sha256": "2fa8dff6bdd76e971b0ce472032fb0d13aa77e066a07e98464a57740254481fd",
+          "path_label_count": 542,
+          "normalized_path_sha256": "513fabbcdf0b08ab379a92c294d00f80fac8b897168460c92309d31b14b938ce",
+          "added_vs_previous_release": [
+            "solve/animate/playback/view-mode",
+            "solve/set/advanced/boundary-presto-treatment?",
+            "solve/set/gradient-options/",
+            "solve/set/gradient-options/green-gauss-node-based/",
+            "solve/set/gradient-options/green-gauss-node-based/weight-treatment-at-sliding-boundary?",
+            "solve/set/gradient-options/least-squares/",
+            "solve/set/gradient-options/least-squares/weighting-factor",
+            "solve/set/gradient-options/pressure-reconstruction-type?",
+            "solve/set/multiphase-numerics/boiling-parameters/bubble-diameter-model-options",
+            "solve/set/multiphase-numerics/boiling-parameters/droplet-diameter-model-options",
+            "solve/set/multiphase-numerics/boiling-parameters/droplet-diameter?",
+            "solve/set/multiphase-numerics/boiling-parameters/liquid-droplet-diameter",
+            "solve/set/multiphase-numerics/boiling-parameters/max-droplet-diameter",
+            "solve/set/multiphase-numerics/boiling-parameters/min-droplet-diameter",
+            "solve/set/multiphase-numerics/boiling-parameters/vof-lower-limit",
+            "solve/set/multiphase-numerics/boiling-parameters/vof-upper-limit",
+            "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/disable-turbulent-dispersion-next-to-flow-boundaries?",
+            "solve/set/multiphase-numerics/species/",
+            "solve/set/multiphase-numerics/species/vanishing-phase-scalar-alternate-treatment?",
+            "solve/set/previous-defaults/undo-2025r2-default-changes?",
+            "solve/set/previous-defaults/undo-2026r1-default-changes?"
+          ],
+          "removed_vs_previous_release": [
+            "solve/animate/playback/stored-view?"
+          ],
+          "description_changed_paths_vs_previous_release": [
+            "solve/set/advanced/specified-zero-shear-alternative-treatment?",
+            "solve/set/gradient-scheme",
+            "solve/set/multiphase-numerics/boiling-parameters/",
+            "solve/set/multiphase-numerics/heat-mass-transfer/cavitation/schnerr-cond-coeff",
+            "solve/set/multiphase-numerics/heat-mass-transfer/cavitation/schnerr-evap-coeff",
+            "solve/set/nb-gradient-improved-symmetry-periodic?"
+          ]
+        }
+      },
+      "migration": {
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/flu_mig_chp_tui.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/flu_mig_chp_tui.html",
+        "title": "Chapter 5: Text Command Changes in Ansys Fluent 2026 R1",
+        "body_sha256": "411e28d37e11d7978ece3edadf2c72c0ed1ac10037ef9bbc0c49c7612f8d9b22",
+        "selected_root_scope": [
+          "file/",
+          "mesh/",
+          "solve/"
+        ],
+        "event_counts": {
+          "new": 22,
+          "deleted": 1,
+          "changed": 1
+        },
+        "events": [
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/curvature-refinement-options/criterion",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/curvature-refinement-options/maximum-angle-threshold",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/curvature-refinement-options/minimum-angle-threshold",
+            "change": "new"
+          },
+          {
+            "mode": "meshing",
+            "path": "mesh/rapid-octree/mesh-sizing/list-surface-sizings",
+            "change": "changed"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/extract-cells-by-mark",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/fuse-cell-zones",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "mesh/modify-zones/project-face-zones",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/animate/playback/stored-view?",
+            "change": "deleted"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/animate/playback/view-mode",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/advanced/boundary-presto-treatment?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/gradient-options/green-gauss-node-based/weight-treatment-at-sliding-boundary?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/gradient-options/least-squares/weighting-factor",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/gradient-options/pressure-reconstruction-type?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/boiling-parameters/bubble-diameter-model-options",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/boiling-parameters/droplet-diameter-model-options",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/boiling-parameters/droplet-diameter?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/boiling-parameters/liquid-droplet-diameter",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/boiling-parameters/max-droplet-diameter",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/boiling-parameters/min-droplet-diameter",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/boiling-parameters/vof-lower-limit",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/boiling-parameters/vof-upper-limit",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/interphase-interactions/turbulent-dispersion/disable-turbulent-dispersion-next-to-flow-boundaries?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/multiphase-numerics/species/vanishing-phase-scalar-alternate-treatment?",
+            "change": "new"
+          },
+          {
+            "mode": "solution",
+            "path": "solve/set/previous-defaults/undo-2026r1-default-changes?",
+            "change": "new"
+          }
+        ]
+      },
+      "release_notes": {
+        "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/fluent_releasenotes.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/fluent_releasenotes.html",
+        "title": "Chapter 2: Fluent",
+        "body_sha256": "537bcd669e6a6e939b4c049a9e70a32a84c1f9629f347fc147b6700ad058993f"
+      }
+    }
+  },
+  "pyfluent_api": {
+    "stable_package_documentation_version": "0.45.0",
+    "current_api_reference_fluid_release_statement": "2027 R1",
+    "compatibility_statement": "Each PyFluent release supports Fluent versions officially supported by Ansys at that PyFluent release time.",
+    "pre_2024_r2_boundary": "PyFluent 0.37 is the last release supporting Fluent releases before 2024 R2; later PyFluent releases do not support those earlier Fluent releases.",
+    "fluent_target_version_map": {
+      "24.2": {
+        "member": "FluentVersion.v242",
+        "value": "24.2.0"
+      },
+      "25.1": {
+        "member": "FluentVersion.v251",
+        "value": "25.1.0"
+      },
+      "25.2": {
+        "member": "FluentVersion.v252",
+        "value": "25.2.0"
+      },
+      "26.1": {
+        "member": "FluentVersion.v261",
+        "value": "26.1.0"
+      }
+    },
+    "package_mapping": "No one-to-one mapping from a PyFluent package version to one Fluent release was found in the checked official pages. FluentVersion values identify Fluent targets and do not replace native TUI path or prompt evidence.",
+    "source_pages": {
+      "stable_docs": {
+        "url": "https://fluent.docs.pyansys.com/version/stable/",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://fluent.docs.pyansys.com/version/stable/",
+        "title": "PyFluent documentation 0.45.0 — PyFluent",
+        "body_bytes": 29169,
+        "body_sha256": "e6e9505300ce8c04cb59230767a712619aad431ba76e01953c7a93d14eb116cf",
+        "sign_in_marker": false
+      },
+      "api_reference": {
+        "url": "https://fluent.docs.pyansys.com/version/stable/api/api_contents.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://fluent.docs.pyansys.com/version/stable/api/api_contents.html",
+        "title": "API reference — PyFluent",
+        "body_bytes": 29217,
+        "body_sha256": "4e74483a9cac118cc131f759ccd4f44a82f6d5bb7606b266ef84f729b18780d5",
+        "sign_in_marker": false
+      },
+      "fluent_version_enum": {
+        "url": "https://fluent.docs.pyansys.com/version/stable/api/execution/launcher/launcher_contents.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://fluent.docs.pyansys.com/version/stable/api/execution/launcher/launcher_contents.html",
+        "title": "launcher — PyFluent",
+        "body_bytes": 95031,
+        "body_sha256": "81c746c40ee8c58de1a35ae939d1a450686b52fe5b1e0625820768f5e0b53465",
+        "sign_in_marker": false
+      },
+      "compatibility": {
+        "url": "https://fluent.docs.pyansys.com/version/stable/getting_started/installation.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://fluent.docs.pyansys.com/version/stable/getting_started/installation.html",
+        "title": "Installation — PyFluent",
+        "body_bytes": 33711,
+        "body_sha256": "b1b7839604f064ead15a2bb0973f051efc3cb97935d75e3d5e1a279955052412",
+        "sign_in_marker": false
+      },
+      "tui_user_guide": {
+        "url": "https://fluent.docs.pyansys.com/version/stable/user_guide/legacy/tui.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://fluent.docs.pyansys.com/version/stable/user_guide/legacy/tui.html",
+        "title": "Using TUI commands — PyFluent",
+        "body_bytes": 43920,
+        "body_sha256": "9f2b421571d7918d70b394d6b49fee4bb96308a0d6db5ebd7c089533a2be8c61",
+        "sign_in_marker": false
+      },
+      "pyfluent_release_notes": {
+        "url": "https://fluent.docs.pyansys.com/version/stable/changelog.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://fluent.docs.pyansys.com/version/stable/changelog.html",
+        "title": "Release notes — PyFluent",
+        "body_bytes": 221587,
+        "body_sha256": "46d8be6ab08c763fc7320945a1f0c26cfe778d71b26ef693273b232d78124f29",
+        "sign_in_marker": false
+      },
+      "solver_tui_python_wrapper": {
+        "url": "https://fluent.docs.pyansys.com/version/stable/api/solver/tui/tui_contents.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://fluent.docs.pyansys.com/version/stable/api/solver/tui/tui_contents.html",
+        "title": "tui — PyFluent",
+        "body_bytes": 42391,
+        "body_sha256": "93f71e337f4f41c71c6c683aee1882a4b9a74017d941fb8f020a9c8e3e9fb550",
+        "sign_in_marker": false
+      },
+      "meshing_tui_python_wrapper": {
+        "url": "https://fluent.docs.pyansys.com/version/stable/api/meshing/tui/tui_contents.html",
+        "http_status": 200,
+        "redirected": false,
+        "final_url": "https://fluent.docs.pyansys.com/version/stable/api/meshing/tui/tui_contents.html",
+        "title": "tui — PyFluent",
+        "body_bytes": 41468,
+        "body_sha256": "e0251adff4d361ab306d5aee3ac4dc29f97bec411131d2e34f584adfd7119100",
+        "sign_in_marker": false
+      }
+    },
+    "wrapper_scope_note": "The API TUI reference pages document generated Python wrappers (including generated.v261 classes); they are not the native Fluent TUI command signatures."
+  },
+  "inaccessible_candidates": [
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_rn/flu_rn.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_rn/flu_rn.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "body_bytes": 21760,
+      "body_sha256": "240471ff30d2dd3ba1569ba6f0e8a36f7bc1f3a1ca359515be0b5a046e537d81",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_rn/flu_rn.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_rn/flu_rn.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "body_bytes": 21760,
+      "body_sha256": "0dc254a11e4ae1bfb9a3dda1472590c7c0865ffe06c8f9d99032ed82e2a31ec4",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_rn/flu_rn.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_rn/flu_rn.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "body_bytes": 21760,
+      "body_sha256": "7e4eb1d1929e56f7e8a198a518f847e78c211c73429b2da9182d4794b41865a8",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_rn/flu_rn.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_rn/flu_rn.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "body_bytes": 21760,
+      "body_sha256": "8fa018b6957ec63c688eae99b167632914e9972bd8bcc0b9420ae935783a295d",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/25.2/",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/25.2/",
+      "title": "Page not found · GitHub Pages",
+      "body_bytes": 9379,
+      "body_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/utils/fluent_version.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/api/utils/fluent_version.html",
+      "title": "Page not found · GitHub Pages",
+      "body_bytes": 9379,
+      "body_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/session.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/api/session.html",
+      "title": "Page not found · GitHub Pages",
+      "body_bytes": 9379,
+      "body_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "sign_in_marker": false
+    }
+  ],
+  "http_evidence": [
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/flu_tcl.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/flu_tcl.html",
+      "title": "Fluent Text Command List",
+      "body_bytes": 22728,
+      "body_sha256": "eba7fd2d24254072ea43c2906c4baca1ac701e58296d62313ed6f6dfd972de5e",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/tgd_tcl_tui_file.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/tgd_tcl_tui_file.html",
+      "title": "Chapter 6: file/",
+      "body_bytes": 48245,
+      "body_sha256": "b2ddc004b0bfaa992c7c6ecda4511c8f47ca919e5bcb5af90f3aebc68d9dfe7c",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "title": "Chapter 8: mesh/",
+      "body_bytes": 147690,
+      "body_sha256": "cef893262acbc4c20923752095f15a112c1f436e962a9973fd243a6655f6aa3e",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-50005.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-50005.html",
+      "title": "Chapter 5: file/",
+      "body_bytes": 54320,
+      "body_sha256": "abcf34217c51ae742b5a91247944ecbac04de3b640f778b6295d51eb36bd7ba9",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-60006.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-60006.html",
+      "title": "Chapter 6: mesh/",
+      "body_bytes": 58044,
+      "body_sha256": "962c4dd4d541087026ad015c41f0c15d83e53eb6afa08264d88ba64b02b5e948",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-1000010.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/x1-1000010.html",
+      "title": "Chapter 13: solve/",
+      "body_bytes": 197907,
+      "body_sha256": "b0f96202fd8272c0741b369eb6110edf8fe621ba5c6285232632e320dffd350b",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/flu_mig_chp_tui.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/flu_mig_chp_tui.html",
+      "title": "Chapter 5: Text Command Changes in Ansys Fluent 2024 R2",
+      "body_bytes": 70785,
+      "body_sha256": "fa93efc8a022f1fdb1180ea2e1fce0adba7efdeb1fd8102d6672211c93906fe6",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/fluent_releasenotes.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/fluent_releasenotes.html",
+      "title": "Chapter 2: Fluent",
+      "body_bytes": 90454,
+      "body_sha256": "5e0016122a846aae9e116cd625ac404755f955b95f9bee2587986129ca0a4647",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/flu_tcl.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/flu_tcl.html",
+      "title": "Fluent Text Command List",
+      "body_bytes": 22780,
+      "body_sha256": "7c1f4ca5a101b47c3560ce2d0f1fd0a262a6194ac5b515f800f8f1b2e68f00bf",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/tgd_tcl_tui_file.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/tgd_tcl_tui_file.html",
+      "title": "Chapter 6: file/",
+      "body_bytes": 47383,
+      "body_sha256": "3a07fe362539bdb833e2d1b790b75b579d96a0dd7daf5bb65d257611d14de46c",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "title": "Chapter 8: mesh/",
+      "body_bytes": 126486,
+      "body_sha256": "c5d5727bfddd1185f007ecb98b8f86f4d3132f91c9cc9bd550ba53cc21e3b565",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-50005.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-50005.html",
+      "title": "Chapter 5: file/",
+      "body_bytes": 54326,
+      "body_sha256": "69d54100d53406386b4e002860b4b6864592f414f9a9a73d31e519158d3ef1f6",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-60006.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-60006.html",
+      "title": "Chapter 6: mesh/",
+      "body_bytes": 58057,
+      "body_sha256": "6880fad9f837057fff526710b99422a94e402414af84befa67181b2d42ce5f56",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-1000010.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/x1-1000010.html",
+      "title": "Chapter 12: solve/",
+      "body_bytes": 203860,
+      "body_sha256": "884c691788535b058c03502e165b1e86874b9ccbe934c65e464aeaed822e4932",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/flu_mig_chp_tui.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/flu_mig_chp_tui.html",
+      "title": "Chapter 5: Text Command Changes in Ansys Fluent 2025 R1",
+      "body_bytes": 63627,
+      "body_sha256": "cbc4eacff3ac09164704565c1cbad86910d6734d89954249e9f1f9f04f791866",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/fluent_releasenotes.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/fluent_releasenotes.html",
+      "title": "Chapter 2: Fluent",
+      "body_bytes": 101933,
+      "body_sha256": "3965c561a9d2b4daf2047b35e2f67bb140f13eed676a67da8c6a1ce83805e3b9",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/flu_tcl.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/flu_tcl.html",
+      "title": "Fluent Text Command List",
+      "body_bytes": 22772,
+      "body_sha256": "ca3e649cdcfc2fea0e7823ec354ab468fb191b8dab21128e5d2fb09f12cbac01",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_file.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_file.html",
+      "title": "Chapter 6: file/",
+      "body_bytes": 47373,
+      "body_sha256": "8a7d4e10133b584b6020e7b3c89854cf507c2b0431bb582af0510d9a8b1c52e0",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "title": "Chapter 8: mesh/",
+      "body_bytes": 130381,
+      "body_sha256": "90d3dff8f9c0f09172d418979d7f5ce8cf854c8a38f2d8623fd206ec42aef0a8",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
+      "title": "Chapter 5: file/",
+      "body_bytes": 59100,
+      "body_sha256": "8cab2e0c323808a68acf6cd72f6d6b545df9e95e5197d54dc4070b4da4062065",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-60006.html",
+      "title": "Chapter 6: mesh/",
+      "body_bytes": 76399,
+      "body_sha256": "9fe508186d45d5912ba2efe05ed24e3b77129e345d2c9cb89f7ea4fdae5cb9db",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-1000010.html",
+      "title": "Chapter 12: solve/",
+      "body_bytes": 208735,
+      "body_sha256": "32c1534819f530a030dff356238b6f1fd864fd070d6a668fd9e3a6f55f578b31",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/flu_mig_chp_tui.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/flu_mig_chp_tui.html",
+      "title": "Chapter 5: Text Command Changes in Ansys Fluent 2025 R2",
+      "body_bytes": 73071,
+      "body_sha256": "2011649d7dbb0199f5438e251adcd42ee67854a913c1221d2e08b4f1fc113b64",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/fluent_releasenotes.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/fluent_releasenotes.html",
+      "title": "Chapter 2: Fluent",
+      "body_bytes": 91385,
+      "body_sha256": "4ae67e6520756db6c75810bda42fa1b8a4c199ca6b2b6a9e8396fe4f2aa0526c",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/flu_tcl.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/flu_tcl.html",
+      "title": "Fluent Text Command List",
+      "body_bytes": 22607,
+      "body_sha256": "8da129bf66cc14d8b1a682279a0a6c5f6a3d98b68486cc26d8e68e0bfee04db2",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/tgd_tcl_tui_file.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/tgd_tcl_tui_file.html",
+      "title": "Chapter 6: file/",
+      "body_bytes": 47208,
+      "body_sha256": "fbeadb9adb2488632292d546d1c0c88aea960fcbff61bc2f6f19ad4ec4dd38c1",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/tgd_tcl_tui_mesh.html",
+      "title": "Chapter 8: mesh/",
+      "body_bytes": 133377,
+      "body_sha256": "ebd36517ed3768257c6b58b9ce2f442f01707fc28aa3fd5b0cd76a98aa34ed54",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-50005.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-50005.html",
+      "title": "Chapter 5: file/",
+      "body_bytes": 59080,
+      "body_sha256": "3654b7d3ccfc681b91631b32afabdc684b821aebc3f356cae9d77781bb42c203",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-60006.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-60006.html",
+      "title": "Chapter 6: mesh/",
+      "body_bytes": 76234,
+      "body_sha256": "9240671cde84522b677343bb960fea261cf2a720759708ada2e81c274d176585",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-1000010.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-1000010.html",
+      "title": "Chapter 12: solve/",
+      "body_bytes": 219451,
+      "body_sha256": "2fa8dff6bdd76e971b0ce472032fb0d13aa77e066a07e98464a57740254481fd",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/flu_mig_chp_tui.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/flu_mig_chp_tui.html",
+      "title": "Chapter 5: Text Command Changes in Ansys Fluent 2026 R1",
+      "body_bytes": 49354,
+      "body_sha256": "411e28d37e11d7978ece3edadf2c72c0ed1ac10037ef9bbc0c49c7612f8d9b22",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/fluent_releasenotes.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/fluent_releasenotes.html",
+      "title": "Chapter 2: Fluent",
+      "body_bytes": 97606,
+      "body_sha256": "537bcd669e6a6e939b4c049a9e70a32a84c1f9629f347fc147b6700ad058993f",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/",
+      "title": "PyFluent documentation 0.45.0 — PyFluent",
+      "body_bytes": 29169,
+      "body_sha256": "e6e9505300ce8c04cb59230767a712619aad431ba76e01953c7a93d14eb116cf",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/api_contents.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/api/api_contents.html",
+      "title": "API reference — PyFluent",
+      "body_bytes": 29217,
+      "body_sha256": "4e74483a9cac118cc131f759ccd4f44a82f6d5bb7606b266ef84f729b18780d5",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/execution/launcher/launcher_contents.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/api/execution/launcher/launcher_contents.html",
+      "title": "launcher — PyFluent",
+      "body_bytes": 95031,
+      "body_sha256": "81c746c40ee8c58de1a35ae939d1a450686b52fe5b1e0625820768f5e0b53465",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/changelog.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/changelog.html",
+      "title": "Release notes — PyFluent",
+      "body_bytes": 221587,
+      "body_sha256": "46d8be6ab08c763fc7320945a1f0c26cfe778d71b26ef693273b232d78124f29",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/getting_started/installation.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/getting_started/installation.html",
+      "title": "Installation — PyFluent",
+      "body_bytes": 33711,
+      "body_sha256": "b1b7839604f064ead15a2bb0973f051efc3cb97935d75e3d5e1a279955052412",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/user_guide/legacy/tui.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/user_guide/legacy/tui.html",
+      "title": "Using TUI commands — PyFluent",
+      "body_bytes": 43920,
+      "body_sha256": "9f2b421571d7918d70b394d6b49fee4bb96308a0d6db5ebd7c089533a2be8c61",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/solver/tui/tui_contents.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/api/solver/tui/tui_contents.html",
+      "title": "tui — PyFluent",
+      "body_bytes": 42391,
+      "body_sha256": "93f71e337f4f41c71c6c683aee1882a4b9a74017d941fb8f020a9c8e3e9fb550",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/meshing/tui/tui_contents.html",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/api/meshing/tui/tui_contents.html",
+      "title": "tui — PyFluent",
+      "body_bytes": 41468,
+      "body_sha256": "e0251adff4d361ab306d5aee3ac4dc29f97bec411131d2e34f584adfd7119100",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/25.2/",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/25.2/",
+      "title": "Page not found · GitHub Pages",
+      "body_bytes": 9379,
+      "body_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/utils/fluent_version.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/api/utils/fluent_version.html",
+      "title": "Page not found · GitHub Pages",
+      "body_bytes": 9379,
+      "body_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/session.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://fluent.docs.pyansys.com/version/stable/api/session.html",
+      "title": "Page not found · GitHub Pages",
+      "body_bytes": 9379,
+      "body_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_rn/flu_rn.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_rn/flu_rn.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "body_bytes": 21760,
+      "body_sha256": "240471ff30d2dd3ba1569ba6f0e8a36f7bc1f3a1ca359515be0b5a046e537d81",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_rn/flu_rn.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_rn/flu_rn.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "body_bytes": 21760,
+      "body_sha256": "0dc254a11e4ae1bfb9a3dda1472590c7c0865ffe06c8f9d99032ed82e2a31ec4",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_rn/flu_rn.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_rn/flu_rn.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "body_bytes": 21760,
+      "body_sha256": "7e4eb1d1929e56f7e8a198a518f847e78c211c73429b2da9182d4794b41865a8",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_rn/flu_rn.html",
+      "http_status": 404,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_rn/flu_rn.html",
+      "title": "Ansys Help | 404 Error Message | Ansys Help",
+      "body_bytes": 21760,
+      "body_sha256": "8fa018b6957ec63c688eae99b167632914e9972bd8bcc0b9420ae935783a295d",
+      "sign_in_marker": false
+    },
+    {
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/pdf/Ansys_Fluent_Release_Notes_and_Migration_Manual.pdf",
+      "http_status": 200,
+      "redirected": false,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/pdf/Ansys_Fluent_Release_Notes_and_Migration_Manual.pdf",
+      "title": "",
+      "body_bytes": 1028546,
+      "body_sha256": "2694c4f30fc087e0cb3e2e86dc0fd9affcec0253c7e1eec14b2b3d53bffee0a1",
+      "sign_in_marker": false
+    }
+  ]
+}

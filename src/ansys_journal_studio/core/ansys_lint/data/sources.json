@@ -19,6 +19,86 @@
       "note": "Source for removed/renamed/moved TUI commands between releases."
     },
     {
+      "id": "ansys-fluent-tui-24r2",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/flu_tcl.html",
+      "title": "Fluent Text Command List, Ansys Fluent 2024 R2",
+      "product": "fluent",
+      "release": "2024 R2",
+      "note": "Official 2024 R2 TUI menu and command reference."
+    },
+    {
+      "id": "ansys-fluent-tui-25r1",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/flu_tcl.html",
+      "title": "Fluent Text Command List, Ansys Fluent 2025 R1",
+      "product": "fluent",
+      "release": "2025 R1",
+      "note": "Official 2025 R1 TUI menu and command reference."
+    },
+    {
+      "id": "ansys-fluent-tui-26r1",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/flu_tcl.html",
+      "title": "Fluent Text Command List, Ansys Fluent 2026 R1",
+      "product": "fluent",
+      "release": "2026 R1",
+      "note": "Official 2026 R1 TUI menu and command reference."
+    },
+    {
+      "id": "ansys-fluent-tui-changes-24r2",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/flu_mig_chp_tui.html",
+      "title": "Text Command Changes, Ansys Fluent Migration Manual 2024 R2",
+      "product": "fluent",
+      "release": "2024 R2",
+      "note": "Version-specific TUI additions, deletions and changes."
+    },
+    {
+      "id": "ansys-fluent-tui-changes-25r1",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/flu_mig_chp_tui.html",
+      "title": "Text Command Changes, Ansys Fluent Migration Manual 2025 R1",
+      "product": "fluent",
+      "release": "2025 R1",
+      "note": "Version-specific TUI additions, deletions and changes."
+    },
+    {
+      "id": "ansys-fluent-tui-changes-26r1",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/flu_mig_chp_tui.html",
+      "title": "Text Command Changes, Ansys Fluent Migration Manual 2026 R1",
+      "product": "fluent",
+      "release": "2026 R1",
+      "note": "Version-specific TUI additions, deletions and changes."
+    },
+    {
+      "id": "ansys-fluent-release-notes-24r2",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_mig/fluent_releasenotes.html",
+      "title": "Fluent Release Notes, Ansys Fluent 2024 R2",
+      "product": "fluent",
+      "release": "2024 R2",
+      "note": "Official Fluent product release notes."
+    },
+    {
+      "id": "ansys-fluent-release-notes-25r1",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_mig/fluent_releasenotes.html",
+      "title": "Fluent Release Notes, Ansys Fluent 2025 R1",
+      "product": "fluent",
+      "release": "2025 R1",
+      "note": "Official Fluent product release notes."
+    },
+    {
+      "id": "ansys-fluent-release-notes-25r2",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_mig/fluent_releasenotes.html",
+      "title": "Fluent Release Notes, Ansys Fluent 2025 R2",
+      "product": "fluent",
+      "release": "2025 R2",
+      "note": "Official Fluent product release notes."
+    },
+    {
+      "id": "ansys-fluent-release-notes-26r1",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_mig/fluent_releasenotes.html",
+      "title": "Fluent Release Notes, Ansys Fluent 2026 R1",
+      "product": "fluent",
+      "release": "2026 R1",
+      "note": "Official Fluent product release notes."
+    },
+    {
       "id": "ansys-fluent-file-commands-25r2",
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/x1-50005.html",
       "title": "file/ Menu Commands, Ansys Fluent 2025 R2 TUI Reference",
@@ -321,6 +401,46 @@
       "product": "motion",
       "release": "2025 R2",
       "note": "Motion journals (.dfjnl) are XML documents recording operations."
+    },
+    {
+      "id": "pyfluent-current-stable",
+      "url": "https://fluent.docs.pyansys.com/version/stable/",
+      "title": "PyFluent documentation 0.45.0",
+      "product": "pyfluent",
+      "release": "0.45.0",
+      "note": "Current stable PyFluent documentation; package version is distinct from Fluent release version."
+    },
+    {
+      "id": "pyfluent-fluent-version-enum",
+      "url": "https://fluent.docs.pyansys.com/version/stable/api/execution/launcher/launcher_contents.html",
+      "title": "FluentVersion enumeration, PyFluent API reference",
+      "product": "pyfluent",
+      "release": "0.45.0 stable documentation",
+      "note": "Maps FluentVersion enum members to Fluent release values; it does not define native TUI prompt signatures."
+    },
+    {
+      "id": "pyfluent-compatibility",
+      "url": "https://fluent.docs.pyansys.com/version/stable/getting_started/installation.html",
+      "title": "PyFluent installation and compatibility",
+      "product": "pyfluent",
+      "release": "0.45.0 stable documentation",
+      "note": "States general Fluent compatibility at PyFluent release time and the pre-2024 R2 support boundary."
+    },
+    {
+      "id": "pyfluent-tui-user-guide",
+      "url": "https://fluent.docs.pyansys.com/version/stable/user_guide/legacy/tui.html",
+      "title": "Using TUI commands, PyFluent User Guide",
+      "product": "pyfluent",
+      "release": "0.45.0 stable documentation",
+      "note": "Describes Python TUI wrappers and transformation rules, not native Fluent TUI prompt signatures."
+    },
+    {
+      "id": "pyfluent-release-notes",
+      "url": "https://fluent.docs.pyansys.com/version/stable/changelog.html",
+      "title": "PyFluent release notes",
+      "product": "pyfluent",
+      "release": "0.45.0 stable documentation",
+      "note": "Package changelog; no one-to-one PyFluent package-to-Fluent release mapping is claimed."
     }
   ]
 }
