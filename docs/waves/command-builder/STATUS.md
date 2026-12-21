@@ -323,3 +323,34 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `reports/command-builder/W20/AUDIT-20261221-r18.md` içindedir.
 - W06–W17 ve W20 `PARTIAL`; W18 paketleme sözleşmesinde `PASS`; W19 `BLOCKED`.
   Gerçek ANSYS `NOT_RUN`; kaynak hakları ve tam Fluent TUI paydası açık.
+
+## Güncel durum · 2026-12-21 Tur 4 W08 çoklu sürüm/API
+
+- W08-C32 `6a23abe1fff1641972c55c1268cb883ce8fbb45e`, W08-C33
+  `a3bdbcd5fe458fc942af97a06fa0fc2703f0fd1d` commit’leri, Tur 4 başlangıç
+  HEAD’i `1c6c4b4afb039d10272de84a0a03140a56966368` üzerinde alındı.
+- 24.2, 25.1, 25.2 ve 26.1 için beşer seçili Fluent TUI bölümü, migration ve
+  release notes sayfaları; PyFluent API/uyumluluk/TUI wrapper sayfaları doğrudan
+  açıldı. `official-source-diff.json` 48 HTTP kanıt kaydı taşır: 41 sayfa 200,
+  yedi hatalı veya erişilemeyen aday 404; hiçbirinde yönlendirme/sign-in yok.
+  Tam TUI imza paydası iddia edilmez.
+- Seçili TUI başlık sayıları 24.2’de 1.340, 25.1’de 1.277, 25.2’de 1.319,
+  26.1’de 1.344. Adjacent sürümlerde sırasıyla +17/−80, +49/−7 ve +27/−2
+  seçili yol farkı bulundu. Migration sayfalarında 94 seçili New/Deleted/Changed
+  kayıt işlendi; sekiz `introduced`/`removed` sınırı katalog ve linter testine
+  alındı. Prompt/default/imza eklenmedi.
+- PyFluent API enum eşleşmeleri: `v242`=24.2.0, `v251`=25.1.0,
+  `v252`=25.2.0, `v261`=26.1.0. Stable PyFluent dokümanı 0.45.0; bu bir paket
+  sürümüdür ve Fluent target sürümüne bire bir eşleme olarak kullanılmadı.
+  Generated Python TUI wrapper’ları native TUI imzası sayılmadı.
+- Native Windows `.venv` tam suite 304, W08/linter hedefli suite 63 test geçti;
+  Ruff geçti. 187 Python dosyasından hiçbiri 450 satırı aşmıyor (en uzun 402).
+  Offline wheel, izole kurulum, 128 paket dosyası için kaynak/wheel/kurulum hash
+  eşleşmesi, Plugin API 2 export, 38 manifest dosyası ve plugin yükleme geçti.
+- W17 coverage r25 adayı ile mevcut r24 ve `unresolved.jsonl` byte-identical;
+  W17/W06 çıktılarını güncellemek gerekmedi. W06 index v29 226 packet kaldı.
+  W20 bağımsız audit ve SHA-256 manifesti `reports/command-builder/W20/AUDIT-20261221-r19.md`
+  ve `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round4\SHA256SUMS.txt` içinde.
+- W08 `PARTIAL`; W06–W17 ve W20 `PARTIAL`; W18 paketleme sözleşmesinde `PASS`;
+  W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`. Push, PR, merge, release/tag,
+  cluster, SSH veya lisans işlemi yapılmadı.
