@@ -1,37 +1,35 @@
 # W20 — Luna final audit and delivery
 
-Status **PARTIAL**. Tur 6 started at
-`6118c6ff26c8a1743177df497453700e521517ce` on
-`codex/ansys-command-builder-waves` with a clean worktree. Final independent
-audit: `AUDIT-20261221-r21.md`.
+Status **PARTIAL**. Tur 8 started from `6ece6ad1573bb04aa679f36beacf8a803fcda116`
+on `codex/ansys-command-builder-waves` with a clean worktree. MAPDL 25.2 gained
+16 source-backed complete signatures; W13 maps the new commands into sourced
+workflow stages, and W15 exercises source-backed MAPDL choices in the literal
+linter. W17 r26 is deterministic and reports 7,194 records across 14 scopes,
+97 complete signatures, 51 default-renderable commands and 6,450 unresolved
+records.
 
 ## Acceptance matrix
 
-| Request | Result | Evidence |
+| Wave | Result | Evidence |
 | --- | --- | --- |
-| W04 shipped offline render | PASS | 81 source-backed complete signatures; 46 default-renderable goldens; unresolved records fail closed. |
-| W05 shipped native insertion | PASS | All 46 default-renderable records tested with both buttons; validation, preview, one Undo and draft fallback covered. |
-| W16 i18n and automatic keyboard/focus | PARTIAL | EN/TR parity and native wx focus checks pass; manual DPI and screen-reader checks remain open. |
-| W18 packaging contract | PASS | Offline wheel, isolated install and API 2 plugin contract verified for the implemented subset. |
+| W04 shipped offline render | PASS | 97 source-backed complete signatures; 51 default-renderable golden outputs; unresolved records fail closed. |
+| W05 shipped native insertion | PASS | All 51 default-renderable commands tested through both insertion modes with preview and one-step Undo. |
+| W09 MAPDL 25.2 signatures | PARTIAL | 16 new complete signatures; MAPDL has 43 complete signatures. Full signature coverage and runtime remain open. |
+| W13 MAPDL workflow mapping | PARTIAL | 16 new commands have source-linked stage membership; the wider workflow ontology remains incomplete. |
+| W15 MAPDL literal linter | PARTIAL | Valid and invalid evidenced choices are checked; symbolic values remain skipped. Broader linter coverage is open. |
+| W17 coverage and unresolved ledger | PARTIAL | r26 generation and reconciliation PASS; product signature denominators and source rights remain incomplete. |
+| W18 packaging contract | PASS | Offline wheel, isolated install and API 2 plugin export verified for the implemented subset. |
 | W19 real ANSYS execution | BLOCKED | No licensed runtime was verified; actual ANSYS execution is `NOT_RUN`. |
 
-The shipped packs load 7,128 command records and 32 workflow definitions. They
-contain 81 complete signatures and 46 commands that render from documented
-defaults. Coverage still reports 7,027 unresolved records; 62 documented
-partial examples remain separate from complete signatures. Product inventories,
-release denominators, signature coverage and source redistribution rights are
-not complete. W00 and W06–W17 remain PARTIAL; W01–W05 and the implemented W18
-packaging contract are PASS; W19 is BLOCKED.
-
-The final native Windows suite passed 324 tests. Ruff passed, and all 192
-tracked first-party Python files are at or below 450 lines (maximum 448). The
-Python 3.12.4 offline wheel has SHA-256
-`1534f8f4c2b881de60ba071c1badf652629b897b6d7c2a1f37baecd2e0bf4536`.
+The final native Windows `.venv` suite passed 335 tests. Ruff passed. The 181
+checked first-party Python files are at or below 450 lines (maximum 448); 12
+test fixture files were explicitly excluded. The system Python 3.12.4 offline
+wheel SHA-256 is `04a473d318b7d515d5246c390239d52608e9adb7dfd6c61780ad96995dbb0ec9`.
 All 128 package files match between source, wheel and isolated install. The
-installed package loads 7,128 commands and 32 workflows. API 2 plugin
+installed package loads 7,194 commands and 33 workflows. API 2 plugin
 `org.hpcclient.ansyslint` exports 38 files with matching hashes.
 
-Validation logs and packaging evidence are under
-`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round6\`;
-`SHA256SUMS.txt` contains their SHA-256 digests. No push, PR, merge, release,
-tag, cluster, SSH, license action or ANSYS run was performed.
+Round 8 logs and packaging/source evidence are under
+`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round8\`;
+`SHA256SUMS.txt` records their SHA-256 digests. See
+`AUDIT-20261221-r23.md` for source, validation and remaining-scope details.

@@ -466,3 +466,37 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `PARTIAL`. Kaynak kullanım hakları ve tam imza kapsamı açık. Push, PR, merge,
   release/tag, cluster, SSH, lisans değişikliği veya gerçek ANSYS çalıştırması
   yok. Ayrıntı: `reports/command-builder/W20/AUDIT-20261221-r22.md`.
+
+## Güncel durum · 2026-12-21 Tur 8 — MAPDL imzaları, workflow ve linter
+
+- Tur 8 başlangıç HEAD'i `6ece6ad1573bb04aa679f36beacf8a803fcda116`; dal
+  `codex/ansys-command-builder-waves`, başlangıç çalışma ağacı temizdi. W04-C34,
+  W09-C34, W13-C20, W15-C03, W17-C35, W04-C35, W05-C35, W09-C35 ve W17-C36
+  ayrı yerel commit'ler olarak alındı.
+- W09-C34, MAPDL 25.2 resmi komut sayfalarından 16 tam imza ekledi:
+  `/CLEAR`, `/TITLE`, `/UNITS`, `AUTOTS`, `KBC`, `TIME`, `DELTIM`, `NSUBST`,
+  `EPLOT`, `NPLOT`, `SAVE`, `RESUME`, `AMESH`, `VMESH`, `LMESH`, `NUMCMP`.
+  Her sayfa doğrudan HTTP 200 verdi; cevap gövdesi SHA-256 ve alan kanıtları
+  overlay'de kayıtlı. MAPDL tam imza sayısı 27'den 43'e çıktı. Yalnız açıkça
+  belirtilen varsayılanlar literal tutuldu; SAVE/RESUME serializer sınırı
+  nedeniyle imzalı ama render edilemez.
+- W13-C20, 16 komutu kaynaklı build/solve aşamalarına ve SAVE/RESUME'yi veritabanı
+  işlemleri workflow'una bağladı. W15-C03, geçerli/geçersiz belgeli literalleri
+  ve sembolik atlamayı test etti. W04/W05 testleri güncel 97 tam imza ve 51
+  varsayılanla render edilebilir komut kapsamına göre yenilendi.
+- W17 r26: 7.194 kayıt / 14 kapsam, 5.752 belgeli kayıt, 97 tam imza, 51
+  default-renderable, 4 inline örnek, 10 action subset ve 6.450 unresolved.
+  İki üretim coverage ve unresolved SHA-256'larını aynı verdi. Pack kaynakları,
+  yorumlu veriler ve manifest LF/hash denetiminden geçti.
+- Hedefli W04/W05/W09/W13/W15/W17 suite 76; tam native Windows `.venv` suite
+  335 test geçti. Ruff ve 450 satır sınırı geçti (181 first-party dosyada en
+  yüksek 448 satır; 12 test fixture hariç). Sistem Python 3.12.4 ile `--no-index`
+  wheel ve izole kurulum geçti; 128 paket dosyası eşleşti. Kurulu paket 7.194
+  komut ve 33 workflow açtı; API 2 `org.hpcclient.ansyslint` plugin'inde 38/38
+  dosya hash'i eşleşti.
+- W04/W05 uygulanan kabul kapsamı `PASS`; W09/W13/W15/W17 ve W20 `PARTIAL`.
+  W18 uygulanan paketleme sözleşmesinde `PASS`; W19 `BLOCKED`, gerçek ANSYS
+  `NOT_RUN`. Kaynak hakları, genel imza kapsamı ve runtime kabulü açık. Log ve
+  wheel/plugin/HTTP kanıt hash'leri
+  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round8\SHA256SUMS.txt`;
+  ikinci geçiş `reports/command-builder/W20/AUDIT-20261221-r23.md`.
