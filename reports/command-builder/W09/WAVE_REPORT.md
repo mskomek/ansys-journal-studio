@@ -68,3 +68,11 @@ found one missing evidence locator for the unused `--` field on SAVE/RESUME;
 the field was tied to the documented blank-slot syntax and the corrected run
 passed. W09 remains **PARTIAL** because the 1,370-command official inventory is
 not a full-signature denominator and actual MAPDL execution is **NOT_RUN**.
+
+## 2026-12-21 Tur 8 — W09-C35 catalog regression update
+
+**PASS for W09-C35; W09 remains PARTIAL.** The pack schema regression now
+asserts the exact 43 complete MAPDL paths and the remaining partial set after
+the 16 official-page promotions. The focused multi-wave W04/W05/W09/W13/W15/
+W17 selection passed 76 tests. The 1,370-label dictionary remains a path
+denominator only; full command signatures and MAPDL runtime are not established.

@@ -34,3 +34,11 @@ paths remain signed but non-renderable in the existing APDL serializer; tests
 record that boundary. The combined W04/W09 focused suite passed 26 tests. No
 high or critical finding remains in this child; official full-signature
 denominator and actual MAPDL execution remain open.
+
+## 2026-12-21 Tur 8 — W09-C35 same-agent second pass
+
+**PASS for the refreshed MAPDL schema regression; W09 remains PARTIAL.** The
+test's exact complete and partial command sets match the reviewed pack after
+W09-C34: 43 complete signatures, including the 16 newly promoted commands.
+The cross-wave targeted suite passed 76 tests. This pass verifies pack data and
+tests only; it adds no runtime claim or broader official denominator.
