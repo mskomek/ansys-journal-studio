@@ -1,13 +1,15 @@
 # W06 — Fluent 25.2 research gate
 
-Status **BLOCKED**. The shipped registry has 4,882 Fluent paths and all mode
-scopes are unknown. No Meshing/Solution assignment, complete prompt signature
-or default can be established from path presence.
+Status **PARTIAL**. The shipped registry has 4,882 Fluent paths. Coverage r24
+classifies 99 as Meshing, 65 as Solution and leaves 4,718 with unknown mode.
+The W00 transport failures below are historical; Tur 3 confirms direct access
+to selected Fluent 25.2 pages.
 
 The required OpenCode HY4 Flash Free probe returned HTTP 429 in W00. The
 provider reported a retry delay of 3,953 seconds. No alternate model was used.
-The official 2025 R2 index was opened in W00 and separates Meshing and Solution;
-individual command coverage remains unverified. No records were promoted.
+The official 2025 R2 index was opened in W00 and separates Meshing and Solution.
+Individual command coverage was not established in that initial probe. No
+records were promoted in that probe.
 
 ## 2026-12-19 retry and packet preparation
 
@@ -122,3 +124,44 @@ The batch example includes `onefile`, absent from the formal `savemesh`
 signature. Its default and full semantics remain unknown. The documented
 action subset stays partial. The reference guide does not provide a complete
 CCL object/parameter inventory. Index v25 has 226 open research packets.
+
+## 2026-12-21 — Tur 3 direct Fluent 25.2 source check (W06-C31)
+
+**PARTIAL**. OpenCode Go `opencode-go/hy4-flash` completed the requested
+research-only check. Its event log is retained at
+`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round3\hy4-fluent-25-2-research.log`
+with SHA-256 `C7703251A6FD916CFAFA1032633A217DC16F1880C25625E26E843BF8FB3F218E`.
+`opencode models` listed this exact model ID.
+
+Luna independently opened the official 25.2 Fluent Text Command List, selected
+Meshing and Solution chapters, the prompt guide and User's Guide sections.
+Unauthenticated HTTP checks returned 200 with no redirects or login form for
+those Ansys pages. The per-URL status and body-hash log is in the requested
+temporary folder; its SHA-256 is
+`A683BDA07DCBBF101DD2F13E4DF6F21D6D4B4DE85AD6D3B0DDD136BFDBBED0D4`.
+
+The repository comparison script refreshed
+[`chapter-comparison-selected-20261221.json`](chapter-comparison-selected-20261221.json).
+It parses selected official command headings and matches them against the
+local Fluent 25.2 catalog:
+
+| Selected official pages | Headings | Local path matches | Missing |
+| --- | ---: | ---: | ---: |
+| Meshing `file/` and `mesh/` | 446 | 446 | 0 |
+
+This is a selected-chapter denominator, not a full Meshing TUI denominator.
+The local Meshing scope remains 99 paths with no complete signatures.
+
+The `mesh/thin-volume-mesh/create` page shows an example dialog with source
+and target face-zone lists, gap thickness `[0]`, number of divisions `[1]`,
+growth rate `[1]` and overlap remeshing `[yes]`, in that order before the
+thin-gap operation prompts. The page labels this an example dialog, so this
+round records partial source evidence and does not promote a full signature
+or change the catalog.
+
+The full Fluent denominator remains unknown. Coverage r24 and
+`unresolved.jsonl` therefore remain unchanged; selected pages do not establish
+a whole-product denominator. Research-packet index v29 remains at 226 packets
+because no command-ID batch or catalog record was added. The official PyFluent
+`/version/25.2/` URL returned 404; its stable 0.45.0 docs are not used as
+Fluent 25.2 TUI evidence.
