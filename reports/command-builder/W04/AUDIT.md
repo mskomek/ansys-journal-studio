@@ -31,6 +31,20 @@ The W09 round-8 golden update was checked against the loaded catalog: 97
 complete signatures and 51 default-renderable outputs, with exact text,
 provenance and source IDs for the five new default-renderable MAPDL commands.
 
+## Tur 9 — SAVE / RESUME filename serializer
+
+**PASS for the reviewed extension.** The serializer is gated to the
+source-evidenced `Fname` and `Ext` fields of `SAVE` and `RESUME`. It quotes
+space-containing values and fails closed on command separators, comment and
+parameter-substitution markers, quotes, controls, non-ASCII values, excessive
+length, and path separators in extensions. Exact output and rejection tests
+pass for both commands. SAVE/RESUME default rendering remains blocked by
+documented context defaults and the unresolved RESUME `KNOPLOT` default;
+explicit-input rendering does not imply default-renderable coverage.
+
+Focused `tests/test_command_render.py`: **50 passed**; Ruff passed. Runtime
+execution: `NOT_RUN`.
+
 ## 2026-12-21 Tur 8 — W04-C35 catalog boundary recheck
 
 **PASS for the updated shipped render boundary.** The cross-wave W04/W05/W09/

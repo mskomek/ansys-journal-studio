@@ -1,5 +1,8 @@
 from copy import deepcopy
 
+import pytest
+
+from ansys_journal_studio.core.commands.packs import load_pack
 from ansys_journal_studio.core.commands.serializers import serialize
 from ansys_journal_studio.core.commands.render import render_command
 
@@ -99,3 +102,61 @@ def test_mapdl_title_serializes_safe_text_without_inventing_quotes():
             assert "MAPDL title" in str(exc)
         else:
             raise AssertionError("unsafe title was serialized")
+
+
+@pytest.mark.parametrize(
+    ("command_path", "values", "expected"),
+    [
+        ("SAVE", {"Fname": "run files/model", "Ext": "db"},
+         "SAVE,'run files/model',db,,ALL\n"),
+        ("RESUME", {"Fname": r"D:\runs\model backup", "Ext": "db", "KNOPLOT": 1},
+         "RESUME,'D:\\runs\\model backup',db,,0,1\n"),
+    ],
+)
+def test_mapdl_save_resume_render_golden(command_path, values, expected):
+    commands = load_pack("mechanical-apdl", "25.2")["commands"]
+    command = next(row for row in commands if row["command_path"] == command_path)
+    assert render_command(command, values).text == expected
+
+
+@pytest.mark.parametrize(
+    ("parameter", "value"),
+    [
+        ("Fname", "bad,name"),
+        ("Fname", "bad!name"),
+        ("Fname", "bad$name"),
+        ("Fname", "bad%name"),
+        ("Fname", "bad*name"),
+        ("Fname", "bad?name"),
+        ("Fname", "bad'name"),
+        ("Fname", 'bad"name'),
+        ("Fname", "bad\nname"),
+        ("Fname", "bad\rname"),
+        ("Fname", "bad\tname"),
+        ("Fname", "bad\x00name"),
+        ("Fname", "bad\x1fname"),
+        ("Fname", "bad\x7fname"),
+        ("Fname", "café"),
+        ("Fname", "x" * 249),
+        ("Ext", "bad/name"),
+        ("Ext", "bad\\name"),
+        ("Ext", "bad:name"),
+        ("Ext", "bad,name"),
+        ("Ext", "x" * 9),
+    ],
+)
+@pytest.mark.parametrize("command_path", ["SAVE", "RESUME"])
+def test_mapdl_save_resume_rejects_unsafe_file_values(parameter, value, command_path):
+    command = next(row for row in load_pack("mechanical-apdl", "25.2")["commands"]
+                   if row["command_path"] == command_path)
+    supplied = {"Fname": "model", "Ext": "db", parameter: value}
+    if command_path == "RESUME":
+        supplied["KNOPLOT"] = 1
+    assert not render_command(command, supplied).ready
+
+
+def test_mapdl_save_resume_defaults_remain_unresolved():
+    commands = {row["command_path"]: row
+                for row in load_pack("mechanical-apdl", "25.2")["commands"]}
+    assert not render_command(commands["SAVE"]).ready
+    assert not render_command(commands["RESUME"]).ready

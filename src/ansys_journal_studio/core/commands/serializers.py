@@ -45,6 +45,32 @@ def apdl_value(kind, value):
     raise ValueError(f"unsupported APDL field type: {kind}")
 
 
+def _apdl_file_text(name, value):
+    limits = {"Fname": 248, "Ext": 8}
+    if name not in limits or not isinstance(value, str):
+        raise ValueError("unsupported MAPDL file field")
+    if len(value) > limits[name]:
+        raise ValueError(f"MAPDL {name} exceeds {limits[name]} characters")
+    if not value.isascii() or any(ord(char) < 32 or ord(char) == 127 for char in value):
+        raise ValueError(f"MAPDL {name} contains unsupported characters")
+    if any(char in value for char in ",!$%\"'*?"):
+        raise ValueError(f"MAPDL {name} contains an unsafe delimiter or quote")
+    if name == "Ext" and any(char in value for char in "/\\:"):
+        raise ValueError("MAPDL Ext cannot contain a path separator")
+    if any(char.isspace() for char in value):
+        return "'" + value + "'"
+    return value
+
+
+def _apdl_parameter_value(command_path, parameter, value, has_evidence):
+    name = parameter["name"]
+    if command_path in {"SAVE", "RESUME"} and name in {"Fname", "Ext"}:
+        if parameter.get("type") != "string" or not has_evidence(f"parameters.{name}.type"):
+            raise ValueError(f"MAPDL {command_path} {name} syntax is not documented")
+        return _apdl_file_text(name, value)
+    return apdl_value(parameter["type"], value)
+
+
 def _apdl_title(value):
     if (not isinstance(value, str) or len(value) > 72 or not value.isascii()
             or any(char in value for char in ",!$%\r\n\"'")):
@@ -149,7 +175,8 @@ def serialize(language, path, prompts, extensions, has_evidence):
         fields = [
             "" if value is None or value == "" else
             _apdl_title(value) if path == "/TITLE" and parameter["name"] == "Title"
-            and parameter["type"] == "string" else apdl_value(parameter["type"], value)
+            and parameter["type"] == "string" else
+            _apdl_parameter_value(path, parameter, value, has_evidence)
             for parameter, value, _ in prompts
         ]
         while fields and not fields[-1]:
