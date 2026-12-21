@@ -33,3 +33,32 @@ Round 8 logs and packaging/source evidence are under
 `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round8\`;
 `SHA256SUMS.txt` records their SHA-256 digests. See
 `AUDIT-20261221-r23.md` for source, validation and remaining-scope details.
+
+## 2026-12-21 Tur 9 — SAVE/RESUME, browser views and r27
+
+**Decision: PARTIAL.** W04 added a conservative, source-gated APDL serializer
+for `SAVE` and `RESUME` filename and extension fields. W05 verifies native
+wx insertion through both insertion routes, preview and one-step Undo. W14
+acceptance covers the 4,783 Fluent 25.2 paths across Meshing/Solution filters,
+MAPDL database and build/solve workflow labels in EN/TR, and Tree/A–Z paging
+and view persistence with the 7,194-record catalog. W17 r27 checks the 7,194
+record summary and deterministic coverage/unresolved output. W04 and W05 pass
+for the implemented scope; W14 and W17 remain partial at product scope.
+
+The package remains at 97 complete signatures and 51 default-renderable
+commands. r27 is byte-identical to r26; `unresolved.jsonl` has 6,450 IDs and
+LF-only line endings. The native W04/W05/W14/W17 focused selections passed 69,
+22, 17 and 5 tests respectively. The final full native Windows `.venv` suite
+passed 407 tests; Ruff and the 450-line check passed (194 Python files, max
+448). The system Python 3.12.4 offline wheel has SHA-256
+`988f07e49dfdc669025a42ac13dd25f37ee8e0bd225380aae35de7f7a906e1a0`. Its 128
+package files match source and isolated install. API 2 plugin
+`org.hpcclient.ansyslint` exports 38 files with matching hashes.
+
+W19 remains `BLOCKED`; actual ANSYS is `NOT_RUN`. Full product coverage and
+source redistribution rights remain open. Luna's read-only second pass was
+performed by the same agent, not a separate reviewer. No remote action or
+ANSYS execution was performed. Round 9 evidence and the `SHA256SUMS.txt`
+manifest are under
+`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round9\`.
+See `AUDIT-20261221-r24.md` for the child commits, detailed checks and limits.

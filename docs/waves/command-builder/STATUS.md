@@ -500,3 +500,45 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   wheel/plugin/HTTP kanıt hash'leri
   `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round8\SHA256SUMS.txt`;
   ikinci geçiş `reports/command-builder/W20/AUDIT-20261221-r23.md`.
+
+## Güncel durum · 2026-12-21 Tur 9 — MAPDL dosya alanları ve browser kabulü
+
+- Tur 9 başlangıç HEAD'i `63266304cd2394304845cc028bde404240376bd3`;
+  depo kökü `D:\Projeler\ansys-journal-studio-app`, dal
+  `codex/ansys-command-builder-waves`, başlangıç çalışma ağacı temizdi.
+  W04-C37 `29c2b0659b24eb8ed60f925ac339012b64f785e8`, W05-C38
+  `628e239e4fd6ea3f55484a1c08db72fdff896e90`, W14-C39
+  `55235ae3758662526a5f17f14f6bc5f9ce847157`, W17-C40
+  `fb7a4ac3cc145db15b2a11b648f8ceb1b0a20629`, W04-C41
+  `d154a7664427169d34934257bb5f8fa1d3e9c652` और W04-C42
+  `850332a0c69afdc100924cc9fdf7d6dea1efd51b` ayrı yerel commit aldı.
+- W04 yalnız kanıtlı `SAVE`/`RESUME` `Fname` ve `Ext` alanlarını seri hale
+  getiriyor. 248/8 karakter limitleri uygulanıyor; belirsiz delimiter, quote,
+  kontrol, wildcard ve non-ASCII girdiler fail-closed. Golden render ve negatif
+  matris geçti. W04 `PASS`; W05 native wx ekleme, preview ve tek Undo ile
+  `PASS`. Hedefli testler sırasıyla 69 ve 22 geçti.
+- W14 native wx kabulinde Fluent'in 4.783 resmi yolu mod filtreleriyle
+  doğrulandı (1.033 Meshing-only, 3.412 Solution-only, 338 shared). Workflow
+  görünümü MAPDL `SAVE`/`RESUME` database ve build/solve akışlarını İngilizce
+  ve Türkçe gösteriyor. Tree ve A–Z 7.194 kayıt ve kalıcı görünüm tercihiyle
+  test edildi; W14 hedefli suite 17 geçti. Ürün kapsamı ve erişilebilirlik
+  tamamlanmadığı için W14 `PARTIAL`.
+- W17 r27: 7.194 kayıt, 5.752 belgeli kayıt, 97 tam imza, 51 varsayılanla
+  render edilebilir kayıt, 4 inline örnek, 10 belgelenmiş eylem alt kümesi,
+  6.450 unresolved ID ve 14 scope. Coverage r27 r26 ile byte-identical;
+  `unresolved.jsonl` 6.450 satır, yalnız LF. Deterministik regresyon 5 geçti;
+  W17 `PARTIAL`.
+- Tam native Windows `.venv` suite 407 test geçti. Ruff geçti. 194 Python
+  dosyasında üst sınır 450 satır kontrolü geçti (maksimum 448; 450 üstü yok).
+  Sistem Python 3.12.4 `--no-index` wheel build ve izole kurulum geçti. 128
+  paket dosyası kaynak/wheel/kurulum arasında eşleşti; API 2
+  `org.hpcclient.ansyslint` plugin export'unda 38 dosya hash'i doğrulandı.
+  Wheel SHA-256 `988f07e49dfdc669025a42ac13dd25f37ee8e0bd225380aae35de7f7a906e1a0`.
+- W18 uygulanan paketleme sözleşmesinde `PASS`; W19 `BLOCKED`, gerçek ANSYS
+  `NOT_RUN`; W20 `PARTIAL`. Tam ürün imza kapsamı ve kaynak dağıtım hakları
+  açık. Luna'nın ikinci geçişi aynı ajan tarafından yapıldı; ayrı reviewer
+  değildi. Log ve artifact hash manifesti
+  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round9\SHA256SUMS.txt`;
+  ayrıntı `reports/command-builder/W20/AUDIT-20261221-r24.md`.
+  Push, PR, merge, release, tag, cluster, SSH, lisans işlemi veya gerçek ANSYS
+  çalıştırması yapılmadı.
