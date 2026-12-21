@@ -141,3 +141,20 @@ The focused coverage regression passed 4 tests. Output hashes and direct HTTP
 evidence are recorded in `AUDIT-20261221-r26.md`. Runtime verification remains
 zero; actual ANSYS is `NOT_RUN`, W19 remains `BLOCKED`, and source rights remain
 unverified.
+
+## 2026-12-21 — Tur 9 deterministic coverage regression (W17-C40)
+
+**PASS for r27 regeneration and package-summary regression; W17 remains
+PARTIAL.** Coverage r27 contains 7,194 records across 14 scopes, 5,752
+documented records, 97 complete signatures, 51 default-renderable records,
+4 inline examples, and 10 documented action subsets. The unresolved ledger
+contains 6,450 IDs. The W04 SAVE/RESUME serializer enables explicit filename
+input rendering, but contextual `Fname`/`Ext` defaults and the unknown RESUME
+`KNOPLOT` value remain unresolved; default-renderable coverage does not rise.
+
+Two fresh runs produced byte-identical coverage and unresolved files. The
+coverage r27 output is byte-identical to r26; `unresolved.jsonl` also retains
+its r26 bytes and LF-only line endings. The new fast regression verifies these
+summary values, line endings, snapshot equality, and repeat-run determinism.
+`tests/test_command_coverage.py`: **5 passed**; Ruff passed. Product source
+rights and full command denominators remain open. No ANSYS runtime was run.

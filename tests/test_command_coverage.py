@@ -1,6 +1,10 @@
+import json
+import sys
+from pathlib import Path
+
 from ansys_journal_studio.core.commands.coverage import coverage_report
 from ansys_journal_studio.core.commands.migration import migrate_registry
-from scripts.report_command_coverage import fluent_official_paths
+from scripts.report_command_coverage import fluent_official_paths, main as report_coverage
 from scripts.plan_command_research import research_packets
 
 
@@ -52,3 +56,29 @@ def test_fluent_official_denominator_separates_shared_paths():
         "solution": {"/solve/run"},
         "all": {"/file/read"},
     }
+
+
+def test_shipped_pack_coverage_summary_is_deterministic(tmp_path, monkeypatch):
+    root = Path(__file__).resolve().parents[1]
+    generated = []
+    for index in range(2):
+        coverage = tmp_path / f"coverage-{index}.json"
+        unresolved = tmp_path / f"unresolved-{index}.jsonl"
+        monkeypatch.setattr(sys, "argv", [
+            "report_command_coverage", "--out", str(coverage),
+            "--unresolved", str(unresolved),
+        ])
+        report_coverage()
+        generated.append((coverage.read_bytes(), unresolved.read_bytes()))
+
+    coverage_bytes, unresolved_bytes = generated[0]
+    assert generated[0] == generated[1]
+    report = json.loads(coverage_bytes)
+    totals = {key: sum(scope[key] for scope in report["scopes"])
+              for key in ("records", "complete_signatures", "default_renderable")}
+    assert totals == {"records": 7194, "complete_signatures": 97, "default_renderable": 51}
+    assert report["unresolved_count"] == 6450
+    assert len(unresolved_bytes.splitlines()) == 6450
+    assert unresolved_bytes.endswith(b"\n") and b"\r\n" not in unresolved_bytes
+    assert coverage_bytes == (root / "reports/command-builder/W17/coverage-20261221-r27.json").read_bytes()
+    assert unresolved_bytes == (root / "reports/command-builder/W17/unresolved.jsonl").read_bytes()
