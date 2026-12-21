@@ -5,8 +5,8 @@
 
 | Severity | Finding | Evidence and disposition |
 | --- | --- | --- |
-| High — closed | A complete signature could be present without its source-backed required fields. | The new acceptance test checks all 81 complete records for sources and evidence on command path, kind, signature status and prompts. Mutating away command-path evidence makes rendering fail. |
-| High — closed | A golden test based only on synthetic examples would not prove the shipped commands render. | The new 46-entry golden is generated from checksum-validated shipped packs and compares exact output, provenance and source IDs. Two renders must match, and input records must remain unchanged. |
+| High — closed | A complete signature could be present without its source-backed required fields. | The acceptance test checks all 97 complete records for sources and evidence on command path, kind, signature status and prompts. Mutating away command-path evidence makes rendering fail. |
+| High — closed | A golden test based only on synthetic examples would not prove the shipped commands render. | The 51-entry golden is generated from checksum-validated shipped packs and compares exact output, provenance and source IDs. Two renders must match, and input records must remain unchanged. |
 | High — closed | Unknown or incomplete shipped signatures might become runnable. | Every unresolved non-example record is required to remain blocked. Documented partial examples remain distinct; missing user values still block them. |
 | Medium — retained | Static offline output does not establish ANSYS runtime acceptance. | No ANSYS process was run. W19 remains `BLOCKED`; runtime is `NOT_RUN`. |
 | Low — retained | Some serializer types and dialect forms remain unsupported. | Unsupported expressions and APDL string fields remain rejected until source evidence supports an adapter. |
@@ -30,3 +30,10 @@ claim is made.
 The W09 round-8 golden update was checked against the loaded catalog: 97
 complete signatures and 51 default-renderable outputs, with exact text,
 provenance and source IDs for the five new default-renderable MAPDL commands.
+
+## 2026-12-21 Tur 8 — W04-C35 catalog boundary recheck
+
+**PASS for the updated shipped render boundary.** The cross-wave W04/W05/W09/
+W13/W15/W17 targeted suite passed 76 tests after the MAPDL catalog assertions
+were refreshed. The 51-entry golden and 97-record source-evidence check passed;
+the five new MAPDL default outputs were included. No ANSYS runtime was run.
