@@ -39,3 +39,12 @@ values or use unsupported string/path fields.
 **PASS for the added SAVE/RESUME render scope.** The official [MAPDL 25.2 SAVE](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SAVE.html) and [RESUME](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_RESUME.html) pages define the fields, `Fname` path limit of 248 characters, eight-character `Ext`, SAVE `ALL`/`MODEL`/`SOLU` modes, and RESUME `NOPAR` and `KNOPLOT`. [Command Characteristics 1.3.7](https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CH1_3.html) requires single quotes around file or directory names containing spaces and documents `%` parameter substitution. The serializer quotes spaces and rejects commas, `!`, `$`, `%`, controls, both quote marks, wildcard markers, non-ASCII input, and oversized names/extensions. `Ext` also rejects path separators. Only the evidenced `Fname` and `Ext` fields on `SAVE` and `RESUME` use this serializer. It performs no path existence check or file operation.
 
 Golden outputs cover a spaced filename for both commands. Negative tests cover unsafe delimiters, controls, quotes, Unicode, length limits, and extension path separators for both commands. Focused native Windows `.venv` `tests/test_command_render.py`: **50 passed**; Ruff passed. The 51 default-renderable count is unchanged: SAVE/RESUME still need explicit `Fname`/`Ext` inputs because those defaults are contextual, and RESUME's `KNOPLOT` default remains unknown. No ANSYS executable was run; runtime remains `NOT_RUN`.
+
+## 2026-12-21 Tur 9 follow-up — stale MAPDL regression expectation (W04-C41)
+
+The first full-suite pass found one older MAPDL core-signature assertion that
+still expected SAVE/RESUME string fields to be unsupported. It now asserts the
+exact newly supported output for each command. The combined focused renderer
+and MAPDL core-signature selection passed **53 tests**; Ruff passed. The
+original full-suite failure log is retained in the round 9 evidence folder;
+the final full-suite rerun is recorded by W20.

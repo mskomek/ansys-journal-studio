@@ -87,10 +87,10 @@ def test_round8_signatures_preserve_positional_fields_and_renderer_limits():
                    "DELTIM,1,0.1,2,ON,FORCE\n"),
         "NSUBST": ({"NSBSTP": 10, "NSBMX": 20, "NSBMN": 2, "Carry": "OFF"}, True,
                    "NSUBST,10,20,2,OFF\n"),
-        "SAVE": ({"Fname": "case", "Ext": "db", "Slab": "MODEL"}, False,
-                 "unsupported APDL field type: string"),
-        "RESUME": ({"Fname": "case", "Ext": "db", "NOPAR": 1, "KNOPLOT": 1}, False,
-                   "unsupported APDL field type: string"),
+        "SAVE": ({"Fname": "case", "Ext": "db", "Slab": "MODEL"}, True,
+                 "SAVE,case,db,,MODEL\n"),
+        "RESUME": ({"Fname": "case", "Ext": "db", "NOPAR": 1, "KNOPLOT": 1}, True,
+                   "RESUME,case,db,,1,1\n"),
     }
     for path, (supplied, ready, expected) in cases.items():
         result = render_command(rows[path], supplied)

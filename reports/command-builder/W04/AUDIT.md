@@ -51,3 +51,11 @@ execution: `NOT_RUN`.
 W13/W15/W17 targeted suite passed 76 tests after the MAPDL catalog assertions
 were refreshed. The 51-entry golden and 97-record source-evidence check passed;
 the five new MAPDL default outputs were included. No ANSYS runtime was run.
+
+## Tur 9 follow-up — W04-C41 regression review
+
+**PASS for the stale expectation repair.** The previous MAPDL core-signature
+test now checks exact SAVE and RESUME output rather than the former unsupported
+string error. The focused renderer and MAPDL signature selection passed **53
+tests**; Ruff passed. The initial full-suite failure is retained as evidence;
+final full-suite status is reported by W20.
