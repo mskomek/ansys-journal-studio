@@ -8,8 +8,8 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 | W01 | New Document ve güvenli belge yaşam döngüsü | W00 yerel baseline | PASS |
 | W02 | Command Browser context menu ve tree state | W00 | PASS |
 | W03 | Registry v2 şeması ve migration | W00 | PASS |
-| W04 | Parametre, prompt ve journal render motoru | W03 | PARTIAL |
-| W05 | Insert Command ve Insert with Edit GUI | W01,W02,W03,W04 | PARTIAL |
+| W04 | Parametre, prompt ve journal render motoru | W03 | PASS |
+| W05 | Insert Command ve Insert with Edit GUI | W01,W02,W03,W04 | PASS |
 | W06 | Fluent Meshing 25.2 tam envanter ve parametre araştırması | W03,W04; GUI W05 ile entegrasyon | PARTIAL |
 | W07 | Fluent Solution 25.2 tam envanter ve parametre araştırması | W03,W04 | PARTIAL |
 | W08 | Fluent sürüm farkları 24.2, 25.1, 25.2, 26.1 | W06,W07 | PARTIAL |
@@ -398,3 +398,34 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   W09–W12 ürün komut kapsamı `PARTIAL`; W17 ve W20 `PARTIAL`; W18 paketleme
   sözleşmesi `PASS`; W19 `BLOCKED`, gerçek ANSYS `NOT_RUN`. Push, PR, merge,
   release/tag, cluster, SSH veya lisans işlemi yapılmadı.
+
+## Güncel durum · 2026-12-21 Tur 6
+
+- Tur başlangıç HEAD'i `6118c6ff26c8a1743177df497453700e521517ce`, dal
+  `codex/ansys-command-builder-waves`; depo ve çalışma ağacı doğru yerde temizdi.
+  W04-C28 `9de5fd9a3593f56ab20ed581d14d8f886ad4588b`, W05-C29
+  `3b4960d7b3e823268b0fe97dae4a38e8b02c2325` ve W16-C30
+  `3931c98b0b2a8602ee31dd7822aab7c0187c195d` ayrı yerel commit aldı.
+- W04 `PASS`: paketli katalogdaki 7.128 kaydın 81'i kaynak kanıtlı tam imza;
+  46'sı belgelenmiş varsayılanlarıyla render ediliyor. Tam çıktı, provenance ve
+  kaynak kimlikleri golden testte; unresolved kayıtlar engelleniyor.
+- W05 `PASS`: native Windows wxPython kabulinde 46 gerçek komut hem Insert
+  Command hem Insert with Edit yolundan geçti. Canlı önizleme, geçersiz MAPDL
+  girdisi, tek Undo, AQWA/ICEM/Fluent örnekleri ve unresolved taslak yorumu testli.
+- W16 `PARTIAL`: EN/TR key eşitliği, boş çeviri yokluğu ve literal GUI anahtar
+  kapsamı doğrulandı; üç eksik UI anahtarı iki locale'a eklendi. Native wx odak
+  geçişi ve klavye olayı testi geçti. DPI ve ekran okuyucu manuel kapısı açık.
+- Tam native Windows `.venv` suite 324 geçti. Ruff geçti. 192 izlenen Python
+  dosyasından hiçbiri 450 satırı aşmadı (en uzun 448). `git diff --check` geçti.
+  Loglar ve paket kanıtları `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round6\`
+  altında; `SHA256SUMS.txt` içerik özetlerini listeliyor.
+- Sistem Python 3.12.4 ile `--no-index` wheel üretildi ve ayrı venv'e
+  `--no-index --no-deps` ile kuruldu. 128 paket dosyası kaynak/wheel/kurulum
+  arasında eşleşti. Kurulu wheel 7.128 kayıt ve 32 iş akışı yükledi. Plugin API 2
+  `org.hpcclient.ansyslint` export'unda 38/38 dosya hash'i eşleşti.
+- Diğer wave durumları tablodaki gibidir: W00 ve W06–W17 `PARTIAL`, W01–W05
+  `PASS`, W18 uygulanan paketleme sözleşmesi kapsamında `PASS`, W19 `BLOCKED`,
+  W20 `PARTIAL`. Gerçek ANSYS `NOT_RUN`; W10 yerel kılavuz erişimi ve ürün
+  envanteri/tam imza/kaynak hakları eksikleri sürüyor. Push, PR, merge,
+  release/tag, cluster, SSH veya lisans işlemi yapılmadı. Ayrıntı:
+  `reports/command-builder/W20/AUDIT-20261221-r21.md`.
