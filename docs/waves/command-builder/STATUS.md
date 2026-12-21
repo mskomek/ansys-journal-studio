@@ -226,6 +226,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   Denetim `reports/command-builder/W20/AUDIT-20261220-r13.md`.
 - W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşmede `PASS`, W19
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Her iki hazır olma kapısı `NO-GO`.
+
 ## Güncel durum · 2026-12-20 MAPDL ağ ve yük
 
 - W09-C20/C21, MSHAPE imzasını ve BF, BFE, ESIZE, LESIZE kısmi
@@ -253,3 +254,24 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   Denetim `reports/command-builder/W20/AUDIT-20261220-r15.md`.
 - W06–W17 ve W20 `PARTIAL`, W18 uygulanan sözleşmede `PASS`, W19
   `BLOCKED`. Gerçek ANSYS `NOT_RUN`. Her iki hazır olma kapısı `NO-GO`.
+
+## Güncel durum · 2026-12-21 W15-C02 denetimi
+
+- `0ef081c` MAPDL literal kontrolü ikinci geçişte denetlendi. Eksik enum-choice
+  alan kanıtı ve `4D` gibi geçersiz literal kapsamı düzeltildi; MAPDL 25.2
+  MSHAPE seçenekleri resmî kaynakla doğrulandı. Düzeltme ve W15-C02 raporları
+  `2bb77e4d692c899ab8a6e77b7a9bef33ca787e89` commit'inde. W15-C02 `PASS`, W15
+  genel kapsamı `PARTIAL`.
+- W06 index v29 ve W17 coverage r23 sayaçları değişmedi: 7.128 kayıt,
+  1.124 belgelenmiş, 81 tam imza, 46 varsayılanla render edilebilir,
+  4 satır içi örnek, 10 belgelenmiş eylem alt kümesi, 7.027 çözümlenmemiş ve
+  sıfır runtime doğrulamalı kayıt. 13 kapsamın yalnız ikisinde resmî payda var.
+  32 akışın 17'si yalnız referans; W06 dizininde 226 paket girdisi bulunuyor.
+- Native Windows `.venv` (Python 3.12.4, wxPython 4.4.0) testi 295 geçti.
+  Ruff, `git diff --check`, çevrimdışı wheel build/izole kurulum ve Plugin API 2
+  export/hash kontrolleri geçti. Ayrıntı, log yolları ve SHA-256 değerleri
+  `reports/command-builder/W20/AUDIT-20261221-r16.md` içinde.
+- W06–W17 ve W20 `PARTIAL`; W18 uygulanan sözleşmede `PASS`; W19 `BLOCKED`.
+  Gerçek ANSYS `NOT_RUN`; offline editor ve runtime readiness `NO-GO`. Sıradaki
+  bağımsız iş W06/W17 kapsamlarında resmî ürün paydaları ve eşleşmeyen yolların
+  denetimi.
