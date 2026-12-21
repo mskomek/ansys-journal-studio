@@ -119,3 +119,25 @@ coverage, product source rights and runtime verification remain open; actual
 ANSYS execution is `NOT_RUN` and W19 remains `BLOCKED`. See
 `AUDIT-20261221-r25.md` and the W20 r22 report for evidence hashes and complete
 validation results.
+
+## 2026-12-21 — Tur 8 MAPDL signature coverage refresh (W17-C35)
+
+**PASS for deterministic r26 output; W17 remains PARTIAL.** The coverage
+generator ran against the current pack set after W09-C34 and W13-C20. Coverage
+r26 contains 7,194 records in 14 scopes, 5,752 documented records, 97 complete
+signatures, 51 default-renderable records, 4 inline examples and 10 documented
+action subsets. The refreshed unresolved ledger has 6,450 lines. Two runs
+produced identical SHA-256 values for both outputs.
+
+MAPDL 25.2 has 1,375 catalog records, 98 documented records, 43 complete
+signatures and 23 default-renderable records. Compared with r25, the project
+totals changed by +11 documented records, +16 complete signatures, +5
+default-renderable records and -16 unresolved records. The new signature
+evidence covers 16 commands from direct MAPDL 25.2 reference pages. W09-C34
+also supplies five commands with evidence-backed literal defaults that can be
+rendered without user input.
+
+The focused coverage regression passed 4 tests. Output hashes and direct HTTP
+evidence are recorded in `AUDIT-20261221-r26.md`. Runtime verification remains
+zero; actual ANSYS is `NOT_RUN`, W19 remains `BLOCKED`, and source rights remain
+unverified.
