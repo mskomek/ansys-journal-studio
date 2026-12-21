@@ -1,5 +1,6 @@
 from ansys_journal_studio.core.commands.coverage import coverage_report
 from ansys_journal_studio.core.commands.migration import migrate_registry
+from scripts.report_command_coverage import fluent_official_paths
 from scripts.plan_command_research import research_packets
 
 
@@ -38,3 +39,16 @@ def test_inline_examples_do_not_count_as_default_complete_signatures():
     summaries = coverage_report(rows)["scopes"]
     assert sum(s["documented_inline_examples"] for s in summaries) == 4
     assert sum(s["default_renderable"] for s in summaries) == 1
+
+
+def test_fluent_official_denominator_separates_shared_paths():
+    inventory = {"paths": {
+        "/mesh/build": [{"mode_scope": "meshing"}],
+        "/solve/run": [{"mode_scope": "solution"}],
+        "/file/read": [{"mode_scope": "meshing"}, {"mode_scope": "solution"}],
+    }}
+    assert fluent_official_paths(inventory) == {
+        "meshing": {"/mesh/build"},
+        "solution": {"/solve/run"},
+        "all": {"/file/read"},
+    }

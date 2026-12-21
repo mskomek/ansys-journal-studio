@@ -9,6 +9,22 @@ from ansys_journal_studio.core.commands.icem_inventory import inventory_paths, R
 from ansys_journal_studio.core.commands.packs import DATA_ROOT, available_packs, load_pack
 
 
+def fluent_official_paths(inventory: dict) -> dict[str, set[str]]:
+    """Partition official Fluent headings into exclusive and shared mode scopes."""
+    result = {"meshing": set(), "solution": set(), "all": set()}
+    for path, references in inventory.get("paths", {}).items():
+        modes = {item.get("mode_scope") for item in references}
+        if modes == {"meshing"}:
+            result["meshing"].add(path)
+        elif modes == {"solution"}:
+            result["solution"].add(path)
+        elif modes == {"meshing", "solution"}:
+            result["all"].add(path)
+        else:
+            raise ValueError(f"invalid Fluent mode evidence for {path}")
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
@@ -22,7 +38,15 @@ def main():
     scope = ("mechanical-apdl", "25.2", "unknown", "apdl")
     icem_index = json.loads((DATA_ROOT / "packs/icem/25.2/inventory.json").read_text(encoding="utf-8"))
     icem_scope = ("icem", "25.2", "unknown", "icem-tcl")
-    report = coverage_report(rows, {scope: dictionary["labels"], icem_scope: inventory_paths(icem_index)})
+    fluent_inventory_path = (Path(__file__).resolve().parents[1]
+                             / "reports/command-builder/W06/fluent-tcl-inventory-20261221.json")
+    fluent_inventory = json.loads(fluent_inventory_path.read_text(encoding="utf-8"))
+    fluent_paths = fluent_official_paths(fluent_inventory)
+    fluent_scopes = {("fluent", "25.2", mode, "tui"): paths
+                     for mode, paths in fluent_paths.items()}
+    report = coverage_report(rows, {
+        scope: dictionary["labels"], icem_scope: inventory_paths(icem_index), **fluent_scopes,
+    })
     for summary in report["scopes"]:
         if tuple(summary["scope"].values()) == scope:
             summary["denominator_basis"] = {
@@ -39,6 +63,16 @@ def main():
                 "notation_sha256": icem_index["convention_sha256"],
                 "pages": [{"page": page["page"], "sha256": page["sha256"]} for page in icem_index["pages"]],
                 "limitations": "Matches formatted paragraph headings only; aliases, obsolete entries and other pages remain unclassified.",
+            }
+        elif tuple(summary["scope"].values()) in fluent_scopes:
+            scope_key = tuple(summary["scope"].values())
+            summary["denominator_basis"] = {
+                "scope": "Unique Fluent 25.2 TUI path headings partitioned into Meshing-only, Solution-only and shared paths",
+                "index_url": fluent_inventory["index_url"],
+                "index_sha256": fluent_inventory["index_sha256"],
+                "chapter_pages": len(fluent_inventory["chapter_pages"]),
+                "partition_paths": len(fluent_scopes[scope_key]),
+                "limitations": "Path and mode evidence only; command prompts, parameter defaults, runtime behavior and source rights are not inferred.",
             }
     unresolved = report.pop("unresolved")
     report["unresolved_count"] = len(unresolved)

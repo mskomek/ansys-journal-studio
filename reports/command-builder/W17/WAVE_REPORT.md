@@ -92,3 +92,28 @@ complete Fluent TUI reference. Setting its counts in the full mode-level
 misstate the 4,718 unknown-mode catalog paths. `unresolved.jsonl` remains
 consistent at 7,027 entries because no catalog records changed. W06 index v29
 remains at 226 packets because no new command-ID batch was created.
+
+## 2026-12-21 — Tur 7 Fluent 25.2 full TUI denominator (W17-C33)
+
+**PASS for r25 generation and the evidenced Fluent 25.2 TUI path denominators;
+W17 remains PARTIAL.** The inventory reconciles the 37 Meshing and Solution TUI
+chapter pages linked from the official `flu_tcl.html` index. Its official path
+union is 4,783: 1,371 Meshing-only, 3,412 Solution-only and 338 shared. The
+local catalog contains all 4,783 paths; there are zero missing official paths
+and 165 catalog paths outside this TUI index. The 165 out-of-index paths remain
+`mode_scope: unknown` and are excluded from mode denominators.
+
+Coverage r25 contains 7,194 records across 14 scopes, 5,741 documented records,
+81 complete signatures, 46 default-renderable records, 4 inline examples and
+10 documented action subsets. The unresolved ledger has 6,466 entries. Fluent
+25.2 TUI mode counts and official denominators are identical: `all` 338,
+`meshing` 1,033 and `solution` 3,412, each with zero missing and zero outside
+paths. Fluent `unknown` has 165 records with no claimed official denominator.
+No prompt-free or parameter-complete signature was inferred from the TUI pages;
+newly classified path records retain `parameter_status: unknown`.
+
+The deterministic report generator and focused regression passed. Full signature
+coverage, product source rights and runtime verification remain open; actual
+ANSYS execution is `NOT_RUN` and W19 remains `BLOCKED`. See
+`AUDIT-20261221-r25.md` and the W20 r22 report for evidence hashes and complete
+validation results.
