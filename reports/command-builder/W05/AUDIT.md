@@ -24,3 +24,13 @@ default-renderable catalog through both Insert Command and Insert with Edit.
 The test also checks preview content, accepted text and one-step Undo. The
 cross-wave targeted suite passed 76 tests. This pass verifies insertion only;
 actual ANSYS remains `NOT_RUN` and W19 is `BLOCKED`.
+
+## 2026-12-21 Tur 9 — W05-C38 second pass
+
+**PASS for the new native insertion cases.** The SAVE and RESUME records are
+loaded from the checksum-validated MAPDL 25.2 pack; the test supplies only
+explicit values for `Fname`, `Ext`, and RESUME `KNOPLOT`, retaining documented
+defaults for the other fields. Both insertion paths assert the exact preview,
+accepted text, and one-step Undo. The focused native wx suite passed **22
+tests**. This does not establish MAPDL runtime behavior; W19 remains `BLOCKED`
+and ANSYS execution is `NOT_RUN`.

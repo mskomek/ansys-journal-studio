@@ -25,3 +25,13 @@ cross-wave W04/W05/W09/W13/W15/W17 targeted selection passed 76 tests,
 including live preview, accepted insertion text and one-step Undo for this W05
 path. Unknown commands remain draft-only, and ANSYS execution remains
 `NOT_RUN`.
+
+## 2026-12-21 Tur 9 — MAPDL SAVE / RESUME insertion (W05-C38)
+
+**PASS for explicit SAVE/RESUME input acceptance.** Native wx tests drive both
+Insert Command and Insert with Edit for each command. They enter a Windows path
+containing spaces, verify the live preview and inserted text, and confirm one
+Undo restores the empty editor. RESUME also supplies the documented KNOPLOT
+value because its default remains unknown. The focused
+`tests/test_catalog_insertion.py` suite passed **22 tests**. This remains an
+offline editor check; no ANSYS command was run (`NOT_RUN`).

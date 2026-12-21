@@ -53,6 +53,51 @@ def test_unverified_shipped_record_can_only_insert_draft(wx_session, monkeypatch
         wx_session.Yield()
 
 
+@pytest.mark.parametrize("command_path", ["SAVE", "RESUME"])
+@pytest.mark.parametrize("edit", [False, True])
+def test_mapdl_save_resume_insert_and_undo(wx_session, monkeypatch, tmp_path,
+                                          command_path, edit):
+    command = next(row for row in load_pack("mechanical-apdl", "25.2")["commands"]
+                   if row["command_path"] == command_path)
+    values = {"Fname": r"D:\run files\model", "Ext": "db"}
+    if command_path == "RESUME":
+        values["KNOPLOT"] = 1
+    expected = render_command(command, values)
+    assert expected.ready
+    dialog_type = command_insertion.CommandEditDialog
+
+    class ValueDialog(dialog_type):
+        def ShowModal(self):
+            for name, value in values.items():
+                _parameter, _panel, use, control, choices = self.fields[name]
+                use.SetValue(True)
+                if choices is None:
+                    control.ChangeValue(str(value))
+                else:
+                    control.SetSelection(next(i for i, choice in enumerate(choices)
+                                              if choice == value))
+            self._refresh()
+            assert self.preview.GetValue() == expected.text
+            assert self.insert.IsEnabled()
+            self.result_text = self._result.text
+            return wx.ID_OK
+
+    monkeypatch.setattr(command_insertion, "CommandEditDialog", ValueDialog)
+    config = wx.Config("W05MapdlFiles", localFilename=str(tmp_path / f"{command_path}-{edit}.ini"))
+    frame = AnsysFrame(config=config)
+    try:
+        frame.version_choice.SetValue("25.2")
+        editor = frame.new_document(dialect_override="mapdl")
+        frame._insert_command(command, edit=edit)
+        assert editor.GetText() == expected.text
+        editor.Undo()
+        assert editor.GetText() == ""
+    finally:
+        editor.SetSavePoint()
+        frame.Close()
+        wx_session.Yield()
+
+
 def test_shipped_default_renderable_commands_insert_and_edit(wx_session, monkeypatch, tmp_path):
     commands, _workflows = load_catalog()
     ready = [row for row in commands
