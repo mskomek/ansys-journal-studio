@@ -1,10 +1,34 @@
-# W15 — Optional command checks
+# W15 — Journal dependency and parameter linter integration
 
-Status **PARTIAL**. Implementation `2e96cd2` adds opt-in CLI, GUI and programmatic
-checks for source-backed simple Fluent lines. The existing lint API and default
-behavior remain unchanged. Unknown scopes, complex expressions and conditional
-graphs are skipped. Missing required values produce an advisory.
+**Overall status: PARTIAL. W15-C02: PASS after second-pass correction.** The wave
+still has open Fluent, other-dialect, workflow and coverage work.
 
-Full suite 127 passed; Ruff and diff checks passed. Synthetic tests cover source
-gates, scope, coordinates and false-positive avoidance. No shipped record yet
-qualifies for these checks. Other dialect checks remain open.
+## C02 closure
+
+- Starting source: `0ef081c668a6565d401050f219aa51d2dccb5d64`.
+- Luna's second pass found missing field-level evidence gating for MAPDL enum
+  choices and an uncovered invalid literal form (`4D`). The checker and tests now
+  require documented choices, recognize source-backed string choices, account for
+  documented MAPDL numeric rounding and E/D exponents, and skip uncertain ties.
+- The reviewed MSHAPE overlay now records source locators for KEY `0/1` and
+  Dimension `2D/3D`. Pack checksum validation passes. No command signature,
+  default, prompt order or `lint_text` behavior changed.
+- Four focused MAPDL tests passed. The full native Windows suite passed 295 tests;
+  Ruff and `git diff --check` passed. Evidence and hashes are recorded in the W20
+  audit for 2026-12-21.
+
+## Scope and remaining work
+
+W06 index v29 and W17 coverage r23 were not regenerated: this correction adds
+field-level provenance for an already counted MSHAPE signature, so coverage
+denominators and record counts do not change. Current coverage remains 7,128
+records, 81 complete signatures, 46 default-renderable records and 7,027
+unresolved records. Official denominators, source rights, full product coverage
+and runtime behavior remain incomplete.
+
+The static checker does not evaluate symbolic parameters, control flow, included
+files, command abbreviations or uncertain half-step rounding. Other W15 dialect
+checks remain open. No real ANSYS execution occurred; W19 is BLOCKED and runtime
+execution is NOT_RUN.
+
+See [AUDIT.md](AUDIT.md) for findings, source references and regression scope.

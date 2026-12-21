@@ -4886,6 +4886,11 @@
           "locator": "KEY and Command Default"
         },
         {
+          "field": "parameters.KEY.choices",
+          "source_id": "mapdl-25r2-mshape",
+          "locator": "KEY values 0 and 1"
+        },
+        {
           "field": "parameters.KEY.omission",
           "source_id": "mapdl-25r2-mshape",
           "locator": "KEY and Command Default"
@@ -4894,6 +4899,11 @@
           "field": "parameters.Dimension.type",
           "source_id": "mapdl-25r2-mshape",
           "locator": "Dimension and Command Default"
+        },
+        {
+          "field": "parameters.Dimension.choices",
+          "source_id": "mapdl-25r2-mshape",
+          "locator": "Dimension values 2D and 3D"
         },
         {
           "field": "parameters.Dimension.omission",
