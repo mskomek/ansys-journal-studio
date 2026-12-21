@@ -54,3 +54,11 @@ The pack contains 13 action records, 9 complete signatures and one documented
 action subset. The CCL object/parameter inventory remains incomplete. The
 batch example workflow maps mesh and save in the documented order. Source
 details are in W06 and `AUDIT-20261220-turbo.md`. Runtime remains NOT_RUN.
+
+## 2026-12-21 Tur 5 — çoklu sürüm ve API doğrulaması
+
+**PARTIAL.** CFX/CFX-Pre, CFD-Post, ICEM CFD ve TurboGrid için 24.2, 25.1, 25.2 ve 26.1 sürümlerini kapsayan 16 satırda sürüm etiketli resmî kaynaklar doğrudan açıldı. HTTP yanıtı, başlık, varsa ürün/sürüm meta verisi, gövde boyutu ve SHA-256 `official-source-diff.json` dosyasında. Bunlar seçilmiş kılavuz bölümleridir; tüm komut/CCL envanteri değildir.
+
+PyCFX `ansys-cfx-core` 0.6.0 ve PyTurboGrid `ansys-turbogrid-core` 0.9.7 PyPI JSON'da doğrulandı. PyCFX kararlı dokümanları 0.6.0; TurboGrid kararlı dokümanları 0.9.4. PyCFX kurulumu CFX 2025 R2 SP3 ve sonrasını, API referansı CFX 2027 R1 dokümantasyon hedefini belirtiyor. PyTurboGrid README'si TurboGrid 2023 R2 ve sonrasını destekliyor. PyCFX'teki `PostProcessing` CFD-Post tarafını kapsıyor; ayrı bir CFD-Post adlı paket iddiası yok. ICEM için Tcl kılavuzları açıldı, PyAnsys Python paketi aranan resmî kaynaklarda doğrulanmadı.
+
+Seçilmiş sürüm farkları release-note sayfa lokatörleriyle kaydedildi: CFD-Post 25.1 ve 25.2 notları yeni özellik/iyileştirme olmadığını söylüyor; TurboGrid 25.1/25.2 ve CFX/ICEM 26.1 notları belirli GUI veya ürün davranışı eklerini listeliyor. Bunlar CCL sözdizimi farkı olarak sunulmuyor. Komut imzaları, varsayılanlar ve gerçek ANSYS çalıştırması `NOT_RUN`.
