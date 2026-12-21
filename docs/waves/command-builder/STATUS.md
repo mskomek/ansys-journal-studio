@@ -429,3 +429,40 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   envanteri/tam imza/kaynak hakları eksikleri sürüyor. Push, PR, merge,
   release/tag, cluster, SSH veya lisans işlemi yapılmadı. Ayrıntı:
   `reports/command-builder/W20/AUDIT-20261221-r21.md`.
+
+## Güncel durum · 2026-12-21 Tur 7 Fluent 25.2 TUI paydası
+
+- Tur 7 başlangıç HEAD'i `24b7236dbaac502dd227922414ce0cca025dd30`; dal
+  `codex/ansys-command-builder-waves`, başlangıç ağacı temizdi. W06-C32
+  `b2854313702a7783c22ee8c6a6b4c00576df3b4a`, W07-C18
+  `ee6913b7f31478b34f9503c49b0b907564505b70`, W17-C33
+  `68fc30016dbbb8ce3a82ae51d02f1de109cbcd31` ve W07 regression follow-up
+  `b058ff4606512a6fd4706a9e8472c0d24ac211f0` ayrı yerel commit aldı.
+- Fluent 25.2 `flu_tcl.html` ve 64 Meshing/Solution bölüm URL'si doğrudan HTTP
+  ile doğrulandı: 64/64 HTTP 200, yönlendirme/login formu yok. 37 TUI sayfası
+  4.783 benzersiz resmi yol verdi: 1.033 yalnız Meshing, 3.412 yalnız Solution,
+  338 iki modda ortak. Final Fluent kataloğu 4.948 kayıt: 165 indeks dışı yol
+  `mode_scope: unknown`; resmi paydada eksik yol yok. İmza uydurulmadı; 66 yeni
+  Solution yolu `parameter_status: unknown` kaldı.
+- W17 r25: 7.194 kayıt, 14 scope, 5.741 documented, 81 tam imza, 46
+  default-renderable, 4 inline örnek, 10 action subset ve 6.466 unresolved ID.
+  Fluent mod dağılımı `all` 338, `meshing` 1.033, `solution` 3.412,
+  `unknown` 165. Coverage r25 SHA-256
+  `b9a3e0b42b3c8233afc0e2b45e30702e2301a99347e49afb8977c0a639ffe5be`;
+  unresolved SHA-256
+  `0de13ae854e9611418c4b206b0d1fc6a988e0bcffe9097799919f7c31b6541ad`.
+- W06/W07/W17/Fluent birleşik hedefli suite 32 geçti; tam native Windows
+  `.venv` suite 327 geçti; Ruff ve `git diff --check` geçti. 192 izlenen Python
+  dosyasının en uzunu 448 satır. Sistem Python 3.12.4 ile `--no-index` wheel
+  üretimi, izole kurulum, 128 paket dosyası kaynak/wheel/kurulum hash eşleşmesi
+  ve API 2 `org.hpcclient.ansyslint` export'unda 38/38 dosya doğrulandı.
+- Luna'nın bağımsız ikinci geçişi resmi path sayımı ve W17 sonuçlarında maddi
+  hata bulmadı. 64 HTTP kaydını veya committed r25 yeniden üretimini test eden
+  otomatik guard bulunmaması düşük önem notudur. Tur 7 log, HTTP, wheel ve plugin
+  kanıt SHA-256 listesi
+  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round7\SHA256SUMS.txt`.
+- W00 ve W06–W17 `PARTIAL`; W01–W05 `PASS`; W18 yalnız uygulanmış paketleme
+  sözleşmesi kapsamında `PASS`; W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`; W20
+  `PARTIAL`. Kaynak kullanım hakları ve tam imza kapsamı açık. Push, PR, merge,
+  release/tag, cluster, SSH, lisans değişikliği veya gerçek ANSYS çalıştırması
+  yok. Ayrıntı: `reports/command-builder/W20/AUDIT-20261221-r22.md`.
