@@ -587,3 +587,44 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261222\round10\SHA256SUMS.txt`;
   ayrıntı `reports/command-builder/W20/AUDIT-20261222-r25.md`. Push, PR,
   merge, release, tag, cluster, SSH, lisans veya ANSYS çalıştırması yapılmadı.
+
+## Güncel durum · 2026-12-22 Tur 11 — Fluent/ICEM, AEDT, CFD-Post ve r29
+
+- Tur 11 başlangıç HEAD'i `8461537c8c57e6363ccd2ebf1eb51f54e7c32821`; dal
+  `codex/ansys-command-builder-waves`. W11 ICEM `7d2517e8bac13c3e55e5d0368e1c38f224a1c68e`,
+  W06/W07 Fluent `4c35a0e9332a772a48c88676e9d12c2529e85220`, W11 CFD-Post/Turbo
+  Post `ee901202a8def41ad4f2361dabdcb732e29f42d6`, W12/W14 AEDT
+  `d163761b9aaae03624b37fd6626fdcd1bf176f83`, W13 System Coupling provenance
+  `18b4a1e913424916f253b422cf771d174e0a0b30`, W17 r29
+  `1c86439f904c5aae9dd74b962664c0faf4f3c78a` ve W11 test beklentisi
+  `24ef552ce68df7698bf9e31da0af87856e555115` ayrı yerel commit'lerdir.
+- Doğrudan HTTP 200 ile incelenen 35 kaynak satırından tam ve kanıtlı 25 imza
+  eklendi: Fluent 5, ICEM 10, CFD-Post 4 ve AEDT 6. AQWA/TurboGrid/System
+  Coupling için tam alan kanıtı bulunmayan komut adayları yükseltilmedi; AQWA
+  MATE kardinalitesi belirsiz kaldı.
+  AEDT HFSS excitation-port properties EN/TR workflow'u eklendi; mevcut System
+  Coupling Forte/Fluent workflow'unun doğrudan kaynak provenansı yenilendi.
+- W17 r29: 7.211 kayıt / 16 scope, 5.786 belgeli kayıt, 157 tam imza, 63
+  varsayılanla render edilebilir imza, 4 inline örnek, 10 action subset,
+  6.407 unresolved ve 0 runtime kaydı. Coverage SHA-256
+  `b84adb7e06656d463f491d1affaf1954ed654ab8818f1ee1619724b73e00d417`;
+  LF-only `unresolved.jsonl` SHA-256
+  `f9144db13ba2d4887d57af0e5daffdb7cd4fa5c4943ff3752c8d3205624f3ca2`.
+- W04/W05/W06/W07/W11/W12/W13/W14/W17 hedefli suite 182; System Coupling
+  workflow testi 6; CFD workflow-reference testi 4 geçti. Son native Windows
+  `.venv` suite 414 test geçti (`pytest-xdist` yoktu; seri çalıştı). Ruff ve `git diff --check` geçti. 194 izlenen
+  Python dosyasındaki maksimum 448 satırdır; 450 üstü yok.
+- Sistem Python 3.12.4 ile `--no-index` wheel build ve izole kurulum geçti.
+  128 paket dosyası kaynak/wheel/kurulum arasında hash doğrulamasından geçti;
+  API 2 `org.hpcclient.ansyslint` plugin export'unda 38/38 hash doğrulandı.
+  Wheel SHA-256 `df4acd66c6e579e2f8faab8b1d3ae587a592e695d982cfe7cc3deeb4739150b5`;
+  plugin manifest SHA-256 `0e66e42407d91b0ddda7e0239515128c5bd73955d9f58185892af0cb8a1cc556`.
+- Luna bağımsız ikinci geçişi `BLOCKED`: kanonik bootstrap, denetim becerisinin
+  zorunlu tuttuğu `.opencode/protocol/WAVE_PROJECT_PROFILE.json` dosyasını
+  bulamadı; profil uydurulmadı ve audit PASS iddia edilmedi. Codegraph kontrolü
+  da merkezi lock dosyasında erişim reddi nedeniyle `BLOCKED` kaldı. W04/W05
+  uygulanan kabul kapsamında `PASS`; W06/W07/W11/W12/W13/W14/W17/W20 `PARTIAL`;
+  W18 paketleme kapsamında `PASS`; W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`.
+  Gerçek ANSYS, cluster, SSH, lisans, push, PR, merge, release veya tag yok.
+  Ayrıntı `reports/command-builder/W20/AUDIT-20261222-r26.md`; log ve artifact
+  hash listesi `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261222\round11\SHA256SUMS.txt`.

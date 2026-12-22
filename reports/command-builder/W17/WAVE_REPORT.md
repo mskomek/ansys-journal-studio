@@ -175,3 +175,43 @@ SHA-256 is `23a55465ecc02c5ae0701bbd4e67cf0a2205dbb1c833342fb437ff90b6e63d6f`.
 `tests/test_command_coverage.py` passed 5 tests. Full product denominators,
 source rights and runtime coverage remain open; actual ANSYS is `NOT_RUN` and
 W19 remains `BLOCKED`. See `AUDIT-20261222-r28.md`.
+
+## 2026-12-22 — Tur 11 r29 cross-wave signature refresh
+
+**PASS for deterministic r29 regeneration; W17 remains PARTIAL.** Coverage r29
+contains 7,211 records across 16 scopes, 5,786 documented records, 157 complete
+signatures, 63 default-renderable signatures, four inline examples, 10
+documented action subsets, 6,407 unresolved IDs and zero runtime-verified
+records. The unresolved ledger contains 6,407 LF-only lines. Two runs produced
+byte-identical coverage and unresolved outputs. Coverage SHA-256 is
+`b84adb7e06656d463f491d1affaf1954ed654ab8818f1ee1619724b73e00d417`; unresolved
+SHA-256 is `f9144db13ba2d4887d57af0e5daffdb7cd4fa5c4943ff3752c8d3205624f3ca2`.
+
+The Tur 11 child changes add 25 complete signatures: Fluent 25.2 adds
+`switch-to-solution-mode`, `cd`, `!cd`, `?` and `ti-menu-load-string`; ICEM
+CFD 25.2 adds `ic_unload_mesh`, `ic_set_max_map_size`,
+`ic_convert_struct_to_unstruct`, `ic_file_is_ascii`, `ic_rename_family`,
+`ic_write_file`, `ic_run_application_batch`, `ic_stopwatch_get_elapsed`,
+`ic_hex_split_edge` and `ic_hex_set_family_projection`; CFD-Post adds/promotes
+`>import` and `>delete` and adds the two Turbo Post CCL actions `>turbo init`
+and `>turbo more vars`; AEDT adds six complete object/property calls. All
+accepted command evidence is tied to direct 25.2 source records. The candidate
+review records 35 direct HTTP 200 responses. HTTP success does not establish
+redistribution rights. AQWA, TurboGrid and System Coupling command candidates
+without complete field evidence were not promoted; AQWA MATE cardinality
+remains ambiguous.
+
+The AEDT HFSS port-properties workflow is bilingual and source-backed. The
+existing System Coupling Forte/Fluent workflow has fresh direct-source
+provenance and a regression for its source hash and English/Turkish labels.
+Focused W04/W05/W06/W07/W11/W12/W13/W14/W17 tests passed 182 tests; separate
+System Coupling workflow and CFD workflow-reference checks passed six and four
+tests. The final full native Windows `.venv` suite passed 414 tests after the
+last test-expectation update. Ruff, the 450-line Python boundary and
+`git diff --check` passed. The wheel/plugin and full logs are listed in the
+Tur 11 SHA manifest under the round11 evidence directory.
+
+No runtime count was inferred from source pages. Full command denominators,
+source rights and runtime validation remain open; actual ANSYS is `NOT_RUN` and
+W19 remains `BLOCKED`. See `AUDIT-20261222-r26.md` for scope and validation
+details.
