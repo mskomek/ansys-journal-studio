@@ -1,6 +1,7 @@
 from ansys_journal_studio.core.commands.packs import load_pack
 from ansys_journal_studio.core.commands.workflows import project_workflows
 from ansys_journal_studio.gui.browser_views import browser_entries, workflow_group_labels
+from ansys_journal_studio.gui.i18n import catalog
 
 
 def test_mapdl_selected_commands_follow_basic_analysis_guide():
@@ -40,7 +41,14 @@ def test_mapdl_selected_commands_follow_basic_analysis_guide():
     mapped = {row["command_path"] for groups, row in entries
               if groups[0][0][2] == "mapdl-25r2-basic-analysis"}
     assert mapped == set(expected_sources) | {"/PREP7", "FINISH", "/SOLU", "SOLVE", "/POST1", "/POST26"}
-    assert len(entries) == len(pack["commands"]) + 4
+    memberships = {}
+    for flow in pack["workflow_packs"]:
+        for stage in flow["stages"]:
+            for command in stage["commands"]:
+                memberships[command] = memberships.get(command, 0) + 1
+    assert len(entries) == len(pack["commands"]) + sum(
+        max(0, count - 1) for count in memberships.values()
+    )
 
     database = next(flow for flow in flows if flow["id"] == "mapdl-25r2-database-operations")
     database_stage = database["stages"][0]
@@ -53,6 +61,44 @@ def test_mapdl_selected_commands_follow_basic_analysis_guide():
     labels = workflow_group_labels(pack["workflow_packs"])
     assert labels[("group", "workflow", "mapdl-25r2-basic-analysis", "build")] == "workflow.mapdl.build"
     assert labels[("group", "workflow", "mapdl-25r2-database-operations", "database")] == "workflow.mapdl.database"
+
+
+def test_round10_mapdl_workflows_cover_new_signatures_with_direct_sources():
+    pack = load_pack("mechanical-apdl", "25.2")
+    flows, _ = project_workflows(pack["commands"], pack["workflow_packs"])
+    ids = {
+        "mapdl-25r2-structural-static", "mapdl-25r2-modal", "mapdl-25r2-harmonic",
+        "mapdl-25r2-transient", "mapdl-25r2-selection", "mapdl-25r2-post1-review",
+        "mapdl-25r2-working-plane",
+    }
+    by_id = {flow["id"]: flow for flow in flows if flow["id"] in ids}
+    assert set(by_id) == ids
+    new_paths = {
+        "ANTYPE", "OUTRES", "NSEL", "ESEL", "KSEL", "LSEL", "ASEL", "VSEL",
+        "MODOPT", "MXPAND", "SET", "PLNSOL", "PRNSOL", "PLESOL", "CNVTOL",
+        "NROPT", "LNSRCH", "PRED", "TIMINT", "TRNOPT", "HROPT", "HARFRQ",
+        "ACEL", "OMEGA", "SF", "SFA", "SFE", "DK", "DL", "DA", "FK",
+        "LSCLEAR", "LSWRITE", "LSSOLVE", "WPCSYS",
+    }
+    covered = {row["command_path"] for flow in by_id.values()
+               for stage in flow["stages"] for row in stage["commands"]}
+    assert new_paths <= covered
+    for flow in by_id.values():
+        assert all(source["http_status"] == 200 and len(source["body_sha256"]) == 64
+                   for source in flow["sources"])
+        for language in ("en", "tr"):
+            labels = catalog(language)
+            assert flow["label_key"] in labels
+            assert all(stage["label_key"] in labels for stage in flow["stages"])
+
+    post1 = by_id["mapdl-25r2-post1-review"]
+    assert [stage["id"] for stage in post1["stages"]] == ["read", "view", "listing"]
+    assert post1["stages"][2]["optional"] is True
+    selection = by_id["mapdl-25r2-selection"]
+    assert len(selection["stages"]) == 1
+    assert selection["edges"] == []
+    working_plane = by_id["mapdl-25r2-working-plane"]
+    assert [row["command_path"] for row in working_plane["stages"][0]["commands"]] == ["WPCSYS"]
 
 
 def test_native_workflow_groups_use_selected_language(wx_session):
@@ -75,6 +121,8 @@ def test_native_workflow_groups_use_selected_language(wx_session):
         assert pane.tree.GetItemText(pane._nodes[key]) == i18n.text("workflow.mapdl.build")
         database_key = ("group", "workflow", "mapdl-25r2-database-operations", "database")
         assert pane.tree.GetItemText(pane._nodes[database_key]) == i18n.text("workflow.mapdl.database")
+        post1_key = ("group", "workflow", "mapdl-25r2-post1-review", "read")
+        assert pane.tree.GetItemText(pane._nodes[post1_key]) == i18n.text("workflow.mapdl.post1.read")
     finally:
         frame.Close()
         wx_session.Yield()

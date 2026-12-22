@@ -14997,6 +14997,1337 @@
         }
       ],
       "edges": []
+    },
+    {
+      "id": "mapdl-25r2-structural-static",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.mapdl.static.title",
+      "label_key": "workflow.mapdl.static.title",
+      "sources": [
+        {
+          "source_id": "mapdl-guide-static",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_str/Hlp_G_STR2_5.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "2.2. Performing a Static Analysis",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_str/Hlp_G_STR2_5.html",
+          "body_bytes": 77266,
+          "body_sha256": "a4b90212508d28b0b2252b9ce2af72cc7c79de9fedf29c55a4c55f208456a3ac",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-antype",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ANTYPE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ANTYPE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ANTYPE.html",
+          "body_bytes": 31362,
+          "body_sha256": "30f1f8e9c0fa76b5d28d13d5070a15c17b14d862e0d4a5e83a04a5cc97182f8d",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-nropt",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NROPT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "NROPT command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NROPT.html",
+          "body_bytes": 20880,
+          "body_sha256": "1847058ca7e94fcf199a81ea0016e977af4a722640e43c8149b4c61f87fe2a72",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-lnsrch",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LNSRCH.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "LNSRCH command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LNSRCH.html",
+          "body_bytes": 16848,
+          "body_sha256": "de5b4fa5068d5ff055f6b899be073cc399b5a240fb501c8bbf4c203023f423ff",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-pred",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PRED.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "PRED command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PRED.html",
+          "body_bytes": 18300,
+          "body_sha256": "98c3d8b461dad1959beef08e35427c081de0e31fe63e79f4b6d248320c5682fc",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-timint",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TIMINT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "TIMINT command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TIMINT.html",
+          "body_bytes": 16489,
+          "body_sha256": "37370c079ceaacce73e1260b0efeadf607587930072f43ddb54ec0d47231a0c5",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-cnvtol",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CNVTOL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "CNVTOL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CNVTOL.html",
+          "body_bytes": 32032,
+          "body_sha256": "1127bcd56b40c0a72b639f597afd6bf4335349c989dd2dbdae2cdf4447eb883a",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sf",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SF command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+          "body_bytes": 43330,
+          "body_sha256": "3d7b7d8dda3f6b4dbe696c5d987de7eb0186f68c356e55fc29f03bba55d98262",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sfa",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFA.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SFA command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFA.html",
+          "body_bytes": 29235,
+          "body_sha256": "3b97b121ce3cad4541094c74a9b9616f236b04ab544da573ccec5e17b500f4e5",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sfe",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SFE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFE.html",
+          "body_bytes": 47206,
+          "body_sha256": "3c754704eac1c779071066008e9ade711f08a91143b1cc7800a6d3e09aca35b7",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-dk",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DK.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "DK command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DK.html",
+          "body_bytes": 20688,
+          "body_sha256": "3590b5e639e07448e3006ff61209ed5cf8938e56a5f6a10ff7d7130e85c3c3eb",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-dl",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "DL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DL.html",
+          "body_bytes": 23254,
+          "body_sha256": "b88f958e70be9e39acf455df938eb8060fc1da46bbbb5957525343d3a641c138",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-da",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DA.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "DA command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_DA.html",
+          "body_bytes": 26333,
+          "body_sha256": "f7ca3587133dd77edee1d84c1ddbb85a42139590c3842768ea95800206648134",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-fk",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FK.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "FK command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FK.html",
+          "body_bytes": 18538,
+          "body_sha256": "224011a71c66b7133954262a9ced65a43186c33bf79c681ea6dff6009bb8768a",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-acel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ACEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+          "body_bytes": 18991,
+          "body_sha256": "7c81617e4624e95277ecb67e9f1e338ee12a9e4035fee7396903adb5f188c5ad",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-outres",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "OUTRES command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+          "body_bytes": 59317,
+          "body_sha256": "1679297d453a97d9599d40d9ef1630c19f3b74a237560d324d605cdba7d6eea3",
+          "login_marker": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "controls",
+          "label": "workflow.mapdl.static.controls",
+          "label_key": "workflow.mapdl.static.controls",
+          "source_id": "mapdl-guide-static",
+          "optional": false,
+          "commands": [
+            "mapdl.0fd93dad500325c0",
+            "mapdl.daacf543073e89cf",
+            "mapdl.689b5b0f5b76c6eb",
+            "mapdl.35fc748e4d5c47a5",
+            "mapdl.ded23c361bb2c873",
+            "mapdl.251b6320b5a736ea",
+            "mapdl.2c71cecef2a6bfdb"
+          ],
+          "command_sources": {
+            "mapdl.0fd93dad500325c0": "ref-antype",
+            "mapdl.689b5b0f5b76c6eb": "ref-nropt",
+            "mapdl.35fc748e4d5c47a5": "ref-lnsrch",
+            "mapdl.ded23c361bb2c873": "ref-pred",
+            "mapdl.251b6320b5a736ea": "ref-timint",
+            "mapdl.2c71cecef2a6bfdb": "ref-cnvtol"
+          },
+          "guide_locator": "Section 2.2.2 Set Solution Controls and Section 2.2.3 Set Additional Solution Options"
+        },
+        {
+          "id": "loads",
+          "label": "workflow.mapdl.static.loads",
+          "label_key": "workflow.mapdl.static.loads",
+          "source_id": "mapdl-guide-static",
+          "optional": false,
+          "commands": [
+            "mapdl.6612396204354eb1",
+            "mapdl.3956d2a3eadec61d",
+            "mapdl.77c1dc77d084ac06",
+            "mapdl.23cb4f8ae6f35bfb",
+            "mapdl.2eb993f9bc93c5ff",
+            "mapdl.41a556b383130a3c",
+            "mapdl.dc7563b8bbed2c92",
+            "mapdl.c78fa12bdd4976ea"
+          ],
+          "command_sources": {
+            "mapdl.6612396204354eb1": "ref-sf",
+            "mapdl.3956d2a3eadec61d": "ref-sfa",
+            "mapdl.77c1dc77d084ac06": "ref-sfe",
+            "mapdl.23cb4f8ae6f35bfb": "ref-dk",
+            "mapdl.2eb993f9bc93c5ff": "ref-dl",
+            "mapdl.41a556b383130a3c": "ref-da",
+            "mapdl.dc7563b8bbed2c92": "ref-fk",
+            "mapdl.c78fa12bdd4976ea": "ref-acel"
+          },
+          "guide_locator": "Section 2.2.4 Apply the Loads"
+        },
+        {
+          "id": "solve",
+          "label": "workflow.mapdl.static.solve",
+          "label_key": "workflow.mapdl.static.solve",
+          "source_id": "mapdl-guide-static",
+          "optional": false,
+          "commands": [
+            "mapdl.8e8fa1710a89796d",
+            "mapdl.849ccc49965988f1"
+          ],
+          "command_sources": {
+            "mapdl.8e8fa1710a89796d": "ref-outres"
+          },
+          "guide_locator": "Section 2.2.5 Solve the Analysis"
+        }
+      ],
+      "edges": [
+        {
+          "before": "controls",
+          "after": "loads",
+          "source_id": "mapdl-guide-static"
+        },
+        {
+          "before": "loads",
+          "after": "solve",
+          "source_id": "mapdl-guide-static"
+        }
+      ]
+    },
+    {
+      "id": "mapdl-25r2-modal",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.mapdl.modal.title",
+      "label_key": "workflow.mapdl.modal.title",
+      "sources": [
+        {
+          "source_id": "mapdl-guide-modal",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_str/Hlp_G_STR3_6.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "3.4. Applying Loads and Obtaining the Solution",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_str/Hlp_G_STR3_6.html",
+          "body_bytes": 63904,
+          "body_sha256": "ef1933f33b1aece64f8c6aebfb046d29861cb08c55fc8229dc5797d858e221fd",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-antype",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ANTYPE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ANTYPE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ANTYPE.html",
+          "body_bytes": 31362,
+          "body_sha256": "30f1f8e9c0fa76b5d28d13d5070a15c17b14d862e0d4a5e83a04a5cc97182f8d",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-modopt",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MODOPT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "MODOPT command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MODOPT.html",
+          "body_bytes": 34666,
+          "body_sha256": "46907d136061dea36fbaaaacf0f5713281021001c46d949e203d5ec9424d0e98",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-mxpand",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MXPAND.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "MXPAND command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MXPAND.html",
+          "body_bytes": 27357,
+          "body_sha256": "2878fbae5742162f7929667f8ad42fba3afe02d6d208abf0b1052482fdc45d1a",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-outres",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "OUTRES command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+          "body_bytes": 59317,
+          "body_sha256": "1679297d453a97d9599d40d9ef1630c19f3b74a237560d324d605cdba7d6eea3",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sf",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SF command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+          "body_bytes": 43330,
+          "body_sha256": "3d7b7d8dda3f6b4dbe696c5d987de7eb0186f68c356e55fc29f03bba55d98262",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sfe",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SFE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFE.html",
+          "body_bytes": 47206,
+          "body_sha256": "3c754704eac1c779071066008e9ade711f08a91143b1cc7800a6d3e09aca35b7",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-acel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ACEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+          "body_bytes": 18991,
+          "body_sha256": "7c81617e4624e95277ecb67e9f1e338ee12a9e4035fee7396903adb5f188c5ad",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-fk",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FK.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "FK command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FK.html",
+          "body_bytes": 18538,
+          "body_sha256": "224011a71c66b7133954262a9ced65a43186c33bf79c681ea6dff6009bb8768a",
+          "login_marker": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "options",
+          "label": "workflow.mapdl.modal.options",
+          "label_key": "workflow.mapdl.modal.options",
+          "source_id": "mapdl-guide-modal",
+          "optional": false,
+          "commands": [
+            "mapdl.0fd93dad500325c0",
+            "mapdl.aed887bfb8159135",
+            "mapdl.0e731689d5303c07",
+            "mapdl.8e8fa1710a89796d"
+          ],
+          "command_sources": {
+            "mapdl.0fd93dad500325c0": "ref-antype",
+            "mapdl.aed887bfb8159135": "ref-modopt",
+            "mapdl.0e731689d5303c07": "ref-mxpand",
+            "mapdl.8e8fa1710a89796d": "ref-outres"
+          },
+          "guide_locator": "Section 3.4.2 Define Analysis Type and Options"
+        },
+        {
+          "id": "loads",
+          "label": "workflow.mapdl.modal.loads",
+          "label_key": "workflow.mapdl.modal.loads",
+          "source_id": "mapdl-guide-modal",
+          "optional": false,
+          "commands": [
+            "mapdl.6612396204354eb1",
+            "mapdl.77c1dc77d084ac06",
+            "mapdl.c78fa12bdd4976ea",
+            "mapdl.dc7563b8bbed2c92"
+          ],
+          "command_sources": {
+            "mapdl.6612396204354eb1": "ref-sf",
+            "mapdl.77c1dc77d084ac06": "ref-sfe",
+            "mapdl.c78fa12bdd4976ea": "ref-acel",
+            "mapdl.dc7563b8bbed2c92": "ref-fk"
+          },
+          "guide_locator": "Section 3.4.3 Apply Loads"
+        },
+        {
+          "id": "solve",
+          "label": "workflow.mapdl.modal.solve",
+          "label_key": "workflow.mapdl.modal.solve",
+          "source_id": "mapdl-guide-modal",
+          "optional": false,
+          "commands": [
+            "mapdl.849ccc49965988f1"
+          ],
+          "guide_locator": "Section 3.4.5 Solve"
+        }
+      ],
+      "edges": [
+        {
+          "before": "options",
+          "after": "loads",
+          "source_id": "mapdl-guide-modal"
+        },
+        {
+          "before": "loads",
+          "after": "solve",
+          "source_id": "mapdl-guide-modal"
+        }
+      ]
+    },
+    {
+      "id": "mapdl-25r2-harmonic",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.mapdl.harmonic.title",
+      "label_key": "workflow.mapdl.harmonic.title",
+      "sources": [
+        {
+          "source_id": "mapdl-guide-harmonic",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_str/Hlp_G_STR4_5.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "4.4. Full Harmonic Analysis",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_str/Hlp_G_STR4_5.html",
+          "body_bytes": 114396,
+          "body_sha256": "e50b6c499ec4b05ba37841d66b30d8bb867ed68c871b05ba3256a31fdcbc8f0f",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-antype",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ANTYPE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ANTYPE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ANTYPE.html",
+          "body_bytes": 31362,
+          "body_sha256": "30f1f8e9c0fa76b5d28d13d5070a15c17b14d862e0d4a5e83a04a5cc97182f8d",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-hropt",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_HROPT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "HROPT command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_HROPT.html",
+          "body_bytes": 40265,
+          "body_sha256": "cdfc8c81e5c21cae6e861fe8b57e8237ef3eed7f093282add4faa93c8237b73c",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-outres",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "OUTRES command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+          "body_bytes": 59317,
+          "body_sha256": "1679297d453a97d9599d40d9ef1630c19f3b74a237560d324d605cdba7d6eea3",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-acel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ACEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+          "body_bytes": 18991,
+          "body_sha256": "7c81617e4624e95277ecb67e9f1e338ee12a9e4035fee7396903adb5f188c5ad",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-omega",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OMEGA.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "OMEGA command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OMEGA.html",
+          "body_bytes": 20573,
+          "body_sha256": "5b719df625b1d039e648131dd5c764573c3e04b736a73646353215b928da82ae",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sf",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SF command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+          "body_bytes": 43330,
+          "body_sha256": "3d7b7d8dda3f6b4dbe696c5d987de7eb0186f68c356e55fc29f03bba55d98262",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sfa",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFA.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SFA command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFA.html",
+          "body_bytes": 29235,
+          "body_sha256": "3b97b121ce3cad4541094c74a9b9616f236b04ab544da573ccec5e17b500f4e5",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sfe",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SFE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SFE.html",
+          "body_bytes": 47206,
+          "body_sha256": "3c754704eac1c779071066008e9ade711f08a91143b1cc7800a6d3e09aca35b7",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-fk",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FK.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "FK command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FK.html",
+          "body_bytes": 18538,
+          "body_sha256": "224011a71c66b7133954262a9ced65a43186c33bf79c681ea6dff6009bb8768a",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-harfrq",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_HARFRQ.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "HARFRQ command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_HARFRQ.html",
+          "body_bytes": 20125,
+          "body_sha256": "bc9952059076099a760be7cfbf7f57d43d69a78fad0c465985065c78b64a0188",
+          "login_marker": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "options",
+          "label": "workflow.mapdl.harmonic.options",
+          "label_key": "workflow.mapdl.harmonic.options",
+          "source_id": "mapdl-guide-harmonic",
+          "optional": false,
+          "commands": [
+            "mapdl.0fd93dad500325c0",
+            "mapdl.4fe225502b2c5b2a",
+            "mapdl.8e8fa1710a89796d"
+          ],
+          "command_sources": {
+            "mapdl.0fd93dad500325c0": "ref-antype",
+            "mapdl.4fe225502b2c5b2a": "ref-hropt",
+            "mapdl.8e8fa1710a89796d": "ref-outres"
+          },
+          "guide_locator": "Section 4.4.2.1 Define the Analysis Type and Options"
+        },
+        {
+          "id": "loads",
+          "label": "workflow.mapdl.harmonic.loads",
+          "label_key": "workflow.mapdl.harmonic.loads",
+          "source_id": "mapdl-guide-harmonic",
+          "optional": false,
+          "commands": [
+            "mapdl.c78fa12bdd4976ea",
+            "mapdl.f77ebc83d4ee5188",
+            "mapdl.6612396204354eb1",
+            "mapdl.3956d2a3eadec61d",
+            "mapdl.77c1dc77d084ac06",
+            "mapdl.dc7563b8bbed2c92"
+          ],
+          "command_sources": {
+            "mapdl.c78fa12bdd4976ea": "ref-acel",
+            "mapdl.f77ebc83d4ee5188": "ref-omega",
+            "mapdl.6612396204354eb1": "ref-sf",
+            "mapdl.3956d2a3eadec61d": "ref-sfa",
+            "mapdl.77c1dc77d084ac06": "ref-sfe",
+            "mapdl.dc7563b8bbed2c92": "ref-fk"
+          },
+          "guide_locator": "Section 4.4.2.2 Apply Loads on the Model"
+        },
+        {
+          "id": "load_step",
+          "label": "workflow.mapdl.harmonic.load_step",
+          "label_key": "workflow.mapdl.harmonic.load_step",
+          "source_id": "mapdl-guide-harmonic",
+          "optional": false,
+          "commands": [
+            "mapdl.5aa5af08acbb5905"
+          ],
+          "command_sources": {
+            "mapdl.5aa5af08acbb5905": "ref-harfrq"
+          },
+          "guide_locator": "Section 4.4.2.3 Specify Load Step Options"
+        },
+        {
+          "id": "solve",
+          "label": "workflow.mapdl.harmonic.solve",
+          "label_key": "workflow.mapdl.harmonic.solve",
+          "source_id": "mapdl-guide-harmonic",
+          "optional": false,
+          "commands": [
+            "mapdl.849ccc49965988f1"
+          ],
+          "guide_locator": "Section 4.4.2.5 Start Solution Calculations"
+        }
+      ],
+      "edges": [
+        {
+          "before": "options",
+          "after": "loads",
+          "source_id": "mapdl-guide-harmonic"
+        },
+        {
+          "before": "loads",
+          "after": "load_step",
+          "source_id": "mapdl-guide-harmonic"
+        },
+        {
+          "before": "load_step",
+          "after": "solve",
+          "source_id": "mapdl-guide-harmonic"
+        }
+      ]
+    },
+    {
+      "id": "mapdl-25r2-transient",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.mapdl.transient.title",
+      "label_key": "workflow.mapdl.transient.title",
+      "sources": [
+        {
+          "source_id": "mapdl-guide-transient",
+          "url": "https://ansyshelp.ansys.com/public/views/secured/corp/v252/en/ans_str/Hlp_G_STR5_5.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "5.3. Performing a Full Transient Dynamic Analysis",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/views/secured/corp/v252/en/ans_str/Hlp_G_STR5_5.html",
+          "body_bytes": 83989,
+          "body_sha256": "6bfd8cae0df5b5eca71422e1519cb78564a5f3ff78622bbc8ac12109b62032da",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-antype",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ANTYPE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ANTYPE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ANTYPE.html",
+          "body_bytes": 31362,
+          "body_sha256": "30f1f8e9c0fa76b5d28d13d5070a15c17b14d862e0d4a5e83a04a5cc97182f8d",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-trnopt",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TRNOPT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "TRNOPT command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TRNOPT.html",
+          "body_bytes": 26081,
+          "body_sha256": "b2922f5ca3df80c4b9e4307624230e462d2d85d930a9d7b9e61eb38bdd60190e",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-timint",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TIMINT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "TIMINT command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_TIMINT.html",
+          "body_bytes": 16489,
+          "body_sha256": "37370c079ceaacce73e1260b0efeadf607587930072f43ddb54ec0d47231a0c5",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-nropt",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NROPT.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "NROPT command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NROPT.html",
+          "body_bytes": 20880,
+          "body_sha256": "1847058ca7e94fcf199a81ea0016e977af4a722640e43c8149b4c61f87fe2a72",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-cnvtol",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CNVTOL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "CNVTOL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_CNVTOL.html",
+          "body_bytes": 32032,
+          "body_sha256": "1127bcd56b40c0a72b639f597afd6bf4335349c989dd2dbdae2cdf4447eb883a",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-lnsrch",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LNSRCH.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "LNSRCH command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LNSRCH.html",
+          "body_bytes": 16848,
+          "body_sha256": "de5b4fa5068d5ff055f6b899be073cc399b5a240fb501c8bbf4c203023f423ff",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-pred",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PRED.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "PRED command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PRED.html",
+          "body_bytes": 18300,
+          "body_sha256": "98c3d8b461dad1959beef08e35427c081de0e31fe63e79f4b6d248320c5682fc",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-acel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ACEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ACEL.html",
+          "body_bytes": 18991,
+          "body_sha256": "7c81617e4624e95277ecb67e9f1e338ee12a9e4035fee7396903adb5f188c5ad",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-sf",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SF command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SF.html",
+          "body_bytes": 43330,
+          "body_sha256": "3d7b7d8dda3f6b4dbe696c5d987de7eb0186f68c356e55fc29f03bba55d98262",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-fk",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FK.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "FK command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_FK.html",
+          "body_bytes": 18538,
+          "body_sha256": "224011a71c66b7133954262a9ced65a43186c33bf79c681ea6dff6009bb8768a",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-lsclear",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSCLEAR.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "LSCLEAR command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSCLEAR.html",
+          "body_bytes": 16356,
+          "body_sha256": "4c6683b2bb82a78ac1c39c230ddf3880f03aa82c456ad65a5bd6c8ccd360f177",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-outres",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "OUTRES command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_OUTRES.html",
+          "body_bytes": 59317,
+          "body_sha256": "1679297d453a97d9599d40d9ef1630c19f3b74a237560d324d605cdba7d6eea3",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-lswrite",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSWRITE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "LSWRITE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSWRITE.html",
+          "body_bytes": 16343,
+          "body_sha256": "959a3878ab406ee1f857a07978a86538e869f3dc033f28679844b743a3c80235",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-lssolve",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSSOLVE.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "LSSOLVE command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSSOLVE.html",
+          "body_bytes": 13727,
+          "body_sha256": "de926a269208b19b18ebba78ca1e24969538d0e9f4f4248230e5438302c77a16",
+          "login_marker": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "controls",
+          "label": "workflow.mapdl.transient.controls",
+          "label_key": "workflow.mapdl.transient.controls",
+          "source_id": "mapdl-guide-transient",
+          "optional": false,
+          "commands": [
+            "mapdl.0fd93dad500325c0",
+            "mapdl.9d6de38181bc257f",
+            "mapdl.251b6320b5a736ea",
+            "mapdl.689b5b0f5b76c6eb",
+            "mapdl.2c71cecef2a6bfdb",
+            "mapdl.35fc748e4d5c47a5",
+            "mapdl.ded23c361bb2c873"
+          ],
+          "command_sources": {
+            "mapdl.0fd93dad500325c0": "ref-antype",
+            "mapdl.9d6de38181bc257f": "ref-trnopt",
+            "mapdl.251b6320b5a736ea": "ref-timint",
+            "mapdl.689b5b0f5b76c6eb": "ref-nropt",
+            "mapdl.2c71cecef2a6bfdb": "ref-cnvtol",
+            "mapdl.35fc748e4d5c47a5": "ref-lnsrch",
+            "mapdl.ded23c361bb2c873": "ref-pred"
+          },
+          "guide_locator": "Section 5.3.3 Set Solution Controls"
+        },
+        {
+          "id": "loads",
+          "label": "workflow.mapdl.transient.loads",
+          "label_key": "workflow.mapdl.transient.loads",
+          "source_id": "mapdl-guide-transient",
+          "optional": false,
+          "commands": [
+            "mapdl.c78fa12bdd4976ea",
+            "mapdl.6612396204354eb1",
+            "mapdl.dc7563b8bbed2c92"
+          ],
+          "command_sources": {
+            "mapdl.c78fa12bdd4976ea": "ref-acel",
+            "mapdl.6612396204354eb1": "ref-sf",
+            "mapdl.dc7563b8bbed2c92": "ref-fk"
+          },
+          "guide_locator": "Section 5.3.4 Apply the Loads"
+        },
+        {
+          "id": "load_step",
+          "label": "workflow.mapdl.transient.load_step",
+          "label_key": "workflow.mapdl.transient.load_step",
+          "source_id": "mapdl-guide-transient",
+          "optional": false,
+          "commands": [
+            "mapdl.599c13caa4c34e96",
+            "mapdl.8e8fa1710a89796d",
+            "mapdl.a4aeae79a3053945"
+          ],
+          "command_sources": {
+            "mapdl.599c13caa4c34e96": "ref-lsclear",
+            "mapdl.8e8fa1710a89796d": "ref-outres",
+            "mapdl.a4aeae79a3053945": "ref-lswrite"
+          },
+          "guide_locator": "Sections 5.3.5 and 5.3.6 save and repeat load-step configuration"
+        },
+        {
+          "id": "solve",
+          "label": "workflow.mapdl.transient.solve",
+          "label_key": "workflow.mapdl.transient.solve",
+          "source_id": "mapdl-guide-transient",
+          "optional": false,
+          "commands": [
+            "mapdl.c50f40e18e65d978",
+            "mapdl.849ccc49965988f1"
+          ],
+          "command_sources": {
+            "mapdl.c50f40e18e65d978": "ref-lssolve"
+          },
+          "guide_locator": "Section 5.3.8 Start the Transient Solution"
+        }
+      ],
+      "edges": [
+        {
+          "before": "controls",
+          "after": "loads",
+          "source_id": "mapdl-guide-transient"
+        },
+        {
+          "before": "loads",
+          "after": "load_step",
+          "source_id": "mapdl-guide-transient"
+        },
+        {
+          "before": "load_step",
+          "after": "solve",
+          "source_id": "mapdl-guide-transient"
+        }
+      ]
+    },
+    {
+      "id": "mapdl-25r2-selection",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.mapdl.selection.title",
+      "label_key": "workflow.mapdl.selection.title",
+      "sources": [
+        {
+          "source_id": "mapdl-guide-selection",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_bas/Hlp_G_BAS7_2.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "9.1. Selecting Entities",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_bas/Hlp_G_BAS7_2.html",
+          "body_bytes": 32291,
+          "body_sha256": "95e3bc964bd08ab2202fe56bbbf9fa24e7808d6f515bc631bc66c7f22180c08f",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-nsel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NSEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "NSEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NSEL.html",
+          "body_bytes": 31465,
+          "body_sha256": "d66c736102359299322173162613218d9d3577823e049ecd1ce2b9c99018b29e",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-esel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ESEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ESEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ESEL.html",
+          "body_bytes": 28327,
+          "body_sha256": "e64a8e4f5010f339b0b6d6a0e5b9a38ca023db6027a19e14b6a0e6e5d12f2f38",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-ksel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_KSEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "KSEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_KSEL.html",
+          "body_bytes": 21288,
+          "body_sha256": "6b5210e57a945857982bc7570df55f6daab609d84928dffab3d02cfe28205ed1",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-lsel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "LSEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_LSEL.html",
+          "body_bytes": 23388,
+          "body_sha256": "38b442bed6439efdb11ddae9baa093b45398c2ab98249aa494601ac111e20448",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-asel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ASEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "ASEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_ASEL.html",
+          "body_bytes": 22106,
+          "body_sha256": "7794c6e48e3eeddb39078b1dc8ec14c50c21cb88abf62ba4cec8cbbd2096b26f",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-vsel",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VSEL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "VSEL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_VSEL.html",
+          "body_bytes": 20658,
+          "body_sha256": "dd8a9aa660f1b4f2569eabb57a1f5f134fb66a3e51357dab5fb7dc646f823eb4",
+          "login_marker": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "entities",
+          "label": "workflow.mapdl.selection.entities",
+          "label_key": "workflow.mapdl.selection.entities",
+          "source_id": "mapdl-guide-selection",
+          "optional": false,
+          "commands": [
+            "mapdl.ca8bde5e45cc6244",
+            "mapdl.c96ca695a61d9099",
+            "mapdl.11409d288a12f17b",
+            "mapdl.af2596e8fbc469b3",
+            "mapdl.da7290c64ac6e209",
+            "mapdl.ab4660cd2efa5310",
+            "mapdl.8804b21c41bd3d09"
+          ],
+          "command_sources": {
+            "mapdl.ca8bde5e45cc6244": "ref-nsel",
+            "mapdl.c96ca695a61d9099": "ref-esel",
+            "mapdl.11409d288a12f17b": "ref-ksel",
+            "mapdl.af2596e8fbc469b3": "ref-lsel",
+            "mapdl.da7290c64ac6e209": "ref-asel",
+            "mapdl.ab4660cd2efa5310": "ref-vsel"
+          },
+          "guide_locator": "Section 9.1.1 and Table 9.2: entity-selection commands; command forms are alternatives"
+        }
+      ],
+      "edges": []
+    },
+    {
+      "id": "mapdl-25r2-post1-review",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.mapdl.post1.title",
+      "label_key": "workflow.mapdl.post1.title",
+      "sources": [
+        {
+          "source_id": "mapdl-guide-post1",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_mul/Hlp_G_MULRSLTPOST1.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "4.1. Reviewing Results in POST1",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_mul/Hlp_G_MULRSLTPOST1.html",
+          "body_bytes": 16410,
+          "body_sha256": "028e51eb36f877516bc2611e57cff925cec09d505ed1891913c7f1612b8c6bc5",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-set",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SET.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "SET command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_SET.html",
+          "body_bytes": 32621,
+          "body_sha256": "82383526cad65d860db5488d38f96627409dbb37fd0f1deed4e820b02cf4db4a",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-plnsol",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PLNSOL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "PLNSOL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PLNSOL.html",
+          "body_bytes": 63733,
+          "body_sha256": "bd9f04dc04cf0f584e3cd17c6b0316aed1ef79e1a7a6836182925875196b40ae",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-plesol",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PLESOL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "PLESOL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PLESOL.html",
+          "body_bytes": 62873,
+          "body_sha256": "451105a4457afb0493f66cac97d201b883fbc16a2d1f23d2eea3a2f81ae8d11c",
+          "login_marker": false
+        },
+        {
+          "source_id": "ref-prnsol",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PRNSOL.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "PRNSOL command reference; direct HTTP 200 body verified",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_PRNSOL.html",
+          "body_bytes": 57780,
+          "body_sha256": "537b27a31cffd25bd71ac52093339c938879ba5e3421a7369a9cc5bd1cbdb456",
+          "login_marker": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "read",
+          "label": "workflow.mapdl.post1.read",
+          "label_key": "workflow.mapdl.post1.read",
+          "source_id": "mapdl-guide-post1",
+          "optional": false,
+          "commands": [
+            "mapdl.2992d15897b5bbe7"
+          ],
+          "command_sources": {
+            "mapdl.2992d15897b5bbe7": "ref-set"
+          },
+          "guide_locator": "Review steps 1–3: enter POST1 and read the desired result set with SET"
+        },
+        {
+          "id": "view",
+          "label": "workflow.mapdl.post1.view",
+          "label_key": "workflow.mapdl.post1.view",
+          "source_id": "mapdl-guide-post1",
+          "optional": false,
+          "commands": [
+            "mapdl.ec78230cc9582da2",
+            "mapdl.1cd469cdf7deeff3"
+          ],
+          "command_sources": {
+            "mapdl.ec78230cc9582da2": "ref-plnsol",
+            "mapdl.1cd469cdf7deeff3": "ref-plesol"
+          },
+          "guide_locator": "Review step 4: view contours with PLNSOL or PLESOL"
+        },
+        {
+          "id": "listing",
+          "label": "workflow.mapdl.post1.listing",
+          "label_key": "workflow.mapdl.post1.listing",
+          "source_id": "mapdl-guide-post1",
+          "optional": true,
+          "commands": [
+            "mapdl.d0f7cadd4ca47140"
+          ],
+          "command_sources": {
+            "mapdl.d0f7cadd4ca47140": "ref-prnsol"
+          },
+          "guide_locator": "Review step 5: optional tabular listings with PRNSOL"
+        }
+      ],
+      "edges": [
+        {
+          "before": "read",
+          "after": "view",
+          "source_id": "mapdl-guide-post1"
+        },
+        {
+          "before": "read",
+          "after": "listing",
+          "source_id": "mapdl-guide-post1"
+        }
+      ]
+    },
+    {
+      "id": "mapdl-25r2-working-plane",
+      "product_id": "mechanical-apdl",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label": "workflow.mapdl.working_plane.title",
+      "label_key": "workflow.mapdl.working_plane.title",
+      "sources": [
+        {
+          "source_id": "mapdl-guide-working-plane",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_WPCSYS.html",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "WPCSYS command reference: working-plane orientation and coordinate system number",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_WPCSYS.html",
+          "body_bytes": 14378,
+          "body_sha256": "c689d47c34c519420a869d75aa10f493f1657546f1649d6f9043028f276f7a1b",
+          "login_marker": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "orient",
+          "label": "workflow.mapdl.working_plane.orient",
+          "label_key": "workflow.mapdl.working_plane.orient",
+          "source_id": "mapdl-guide-working-plane",
+          "optional": false,
+          "commands": [
+            "mapdl.83ccc6fa5ff3a91a"
+          ],
+          "guide_locator": "WPCSYS command reference: defines working-plane location and orientation from an existing coordinate system"
+        }
+      ],
+      "edges": []
     }
   ]
 }
