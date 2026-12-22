@@ -144,8 +144,12 @@ def serialize(language, path, prompts, extensions, has_evidence):
             raise ValueError("CFD-Post action syntax is not documented")
         return serialize_action(path, prompts, style)
     if language == "tui":
-        if not re.fullmatch(r"/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", path):
+        standalone = {"switch-to-solution-mode", "cd", "!cd", "?"}
+        if (not re.fullmatch(r"/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", path)
+                and path not in standalone):
             raise ValueError("invalid executable TUI path")
+        if path in standalone and prompts:
+            raise ValueError("documented standalone TUI command takes no arguments")
         fields = []
         for parameter, value, repeat in prompts:
             if repeat:

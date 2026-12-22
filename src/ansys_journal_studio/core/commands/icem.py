@@ -35,7 +35,7 @@ def serialize_icem(path, prompts):
             words.append(str(value))
         elif kind == "decimal" and (type(value) is int or (type(value) is float and math.isfinite(value))):
             words.append(str(value))
-        elif (kind == "vector" and isinstance(value, list) and len(value) == 3
+        elif (kind == "vector" and isinstance(value, list) and len(value) in (2, 3)
               and all(type(item) is int or (type(item) is float and math.isfinite(item)) for item in value)):
             words.append("{" + " ".join(map(str, value)) + "}")
         else:
