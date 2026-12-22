@@ -487,6 +487,55 @@
       "mode_scope": "solution",
       "http_status": 200,
       "http_sha256": "0d02ebc78c62a1b8a0fff0f552bff5aa93d7225d2fc81523016d208db212d127"
+    },
+    {
+      "source_id": "fluent-25r2-switch-solution",
+      "release": "25.2",
+      "title": "Fluent Text Command List, Chapter 15 switch-to-solution-mode",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_tcl_tui_switch.html",
+      "accessed_utc": "2026-12-22",
+      "rights_status": "unverified",
+      "http_status": 200,
+      "body_sha256": "4EED042C336EAE440A4B9223FB7B92F22799D22E47CF8FFF144D88C410E4B10D",
+      "response_bytes": 10951,
+      "verified_locator": "Chapter 15: switch-to-solution-mode",
+      "mode_scope": "meshing"
+    },
+    {
+      "source_id": "fluent-25r2-system-commands",
+      "release": "25.2",
+      "title": "Fluent Text Command List, 2.4 System Commands",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_user_tui_syscmd.html",
+      "accessed_utc": "2026-12-22",
+      "rights_status": "unverified",
+      "http_status": 200,
+      "body_sha256": "6C700F4D7565EDC31CAC1E8FE5456F8CD5894478D75F603DB00206B3E0515A22",
+      "response_bytes": 16636,
+      "verified_locator": "2.4.1 Linux system commands and 2.4.2 Windows system commands"
+    },
+    {
+      "source_id": "fluent-25r2-help-system",
+      "release": "25.2",
+      "title": "Fluent Text Command List, 2.6 Text Interface Help System",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_user_tui_help.html",
+      "accessed_utc": "2026-12-22",
+      "rights_status": "unverified",
+      "http_status": 200,
+      "body_sha256": "356A05E43BF1236EF352FAF864DCD565B228A89C526CDA82062CEF15B9A09A31",
+      "response_bytes": 12546,
+      "verified_locator": "2.6 Using the Text Interface Help System"
+    },
+    {
+      "source_id": "fluent-25r2-character-strings",
+      "release": "25.2",
+      "title": "Fluent Text Command List, 2.5 Text Menu Input from Character Strings",
+      "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_tcl/tgd_user_tui_charstrings.html",
+      "accessed_utc": "2026-12-22",
+      "rights_status": "unverified",
+      "http_status": 200,
+      "body_sha256": "2A1054888FC44B793E194F6C6CE023D84D1C4E2932E48B9B5070D3C150134290",
+      "response_bytes": 13347,
+      "verified_locator": "2.5 Text Menu Input from Character Strings"
     }
   ],
   "records": [
@@ -42369,6 +42418,112 @@
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-x1-60006",
       "locator": "Part III, 6. mesh/, command path wireframe?"
+    },
+    {
+      "command_id": "fluent.25r2.switch-to-solution-mode",
+      "command_path": "switch-to-solution-mode",
+      "kind": "executable",
+      "mode_scope": "meshing",
+      "source_id": "fluent-25r2-switch-solution",
+      "locator": "Chapter 15: switch-to-solution-mode; no arguments; followed by a documented yes/no confirmation.",
+      "parameters": [],
+      "parameter_status": "complete",
+      "prompts": [],
+      "signature_locator": "Chapter 15: switch-to-solution-mode; no arguments; followed by a documented yes/no confirmation.",
+      "extensions": {
+        "interactive_confirmation": {
+          "response": "yes/no",
+          "default": {
+            "kind": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "command_id": "fluent.25r2.cd",
+      "command_path": "cd",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "fluent-25r2-system-commands",
+      "locator": "2.4.1 Linux system commands: typing cd with no arguments.",
+      "parameters": [],
+      "parameter_status": "complete",
+      "prompts": [],
+      "signature_locator": "2.4.1 Linux system commands: typing cd with no arguments."
+    },
+    {
+      "command_id": "fluent.25r2.shell-cd",
+      "command_path": "!cd",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "fluent-25r2-system-commands",
+      "locator": "2.4.2 Windows system commands: !cd with no argument.",
+      "parameters": [],
+      "parameter_status": "complete",
+      "prompts": [],
+      "signature_locator": "2.4.2 Windows system commands: !cd with no argument."
+    },
+    {
+      "command_id": "fluent.25r2.help-mode",
+      "command_path": "?",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "fluent-25r2-help-system",
+      "locator": "2.6: entering a lone ? starts help mode.",
+      "parameters": [],
+      "parameter_status": "complete",
+      "prompts": [],
+      "signature_locator": "2.6: entering a lone ? starts help mode."
+    },
+    {
+      "command_id": "fluent.25r2.ti-menu-load-string",
+      "command_path": "ti-menu-load-string",
+      "kind": "executable",
+      "mode_scope": "unknown",
+      "source_id": "fluent-25r2-character-strings",
+      "locator": "2.5: ti-menu-load-string evaluates one string argument at the top-level menu.",
+      "parameters": [
+        {
+          "name": "command_string",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "fluent-25r2-character-strings"
+          ]
+        }
+      ],
+      "parameter_status": "complete",
+      "prompts": [
+        {
+          "id": "command_string",
+          "parameter": "command_string"
+        }
+      ],
+      "signature_locator": "2.5: ti-menu-load-string evaluates one string argument at the top-level menu.",
+      "prompt_start": "command_string",
+      "parameter_evidence": [
+        {
+          "field": "parameters.command_string.type",
+          "source_id": "fluent-25r2-character-strings",
+          "locator": "2.5: ti-menu-load-string evaluates one string argument at the top-level menu."
+        },
+        {
+          "field": "parameters.command_string.required",
+          "source_id": "fluent-25r2-character-strings",
+          "locator": "2.5: ti-menu-load-string evaluates one string argument at the top-level menu."
+        },
+        {
+          "field": "parameters.command_string.default",
+          "source_id": "fluent-25r2-character-strings",
+          "locator": "2.5: ti-menu-load-string evaluates one string argument at the top-level menu."
+        }
+      ],
+      "extensions": {
+        "call_style": "positional"
+      }
     }
   ],
   "workflow_packs": [

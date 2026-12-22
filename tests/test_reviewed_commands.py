@@ -12,11 +12,11 @@ from ansys_journal_studio.core.commands.reviewed import apply_reviewed
 def test_reviewed_fluent_paths_keep_unknown_signatures():
     rows = load_pack("fluent", "25.2")["commands"]
     reviewed = [row for row in rows if row["verification_status"] == "documented"]
-    assert len(reviewed) == 4783
-    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 1033
+    assert len(reviewed) == 4788
+    assert sum(row["mode_scope"] == "meshing" for row in reviewed) == 1034
     assert sum(row["mode_scope"] == "solution" for row in reviewed) == 3412
     assert sum(row["mode_scope"] == "all" for row in reviewed) == 338
-    assert sum(row["mode_scope"] == "unknown" for row in reviewed) == 0
+    assert sum(row["mode_scope"] == "unknown" for row in reviewed) == 4
     assert sum(row["kind"] == "menu" for row in reviewed) == 647
     mesh_check = next(row for row in reviewed if row["command_path"] == "/mesh/check")
     assert mesh_check["mode_scope"] == "solution"
@@ -24,8 +24,23 @@ def test_reviewed_fluent_paths_keep_unknown_signatures():
     geometry = next(row for row in reviewed if row["command_path"] == "/mesh/adapt/geometry/manage/add")
     assert geometry["extensions"]["documented_parameter_defaults"] == {"exponent": 0}
     complete = [row for row in reviewed if row["parameter_status"] == "complete"]
-    assert [row["command_path"] for row in complete] == ["/solve/initialize/initialize-flow"]
-    assert render_command(complete[0]).text == "/solve/initialize/initialize-flow\n"
+    assert {row["command_path"] for row in complete} == {
+        "/solve/initialize/initialize-flow", "switch-to-solution-mode", "cd", "!cd", "?",
+        "ti-menu-load-string",
+    }
+    assert render_command(next(row for row in complete
+                               if row["command_path"] == "/solve/initialize/initialize-flow")).text == (
+        "/solve/initialize/initialize-flow\n"
+    )
+    standalone = {row["command_path"]: row for row in complete}
+    assert render_command(standalone["switch-to-solution-mode"]).text == "switch-to-solution-mode\n"
+    assert render_command(standalone["cd"]).text == "cd\n"
+    assert render_command(standalone["!cd"]).text == "!cd\n"
+    assert render_command(standalone["?"]).text == "?\n"
+    assert render_command(standalone["ti-menu-load-string"], {
+        "command_string": "display open-window 2 mesh"
+    }).text == '(ti-menu-load-string "display open-window 2 mesh")\n'
+    assert not render_command(standalone["ti-menu-load-string"]).ready
     inline = [row for row in reviewed if row.get("extensions", {}).get("tui_inline_form") == "example"]
     assert {row["command_path"] for row in inline} == {
         "/file/read-case", "/file/set-tui-version", "/solve/iterate", "/solve/initialize/hyb-initialization",
