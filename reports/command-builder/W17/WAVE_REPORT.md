@@ -170,7 +170,7 @@ source-backed workflows were added.
 
 Two report-script runs produced byte-identical coverage and unresolved output.
 The unresolved ledger is 6,415 LF-only lines. Coverage SHA-256 is
-`b26c322b4fe9b469ccfcc53d1aea54382ae8fe27081d3ceb93d971ba0040500c`; unresolved
+`47c48036cbbb61d1a935dcea54400e595736e43f83d52ee98007026cd529eaf4`; unresolved
 SHA-256 is `23a55465ecc02c5ae0701bbd4e67cf0a2205dbb1c833342fb437ff90b6e63d6f`.
 `tests/test_command_coverage.py` passed 5 tests. Full product denominators,
 source rights and runtime coverage remain open; actual ANSYS is `NOT_RUN` and
