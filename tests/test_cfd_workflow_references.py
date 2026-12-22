@@ -19,13 +19,17 @@ def test_cfd_guide_references_remain_unmapped(product, first, last):
         assert pack["inventory_status"] == "PARTIAL"
         complete = [row for row in pack["commands"] if row["parameter_status"] == "complete"]
         assert {row["command_path"] for row in complete} == {
-            ">load", ">readsession", ">savestate", ">readstate", ">print", ">chart"
+            ">load", ">readsession", ">savestate", ">readstate", ">print", ">chart",
+            ">import", ">delete", ">turbo init", ">turbo more vars",
         }
     elif product == "icem":
         assert pack["inventory_status"] == "PARTIAL"
         assert {row["command_path"] for row in pack["commands"] if row["parameter_status"] == "complete"} == {
             "ic_geo_new_family", "ic_geo_cre_pnt", "ic_load_tetin", "ic_save_tetin",
-            "ic_uns_load", "ic_save_unstruct"
+            "ic_uns_load", "ic_save_unstruct", "ic_unload_mesh", "ic_set_max_map_size",
+            "ic_convert_struct_to_unstruct", "ic_file_is_ascii", "ic_rename_family",
+            "ic_write_file", "ic_run_application_batch", "ic_stopwatch_get_elapsed",
+            "ic_hex_split_edge", "ic_hex_set_family_projection",
         }
     elif product == "turbo-grid":
         assert pack["inventory_status"] == "PARTIAL"
