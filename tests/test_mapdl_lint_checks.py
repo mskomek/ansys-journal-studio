@@ -86,3 +86,23 @@ def test_round8_symbolic_choice_values_are_skipped():
     text = ("/CLEAR,read_mode\n/UNITS,unit_system\nAUTOTS,time_mode\n"
             "KBC,ramp_key,omega_key\nNPLOT,node_key\nNUMCMP,entity_label\n")
     assert not check_mapdl_lines(text, records, version="25.2")
+
+
+def test_round10_mapdl_choice_literals_cover_nonlinear_and_transient_controls():
+    records = load_pack("mechanical-apdl", "25.2")["commands"]
+    accepted = ("NLGEOM,ON\nMSHKEY,2\nLNSRCH,AUTO\nPRED,QUADRATIC,,ON\n"
+                "TIMINT,OFF,THERM\nTIMINT,ON,STRUC\n")
+    assert not check_mapdl_lines(accepted, records, version="25.2")
+
+    rejected = ("NLGEOM,1\nMSHKEY,3\nLNSRCH,1\nPRED,0\nTIMINT,2\n")
+    findings = check_mapdl_lines(rejected, records, version="25.2", file_path="transient.dat")
+    assert [(item.code, item.line) for item in findings] == [
+        ("COMMAND_VALUE_INVALID", line) for line in range(1, 6)
+    ]
+    assert {item.source_id for item in findings} == {
+        "mapdl-25r2-nlgeom", "mapdl-25r2-mshkey", "mapdl-25r2-lnsrch",
+        "mapdl-25r2-pred", "mapdl-25r2-timint",
+    }
+    assert all(item.file_path == "transient.dat" for item in findings)
+    assert all(item.source_url.startswith("https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/")
+               for item in findings)

@@ -488,8 +488,13 @@
       "release": "25.2",
       "title": "MSHKEY Command Reference",
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MSHKEY.html",
-      "accessed_utc": "2026-12-20",
-      "rights_status": "unverified"
+      "accessed_utc": "2026-12-22",
+      "rights_status": "unverified",
+      "http_status": 200,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_MSHKEY.html",
+      "body_bytes": 14385,
+      "body_sha256": "9163a4ca99615cded1cd98e77853e128562c386dfee202111683a712d89fe495",
+      "login_marker": false
     },
     {
       "source_id": "mapdl-25r2-mshape",
@@ -577,8 +582,13 @@
       "release": "25.2",
       "title": "NLGEOM Command Reference",
       "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NLGEOM.html",
-      "accessed_utc": "2026-12-20",
-      "rights_status": "unverified"
+      "accessed_utc": "2026-12-22",
+      "rights_status": "unverified",
+      "http_status": 200,
+      "final_url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_cmd/Hlp_C_NLGEOM.html",
+      "body_bytes": 14992,
+      "body_sha256": "989a60e2308ce01c78b01c15d6925b907b0984329f0b98237305fb6cae1d899b",
+      "login_marker": false
     },
     {
       "source_id": "mapdl-25r2-nsubst",
@@ -6286,6 +6296,11 @@
           "field": "parameters.KEY.default",
           "source_id": "mapdl-25r2-mshkey",
           "locator": "KEY value and documented default"
+        },
+        {
+          "field": "parameters.KEY.choices",
+          "source_id": "mapdl-25r2-mshkey",
+          "locator": "KEY field table: valid values 0 (free), 1 (mapped), and 2 (mapped when possible)"
         }
       ]
     },
