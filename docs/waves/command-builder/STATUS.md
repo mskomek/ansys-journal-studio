@@ -542,3 +542,48 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   ayrıntı `reports/command-builder/W20/AUDIT-20261221-r24.md`.
   Push, PR, merge, release, tag, cluster, SSH, lisans işlemi veya gerçek ANSYS
   çalıştırması yapılmadı.
+
+## Güncel durum · 2026-12-22 Tur 10 — MAPDL tam imzaları, workflows ve linter
+
+- Tur 10, `230b9feb3b0a6653ecf6eb66938cb89d7109842c` temiz HEAD'inden
+  `codex/ansys-command-builder-waves` dalında başladı. W09
+  `17cb483e223256239bbf7a0ca72b213437864482`, W13
+  `f7a98a555d5e78ae6d221ab981b208688ba52abe`, W15
+  `9b1113922a3b916e4687e24115b7a526b75d3ec5`, W17
+  `987992161d2c6ac411ae6ff46ba37dc893073903`, W09 test güncellemeleri
+  `60202baba18b0e3837a66512a13e45fef1231c1f`, W14 beklenti düzeltmesi
+  `f784f2d84cd7eff0c6d259af18a412528076d8c4`, W17 r28 yenilemesi
+  `b6057a41472141b892a19c45dc34447aef5b2126` ve W09 curated-set düzeltmesi
+  `9995fc0fba9c946575859373e1880a71b4d92e3d` ayrı yerel commit aldı.
+- W09, MAPDL 25.2 için 35 tam imza ekledi: `ANTYPE`, `OUTRES`, `NSEL`,
+  `ESEL`, `KSEL`, `LSEL`, `ASEL`, `VSEL`, `MODOPT`, `MXPAND`, `SET`,
+  `PLNSOL`, `PRNSOL`, `PLESOL`, `CNVTOL`, `NROPT`, `LNSRCH`, `PRED`, `TIMINT`,
+  `TRNOPT`, `HROPT`, `HARFRQ`, `ACEL`, `OMEGA`, `SF`, `SFA`, `SFE`, `DK`,
+  `DL`, `DA`, `FK`, `LSCLEAR`, `LSWRITE`, `LSSOLVE` ve `WPCSYS`. 35 doğrudan
+  25.2 sayfasının HTTP 200, release işareti, kesin URL ve gövde SHA-256'sı
+  doğrulandı. `SOLCONTROL` 404 döndüğü için eklenmedi. `reviewed.json` LF-only
+  ve manifest hash'i eşleşiyor. MAPDL tam imza sayısı 43'ten 78'e çıktı.
+- W13 yapısal statik, modal, harmonik, geçici, seçim, POST1 ve working-plane
+  için yedi kaynaklı EN/TR workflow ekledi; MAPDL toplamı 11 workflow oldu.
+  W15 `NLGEOM` ve `MSHKEY` choice alan kanıtlarını ve `NLGEOM`, `MSHKEY`,
+  `LNSRCH`, `PRED`, `TIMINT` literal lint kapsamını ekledi.
+- W17 r28: 7.194 kayıt / 14 scope, 5.769 belgeli kayıt, 132 tam imza, 53
+  varsayılanla render edilebilir imza, 4 inline örnek, 10 action subset ve
+  6.415 unresolved ID. Coverage SHA-256
+  `47c48036cbbb61d1a935dcea54400e595736e43f83d52ee98007026cd529eaf4`;
+  `unresolved.jsonl` SHA-256
+  `23a55465ecc02c5ae0701bbd4e67cf0a2205dbb1c833342fb437ff90b6e63d6f`.
+  Determinizm testi 5 geçti.
+- Hedefli W04/W05/W09/W13/W14/W15/W17 suite, W09 schema testi dahil 199;
+  tam native Windows `.venv` suite 411 test geçti. Ruff geçti. 194 izlenen Python dosyasında en uzun
+  dosya 448 satır; 450 üstü yok. Sistem Python 3.12.4 `--no-index` wheel,
+  izole kurulum ve 128 kaynak/wheel/kurulu dosya hash kontrolü geçti. API 2
+  `org.hpcclient.ansyslint` plugin export'unda 38/38 dosya hash'i eşleşti.
+  Wheel SHA-256 `1c2d8fdade811bf09539c92a3d0fb7a0de9d46da67bca5990a2078a667b88ecc`.
+- W04/W05 uygulanan renderer ve native insertion kapsamında `PASS`; W09/W13/
+  W14/W15/W17 ve W20 `PARTIAL`; W18 uygulanan paketleme sözleşmesinde `PASS`;
+  W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`. Luna'nın ikinci geçişi aynı ajan
+  tarafından yapıldı; bağımsız reviewer değildi. Log ve artifact SHA listesi
+  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261222\round10\SHA256SUMS.txt`;
+  ayrıntı `reports/command-builder/W20/AUDIT-20261222-r25.md`. Push, PR,
+  merge, release, tag, cluster, SSH, lisans veya ANSYS çalıştırması yapılmadı.
