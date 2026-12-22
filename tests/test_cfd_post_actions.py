@@ -83,23 +83,37 @@ def test_documented_chart_action():
         assert not render_command(row, {"objectname": name}).ready
 
 
+def test_directly_documented_import_delete_and_turbo_post_actions():
+    rows = {row["command_path"]: row for row in load_pack("cfd-post", "25.2")["commands"]}
+    assert render_command(rows[">import"], {
+        "type": "Generic", "filename": "field.csv", "object name": "Surface1",
+        "boundary": "Wall", "conserve flux": "true",
+    }).text == (
+        ">import type=Generic, filename=field.csv, object name=Surface1, "
+        "boundary=Wall, conserve flux=true\n"
+    )
+    assert render_command(rows[">delete"], {
+        "objectnamelist": ["Chart1", "Chart2"]
+    }).text == ">delete Chart1, Chart2\n"
+    assert not render_command(rows[">delete"], {
+        "objectnamelist": ["Chart1\n>exit"]
+    }).ready
+    assert render_command(rows[">turbo init"]).text == ">turbo init\n"
+    assert render_command(rows[">turbo more vars"]).text == ">turbo more vars\n"
+
+
 def test_partial_actions_do_not_render():
     rows = {row["command_path"]: row for row in load_pack("cfd-post", "25.2")["commands"]}
-    for path in (">import", ">export", ">calculate", ">delete"):
+    for path in (">export", ">calculate"):
         assert rows[path]["parameter_status"] == "partial"
         assert not render_command(rows[path]).ready
-    fields = rows[">import"]["extensions"]["documented_fields"]
-    assert fields[0] == {"name": "type", "choices": ["Ansys", "Generic"]}
-    assert {field["name"] for field in fields} == {
-        "type", "filename", "object name", "boundary", "conserve flux"
-    }
 
 
-def test_partial_fields_are_searchable():
-    from ansys_journal_studio.gui.browser_views import documented_fields, search_text
+def test_full_import_signature_is_searchable():
+    from ansys_journal_studio.gui.browser_views import search_text
 
     row = next(row for row in load_pack("cfd-post", "25.2")["commands"]
                if row["command_path"] == ">import")
     assert "conserve flux" in search_text(row)
-    assert documented_fields(row)[0]["choices"] == ["Ansys", "Generic"]
-    assert documented_fields({"parameter_status": "complete"}) == []
+    assert row["parameter_status"] == "complete"
+    assert row["parameters"][0]["choices"] == ["Ansys", "Generic"]

@@ -694,33 +694,101 @@
       "language": "cfd-post",
       "command_path": ">import",
       "kind": "executable",
-      "parameter_status": "partial",
-      "parameters": [],
-      "prompts": [],
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "type",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "cfd-post-25r2-import"
+          ],
+          "choices": [
+            "Ansys",
+            "Generic"
+          ]
+        },
+        {
+          "name": "filename",
+          "type": "path",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "cfd-post-25r2-import"
+          ]
+        },
+        {
+          "name": "object name",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "cfd-post-25r2-import"
+          ]
+        },
+        {
+          "name": "boundary",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "cfd-post-25r2-import"
+          ]
+        },
+        {
+          "name": "conserve flux",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "cfd-post-25r2-import"
+          ],
+          "choices": [
+            "true",
+            "false"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "type",
+          "parameter": "type",
+          "next": "filename"
+        },
+        {
+          "id": "filename",
+          "parameter": "filename",
+          "next": "object name"
+        },
+        {
+          "id": "object name",
+          "parameter": "object name",
+          "next": "boundary"
+        },
+        {
+          "id": "boundary",
+          "parameter": "boundary",
+          "next": "conserve flux"
+        },
+        {
+          "id": "conserve flux",
+          "parameter": "conserve flux"
+        }
+      ],
       "workflows": [],
       "extensions": {
-        "documented_fields": [
-          {
-            "name": "type",
-            "choices": [
-              "Ansys",
-              "Generic"
-            ]
-          },
-          {
-            "name": "filename"
-          },
-          {
-            "name": "object name"
-          },
-          {
-            "name": "boundary"
-          },
-          {
-            "name": "conserve flux",
-            "value_type": "boolean"
-          }
-        ]
+        "call_style": "keyword"
       },
       "sources": [
         {
@@ -728,8 +796,12 @@
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1319592.html",
           "title": "CFD-Post User Guide, 18.2.7 Importing External File Formats",
           "release": "25.2",
-          "accessed_utc": "2026-12-20",
-          "rights_status": "unverified"
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "9C49EA264999CD50539580CB7C74FCA2D5830F50E3BFB4675A7DF8DFA3AD4D0C",
+          "response_bytes": 12725,
+          "verified_locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
         }
       ],
       "field_evidence": [
@@ -737,22 +809,137 @@
           "field": "command_path",
           "source_id": "cfd-post-25r2-import",
           "level": "documented",
-          "locator": "CFD-Post User Guide, 18.2.7 Importing External File Formats"
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
         },
         {
           "field": "kind",
           "source_id": "cfd-post-25r2-import",
           "level": "documented",
-          "locator": "CFD-Post User Guide, 18.2.7 Importing External File Formats"
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
         },
         {
-          "field": "extensions.documented_fields",
+          "field": "parameter_status",
           "source_id": "cfd-post-25r2-import",
           "level": "documented",
-          "locator": "CFD-Post User Guide, 18.2.7 Importing External File Formats"
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.type.type",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.type.required",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.type.default",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.type.choices",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.filename.type",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.filename.required",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.filename.default",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.object name.type",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.object name.required",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.object name.default",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.boundary.type",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.boundary.required",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.boundary.default",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.conserve flux.type",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.conserve flux.required",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.conserve flux.default",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
+        },
+        {
+          "field": "parameters.conserve flux.choices",
+          "source_id": "cfd-post-25r2-import",
+          "level": "documented",
+          "locator": "18.2.7 Importing External File Formats; five CCL options in the command signature"
         }
       ],
-      "verification_status": "documented"
+      "verification_status": "documented",
+      "prompt_start": "type"
     },
     {
       "command_id": "cfd-post.25r2.export",
@@ -875,17 +1062,29 @@
       "language": "cfd-post",
       "command_path": ">delete",
       "kind": "executable",
-      "parameter_status": "partial",
-      "parameters": [],
-      "prompts": [],
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "objectnamelist",
+          "type": "list",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "cfd-post-25r2-delete"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "objectnamelist",
+          "parameter": "objectnamelist"
+        }
+      ],
       "workflows": [],
       "extensions": {
-        "documented_fields": [
-          {
-            "name": "objectnamelist",
-            "value_form": "comma-separated object names"
-          }
-        ]
+        "call_style": "positional"
       },
       "sources": [
         {
@@ -893,8 +1092,12 @@
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/CJAEDGGB.html",
           "title": "CFD-Post User Guide, 18.4.1 Deleting Objects",
           "release": "25.2",
-          "accessed_utc": "2026-12-20",
-          "rights_status": "unverified"
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "C7CAD9E46B3EE38B704978D68292D5F6E6E986A2310AAD4D0274D4001949D1E8",
+          "response_bytes": 11123,
+          "verified_locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
         }
       ],
       "field_evidence": [
@@ -902,19 +1105,178 @@
           "field": "command_path",
           "source_id": "cfd-post-25r2-delete",
           "level": "documented",
-          "locator": "CFD-Post User Guide, 18.4.1 Deleting Objects"
+          "locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
         },
         {
           "field": "kind",
           "source_id": "cfd-post-25r2-delete",
           "level": "documented",
-          "locator": "CFD-Post User Guide, 18.4.1 Deleting Objects"
+          "locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
         },
         {
-          "field": "extensions.documented_fields",
+          "field": "parameter_status",
           "source_id": "cfd-post-25r2-delete",
           "level": "documented",
-          "locator": "CFD-Post User Guide, 18.4.1 Deleting Objects"
+          "locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-delete",
+          "level": "documented",
+          "locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-delete",
+          "level": "documented",
+          "locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
+        },
+        {
+          "field": "parameters.objectnamelist.type",
+          "source_id": "cfd-post-25r2-delete",
+          "level": "documented",
+          "locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
+        },
+        {
+          "field": "parameters.objectnamelist.required",
+          "source_id": "cfd-post-25r2-delete",
+          "level": "documented",
+          "locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
+        },
+        {
+          "field": "parameters.objectnamelist.default",
+          "source_id": "cfd-post-25r2-delete",
+          "level": "documented",
+          "locator": "18.4.1 Deleting Objects; required comma-separated objectnamelist"
+        }
+      ],
+      "verification_status": "documented",
+      "prompt_start": "objectnamelist"
+    },
+    {
+      "command_id": "cfd-post.25r2.turbo-init",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "turbo-post",
+      "language": "cfd-post",
+      "command_path": ">turbo init",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1308668.html",
+          "title": "CFD-Post User Guide, 18.4.3 Turbo Post CCL Command Actions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "C66CFE8FAE1856FF1D9821ED0B101230997DDCF16038241D073CB8097BB6436F",
+          "response_bytes": 12141,
+          "verified_locator": "18.4.3 Turbo Post CCL Command Actions: Initialize All Components"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Initialize All Components"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Initialize All Components"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Initialize All Components"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Initialize All Components"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Initialize All Components"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "cfd-post.25r2.turbo-more-vars",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "mode_scope": "turbo-post",
+      "language": "cfd-post",
+      "command_path": ">turbo more vars",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/cfd_post/i1308668.html",
+          "title": "CFD-Post User Guide, 18.4.3 Turbo Post CCL Command Actions",
+          "release": "25.2",
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "C66CFE8FAE1856FF1D9821ED0B101230997DDCF16038241D073CB8097BB6436F",
+          "response_bytes": 12141,
+          "verified_locator": "18.4.3 Turbo Post CCL Command Actions: Calculate Velocity Components"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Calculate Velocity Components"
+        },
+        {
+          "field": "kind",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Calculate Velocity Components"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Calculate Velocity Components"
+        },
+        {
+          "field": "prompts",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Calculate Velocity Components"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "cfd-post-25r2-turbo-post-actions",
+          "level": "documented",
+          "locator": "18.4.3 Turbo Post CCL Command Actions: Calculate Velocity Components"
         }
       ],
       "verification_status": "documented"
