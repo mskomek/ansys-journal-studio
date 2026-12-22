@@ -15,7 +15,7 @@ GOLDEN_PATH = ROOT / "tests/fixtures/shipped_command_render_golden.json"
 def test_shipped_complete_signatures_have_source_evidence_and_are_stable():
     commands, _workflows = load_catalog()
     complete = [row for row in commands if row["parameter_status"] == "complete"]
-    assert len(complete) == 132
+    assert len(complete) == 157
 
     for command in complete:
         assert command["sources"]
@@ -33,8 +33,8 @@ def test_all_default_renderable_shipped_commands_match_golden_and_keep_evidence(
     golden = json.loads(GOLDEN_PATH.read_text(encoding="utf-8"))
 
     assert golden["schema_version"] == 1
-    assert golden["command_count"] == 53
-    assert len(actual) == 53
+    assert golden["command_count"] == 63
+    assert len(actual) == 63
     assert set(actual) == {item["command_id"] for item in golden["commands"]}
 
     for expected in golden["commands"]:

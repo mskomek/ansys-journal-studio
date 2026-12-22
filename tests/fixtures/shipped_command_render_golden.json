@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "command_count": 53,
+  "command_count": 63,
   "commands": [
     {
       "command_id": "aedt.25r2.oDesktop.NewProject",
@@ -728,6 +728,134 @@
         "workbench-25r2-template",
         "workbench-25r2-cfx-journal",
         "workbench-25r2-data-types"
+      ]
+    },
+    {
+      "command_id": "aedt.25r2.oDesktop.GetActiveProject",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "language": "python",
+      "command_path": "oDesktop.GetActiveProject",
+      "text": "oProject = oDesktop.GetActiveProject()\n",
+      "provenance": {},
+      "source_ids": [
+        "aedt-25r2-script-variables"
+      ]
+    },
+    {
+      "command_id": "aedt.25r2.port.GetPropNames",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "language": "python",
+      "command_path": "port.GetPropNames",
+      "text": "port.GetPropNames(True)\n",
+      "provenance": {
+        "bIncludeReadOnly": "documented literal"
+      },
+      "source_ids": [
+        "aedt-25r2-object-property-scripting"
+      ]
+    },
+    {
+      "command_id": "cfd-post.25r2.turbo-init",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "language": "cfd-post",
+      "command_path": ">turbo init",
+      "text": ">turbo init\n",
+      "provenance": {},
+      "source_ids": [
+        "cfd-post-25r2-turbo-post-actions"
+      ]
+    },
+    {
+      "command_id": "cfd-post.25r2.turbo-more-vars",
+      "product_id": "cfd-post",
+      "version_id": "25.2",
+      "language": "cfd-post",
+      "command_path": ">turbo more vars",
+      "text": ">turbo more vars\n",
+      "provenance": {},
+      "source_ids": [
+        "cfd-post-25r2-turbo-post-actions"
+      ]
+    },
+    {
+      "command_id": "fluent.25r2.cd",
+      "product_id": "fluent",
+      "version_id": "25.2",
+      "language": "tui",
+      "command_path": "cd",
+      "text": "cd\n",
+      "provenance": {},
+      "source_ids": [
+        "fluent-25r2-system-commands"
+      ]
+    },
+    {
+      "command_id": "fluent.25r2.help-mode",
+      "product_id": "fluent",
+      "version_id": "25.2",
+      "language": "tui",
+      "command_path": "?",
+      "text": "?\n",
+      "provenance": {},
+      "source_ids": [
+        "fluent-25r2-help-system"
+      ]
+    },
+    {
+      "command_id": "fluent.25r2.shell-cd",
+      "product_id": "fluent",
+      "version_id": "25.2",
+      "language": "tui",
+      "command_path": "!cd",
+      "text": "!cd\n",
+      "provenance": {},
+      "source_ids": [
+        "fluent-25r2-system-commands"
+      ]
+    },
+    {
+      "command_id": "fluent.25r2.switch-to-solution-mode",
+      "product_id": "fluent",
+      "version_id": "25.2",
+      "language": "tui",
+      "command_path": "switch-to-solution-mode",
+      "text": "switch-to-solution-mode\n",
+      "provenance": {},
+      "source_ids": [
+        "fluent-25r2-switch-solution"
+      ]
+    },
+    {
+      "command_id": "icem.25r2.ic_stopwatch_get_elapsed",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "language": "icem-tcl",
+      "command_path": "ic_stopwatch_get_elapsed",
+      "text": "ic_stopwatch_get_elapsed\n",
+      "provenance": {
+        "stop_the_watch": "omitted"
+      },
+      "source_ids": [
+        "icem-25r2-utility-functions",
+        "icem-25r2-tcl-basics"
+      ]
+    },
+    {
+      "command_id": "icem.25r2.ic_unload_mesh",
+      "product_id": "icem",
+      "version_id": "25.2",
+      "language": "icem-tcl",
+      "command_path": "ic_unload_mesh",
+      "text": "ic_unload_mesh\n",
+      "provenance": {
+        "quiet": "omitted"
+      },
+      "source_ids": [
+        "icem-25r2-scripting-commands",
+        "icem-25r2-tcl-basics"
       ]
     }
   ]

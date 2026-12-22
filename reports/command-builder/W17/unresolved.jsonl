@@ -1,7 +1,5 @@
 {"command_id": "cfd-post.25r2.calculate", "reason": "signature or verification unknown", "scope": ["cfd-post", "25.2", "unknown", "cfd-post"]}
-{"command_id": "cfd-post.25r2.delete", "reason": "signature or verification unknown", "scope": ["cfd-post", "25.2", "unknown", "cfd-post"]}
 {"command_id": "cfd-post.25r2.export", "reason": "signature or verification unknown", "scope": ["cfd-post", "25.2", "unknown", "cfd-post"]}
-{"command_id": "cfd-post.25r2.import", "reason": "signature or verification unknown", "scope": ["cfd-post", "25.2", "unknown", "cfd-post"]}
 {"command_id": "cfx.25r2.delete", "reason": "signature or verification unknown", "scope": ["cfx", "25.2", "unknown", "ccl"]}
 {"command_id": "cfx.25r2.gtmImport", "reason": "signature or verification unknown", "scope": ["cfx", "25.2", "unknown", "ccl"]}
 {"command_id": "cfx.25r2.load", "reason": "signature or verification unknown", "scope": ["cfx", "25.2", "unknown", "ccl"]}
@@ -4315,7 +4313,6 @@
 {"command_id": "icem.ref.00f40922470acb81", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.02e426e7c227dfce", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.032870b91f5fb898", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
-{"command_id": "icem.ref.032e6129c259e4e4", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.035f6d260752cd38", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.038bd357ff8ac2e6", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.03f1c06da12f3843", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
@@ -4411,7 +4408,6 @@
 {"command_id": "icem.ref.1fa441de7e52c689", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.1fb755efd7d2217d", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.1fed29e1a0ee05c4", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
-{"command_id": "icem.ref.203d5e3115693b77", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.210fdce4e4a5a7bf", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.2112763925b4dc53", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.2148ca86eeb464f9", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
@@ -4480,7 +4476,6 @@
 {"command_id": "icem.ref.366ceeb3b6c86b98", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.3680ff5d3dc9f9ae", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.372a6fb9cf047f07", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
-{"command_id": "icem.ref.374abd190480d62c", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.37853226b858acf7", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.382a47afdbd4fe13", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.38313796a4fd15f3", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
@@ -4763,7 +4758,6 @@
 {"command_id": "icem.ref.926c8ae1de42ecbb", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.927cf6aef384303a", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.9282dde88396270d", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
-{"command_id": "icem.ref.9290202be018c079", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.929c67ad3d2397c8", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.92ae4ae416360098", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.92c2daf04f4a4e17", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
@@ -4874,7 +4868,6 @@
 {"command_id": "icem.ref.b4cd7afc74844582", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.b4d01cdc373ce043", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.b52471f7c4dffc05", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
-{"command_id": "icem.ref.b5353678cdf051d9", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.b58d20d501b8b33b", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.b5fad4cc17682089", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.b600b64548ba9558", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
@@ -5093,7 +5086,6 @@
 {"command_id": "icem.ref.fa2d55637b33287d", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.fa9cc6f6f91ee7cb", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.fbda2f2514fc83d1", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
-{"command_id": "icem.ref.fc278ccd870f9102", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.fd0e979b7057a67b", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.fd4287fdf1784906", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}
 {"command_id": "icem.ref.fded1e0b08924d4e", "reason": "signature or verification unknown", "scope": ["icem", "25.2", "unknown", "icem-tcl"]}

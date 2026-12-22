@@ -45,13 +45,13 @@ def test_native_fluent_mode_filters_include_shared_and_exclude_opposite_mode(pan
 
 def test_native_tree_and_az_page_through_full_shipped_catalog(pane):
     commands, workflows = load_catalog()
-    assert len(commands) == 7194
-    assert len(workflows) == 40
+    assert len(commands) == 7211
+    assert len(workflows) == 41
 
     for view in ("tree", "az"):
         pane.set_view(view)
         pane.set_commands(commands, workflows)
-        assert pane._total == 7194
+        assert pane._total == 7211
         assert pane._shown == pane.PAGE_SIZE
         first_page = {key[1] for key in pane._nodes if key[0] == "command"}
         assert len(first_page) == pane.PAGE_SIZE
