@@ -757,6 +757,660 @@
         }
       ],
       "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oDesktop.GetActiveProject",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oDesktop.GetActiveProject",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [],
+      "prompts": [],
+      "prompt_start": "",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional",
+        "result_binding": "oProject"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-script-variables",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/Circuit/Subsystems/Circuit%20Scripting/Content/OverviewofANSYSElectronicsDesktopScriptVariables.htm",
+          "title": "Electronics Desktop Scripting Objects",
+          "release": "25.2",
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "B19583DFE92E9DB037DC1CBACA9717C5C58EEB2809D30B6423A1EA29B27945F8",
+          "response_bytes": 15872,
+          "verified_locator": "Overview of Electronics Desktop Scripting Objects; exact assignment oProject = oDesktop.GetActiveProject()"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-script-variables",
+          "level": "documented",
+          "locator": "Overview of Electronics Desktop Scripting Objects; exact assignment oProject = oDesktop.GetActiveProject()"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-script-variables",
+          "level": "documented",
+          "locator": "Overview of Electronics Desktop Scripting Objects; exact assignment oProject = oDesktop.GetActiveProject()"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-script-variables",
+          "level": "documented",
+          "locator": "Overview of Electronics Desktop Scripting Objects; exact assignment oProject = oDesktop.GetActiveProject()"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-script-variables",
+          "level": "documented",
+          "locator": "Overview of Electronics Desktop Scripting Objects; exact assignment oProject = oDesktop.GetActiveProject()"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-script-variables",
+          "level": "documented",
+          "locator": "Overview of Electronics Desktop Scripting Objects; exact assignment oProject = oDesktop.GetActiveProject()"
+        },
+        {
+          "field": "extensions.result_binding",
+          "source_id": "aedt-25r2-script-variables",
+          "level": "documented",
+          "locator": "Overview of Electronics Desktop Scripting Objects; exact assignment oProject = oDesktop.GetActiveProject()"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.p.GetChildObject",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "p.GetChildObject",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "object_path",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-object-property-scripting"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "object_path",
+          "parameter": "object_path"
+        }
+      ],
+      "prompt_start": "object_path",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-object-property-scripting",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/ObjectOrientedPropertyScripting.htm",
+          "title": "HFSS Scripting Guide, Object-Oriented Property Scripting",
+          "release": "25.2",
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "CE0BCB30160CA1B3782B503557BF2B72C9C907B5BACD043436E6985A40F548C2",
+          "response_bytes": 37423,
+          "verified_locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        },
+        {
+          "field": "parameters.object_path.type",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        },
+        {
+          "field": "parameters.object_path.required",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        },
+        {
+          "field": "parameters.object_path.default",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; p.GetChildObject(\"hfss/excitations/1\")"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.port.GetPropNames",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "port.GetPropNames",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "bIncludeReadOnly",
+          "type": "boolean",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": true
+          },
+          "source_ids": [
+            "aedt-25r2-object-property-scripting"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bIncludeReadOnly",
+          "parameter": "bIncludeReadOnly"
+        }
+      ],
+      "prompt_start": "bIncludeReadOnly",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-object-property-scripting",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/ObjectOrientedPropertyScripting.htm",
+          "title": "HFSS Scripting Guide, Object-Oriented Property Scripting",
+          "release": "25.2",
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "CE0BCB30160CA1B3782B503557BF2B72C9C907B5BACD043436E6985A40F548C2",
+          "response_bytes": 37423,
+          "verified_locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        },
+        {
+          "field": "parameters.bIncludeReadOnly.type",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        },
+        {
+          "field": "parameters.bIncludeReadOnly.required",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        },
+        {
+          "field": "parameters.bIncludeReadOnly.default",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropNames(optional bIncludeReadOnly), default true"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.port.GetPropValue",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "port.GetPropValue",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "Property Path",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-object-property-scripting"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Property Path",
+          "parameter": "Property Path"
+        }
+      ],
+      "prompt_start": "Property Path",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-object-property-scripting",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/ObjectOrientedPropertyScripting.htm",
+          "title": "HFSS Scripting Guide, Object-Oriented Property Scripting",
+          "release": "25.2",
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "CE0BCB30160CA1B3782B503557BF2B72C9C907B5BACD043436E6985A40F548C2",
+          "response_bytes": 37423,
+          "verified_locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        },
+        {
+          "field": "parameters.Property Path.type",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        },
+        {
+          "field": "parameters.Property Path.required",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        },
+        {
+          "field": "parameters.Property Path.default",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; GetPropValue(Property Path), input String"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.port.SetPropValue",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "port.SetPropValue",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "Property Path",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-object-property-scripting"
+          ]
+        },
+        {
+          "name": "Data",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-object-property-scripting"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Property Path",
+          "parameter": "Property Path",
+          "next": "Data"
+        },
+        {
+          "id": "Data",
+          "parameter": "Data"
+        }
+      ],
+      "prompt_start": "Property Path",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-object-property-scripting",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/ObjectOrientedPropertyScripting.htm",
+          "title": "HFSS Scripting Guide, Object-Oriented Property Scripting",
+          "release": "25.2",
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "CE0BCB30160CA1B3782B503557BF2B72C9C907B5BACD043436E6985A40F548C2",
+          "response_bytes": 37423,
+          "verified_locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "parameters.Property Path.type",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "parameters.Property Path.required",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "parameters.Property Path.default",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "parameters.Data.type",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "parameters.Data.required",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        },
+        {
+          "field": "parameters.Data.default",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; SetPropValue(Property Path, Data), both inputs String"
+        }
+      ],
+      "verification_status": "documented"
+    },
+    {
+      "command_id": "aedt.25r2.oProject.GetProperties",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "language": "python",
+      "command_path": "oProject.GetProperties",
+      "kind": "executable",
+      "parameter_status": "complete",
+      "parameters": [
+        {
+          "name": "PropTab",
+          "type": "enum",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-get-properties"
+          ],
+          "choices": [
+            "PassedParameterTab",
+            "DefinitionParameterTab",
+            "LocalVariableTab",
+            "ProjectVariableTab",
+            "ConstantsTab",
+            "BaseElementTab",
+            "ComponentTab",
+            "Component",
+            "CustomTab",
+            "Quantities",
+            "Signals"
+          ]
+        },
+        {
+          "name": "PropServer",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "aedt-25r2-get-properties"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "PropTab",
+          "parameter": "PropTab",
+          "next": "PropServer"
+        },
+        {
+          "id": "PropServer",
+          "parameter": "PropServer"
+        }
+      ],
+      "prompt_start": "PropTab",
+      "workflows": [],
+      "extensions": {
+        "call_style": "positional"
+      },
+      "sources": [
+        {
+          "source_id": "aedt-25r2-get-properties",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/GetProperties.htm",
+          "title": "HFSS Scripting Guide, GetProperties",
+          "release": "25.2",
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "0E00B198A903426B07D6DFA7DC636AF1F0B6EAA7C2C3276E8F7C5A5948CA9BF9",
+          "response_bytes": 15610,
+          "verified_locator": "GetProperties; two required String parameters and documented PropTab values"
+        }
+      ],
+      "field_evidence": [
+        {
+          "field": "command_path",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "kind",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "parameter_status",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "prompts",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "extensions.call_style",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "parameters.PropTab.type",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "parameters.PropTab.required",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "parameters.PropTab.default",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "parameters.PropTab.choices",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "parameters.PropServer.type",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "parameters.PropServer.required",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        },
+        {
+          "field": "parameters.PropServer.default",
+          "source_id": "aedt-25r2-get-properties",
+          "level": "documented",
+          "locator": "GetProperties; two required String parameters and documented PropTab values"
+        }
+      ],
+      "verification_status": "documented"
     }
   ],
   "inventory_status": "PARTIAL",
@@ -908,6 +1562,94 @@
           "before": "activate",
           "after": "editor",
           "source_id": "aedt-25r2-standalone-example"
+        }
+      ]
+    },
+    {
+      "id": "aedt-25r2-hfss-port-properties",
+      "product_id": "aedt",
+      "version_id": "25.2",
+      "mode_scope": "unknown",
+      "label_key": "workflow.aedt.port_properties.title",
+      "ordering": "documented_example",
+      "preconditions": [
+        "Use an existing project object and the HFSS excitation port path shown in the cited example."
+      ],
+      "sources": [
+        {
+          "source_id": "aedt-25r2-object-property-scripting",
+          "url": "https://ansyshelp.ansys.com/public/Views/Secured/Electronics/v252/en/Subsystems/HFSS/Subsystems/HFSS%20Scripting/Content/ObjectOrientedPropertyScripting.htm",
+          "release": "25.2",
+          "level": "documented",
+          "locator": "Object-Oriented Property Scripting; HFSS excitation port example",
+          "accessed_utc": "2026-12-22",
+          "http_status": 200,
+          "body_sha256": "CE0BCB30160CA1B3782B503557BF2B72C9C907B5BACD043436E6985A40F548C2",
+          "response_bytes": 37423
+        }
+      ],
+      "stages": [
+        {
+          "id": "select",
+          "label_key": "workflow.aedt.port_properties.select",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "commands": [
+            "aedt.25r2.p.GetChildObject"
+          ]
+        },
+        {
+          "id": "list",
+          "label_key": "workflow.aedt.port_properties.list",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "commands": [
+            "aedt.25r2.port.GetPropNames"
+          ]
+        },
+        {
+          "id": "read",
+          "label_key": "workflow.aedt.port_properties.read",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "commands": [
+            "aedt.25r2.port.GetPropValue"
+          ]
+        },
+        {
+          "id": "update",
+          "label_key": "workflow.aedt.port_properties.update",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "commands": [
+            "aedt.25r2.port.SetPropValue"
+          ]
+        },
+        {
+          "id": "verify",
+          "label_key": "workflow.aedt.port_properties.verify",
+          "source_id": "aedt-25r2-object-property-scripting",
+          "commands": [
+            "aedt.25r2.port.GetPropValue"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "before": "select",
+          "after": "list",
+          "source_id": "aedt-25r2-object-property-scripting"
+        },
+        {
+          "before": "list",
+          "after": "read",
+          "source_id": "aedt-25r2-object-property-scripting"
+        },
+        {
+          "before": "read",
+          "after": "update",
+          "source_id": "aedt-25r2-object-property-scripting"
+        },
+        {
+          "before": "update",
+          "after": "verify",
+          "source_id": "aedt-25r2-object-property-scripting"
         }
       ]
     }

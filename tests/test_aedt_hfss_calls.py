@@ -11,7 +11,7 @@ def test_hfss_native_calls():
     pack = load_pack("aedt", "25.2")
     rows = {row["command_path"]: row for row in pack["commands"]}
     assert pack["inventory_status"] == "PARTIAL"
-    assert len(rows) == 8
+    assert len(rows) == 14
     assert render_command(rows["oDesktop.NewProject"]).text == "oProject = oDesktop.NewProject()\n"
     assert render_command(rows["oDesktop.OpenProject"], {"FileName": "D:/a.aedt"}).text == (
         "oDesktop.OpenProject('D:/a.aedt')\n"
@@ -67,6 +67,43 @@ def test_hfss_example_order_and_labels():
     assert [stage["commands"][0] for stage in stages] == [
         "aedt.25r2.oDesktop.NewProject", "aedt.25r2.oProject.InsertDesign",
         "aedt.25r2.oProject.SetActiveDesign", "aedt.25r2.oDesign.SetActiveEditor",
+    ]
+    for language in ("en", "tr"):
+        labels = catalog(language)
+        assert flow["label_key"] in labels
+        assert all(stage["label_key"] in labels for stage in stages)
+
+
+def test_hfss_property_signatures_and_bilingual_workflow():
+    pack = load_pack("aedt", "25.2")
+    rows = {row["command_path"]: row for row in pack["commands"]}
+    assert render_command(rows["oDesktop.GetActiveProject"]).text == (
+        "oProject = oDesktop.GetActiveProject()\n"
+    )
+    assert render_command(rows["p.GetChildObject"], {
+        "object_path": "hfss/excitations/1"
+    }).text == "p.GetChildObject('hfss/excitations/1')\n"
+    assert render_command(rows["port.GetPropNames"]).text == "port.GetPropNames(True)\n"
+    assert render_command(rows["port.GetPropNames"], {
+        "bIncludeReadOnly": False
+    }).text == "port.GetPropNames(False)\n"
+    assert render_command(rows["port.GetPropValue"], {
+        "Property Path": "deembed"
+    }).text == "port.GetPropValue('deembed')\n"
+    assert render_command(rows["port.SetPropValue"], {
+        "Property Path": "deembed", "Data": "True"
+    }).text == "port.SetPropValue('deembed', 'True')\n"
+    assert render_command(rows["oProject.GetProperties"], {
+        "PropTab": "ProjectVariableTab", "PropServer": "oProject"
+    }).text == "oProject.GetProperties('ProjectVariableTab', 'oProject')\n"
+
+    flow = next(item for item in pack["workflow_packs"]
+                if item["id"] == "aedt-25r2-hfss-port-properties")
+    stages = ordered_stages(flow)
+    assert [stage["commands"][0] for stage in stages] == [
+        "aedt.25r2.p.GetChildObject", "aedt.25r2.port.GetPropNames",
+        "aedt.25r2.port.GetPropValue", "aedt.25r2.port.SetPropValue",
+        "aedt.25r2.port.GetPropValue",
     ]
     for language in ("en", "tr"):
         labels = catalog(language)

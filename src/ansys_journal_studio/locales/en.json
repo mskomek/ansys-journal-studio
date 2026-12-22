@@ -368,5 +368,11 @@
   "workflow.fluent_start.title": "Fluent startup example",
   "workflow.fluent_start.read": "Read case",
   "workflow.fluent_start.initialize": "Initialize solution",
-  "workflow.fluent_start.iterate": "Run iterations"
+  "workflow.fluent_start.iterate": "Run iterations",
+  "workflow.aedt.port_properties.title": "Inspect and update an HFSS excitation port",
+  "workflow.aedt.port_properties.select": "Get the HFSS excitation port object",
+  "workflow.aedt.port_properties.list": "List its property names",
+  "workflow.aedt.port_properties.read": "Read the deembed property",
+  "workflow.aedt.port_properties.update": "Set the deembed property",
+  "workflow.aedt.port_properties.verify": "Read the property again"
 }

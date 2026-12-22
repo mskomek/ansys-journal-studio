@@ -368,5 +368,11 @@
   "workflow.fluent_start.title": "Fluent başlangıç örneği",
   "workflow.fluent_start.read": "Case dosyasını oku",
   "workflow.fluent_start.initialize": "Çözümü başlat",
-  "workflow.fluent_start.iterate": "İterasyonları çalıştır"
+  "workflow.fluent_start.iterate": "İterasyonları çalıştır",
+  "workflow.aedt.port_properties.title": "HFSS uyarma portunu incele ve güncelle",
+  "workflow.aedt.port_properties.select": "HFSS uyarma portu nesnesini al",
+  "workflow.aedt.port_properties.list": "Özellik adlarını listele",
+  "workflow.aedt.port_properties.read": "deembed özelliğini oku",
+  "workflow.aedt.port_properties.update": "deembed özelliğini ayarla",
+  "workflow.aedt.port_properties.verify": "Özelliği yeniden oku"
 }
