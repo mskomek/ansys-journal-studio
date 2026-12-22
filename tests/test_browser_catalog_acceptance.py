@@ -46,7 +46,7 @@ def test_native_fluent_mode_filters_include_shared_and_exclude_opposite_mode(pan
 def test_native_tree_and_az_page_through_full_shipped_catalog(pane):
     commands, workflows = load_catalog()
     assert len(commands) == 7194
-    assert len(workflows) == 33
+    assert len(workflows) == 40
 
     for view in ("tree", "az"):
         pane.set_view(view)
