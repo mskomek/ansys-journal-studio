@@ -6,14 +6,8 @@ from ansys_journal_studio.core.commands.render import render_command
 
 def test_load_step_reference_fields():
     rows = {row["command_path"]: row for row in load_pack("mechanical-apdl", "25.2")["commands"]}
-    partial = {"ACEL": ["ACEL_X", "ACEL_Y", "ACEL_Z"]}
-    for name, fields in partial.items():
-        row = rows[name]
-        assert row["extensions"]["signature_fields"] == fields
-        assert row["sources"][0]["url"].endswith(f"/v252/en/ans_cmd/Hlp_C_{name}.html")
-        assert row["parameter_status"] == "partial"
-
     expected = {
+        "ACEL": ["ACEL_X", "ACEL_Y", "ACEL_Z"],
         "KBC": ["KEY", "OMGSQRDKEY"],
         "DELTIM": ["DTIME", "DTMIN", "DTMAX", "Carry", "ForceKey"],
         "NSUBST": ["NSBSTP", "NSBMX", "NSBMN", "Carry"],
@@ -40,7 +34,11 @@ def test_complex_reference_signatures_remain_unrenderable():
     for name in ("NROPT", "EQSLV", "CP", "CE", "OUTRES", "MODOPT", "MXPAND", "SF", "SFE", "BF", "BFE"):
         row = rows[name]
         assert row["sources"][0]["url"].endswith(f"/v252/en/ans_cmd/Hlp_C_{name}.html")
-        assert row["extensions"]["signature_fields"]
         assert not render_command(row).ready
+        if row["parameter_status"] == "complete":
+            assert row["parameters"]
+        else:
+            assert row["extensions"]["signature_fields"]
     assert rows["MODOPT"]["parameters"][0]["default"] == {"kind": "required"}
-    assert rows["SFE"]["parameters"][0]["default"] == {"kind": "literal", "value": 1}
+    assert rows["SFE"]["parameters"][1]["default"] == {"kind": "literal", "value": 1}
+    assert rows["SFE"]["parameters"][0]["default"] == {"kind": "unknown"}

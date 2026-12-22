@@ -8095,9 +8095,9 @@
         {
           "name": "Method",
           "type": "enum",
-          "required": false,
+          "required": true,
           "default": {
-            "kind": "unknown"
+            "kind": "required"
           },
           "source_ids": [
             "mapdl-25r2-modopt"
@@ -8325,7 +8325,7 @@
         {
           "field": "parameters.Method.default",
           "source_id": "mapdl-25r2-modopt",
-          "locator": "MODOPT Method description; only unconditional literal values are stored"
+          "locator": "Method choice table has no default marker; a method value must be supplied"
         },
         {
           "field": "parameters.Method.choices",
@@ -8471,6 +8471,11 @@
           "field": "prompts",
           "source_id": "mapdl-25r2-modopt",
           "locator": "Argument order follows the directly verified syntax line"
+        },
+        {
+          "field": "parameters.Method.required",
+          "source_id": "mapdl-25r2-modopt",
+          "locator": "MODOPT syntax begins with the required method selector; no default is marked in its choice table"
         }
       ]
     },
