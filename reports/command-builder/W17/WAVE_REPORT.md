@@ -158,3 +158,20 @@ its r26 bytes and LF-only line endings. The new fast regression verifies these
 summary values, line endings, snapshot equality, and repeat-run determinism.
 `tests/test_command_coverage.py`: **5 passed**; Ruff passed. Product source
 rights and full command denominators remain open. No ANSYS runtime was run.
+
+## 2026-12-22 — Tur 10 r28 MAPDL coverage refresh
+
+**PASS for deterministic r28 output; W17 remains PARTIAL.** The project coverage
+script records 7,194 total records, 5,769 documented records, 132 complete
+signatures, 53 default-renderable signatures, 4 inline examples, 10 documented
+action subsets, 6,415 unresolved IDs and zero runtime-verified records. The
+MAPDL 25.2 pack contains 1,375 records and 11 workflows after the seven Tur 10
+source-backed workflows were added.
+
+Two report-script runs produced byte-identical coverage and unresolved output.
+The unresolved ledger is 6,415 LF-only lines. Coverage SHA-256 is
+`b26c322b4fe9b469ccfcc53d1aea54382ae8fe27081d3ceb93d971ba0040500c`; unresolved
+SHA-256 is `23a55465ecc02c5ae0701bbd4e67cf0a2205dbb1c833342fb437ff90b6e63d6f`.
+`tests/test_command_coverage.py` passed 5 tests. Full product denominators,
+source rights and runtime coverage remain open; actual ANSYS is `NOT_RUN` and
+W19 remains `BLOCKED`. See `AUDIT-20261222-r28.md`.

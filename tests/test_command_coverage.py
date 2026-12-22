@@ -76,9 +76,10 @@ def test_shipped_pack_coverage_summary_is_deterministic(tmp_path, monkeypatch):
     report = json.loads(coverage_bytes)
     totals = {key: sum(scope[key] for scope in report["scopes"])
               for key in ("records", "complete_signatures", "default_renderable")}
-    assert totals == {"records": 7194, "complete_signatures": 97, "default_renderable": 51}
-    assert report["unresolved_count"] == 6450
-    assert len(unresolved_bytes.splitlines()) == 6450
-    assert unresolved_bytes.endswith(b"\n") and b"\r\n" not in unresolved_bytes
-    assert coverage_bytes == (root / "reports/command-builder/W17/coverage-20261221-r27.json").read_bytes()
+    assert totals == {"records": 7194, "complete_signatures": 132, "default_renderable": 53}
+    assert report["unresolved_count"] == 6415
+    assert len(unresolved_bytes.splitlines()) == 6415
+    assert unresolved_bytes.endswith(b"\n") and b"\r" not in unresolved_bytes
+    assert b"\r" not in coverage_bytes
+    assert coverage_bytes == (root / "reports/command-builder/W17/coverage-20261222-r28.json").read_bytes()
     assert unresolved_bytes == (root / "reports/command-builder/W17/unresolved.jsonl").read_bytes()
