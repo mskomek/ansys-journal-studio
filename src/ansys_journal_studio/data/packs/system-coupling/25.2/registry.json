@@ -90,10 +90,13 @@
         {
           "source_id": "sysc-25r2-forte",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/forte_ug/foug_sec_syscpyscript.html",
-          "title": "Forte User\u2019s Guide, System Coupling Python script",
+          "title": "Forte User’s Guide, System Coupling Python script",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
-          "rights_status": "unverified"
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "3DB77C800590EE0790BB4FA4707129D0E7DF9341F3CD0831FB2066555BEA0EC5",
+          "response_bytes": 19366
         }
       ],
       "verification_status": "documented",
@@ -392,7 +395,7 @@
         {
           "source_id": "sysc-25r2-participant",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/sysc_ug/sysc_userinterfaces_analysis_create_loadparts_cli.html",
-          "title": "System Coupling User\u2019s Guide, Adding a Participant in the CLI",
+          "title": "System Coupling User’s Guide, Adding a Participant in the CLI",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
           "rights_status": "unverified"
@@ -569,10 +572,13 @@
         {
           "source_id": "sysc-25r2-forte",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/forte_ug/foug_sec_syscpyscript.html",
-          "title": "Forte User\u2019s Guide, System Coupling Python script",
+          "title": "Forte User’s Guide, System Coupling Python script",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
-          "rights_status": "unverified"
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "3DB77C800590EE0790BB4FA4707129D0E7DF9341F3CD0831FB2066555BEA0EC5",
+          "response_bytes": 19366
         }
       ],
       "verification_status": "documented",
@@ -693,10 +699,13 @@
         {
           "source_id": "sysc-25r2-forte",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/forte_ug/foug_sec_syscpyscript.html",
-          "title": "Forte User\u2019s Guide, System Coupling Python script",
+          "title": "Forte User’s Guide, System Coupling Python script",
           "release": "25.2",
           "accessed_utc": "2026-12-20",
-          "rights_status": "unverified"
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "3DB77C800590EE0790BB4FA4707129D0E7DF9341F3CD0831FB2066555BEA0EC5",
+          "response_bytes": 19366
         }
       ],
       "verification_status": "documented",
@@ -1363,10 +1372,15 @@
         {
           "source_id": "sysc-25r2-forte-example",
           "url": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/forte_ug/foug_sec_syscpyscript.html",
+          "title": "Forte User Guide, System Coupling Python Run Script",
           "release": "25.2",
           "level": "documented",
           "locator": "Steady-State Coupled Analysis, Forte and Fluent example",
-          "accessed_utc": "2026-12-20"
+          "accessed_utc": "2026-12-22",
+          "rights_status": "unverified",
+          "http_status": 200,
+          "body_sha256": "3DB77C800590EE0790BB4FA4707129D0E7DF9341F3CD0831FB2066555BEA0EC5",
+          "response_bytes": 19366
         }
       ],
       "stages": [
