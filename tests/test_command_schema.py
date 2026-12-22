@@ -110,12 +110,15 @@ def test_mapdl_pack_preserves_curated_entries():
                           "CSYS", "MSHKEY", "NLGEOM", "AUTOTS", "KBC", "TIME", "DELTIM",
                           "NSUBST", "EPLOT", "NPLOT", "SAVE", "RESUME", "AMESH", "VMESH",
                           "LMESH", "NUMCMP", "N", "K", "L", "E", "A", "MP", "D", "F",
-                          "ET", "CMSEL", "PSTRES", "ERESX", "TREF", "MSHAPE"}
+                          "ET", "CMSEL", "PSTRES", "ERESX", "TREF", "MSHAPE", "ANTYPE",
+                          "OUTRES", "NSEL", "ESEL", "KSEL", "LSEL", "ASEL", "VSEL", "MODOPT",
+                          "MXPAND", "SET", "PLNSOL", "PRNSOL", "PLESOL", "CNVTOL", "NROPT",
+                          "LNSRCH", "PRED", "TIMINT", "TRNOPT", "HROPT", "HARFRQ", "ACEL",
+                          "OMEGA", "SF", "SFA", "SFE", "DK", "DL", "DA", "FK", "LSCLEAR",
+                          "LSWRITE", "LSSOLVE", "WPCSYS"}
     partial = {row["command_path"] for row in pack["commands"]
                if row["parameter_status"] == "partial"}
-    assert partial == {"ANTYPE", "NSEL", "ESEL", "LSWRITE", "LSSOLVE", "SET", "LSTR", "BLC4", "VEXT",
-                       "WPCSYS", "LSEL", "ASEL", "VSEL", "ACEL",
-                       "NROPT", "MODOPT", "MXPAND", "SF", "SFE", "CM", "CP", "CE", "DDELE", "FDELE",
-                       "LUMPM", "TUNIF", "RSYS", "EQSLV", "BF", "BFE", "ESIZE", "LESIZE"}
+    assert partial == {"LSTR", "BLC4", "VEXT", "CM", "CP", "CE", "DDELE", "FDELE", "LUMPM",
+                       "TUNIF", "RSYS", "EQSLV", "BF", "BFE", "ESIZE", "LESIZE"}
     assert all(row["parameter_status"] == "unknown" for row in pack["commands"]
                if row["command_path"] not in documented | partial)
