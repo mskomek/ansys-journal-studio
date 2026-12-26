@@ -10,6 +10,21 @@ from pathlib import Path
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
 ENGINE_SOURCE = PACKAGE_ROOT / "core" / "ansys_lint"
+CHANGELOG = """# Changelog
+
+## 0.3.0
+
+- Added Fluent linter version-boundary rules for releases 24.2 through 26.1 and fixed the exported host panel in `wx_page.py`.
+- Added standalone-app MAPDL literal lint and `SAVE`/`RESUME` serialization for evidenced filename and extension fields.
+- Expanded the standalone application GUI through W01–W05, W14, and W16.
+- The standalone application includes 7,211 command records, 5,786 documented records, 157 complete signatures, and 63 commands renderable from shipped defaults. Its evidence coverage includes 14 ANSYS products × 4 releases (24.2, 25.1, 25.2, and 26.1), plus PyAnsys API evidence.
+- Real ANSYS execution was not performed: runtime status is `NOT_RUN`.
+
+## 0.2.0
+
+- Consolidated the offline ANSYS linter as a standalone Python package.
+- Added the wxPython editor, dockable project and diagnostics panes, bilingual labels, and Plugin API v2 payload export.
+"""
 
 
 def sha256(path: Path) -> str:
@@ -85,6 +100,7 @@ def export_payload(output: str | Path) -> Path:
     (engine / "wx_page.py").write_text(_host_adapter(), encoding="utf-8")
     readme = """# ANSYS Journal Studio plugin\n\nThis Plugin API v2 payload keeps the application-approved `org.hpcclient.ansyslint` identifier and the `engine/ansys_lint/__init__.py` loader contract. It runs the offline ANSYS linter and exposes a lightweight host panel.\n\nThe full standalone wxPython workbench is distributed from the ANSYS Journal Studio application package. This unofficial project is not affiliated with Ansys Inc.\n"""
     (target / "README.md").write_text(readme, encoding="utf-8")
+    (target / "CHANGELOG.md").write_text(CHANGELOG, encoding="utf-8")
     entries = []
     for path in sorted(item for item in target.rglob("*") if item.is_file()):
         relative = path.relative_to(target).as_posix()
@@ -99,7 +115,7 @@ def export_payload(output: str | Path) -> Path:
         "plugin_api": 2,
         "id": "org.hpcclient.ansyslint",
         "name": "ANSYS Journal Studio",
-        "version": "0.2.0",
+        "version": "0.3.0",
         "publisher": "HPC Client GUI",
         "license": "MIT",
         "description": "Unofficial offline ANSYS journal and script linting with a wx host panel.",

@@ -5,17 +5,43 @@ import importlib
 import importlib.util
 import json
 import sys
+import tomllib
 from pathlib import Path
 
 from ansys_journal_studio.plugin_export import export_payload
+from ansys_journal_studio import __version__
+from ansys_journal_studio.core.ansys_lint import PLUGIN_VERSION
 
 
 def test_export_contract_loads_with_the_host_engine_pattern(tmp_path):
     payload = export_payload(tmp_path / "ansys-payload")
     manifest = json.loads((payload / "manifest.json").read_text(encoding="utf-8"))
+    project = tomllib.loads((Path(__file__).parents[1] / "pyproject.toml").read_text(encoding="utf-8"))
     assert manifest["id"] == "org.hpcclient.ansyslint"
-    assert manifest["version"] == "0.2.0"
+    assert manifest["plugin_api"] == 2
+    assert manifest["version"] == "0.3.0"
+    assert project["project"]["version"] == __version__ == PLUGIN_VERSION == manifest["version"]
     assert manifest["entrypoints"]["linter_engine"] == "engine/ansys_lint/__init__.py"
+    changelog_path = payload / "CHANGELOG.md"
+    assert changelog_path.is_file()
+    changelog = changelog_path.read_text(encoding="utf-8")
+    assert "## 0.3.0" in changelog
+    assert "## 0.2.0" in changelog
+    for claim in (
+        "Fluent linter version-boundary rules",
+        "MAPDL literal lint",
+        "`SAVE`/`RESUME` serialization",
+        "W01–W05, W14, and W16",
+        "7,211 command records",
+        "14 ANSYS products × 4 releases",
+        "PyAnsys API evidence",
+        "runtime status is `NOT_RUN`",
+        "Plugin API v2 payload export",
+    ):
+        assert claim in changelog
+    changelog_entry = next(item for item in manifest["files"] if item["path"] == "CHANGELOG.md")
+    assert changelog_entry["role"] == "documentation"
+    assert changelog_entry["sha256"] == hashlib.sha256(changelog_path.read_bytes()).hexdigest()
     for entry in manifest["files"]:
         data = (payload / entry["path"]).read_bytes()
         assert len(data) == entry["size"]

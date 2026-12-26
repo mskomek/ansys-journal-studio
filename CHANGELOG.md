@@ -1,10 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
-- Added safe document lifecycle, command browser views and prompt editing.
-- Added offline registry contracts, coverage reporting and opt-in checks.
-- Source verification and complete command signatures remain pending.
+- Added Fluent linter version-boundary rules for releases 24.2 through 26.1 and fixed the exported host panel in `wx_page.py`.
+- Added standalone-app MAPDL literal lint and `SAVE`/`RESUME` serialization for evidenced filename and extension fields.
+- Expanded the standalone application GUI through W01–W05, W14, and W16, including document lifecycle, command browser views, prompt editing, and catalog insertion workflows.
+- The standalone application includes 7,211 command records, 5,786 documented records, 157 complete signatures, and 63 commands renderable from shipped defaults. Its evidence coverage includes 14 ANSYS products × 4 releases (24.2, 25.1, 25.2, and 26.1), plus PyAnsys API evidence.
+- Real ANSYS execution was not performed: runtime status is `NOT_RUN`.
 
 ## 0.2.1
 
