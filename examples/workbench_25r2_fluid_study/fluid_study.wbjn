@@ -1,0 +1,22 @@
+# encoding: utf-8
+# Ansys Workbench 2025 R2 (25.2) Fluid Flow study journal
+SetScriptVersion(Version="25.2")
+
+template1 = GetTemplate(Template="FLUENT")
+system1 = CreateSystem(template1)
+
+setup1 = system1.GetContainer(ComponentName="Setup")
+setup1.SendCommand(
+    Command=(
+        '/file/set-tui-version "25.2"\n'
+        "/file/confirm-overwrite yes\n"
+        "/file/read-case pipe_flow.cas.h5\n"
+        "/define/models/viscous/kw-sst yes\n"
+        "/solve/initialize/hyb-initialization\n"
+        "/solve/iterate 200\n"
+        "/file/write-case-data pipe_flow_out.cas.h5\n"
+        "/exit yes"
+    )
+)
+
+Save(Overwrite=True)

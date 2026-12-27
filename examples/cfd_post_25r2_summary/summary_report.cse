@@ -1,0 +1,25 @@
+COMMAND FILE:
+  CFD-Post
+  > load filename=pipe_flow_out.cas.h5
+
+  PLANE: MidPlane
+    Domain List = /DOMAIN GROUP:All Domains
+    Option = XY Plane
+    Z = 0.0 [m]
+  END
+
+  CONTOUR: PressureContour
+    Domain List = /DOMAIN GROUP:All Domains
+    Location List = MidPlane
+    Variable = Pressure
+    Number of Contours = 21
+  END
+
+  CONTOUR: VelocityContour
+    Domain List = /DOMAIN GROUP:All Domains
+    Location List = MidPlane
+    Variable = Velocity
+    Number of Contours = 21
+  END
+END
+>quit

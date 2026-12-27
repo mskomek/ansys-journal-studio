@@ -1,0 +1,21 @@
+; Ansys Fluent 2025 R2 (25.2) steady incompressible turbulent pipe flow journal
+; Run in batch mode: fluent 3ddp -g -t4 -i pipe_flow.jou
+
+/file/set-tui-version "25.2"
+/file/confirm-overwrite yes
+
+; Read pre-built mesh / case file
+/file/read-case pipe_flow.cas.h5
+
+; Enable k-omega SST turbulence model
+/define/models/viscous/kw-sst yes
+
+; Initialize flow field and run steady iterations
+/solve/initialize/hyb-initialization
+/solve/iterate 200
+
+; Save converged case and data
+/file/write-case-data pipe_flow_out.cas.h5
+
+; Clean batch exit
+/exit yes

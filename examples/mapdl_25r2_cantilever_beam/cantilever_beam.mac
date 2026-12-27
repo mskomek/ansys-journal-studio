@@ -1,0 +1,44 @@
+! Ansys Mechanical APDL 2025 R2 (25.2)
+! Static structural analysis of a 1 m steel cantilever beam under tip load
+
+/BATCH
+/CLEAR
+/TITLE,Cantilever Beam Static Structural Analysis (25.2)
+/UNITS,SI
+
+/PREP7
+! 3D elastic beam element with rectangular section (b = 0.05 m, h = 0.10 m)
+! Area = 5.0e-3 m^2, Izz = 4.167e-6 m^4, Iyy = 1.042e-6 m^4
+ET,1,BEAM4
+R,1,5.0e-3,4.167e-6,1.042e-6,0.10,0.05
+
+! Isotropic linear elastic structural steel properties
+MP,EX,1,2.1e11
+MP,PRXY,1,0.3
+
+! Geometry: 1.0 m beam along X
+K,1,0,0,0
+K,2,1.0,0,0
+L,1,2
+
+! Mesh
+ESIZE,0.05
+LMESH,ALL
+FINISH
+
+/SOLUTION
+ANTYPE,STATIC
+! Clamp root node (x = 0) and apply -1000 N vertical tip force (x = 1.0 m)
+NSEL,S,LOC,X,0
+D,ALL,ALL,0
+NSEL,S,LOC,X,1.0
+F,ALL,FY,-1000
+ALLSEL
+SOLVE
+FINISH
+
+/POST1
+SET,LAST
+PLNSOL,U,SUM
+SAVE,cantilever_beam,db
+FINISH
