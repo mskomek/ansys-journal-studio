@@ -17,7 +17,9 @@ class TemplateGalleryDialog(wx.Dialog):
         self.list = wx.ListBox(self, choices=[path.stem for path in self.templates])
         self.list.SetName(i18n.text("access.template_gallery"))
         self.preview = wx.TextCtrl(self, style=wx.TE_MULTILINE | wx.TE_READONLY)
+        self.preview.SetFont(wx.Font(wx.FontInfo().Family(wx.FONTFAMILY_TELETYPE)))
         self.create_button = wx.Button(self, wx.ID_OK, i18n.text("button.create"))
+        self.create_button.SetDefault()
         self.create_button.Disable()
         cancel = wx.Button(self, wx.ID_CANCEL, i18n.text("button.close"))
         buttons = wx.BoxSizer(wx.HORIZONTAL)
@@ -31,7 +33,10 @@ class TemplateGalleryDialog(wx.Dialog):
         root.Add(buttons, 0, wx.ALIGN_RIGHT | wx.ALL, self.FromDIP(8))
         self.SetSizer(root)
         self.list.Bind(wx.EVT_LISTBOX, self._select)
-        self.list.Bind(wx.EVT_LISTBOX_DCLICK, self._select)
+        self.list.Bind(wx.EVT_LISTBOX_DCLICK, self._activate)
+        if self.templates:
+            self.list.SetSelection(0)
+            self._select(None)
 
     def selected_template(self) -> tuple[Path, str] | None:
         index = self.list.GetSelection()
@@ -45,3 +50,8 @@ class TemplateGalleryDialog(wx.Dialog):
         if selected:
             self.preview.SetValue(selected[1])
             self.create_button.Enable(True)
+
+    def _activate(self, event):
+        self._select(event)
+        if self.create_button.IsEnabled():
+            self.EndModal(wx.ID_OK)
