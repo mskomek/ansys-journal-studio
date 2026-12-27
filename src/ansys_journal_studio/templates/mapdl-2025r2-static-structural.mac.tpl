@@ -1,0 +1,24 @@
+! Mechanical APDL 2025 R2 static structural starter template
+/BATCH
+/TITLE, Static Structural Starter
+/PREP7
+ET, 1, SOLID185
+MP, EX, 1, 210000
+MP, PRXY, 1, 0.3
+BLOCK, 0, 100, 0, 20, 0, 10
+ESIZE, 5
+VMESH, ALL
+FINISH
+/SOLU
+ANTYPE, STATIC
+NLGEOM, OFF
+DA, 5, ALL, 0
+SFA, 6, 1, PRES, 10
+OUTRES, ALL, ALL
+SOLVE
+FINISH
+/POST1
+SET, LAST
+PRNSOL, U, COMP
+SAVE
+FINISH
