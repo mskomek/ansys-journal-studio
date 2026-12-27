@@ -7,8 +7,8 @@ import wx
 from . import i18n
 from .command_tree_actions import CommandTreeActions
 from .browser_views import (
-    browser_entries, documented_fields, mode_matches, reference_form_labels, reference_workflows, search_text,
-    workflow_group_labels,
+    browser_entries, documented_fields, is_command_ready, mode_matches, reference_form_labels,
+    reference_workflows, search_text, workflow_group_labels,
 )
 
 
@@ -40,7 +40,10 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self._mode = None
         self._nodes = {}
         self._saved_selection = None
+        self.ready_only = wx.CheckBox(self, label=i18n.text("view.ready_only"))
+        self.ready_only.SetName(i18n.text("view.ready_only"))
         self.search = wx.SearchCtrl(self)
+        self.search.ShowCancelButton(True)
         self.search.SetDescriptiveText(i18n.text("field.command_search"))
         self.search.SetName(i18n.text("field.command_search"))
         self.count = wx.StaticText(self)
@@ -62,6 +65,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         root.Add(self.view_choice, 0, wx.EXPAND | wx.ALL, self.FromDIP(6))
         root.Add(self.mode_choice, 0, wx.EXPAND | wx.LEFT | wx.RIGHT, self.FromDIP(6))
         root.Add(self.search, 0, wx.EXPAND | wx.ALL, self.FromDIP(6))
+        root.Add(self.ready_only, 0, wx.EXPAND | wx.LEFT | wx.RIGHT | wx.BOTTOM, self.FromDIP(6))
         root.Add(self.count, 0, wx.LEFT | wx.RIGHT, self.FromDIP(6))
         pages = wx.BoxSizer(wx.HORIZONTAL)
         pages.Add(self.previous, 0, wx.RIGHT, self.FromDIP(4))
@@ -69,11 +73,16 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         root.Add(pages, 0, wx.LEFT | wx.RIGHT, self.FromDIP(6))
         root.Add(self.tree, 2, wx.EXPAND | wx.LEFT | wx.RIGHT, self.FromDIP(6))
         root.Add(self.help, 1, wx.EXPAND | wx.ALL, self.FromDIP(6))
-        root.Add(self.insert_button, 0, wx.ALIGN_RIGHT | wx.ALL, self.FromDIP(6))
-        root.Add(self.edit_button, 0, wx.ALIGN_RIGHT | wx.ALL, self.FromDIP(6))
+        actions = wx.BoxSizer(wx.HORIZONTAL)
+        actions.AddStretchSpacer(1)
+        actions.Add(self.insert_button, 0, wx.RIGHT, self.FromDIP(6))
+        actions.Add(self.edit_button, 0)
+        root.Add(actions, 0, wx.EXPAND | wx.LEFT | wx.RIGHT | wx.BOTTOM, self.FromDIP(6))
         self.SetSizer(root)
         self.bind_tree_actions()
+        self.ready_only.Bind(wx.EVT_CHECKBOX, self._filter)
         self.search.Bind(wx.EVT_TEXT, self._schedule_filter)
+        self.search.Bind(wx.EVT_SEARCHCTRL_CANCEL_BTN, self._clear_search)
         self.Bind(wx.EVT_WINDOW_DESTROY, self._destroyed)
         self.tree.Bind(wx.EVT_TREE_SEL_CHANGED, self._select)
         self.tree.Bind(wx.EVT_TREE_ITEM_ACTIVATED, self._insert)
@@ -117,6 +126,8 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
             self.mode_choice.SetString(index, i18n.text(key))
         self.search.SetName(i18n.text("field.command_search"))
         self.search.SetDescriptiveText(i18n.text("field.command_search"))
+        self.ready_only.SetLabel(i18n.text("view.ready_only"))
+        self.ready_only.SetName(i18n.text("view.ready_only"))
         self.tree.SetName(i18n.text("access.command_browser"))
         self.insert_button.SetLabel(i18n.text("button.insert"))
         self.edit_button.SetLabel(i18n.text("tree.insert_edit"))
@@ -139,6 +150,10 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self.edit_button.Enable(False)
         self._filter_timer = wx.CallLater(180, self._filter)
         event.Skip()
+
+    def _clear_search(self, _event=None):
+        self.search.ChangeValue("")
+        self._filter()
 
     def _destroyed(self, event):
         if event.GetEventObject() is self and self._filter_timer:
@@ -184,10 +199,12 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         if self._view not in self._entries_cache:
             self._entries_cache[self._view] = browser_entries(self._commands, self._view, self._packs)
         entries = self._entries_cache[self._view]
+        ready_only = self.ready_only.GetValue()
         items = [(groups, row) for groups, row in entries
                  if (not product or row.get("product_id") == product)
                  and (not release or row.get("version_id") == release)
                  and mode_matches(row.get("mode_scope"), self._mode)
+                 and (not ready_only or is_command_ready(row))
                  and (not query or query in self._search_index[self._command_key(row)])]
         self._total = len(items)
         self._last_page = max(0, (len(items) - 1) // self.PAGE_SIZE)
@@ -214,7 +231,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
                     self._nodes[key] = item
                 return self._nodes[key]
 
-            if self._view == "workflow" and not query:
+            if self._view == "workflow" and not query and not ready_only:
                 for flow in reference_workflows(self._packs, product, release, self._mode):
                     parent = group(("group", "reference", flow["id"]),
                                    i18n.text(flow["label_key"]), root)

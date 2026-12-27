@@ -146,6 +146,7 @@
   "view.unknown": "Unknown mode",
   "view.meshing": "Meshing",
   "view.solution": "Solution",
+  "view.ready_only": "Ready to insert only",
   "action.command_checks": "Source-backed command checks",
   "tree.previous": "Previous",
   "tree.next": "Next",

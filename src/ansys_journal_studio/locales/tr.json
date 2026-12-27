@@ -146,6 +146,7 @@
   "view.unknown": "Bilinmeyen mod",
   "view.meshing": "Ağ Oluşturma",
   "view.solution": "Çözüm",
+  "view.ready_only": "Yalnızca eklemeye hazır olanlar",
   "action.command_checks": "Kaynak tabanlı komut denetimleri",
   "tree.previous": "Önceki",
   "tree.next": "Sonraki",

@@ -55,6 +55,15 @@ def search_text(row):
     return " ".join(str(value) for value in values).casefold()
 
 
+def is_command_ready(command) -> bool:
+    """Return True when a command has a verified full signature or documented editable form."""
+    if command.get("parameter_status") == "complete":
+        return True
+    extensions = command.get("extensions") or {}
+    return (extensions.get("tui_inline_form") == "example"
+            or bool(extensions.get("documented_subset")))
+
+
 def documented_fields(row):
     """Return source-described fields whose complete signatures remain unknown."""
     forms = row.get("extensions", {}).get("documented_forms", [])
