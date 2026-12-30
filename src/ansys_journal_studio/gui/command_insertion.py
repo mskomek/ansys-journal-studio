@@ -1,14 +1,14 @@
 """Coordinate command preview and insertion into the active document."""
 
-import wx
-
 from ansys_journal_studio.core.commands.migration import migrate_registry
 from ansys_journal_studio.core.commands.render import render_command
 from . import i18n
-from .command_edit_dialog import CommandEditDialog
 
 
 def insert_command(frame, record, edit=False):
+    import wx
+    from .command_edit_dialog import CommandEditDialog
+
     command = record if "kind" in record else migrate_registry(
         {"schema_version": 1, "commands": [record]}
     )["commands"][0]
