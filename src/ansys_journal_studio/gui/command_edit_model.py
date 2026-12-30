@@ -3,6 +3,7 @@
 import json
 
 from ansys_journal_studio.core.commands.prompts import has_evidence
+from ansys_journal_studio.core.commands.render import RenderResult, render_command
 
 _HINT_FALLBACKS = {
     "integer": ("edit.hint.integer", "e.g. 10"),
@@ -103,9 +104,11 @@ def command_summary(command):
     return ""
 
 
-def format_status_summary(result, errors, i18n_text):
+def format_status_summary(result, errors, i18n_text, *, custom_values=False):
     all_errors = [f"{name}: {error}" for name, error in errors.items()] + list(result.errors)
     if result.ready and not errors:
+        if custom_values:
+            return i18n_text("edit.status_custom_value")
         if result.warnings:
             template = i18n_text("edit.status_ready_warnings")
             return (
@@ -159,3 +162,118 @@ def draft_comment(command):
     if not prefix or not path or any(ord(char) < 32 for char in path):
         return None
     return f"{prefix} Unverified command: {path}\n"
+
+
+def _has_control_chars(text: str) -> bool:
+    return any(ord(char) < 32 or ord(char) == 127 for char in text)
+
+
+def validate_custom_value(raw: str) -> str | None:
+    if not isinstance(raw, str) or not raw.strip():
+        return "custom value cannot be empty"
+    if _has_control_chars(raw):
+        return "custom value cannot contain newlines or control characters"
+    return None
+
+
+def supports_custom_args(command: dict) -> bool:
+    if command.get("parameter_status") != "unknown":
+        return False
+    path = str(command.get("command_path") or "").strip()
+    if not path or _has_control_chars(path):
+        return False
+    language = str(command.get("language") or "").strip()
+    if language in ("tui", "apdl"):
+        return True
+    return command.get("kind") == "executable" and not command.get("parameters")
+
+
+def build_custom_command_line(command: dict, raw_args: str) -> tuple[str, str]:
+    path = str(command.get("command_path") or "").strip()
+    if not path or _has_control_chars(path):
+        return "", "invalid command path"
+    if not isinstance(raw_args, str):
+        return "", "custom arguments must be text"
+    if _has_control_chars(raw_args):
+        return "", "custom arguments cannot contain newlines or control characters"
+    args = raw_args.strip()
+    if not args:
+        return "", ""
+    language = str(command.get("language") or "").strip()
+    if language == "tui":
+        return f"{path} {args}\n", ""
+    if language == "apdl":
+        return f"{path},{args}\n", ""
+    return f"{path} {args}\n", ""
+
+
+def render_with_custom_values(
+    command: dict,
+    supplied: dict | None = None,
+    custom_names: set[str] | frozenset[str] | None = None,
+) -> RenderResult:
+    values = dict(supplied or {})
+    names = {name for name in (custom_names or ()) if name in values}
+    if not names:
+        return render_command(command, values)
+
+    params_by_name = {
+        p["name"]: p
+        for p in command.get("parameters", [])
+        if isinstance(p, dict) and "name" in p
+    }
+    errors = []
+    placeholders: dict[str, tuple[str, str]] = {}
+    for index, name in enumerate(sorted(names)):
+        parameter = params_by_name.get(name)
+        if parameter is None:
+            errors.append(f"unknown parameter: {name}")
+            continue
+        if parameter.get("type") != "enum":
+            errors.append(f"{name}: custom values are only supported for choice parameters")
+            continue
+        raw = values[name]
+        problem = validate_custom_value(raw)
+        if problem:
+            errors.append(f"{name}: {problem}")
+            continue
+        token = f"AJSCUSTOMVALUE{index}TOKEN"
+        while token in raw or token in str(command.get("command_path", "")):
+            token += "X"
+        placeholders[name] = (token, raw)
+    if errors:
+        return RenderResult(errors=tuple(errors))
+
+    patched_params = []
+    for parameter in command.get("parameters", []):
+        name = parameter.get("name") if isinstance(parameter, dict) else None
+        if name in placeholders:
+            updated = dict(parameter)
+            updated["choices"] = [*parameter.get("choices", ()), placeholders[name][0]]
+            patched_params.append(updated)
+        else:
+            patched_params.append(parameter)
+    patched_command = dict(command)
+    patched_command["parameters"] = patched_params
+    patched_values = dict(values)
+    for name, (token, _raw) in placeholders.items():
+        patched_values[name] = token
+
+    result = render_command(patched_command, patched_values)
+    if not result.ready:
+        return result
+
+    text = result.text
+    language = command.get("language")
+    for _name, (token, raw) in placeholders.items():
+        if language in ("python", "system-coupling"):
+            text = text.replace(repr(token), repr(raw), 1)
+        else:
+            text = text.replace(token, raw, 1)
+
+    provenance = dict(result.provenance)
+    warnings = list(result.warnings)
+    for name in sorted(placeholders):
+        provenance[name] = "custom"
+        warnings.append(f"{name}: custom value outside stock choices")
+    return RenderResult(text=text, warnings=tuple(warnings), provenance=provenance)

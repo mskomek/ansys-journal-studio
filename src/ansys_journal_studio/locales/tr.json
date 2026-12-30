@@ -399,5 +399,11 @@
   "edit.hint.decimal": "örn. 0.5",
   "edit.hint.vector": "[0, 0, 1]",
   "edit.hint.path": "dosya/yolu",
-  "edit.hint.text": "Değer girin"
+  "edit.hint.text": "Değer girin",
+  "edit.status_custom_value": "Özel değer (stok seçenekler dışında)",
+  "edit.custom_args_label": "Özel argümanlar (isteğe bağlı)",
+  "edit.custom_args_hint_tui": "örn. \"case.cas.h5\" veya 200",
+  "edit.custom_args_hint_apdl": "örn. ALL, 1, 10",
+  "edit.status_custom_args": "Özel argümanlar — istemler ve varsayılanlar doğrulanmadı",
+  "edit.custom_args_warning": "Özel argümanlar eklendi; yerel istemler ve varsayılanlar doğrulanmadı."
 }

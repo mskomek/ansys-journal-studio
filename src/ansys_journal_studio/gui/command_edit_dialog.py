@@ -2,10 +2,11 @@
 
 import wx
 
-from ansys_journal_studio.core.commands.render import render_command
+from ansys_journal_studio.core.commands.render import RenderResult
 from . import i18n
 from .command_edit_model import (
     active_names,
+    build_custom_command_line,
     command_summary,
     draft_comment,
     format_default_value,
@@ -15,6 +16,9 @@ from .command_edit_model import (
     is_parameter_required,
     parameter_placeholder,
     parse_input,
+    render_with_custom_values,
+    supports_custom_args,
+    validate_custom_value,
 )
 
 
@@ -27,6 +31,8 @@ class CommandEditDialog(wx.Dialog):
         self.result_text = None
         self.fields = {}
         self._initial_values = {}
+        self._resetting = False
+        self.custom_args = None
         root = wx.BoxSizer(wx.VERTICAL)
         header_row = wx.BoxSizer(wx.HORIZONTAL)
         self.header_label = wx.StaticText(self, label=command.get("command_path", ""))
@@ -53,6 +59,8 @@ class CommandEditDialog(wx.Dialog):
         root.Add(self.scroll, 1, wx.EXPAND | wx.ALL, 8)
         for parameter in command.get("parameters", []):
             self._add_field(parameter)
+        if supports_custom_args(command):
+            self._add_custom_args_field(command)
         root.Add(wx.StaticText(self, label=i18n.text("edit.preview")), 0, wx.LEFT, 8)
         self.status_label = wx.StaticText(self, label="")
         root.Add(self.status_label, 0, wx.LEFT | wx.RIGHT | wx.TOP, 8)
@@ -90,8 +98,8 @@ class CommandEditDialog(wx.Dialog):
         hint_label = wx.StaticText(panel, label=hint)
         layout.Add(hint_label, 0, wx.LEFT | wx.RIGHT, 3)
         kind = parameter["type"]
-        if kind in ("boolean", "enum"):
-            choices = [False, True] if kind == "boolean" else parameter["choices"]
+        if kind == "boolean":
+            choices = [False, True]
             control = wx.Choice(panel, choices=[str(value) for value in choices])
             selected = (
                 next(
@@ -105,6 +113,28 @@ class CommandEditDialog(wx.Dialog):
             )
             control.SetSelection(selected)
             control.Bind(wx.EVT_CHOICE, lambda event: self._changed(event, use))
+            self._initial_values[name] = selected
+        elif kind == "enum":
+            choices = parameter["choices"]
+            control = wx.ComboBox(
+                panel,
+                choices=[str(value) for value in choices],
+                style=wx.CB_DROPDOWN,
+            )
+            selected = (
+                next(
+                    (i for i, value in enumerate(choices)
+                     if type(value) is type(default.get("value"))
+                     and value == default.get("value")),
+                    0,
+                )
+                if evidenced_literal
+                else 0
+            )
+            if choices:
+                control.SetSelection(selected)
+            control.Bind(wx.EVT_COMBOBOX, lambda event: self._changed(event, use))
+            control.Bind(wx.EVT_TEXT, lambda event: self._changed(event, use))
             self._initial_values[name] = selected
         else:
             choices = None
@@ -126,6 +156,24 @@ class CommandEditDialog(wx.Dialog):
         self.rows.Add(panel, 0, wx.EXPAND | wx.BOTTOM, 5)
         self.fields[name] = (parameter, panel, use, control, choices)
 
+    def _add_custom_args_field(self, command):
+        panel = wx.Panel(self.scroll)
+        layout = wx.BoxSizer(wx.VERTICAL)
+        label = wx.StaticText(panel, label=i18n.text("edit.custom_args_label"))
+        layout.Add(label, 0, wx.EXPAND | wx.ALL, 3)
+        control = wx.TextCtrl(panel, value="")
+        hint_key = (
+            "edit.custom_args_hint_apdl"
+            if command.get("language") == "apdl"
+            else "edit.custom_args_hint_tui"
+        )
+        control.SetHint(i18n.text(hint_key))
+        control.Bind(wx.EVT_TEXT, self._changed)
+        layout.Add(control, 0, wx.EXPAND | wx.ALL, 3)
+        panel.SetSizer(layout)
+        self.rows.Add(panel, 0, wx.EXPAND | wx.BOTTOM, 5)
+        self.custom_args = control
+
     def _focus_initial_control(self):
         active = getattr(self, "_active_names", list(self.fields))
         candidates = []
@@ -139,20 +187,47 @@ class CommandEditDialog(wx.Dialog):
             candidates.append((priority, control))
         if candidates:
             min(candidates, key=lambda item: item[0])[1].SetFocus()
+        elif self.custom_args is not None:
+            self.custom_args.SetFocus()
 
     def _changed(self, event, use=None):
+        if self._resetting:
+            event.Skip()
+            return
         if use is not None:
             use.SetValue(True)
         self._refresh()
         event.Skip()
 
     def _refresh(self):
-        values, errors = {}, {}
+        values, errors, custom_names = {}, {}, set()
         for name, (parameter, _panel, use, control, choices) in self.fields.items():
             if use.GetValue():
                 try:
-                    values[name] = (choices[control.GetSelection()] if choices is not None
-                                    else parse_input(parameter, control.GetValue()))
+                    if parameter["type"] == "enum":
+                        raw = control.GetValue()
+                        selection = control.GetSelection()
+                        matched = None
+                        if 0 <= selection < len(choices) and raw == str(choices[selection]):
+                            matched = choices[selection]
+                        else:
+                            for choice in choices:
+                                if raw == str(choice):
+                                    matched = choice
+                                    break
+                        if matched is not None:
+                            values[name] = matched
+                        else:
+                            problem = validate_custom_value(raw)
+                            if problem:
+                                errors[name] = problem
+                            else:
+                                values[name] = raw
+                                custom_names.add(name)
+                    elif choices is not None:
+                        values[name] = choices[control.GetSelection()]
+                    else:
+                        values[name] = parse_input(parameter, control.GetValue())
                 except (ValueError, IndexError) as exc:
                     errors[name] = str(exc)
         active_order = active_names(self.command, values)
@@ -164,12 +239,41 @@ class CommandEditDialog(wx.Dialog):
         self.scroll.FitInside()
         values = {name: value for name, value in values.items() if name in active}
         errors = {name: error for name, error in errors.items() if name in active}
-        result = render_command(self.command, values)
+        custom_names = {name for name in custom_names if name in active}
+        if self.custom_args is not None:
+            raw_args = self.custom_args.GetValue()
+            custom_text, custom_error = build_custom_command_line(self.command, raw_args)
+            if custom_error:
+                errors["custom_args"] = custom_error
+            elif custom_text:
+                result = RenderResult(
+                    text=custom_text,
+                    warnings=(i18n.text("edit.custom_args_warning"),),
+                    provenance={"custom_args": "custom"},
+                )
+                self._result = result
+                ready = not errors
+                self.insert.Enable(ready)
+                self.copy_button.Enable(ready)
+                self.status_label.SetLabel(
+                    i18n.text("edit.status_custom_args")
+                    if ready
+                    else format_status_summary(result, errors, i18n.text)
+                )
+                self.preview.ChangeValue(
+                    result.text
+                    if ready
+                    else "\n".join(f"{name}: {error}" for name, error in errors.items())
+                )
+                return
+        result = render_with_custom_values(self.command, values, custom_names)
         self._result = result
         ready = result.ready and not errors
         self.insert.Enable(ready)
         self.copy_button.Enable(ready)
-        self.status_label.SetLabel(format_status_summary(result, errors, i18n.text))
+        self.status_label.SetLabel(
+            format_status_summary(result, errors, i18n.text, custom_values=bool(custom_names))
+        )
         if ready:
             message = result.text
             if self.command.get("extensions", {}).get("documented_subset"):
@@ -179,13 +283,22 @@ class CommandEditDialog(wx.Dialog):
         self.preview.ChangeValue(message)
 
     def _reset(self, _event=None):
-        for name, (_parameter, _panel, use, control, choices) in self.fields.items():
-            use.SetValue(False)
-            initial = self._initial_values[name]
-            if choices is not None:
-                control.SetSelection(initial)
-            else:
-                control.ChangeValue(initial)
+        self._resetting = True
+        try:
+            for name, (parameter, _panel, use, control, choices) in self.fields.items():
+                use.SetValue(False)
+                initial = self._initial_values[name]
+                if parameter["type"] == "enum":
+                    if choices:
+                        control.SetSelection(initial)
+                elif choices is not None:
+                    control.SetSelection(initial)
+                else:
+                    control.ChangeValue(initial)
+            if self.custom_args is not None:
+                self.custom_args.ChangeValue("")
+        finally:
+            self._resetting = False
         self._refresh()
         self._focus_initial_control()
 

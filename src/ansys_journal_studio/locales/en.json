@@ -399,5 +399,11 @@
   "edit.hint.decimal": "e.g. 0.5",
   "edit.hint.vector": "[0, 0, 1]",
   "edit.hint.path": "path/to/file",
-  "edit.hint.text": "Enter value"
+  "edit.hint.text": "Enter value",
+  "edit.status_custom_value": "Custom value (outside stock choices)",
+  "edit.custom_args_label": "Custom arguments (optional)",
+  "edit.custom_args_hint_tui": "e.g. \"case.cas.h5\" or 200",
+  "edit.custom_args_hint_apdl": "e.g. ALL, 1, 10",
+  "edit.status_custom_args": "Custom arguments — prompts and defaults are unverified",
+  "edit.custom_args_warning": "Custom arguments inserted; native prompts and defaults remain unverified."
 }
