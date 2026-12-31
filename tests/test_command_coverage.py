@@ -42,7 +42,7 @@ def test_inline_examples_do_not_count_as_default_complete_signatures():
     rows = load_pack("fluent", "25.2")["commands"]
     summaries = coverage_report(rows)["scopes"]
     assert sum(s["documented_inline_examples"] for s in summaries) == 4
-    assert sum(s["default_renderable"] for s in summaries) == 5
+    assert sum(s["default_renderable"] for s in summaries) == 16
 
 
 def test_fluent_official_denominator_separates_shared_paths():
@@ -76,9 +76,9 @@ def test_shipped_pack_coverage_summary_is_deterministic(tmp_path, monkeypatch):
     report = json.loads(coverage_bytes)
     totals = {key: sum(scope[key] for scope in report["scopes"])
               for key in ("records", "complete_signatures", "default_renderable")}
-    assert totals == {"records": 7211, "complete_signatures": 157, "default_renderable": 63}
-    assert report["unresolved_count"] == 6407
-    assert len(unresolved_bytes.splitlines()) == 6407
+    assert totals == {"records": 7211, "complete_signatures": 169, "default_renderable": 74}
+    assert report["unresolved_count"] == 6395
+    assert len(unresolved_bytes.splitlines()) == 6395
     assert unresolved_bytes.endswith(b"\n") and b"\r" not in unresolved_bytes
     assert b"\r" not in coverage_bytes
     assert coverage_bytes == (root / "reports/command-builder/W17/coverage-20261222-r29.json").read_bytes()

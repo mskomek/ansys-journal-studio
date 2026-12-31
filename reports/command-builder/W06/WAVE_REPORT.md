@@ -129,7 +129,7 @@ CCL object/parameter inventory. Index v25 has 226 open research packets.
 
 **PARTIAL**. OpenCode Go `opencode-go/hy4-flash` completed the requested
 research-only check. Its event log is retained at
-`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round3\hy4-fluent-25-2-research.log`
+`<local-tmp>\ansys-journal-studio\command-builder\20261221\round3\hy4-fluent-25-2-research.log`
 with SHA-256 `C7703251A6FD916CFAFA1032633A217DC16F1880C25625E26E843BF8FB3F218E`.
 `opencode models` listed this exact model ID.
 

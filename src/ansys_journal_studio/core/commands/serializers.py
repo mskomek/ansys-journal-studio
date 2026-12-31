@@ -145,7 +145,7 @@ def serialize(language, path, prompts, extensions, has_evidence):
         return serialize_action(path, prompts, style)
     if language == "tui":
         standalone = {"switch-to-solution-mode", "cd", "!cd", "?"}
-        if (not re.fullmatch(r"/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", path)
+        if (not re.fullmatch(r"/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*\??", path)
                 and path not in standalone):
             raise ValueError("invalid executable TUI path")
         if path in standalone and prompts:

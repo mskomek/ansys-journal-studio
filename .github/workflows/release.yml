@@ -1,0 +1,118 @@
+name: Standalone Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      release_version:
+        description: "Optional version label for manual dispatch artifacts (e.g. v0.3.0)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Create virtual environment and install dependencies
+        shell: pwsh
+        run: |
+          uv venv .venv --python 3.12
+          uv pip install -e ".[dev,gui]"
+          uv pip install build pyinstaller
+
+      - name: Run lint, core, and GUI smoke verification
+        shell: pwsh
+        run: |
+          uv run --no-sync ruff check .
+          uv run --no-sync pytest -q
+
+      - name: Resolve release label
+        id: meta
+        shell: pwsh
+        run: |
+          if ($env:GITHUB_REF -like "refs/tags/*") {
+            $tag = $env:GITHUB_REF_NAME
+          } elseif ("${{ inputs.release_version }}".Trim() -ne "") {
+            $tag = "${{ inputs.release_version }}".Trim()
+          } else {
+            $tag = "dev-$($env:GITHUB_SHA.Substring(0, 7))"
+          }
+          "release_label=$tag" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
+      - name: Build Python wheel and sdist
+        shell: pwsh
+        run: |
+          uv run --no-sync python -m build --outdir release-assets
+
+      - name: Build standalone Windows bundle with PyInstaller
+        shell: pwsh
+        run: |
+          uv run --no-sync pyinstaller `
+            --noconfirm `
+            --clean `
+            --onedir `
+            --windowed `
+            --name ansys-journal-studio `
+            --paths src `
+            --collect-submodules wx `
+            --collect-data ansys_journal_studio `
+            scripts/frozen_entry.py
+
+      - name: Smoke-test standalone executable bundle
+        shell: pwsh
+        run: |
+          $exe = Join-Path "dist" "ansys-journal-studio\ansys-journal-studio.exe"
+          if (-not (Test-Path $exe)) {
+            throw "Expected standalone executable not found at $exe"
+          }
+
+      - name: Package Windows zip and generate SHA256SUMS.txt
+        shell: pwsh
+        run: |
+          $label = "${{ steps.meta.outputs.release_label }}"
+          $zipName = "ansys-journal-studio-$label-windows-x64.zip"
+          $zipPath = Join-Path "release-assets" $zipName
+          Compress-Archive -Path "dist\ansys-journal-studio" -DestinationPath $zipPath -Force
+
+          $lines = Get-ChildItem -Path "release-assets" -File |
+            Where-Object { $_.Name -ne "SHA256SUMS.txt" } |
+            Sort-Object Name |
+            ForEach-Object {
+              $hash = (Get-FileHash -Path $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+              "$hash  $($_.Name)"
+            }
+          Set-Content -Path "release-assets\SHA256SUMS.txt" -Value $lines -Encoding ascii
+          Get-Content "release-assets\SHA256SUMS.txt"
+
+      - name: Upload workflow build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ansys-journal-studio-${{ steps.meta.outputs.release_label }}-windows-x64
+          path: release-assets/*
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            release-assets/*.whl
+            release-assets/*.tar.gz
+            release-assets/*.zip
+            release-assets/SHA256SUMS.txt

@@ -45,7 +45,7 @@ Hedefli regresyon: `tests/test_mapdl_version_evidence.py` iki testi kapsar. Gene
 returned 200 at the requested URL, with no redirect or login marker. Their
 response body sizes and SHA-256 values are stored with the source entries in
 the reviewed overlay. The complete HTTP evidence ledger is retained at
-`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round8\mapdl-25.2-http-evidence.json`.
+`<local-tmp>\ansys-journal-studio\command-builder\20261221\round8\mapdl-25.2-http-evidence.json`.
 
 New complete signatures: `/CLEAR`, `/TITLE`, `/UNITS`, `AUTOTS`, `KBC`,
 `TIME`, `DELTIM`, `NSUBST`, `EPLOT`, `NPLOT`, `SAVE`, `RESUME`, `AMESH`,

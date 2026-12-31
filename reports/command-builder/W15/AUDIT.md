@@ -31,7 +31,7 @@ wx import. Current physical LOC: `mapdl_lint.py` 129, `lint.py` 161, and this te
 Focused tests: 4 passed. Native Windows full suite: 295 passed with Python 3.12.4 and
 wxPython 4.4.0. Ruff and `git diff --check` passed. Exact log paths and hashes are in
 `reports/command-builder/W20/AUDIT-20261221-r16.md` and
-`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\`.
+`<local-tmp>\ansys-journal-studio\command-builder\20261221\`.
 
 **C02 decision: PASS after correction. W15 overall: PARTIAL.** Remaining dialect,
 scope and runtime work is open; actual ANSYS execution remains NOT_RUN.

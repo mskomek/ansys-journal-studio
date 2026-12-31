@@ -7,7 +7,8 @@ from . import i18n
 from .command_edit_model import (
     active_names,
     build_custom_command_line,
-    command_summary,
+    command_doc_url,
+    command_summary_text,
     draft_comment,
     format_default_value,
     format_parameter_hint,
@@ -43,11 +44,16 @@ class CommandEditDialog(wx.Dialog):
         if self.language_badge is not None:
             header_row.Add(self.language_badge, 0, wx.LEFT | wx.ALIGN_CENTER_VERTICAL, 8)
         root.Add(header_row, 0, wx.EXPAND | wx.ALL, 8)
-        summary = command_summary(command)
+        summary = command_summary_text(command)
         self.summary_label = wx.StaticText(self, label=summary) if summary else None
         if self.summary_label is not None:
             self.summary_label.Wrap(parent.FromDIP(520))
             root.Add(self.summary_label, 0, wx.LEFT | wx.RIGHT | wx.BOTTOM, 8)
+        doc_url = command_doc_url(command)
+        self.doc_url_label = wx.StaticText(self, label=f"Docs: {doc_url}") if doc_url else None
+        if self.doc_url_label is not None:
+            self.doc_url_label.Wrap(parent.FromDIP(520))
+            root.Add(self.doc_url_label, 0, wx.LEFT | wx.RIGHT | wx.BOTTOM, 8)
         if command.get("language") == "aqwa-record":
             root.Add(wx.StaticText(self, label=i18n.text("edit.aqwa_si")), 0, wx.LEFT | wx.RIGHT, 8)
         if command.get("extensions", {}).get("tui_inline_form") == "example":

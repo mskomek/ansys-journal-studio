@@ -1,13 +1,31 @@
+# ==============================================================================
+# Ansys CFD-Post 2025 R2 (25.2) — Automated Post-Processing Session (.cse)
+# ==============================================================================
+# Run in batch mode with:
+#   cfdpost -batch summary_report.cse
+# Update the results filename, slice plane coordinate, or contour variables
+# below to adapt this session to another CFD simulation.
+# ==============================================================================
+
 COMMAND FILE:
   CFD-Post
+
+  # --- 1. Load Simulation Results ---------------------------------------------
+  # Replace pipe_flow_out.cas.h5 with your Fluent (.cas.h5/.cdat) or CFX (.res) file.
   > load filename=pipe_flow_out.cas.h5
 
+  # --- 2. Create Centerline Cut-Plane -----------------------------------------
+  # Slice the domain on the XY plane at Z = 0.0 m. Change Option (e.g. ZX Plane)
+  # or Z offset to inspect a different cross-section.
   PLANE: MidPlane
     Domain List = /DOMAIN GROUP:All Domains
     Option = XY Plane
     Z = 0.0 [m]
   END
 
+  # --- 3. Static Pressure Contour on MidPlane ---------------------------------
+  # Adjust Number of Contours for finer/coarser color bands, or change Variable
+  # (e.g. Total Pressure, Temperature) for another field.
   CONTOUR: PressureContour
     Domain List = /DOMAIN GROUP:All Domains
     Location List = MidPlane
@@ -15,6 +33,7 @@ COMMAND FILE:
     Number of Contours = 21
   END
 
+  # --- 4. Velocity Magnitude Contour on MidPlane ------------------------------
   CONTOUR: VelocityContour
     Domain List = /DOMAIN GROUP:All Domains
     Location List = MidPlane
@@ -22,4 +41,6 @@ COMMAND FILE:
     Number of Contours = 21
   END
 END
+
+# --- 5. Clean Batch Exit ------------------------------------------------------
 >quit

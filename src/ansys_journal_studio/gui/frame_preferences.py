@@ -76,6 +76,13 @@ class FramePreferencesMixin:
         pane.Show(not pane.IsShown() if visible is None else visible)
         if hasattr(self, "_pane_menu_items") and name in self._pane_menu_items:
             self._pane_menu_items[name].Check(pane.IsShown())
+        if (name == "commands" and pane.IsShown()
+                and self.GetSize().width <= 1400 and self._root is None):
+            project_pane = self._aui.GetPane("project")
+            if project_pane.IsShown():
+                project_pane.Hide()
+                if hasattr(self, "_pane_menu_items") and "project" in self._pane_menu_items:
+                    self._pane_menu_items["project"].Check(False)
         self._aui.Update()
         if name == "commands" and pane.IsShown():
             self._ensure_command_catalog()

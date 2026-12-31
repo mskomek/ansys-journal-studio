@@ -19,12 +19,13 @@ def test_export_contract_loads_with_the_host_engine_pattern(tmp_path):
     project = tomllib.loads((Path(__file__).parents[1] / "pyproject.toml").read_text(encoding="utf-8"))
     assert manifest["id"] == "org.hpcclient.ansyslint"
     assert manifest["plugin_api"] == 2
-    assert manifest["version"] == "0.3.0"
+    assert manifest["version"] == "0.4.0"
     assert project["project"]["version"] == __version__ == PLUGIN_VERSION == manifest["version"]
     assert manifest["entrypoints"]["linter_engine"] == "engine/ansys_lint/__init__.py"
     changelog_path = payload / "CHANGELOG.md"
     assert changelog_path.is_file()
     changelog = changelog_path.read_text(encoding="utf-8")
+    assert "## 0.4.0" in changelog
     assert "## 0.3.0" in changelog
     assert "## 0.2.0" in changelog
     for claim in (

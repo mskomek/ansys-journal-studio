@@ -12,6 +12,11 @@ PACKAGE_ROOT = Path(__file__).resolve().parents[1]
 ENGINE_SOURCE = PACKAGE_ROOT / "core" / "ansys_lint"
 CHANGELOG = """# Changelog
 
+## 0.4.0
+
+- Added 0-Unclassified numbered top-to-bottom workflow stages across all 7,211 commands and 14 ANSYS products (`24.2`–`26.1` release baseline support).
+- Added smart description-aware and separator/camelCase command search, stock editable `ComboBox` + custom argument support in `CommandEditDialog`, curated command summaries with official documentation links, and 4 annotated example journals.
+
 ## 0.3.0
 
 - Added Fluent linter version-boundary rules for releases 24.2 through 26.1 and fixed the exported host panel in `wx_page.py`.
@@ -115,7 +120,7 @@ def export_payload(output: str | Path) -> Path:
         "plugin_api": 2,
         "id": "org.hpcclient.ansyslint",
         "name": "ANSYS Journal Studio",
-        "version": "0.3.0",
+        "version": "0.4.0",
         "publisher": "HPC Client GUI",
         "license": "MIT",
         "description": "Unofficial offline ANSYS journal and script linting with a wx host panel.",

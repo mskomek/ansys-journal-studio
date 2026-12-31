@@ -1,22 +1,41 @@
 # encoding: utf-8
-# Ansys Workbench 2025 R2 (25.2) Fluid Flow study journal
+# ==============================================================================
+# Ansys Workbench 2025 R2 (25.2) — Automated Fluid Flow Study Journal
+# ==============================================================================
+# Run in batch mode with:
+#   runwb2 -B -R fluid_study.wbjn
+# ==============================================================================
+
+# --- 1. Release Compatibility -------------------------------------------------
+# Match this version string to your installed Ansys Workbench release
+# (for example "24.2", "25.1", or "25.2").
 SetScriptVersion(Version="25.2")
 
+# --- 2. Create Analysis System on the Project Schematic -----------------------
+# Look up the built-in Fluent system template and instantiate it.
+# Change "FLUENT" to another template name (e.g. "Static Structural") as needed.
 template1 = GetTemplate(Template="FLUENT")
 system1 = CreateSystem(template1)
 
+# --- 3. Send Fluent TUI Commands to the Setup Component -----------------------
+# Retrieve the Setup container and pass a multi-line Fluent TUI command block.
+# Adjust the TUI version, input/output .cas.h5 filenames, turbulence model, or
+# iteration count below to adapt this workflow to a different CFD case.
 setup1 = system1.GetContainer(ComponentName="Setup")
 setup1.SendCommand(
     Command=(
-        '/file/set-tui-version "25.2"\n'
-        "/file/confirm-overwrite yes\n"
-        "/file/read-case pipe_flow.cas.h5\n"
-        "/define/models/viscous/kw-sst yes\n"
-        "/solve/initialize/hyb-initialization\n"
-        "/solve/iterate 200\n"
-        "/file/write-case-data pipe_flow_out.cas.h5\n"
-        "/exit yes"
+        '/file/set-tui-version "25.2"\n'        # Match Fluent release version
+        "/file/confirm-overwrite yes\n"          # Allow overwriting existing files
+        "/file/read-case pipe_flow.cas.h5\n"     # Input mesh/case file
+        "/define/models/viscous/kw-sst yes\n"    # Enable k-omega SST turbulence
+        "/solve/initialize/hyb-initialization\n" # Hybrid flow initialization
+        "/solve/iterate 200\n"                   # Run 200 steady iterations
+        "/file/write-case-data pipe_flow_out.cas.h5\n"  # Save case + solution
+        "/exit yes"                              # Exit Fluent cleanly
     )
 )
 
+# --- 4. Save Workbench Project ------------------------------------------------
+# Save the Workbench project (.wbpj) and overwrite any existing project file.
+# Pass FilePath="my_study.wbpj" if saving to a new location.
 Save(Overwrite=True)

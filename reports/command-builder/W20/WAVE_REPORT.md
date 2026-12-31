@@ -30,7 +30,7 @@ installed package loads 7,194 commands and 33 workflows. API 2 plugin
 `org.hpcclient.ansyslint` exports 38 files with matching hashes.
 
 Round 8 logs and packaging/source evidence are under
-`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round8\`;
+`<local-tmp>\ansys-journal-studio\command-builder\20261221\round8\`;
 `SHA256SUMS.txt` records their SHA-256 digests. See
 `AUDIT-20261221-r23.md` for source, validation and remaining-scope details.
 
@@ -60,5 +60,5 @@ source redistribution rights remain open. Luna's read-only second pass was
 performed by the same agent, not a separate reviewer. No remote action or
 ANSYS execution was performed. Round 9 evidence and the `SHA256SUMS.txt`
 manifest are under
-`D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round9\`.
+`<local-tmp>\ansys-journal-studio\command-builder\20261221\round9\`.
 See `AUDIT-20261221-r24.md` for the child commits, detailed checks and limits.

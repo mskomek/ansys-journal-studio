@@ -27,6 +27,11 @@ def test_reviewed_fluent_paths_keep_unknown_signatures():
     assert {row["command_path"] for row in complete} == {
         "/solve/initialize/initialize-flow", "switch-to-solution-mode", "cd", "!cd", "?",
         "ti-menu-load-string",
+        "/file/start-transcript", "/file/confirm-overwrite?", "/file/write-case",
+        "/file/write-case-data", "/file/write-mesh", "/define/models/energy",
+        "/define/models/viscous/kw-sst?", "/define/boundary-conditions/zone-type",
+        "/solve/monitors/residual/print?", "/solve/monitors/residual/plot?",
+        "/mesh/auto-mesh", "/exit",
     }
     assert render_command(next(row for row in complete
                                if row["command_path"] == "/solve/initialize/initialize-flow")).text == (

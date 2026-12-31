@@ -4,13 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ansys-journal-studio"
-version = "0.3.0"
+version = "0.4.0"
 description = "An unofficial offline ANSYS journal editor and linter"
 readme = "README.md"
 requires-python = ">=3.12"
 license = { file = "LICENSE" }
 authors = []
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/mskomek/ansys-journal-studio"
+Repository = "https://github.com/mskomek/ansys-journal-studio"
+Documentation = "https://github.com/mskomek/ansys-journal-studio/wiki"
+Issues = "https://github.com/mskomek/ansys-journal-studio/issues"
 
 [project.optional-dependencies]
 gui = ["wxPython>=4.3.1"]

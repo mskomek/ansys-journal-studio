@@ -134,12 +134,12 @@
         "executable": 288,
         "menu": 50
       },
-      "complete_signatures": 0,
-      "parameters": 2,
-      "documented_literal_defaults": 0,
+      "complete_signatures": 4,
+      "parameters": 6,
+      "documented_literal_defaults": 4,
       "documented_records": 338,
       "runtime_records": 0,
-      "default_renderable": 0,
+      "default_renderable": 4,
       "documented_inline_examples": 2,
       "documented_action_subsets": 0,
       "official_denominator": 338,
@@ -167,12 +167,12 @@
         "executable": 933,
         "menu": 101
       },
-      "complete_signatures": 1,
-      "parameters": 3,
-      "documented_literal_defaults": 0,
+      "complete_signatures": 3,
+      "parameters": 5,
+      "documented_literal_defaults": 2,
       "documented_records": 1034,
       "runtime_records": 0,
-      "default_renderable": 1,
+      "default_renderable": 3,
       "documented_inline_examples": 0,
       "documented_action_subsets": 0,
       "official_denominator": 1033,
@@ -200,12 +200,12 @@
         "executable": 2916,
         "menu": 496
       },
-      "complete_signatures": 1,
-      "parameters": 2,
-      "documented_literal_defaults": 1,
+      "complete_signatures": 7,
+      "parameters": 9,
+      "documented_literal_defaults": 7,
       "documented_records": 3412,
       "runtime_records": 0,
-      "default_renderable": 1,
+      "default_renderable": 6,
       "documented_inline_examples": 2,
       "documented_action_subsets": 0,
       "official_denominator": 3412,
@@ -459,7 +459,7 @@
       "outside_official_paths": null
     }
   ],
-  "unresolved_count": 6407,
+  "unresolved_count": 6395,
   "packs": [
     {
       "product": "aedt",
@@ -520,7 +520,7 @@
       "inventory_status": "PARTIAL",
       "workflow_count": 4,
       "guide_reference_count": 2,
-      "reviewed_sha256": "b35d6445cfe60c38e2527bdf8b7e3cb20048d859af0c2d7509f3f5868124e75f"
+      "reviewed_sha256": "9dd2cd566bd196746cad2893b43230f0f72b50712c39d8be6ee68f219fe5f8a2"
     },
     {
       "product": "icem",

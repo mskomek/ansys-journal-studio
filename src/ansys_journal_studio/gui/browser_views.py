@@ -1,6 +1,14 @@
 """Deterministic browser projections over the same command IDs."""
 
+import re
+
+from ansys_journal_studio.core.commands.stage_classifier import classify_command_stage
 from ansys_journal_studio.core.commands.workflows import ordered_stages, project_workflows
+from .command_summaries import command_summary_text
+
+_CAMEL_BOUNDARY_1 = re.compile(r"([a-z0-9])([A-Z])")
+_CAMEL_BOUNDARY_2 = re.compile(r"([A-Z]+)([A-Z][a-z])")
+_SEARCH_SEPARATORS = re.compile(r"[_\-/\.:\?]+")
 
 PRODUCTS = {
     "Fluent": "fluent", "MAPDL": "mechanical-apdl", "Mechanical": "mechanical",
@@ -32,8 +40,21 @@ def browser_entries(commands, view, packs=()):
                      stage.get("label", stage["id"])),
                 ]
                 result.extend((groups, row) for row in stage["commands"])
-        result.extend(([(("group", "workflow", "unknown"), "Unclassified")], row)
-                      for row in unknown)
+        classified = [
+            (classify_command_stage(row), row)
+            for row in unknown
+        ]
+        classified.sort(key=lambda item: (
+            item[0][0], item[0][2],
+            str(item[1].get("command_path", "")).casefold(),
+            str(item[1].get("command_id", "")),
+        ))
+        for (flow_id, flow_label, _order, stage_id, stage_label), row in classified:
+            groups = [
+                (("group", "workflow", flow_id), flow_label),
+                (("group", "workflow", flow_id, stage_id), stage_label),
+            ]
+            result.append((groups, row))
         return result
     if view == "tree":
         return [(_tree_groups(row), row) for row in sorted(
@@ -45,14 +66,56 @@ def browser_entries(commands, view, packs=()):
     raise ValueError("unknown browser view")
 
 
+def _normalize_search_text(text: str) -> str:
+    spaced = _SEARCH_SEPARATORS.sub(" ", text)
+    spaced = _CAMEL_BOUNDARY_2.sub(r"\1 \2", spaced)
+    spaced = _CAMEL_BOUNDARY_1.sub(r"\1 \2", spaced)
+    return " ".join(spaced.casefold().split())
+
+
 def search_text(row):
-    legacy = row.get("legacy", {})
-    values = [row.get("command_path", ""), row.get("category", legacy.get("category", "")),
-              row.get("description", legacy.get("summary", ""))]
-    values.extend(parameter.get("name", "") if isinstance(parameter, dict) else str(parameter)
-                  for parameter in row.get("parameters", []))
-    values.extend(field.get("name", "") for field in documented_fields(row))
-    return " ".join(str(value) for value in values).casefold()
+    legacy = row.get("legacy") or {}
+    _flow_id, flow_label, _order, _stage_id, stage_label = classify_command_stage(row)
+    values = [
+        row.get("command_path", ""),
+        row.get("category", legacy.get("category", "")),
+        row.get("description", legacy.get("summary", "")),
+        row.get("summary", ""),
+        command_summary_text(row),
+        flow_label,
+        stage_label,
+    ]
+    for parameter in row.get("parameters") or ():
+        if isinstance(parameter, dict):
+            values.append(parameter.get("name", ""))
+            default = parameter.get("default")
+            if isinstance(default, dict):
+                if default.get("value") is not None:
+                    values.append(default["value"])
+            elif default is not None:
+                values.append(default)
+        else:
+            values.append(parameter)
+    for field in documented_fields(row):
+        values.append(field.get("name", ""))
+        if field.get("default_text"):
+            values.append(field["default_text"])
+    raw = " ".join(str(value) for value in values if value is not None and str(value))
+    normalized = _normalize_search_text(raw)
+    return f"{raw.casefold()} {normalized}".strip()
+
+
+def matches_search(query: str, indexed_text: str) -> bool:
+    """Return True when query matches indexed_text directly or via normalized tokens."""
+    folded = query.casefold().strip()
+    if not folded:
+        return True
+    if folded in indexed_text:
+        return True
+    tokens = _normalize_search_text(query).split()
+    if not tokens:
+        return False
+    return all(token in indexed_text for token in tokens)
 
 
 def is_command_ready(command) -> bool:

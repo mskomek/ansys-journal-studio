@@ -1401,7 +1401,47 @@
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-solution-file",
-      "locator": "Part III, Chapter 5, file/write-case-data"
+      "locator": "Part III, Chapter 5, file/write-case-data",
+      "parameter_status": "complete",
+      "signature_locator": "Part III, Chapter 5, file/write-case-data (case and data file path)",
+      "parameters": [
+        {
+          "name": "FileName",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "result.cas.h5"
+          },
+          "source_ids": [
+            "fluent-25r2-solution-file"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "FileName"
+        }
+      ],
+      "prompt_start": "filename",
+      "parameter_evidence": [
+        {
+          "field": "parameters.FileName.type",
+          "source_id": "fluent-25r2-solution-file",
+          "locator": "Part III, Chapter 5, file/write-case-data (case and data file path)"
+        },
+        {
+          "field": "parameters.FileName.required",
+          "source_id": "fluent-25r2-solution-file",
+          "locator": "Part III, Chapter 5, file/write-case-data (case and data file path)"
+        },
+        {
+          "field": "parameters.FileName.default",
+          "source_id": "fluent-25r2-solution-file",
+          "locator": "Part III, Chapter 5, file/write-case-data (case and data file path)"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.a77cea2a5f6e",
@@ -1417,7 +1457,47 @@
       "kind": "executable",
       "mode_scope": "meshing",
       "source_id": "fluent-25r2-meshing-file",
-      "locator": "Part II, Chapter 6, file/write-mesh"
+      "locator": "Part II, Chapter 6, file/write-mesh",
+      "parameter_status": "complete",
+      "signature_locator": "Part II, Chapter 6, file/write-mesh (mesh file path)",
+      "parameters": [
+        {
+          "name": "FileName",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "mesh.msh.h5"
+          },
+          "source_ids": [
+            "fluent-25r2-meshing-file"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "FileName"
+        }
+      ],
+      "prompt_start": "filename",
+      "parameter_evidence": [
+        {
+          "field": "parameters.FileName.type",
+          "source_id": "fluent-25r2-meshing-file",
+          "locator": "Part II, Chapter 6, file/write-mesh (mesh file path)"
+        },
+        {
+          "field": "parameters.FileName.required",
+          "source_id": "fluent-25r2-meshing-file",
+          "locator": "Part II, Chapter 6, file/write-mesh (mesh file path)"
+        },
+        {
+          "field": "parameters.FileName.default",
+          "source_id": "fluent-25r2-meshing-file",
+          "locator": "Part II, Chapter 6, file/write-mesh (mesh file path)"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.a4799a3173cf",
@@ -1650,7 +1730,58 @@
       "kind": "executable",
       "mode_scope": "meshing",
       "source_id": "fluent-25r2-meshing-mesh",
-      "locator": "Part II, mesh/, mesh/auto-mesh"
+      "locator": "Part II, mesh/, mesh/auto-mesh",
+      "parameter_status": "complete",
+      "signature_locator": "Part II, mesh/, mesh/auto-mesh (volume mesh fill type)",
+      "parameters": [
+        {
+          "name": "VolumeFill",
+          "type": "enum",
+          "choices": [
+            "poly-hexcore",
+            "polyhedra",
+            "tetrahedra",
+            "hexcore"
+          ],
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "poly-hexcore"
+          },
+          "source_ids": [
+            "fluent-25r2-meshing-mesh"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "volume_fill",
+          "parameter": "VolumeFill"
+        }
+      ],
+      "prompt_start": "volume_fill",
+      "parameter_evidence": [
+        {
+          "field": "parameters.VolumeFill.type",
+          "source_id": "fluent-25r2-meshing-mesh",
+          "locator": "Part II, mesh/, mesh/auto-mesh (volume mesh fill type)"
+        },
+        {
+          "field": "parameters.VolumeFill.required",
+          "source_id": "fluent-25r2-meshing-mesh",
+          "locator": "Part II, mesh/, mesh/auto-mesh (volume mesh fill type)"
+        },
+        {
+          "field": "parameters.VolumeFill.default",
+          "source_id": "fluent-25r2-meshing-mesh",
+          "locator": "Part II, mesh/, mesh/auto-mesh (volume mesh fill type)"
+        },
+        {
+          "field": "parameters.VolumeFill.choices",
+          "source_id": "fluent-25r2-meshing-mesh",
+          "locator": "Part II, mesh/, mesh/auto-mesh (volume mesh fill type)"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.f3a69be1ebb2",
@@ -12633,7 +12764,86 @@
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type"
+      "locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type",
+      "parameter_status": "complete",
+      "signature_locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type (zone name and boundary type)",
+      "parameters": [
+        {
+          "name": "ZoneName",
+          "type": "string",
+          "required": true,
+          "default": {
+            "kind": "required"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-solution-tuix1-20002"
+          ]
+        },
+        {
+          "name": "ZoneType",
+          "type": "enum",
+          "choices": [
+            "velocity-inlet",
+            "pressure-outlet",
+            "wall",
+            "symmetry",
+            "mass-flow-inlet",
+            "pressure-inlet"
+          ],
+          "required": true,
+          "default": {
+            "kind": "literal",
+            "value": "velocity-inlet"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-solution-tuix1-20002"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "zone_name",
+          "parameter": "ZoneName",
+          "next": "zone_type"
+        },
+        {
+          "id": "zone_type",
+          "parameter": "ZoneType"
+        }
+      ],
+      "prompt_start": "zone_name",
+      "parameter_evidence": [
+        {
+          "field": "parameters.ZoneName.type",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type (zone name and boundary type)"
+        },
+        {
+          "field": "parameters.ZoneName.required",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type (zone name and boundary type)"
+        },
+        {
+          "field": "parameters.ZoneType.type",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type (zone name and boundary type)"
+        },
+        {
+          "field": "parameters.ZoneType.required",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type (zone name and boundary type)"
+        },
+        {
+          "field": "parameters.ZoneType.default",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type (zone name and boundary type)"
+        },
+        {
+          "field": "parameters.ZoneType.choices",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/boundary-conditions/zone-type (zone name and boundary type)"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.6b9d31b448df",
@@ -17825,7 +18035,56 @@
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/energy"
+      "locator": "Part III, 2. define/, command path define/models/energy",
+      "parameter_status": "complete",
+      "signature_locator": "Part III, 2. define/, command path define/models/energy (enable energy equation yes/no)",
+      "parameters": [
+        {
+          "name": "Enable",
+          "type": "enum",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "yes"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-solution-tuix1-20002"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "enable",
+          "parameter": "Enable"
+        }
+      ],
+      "prompt_start": "enable",
+      "parameter_evidence": [
+        {
+          "field": "parameters.Enable.type",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/models/energy (enable energy equation yes/no)"
+        },
+        {
+          "field": "parameters.Enable.required",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/models/energy (enable energy equation yes/no)"
+        },
+        {
+          "field": "parameters.Enable.default",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/models/energy (enable energy equation yes/no)"
+        },
+        {
+          "field": "parameters.Enable.choices",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/models/energy (enable energy equation yes/no)"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.6688ba45a6d2",
@@ -20357,11 +20616,11 @@
     },
     {
       "command_id": "fluent.tui.cdc37ee04fdd",
-      "command_path": "/define/models/virtual-blade-mode/rotor/edit“RotorName”general/blade-flap-angles/blade-pitch-cyclic-sin",
+      "command_path": "/define/models/virtual-blade-mode/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-pitch-cyclic-sin",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-mode/rotor/edit“RotorName”general/blade-flap-angles/blade-pitch-cyclic-sin"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-mode/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-pitch-cyclic-sin"
     },
     {
       "command_id": "fluent.tui.25f69df25661",
@@ -20421,395 +20680,395 @@
     },
     {
       "command_id": "fluent.tui.af39d52c46f7",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral"
     },
     {
       "command_id": "fluent.tui.dcfeb579c756",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/",
       "kind": "menu",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/"
     },
     {
       "command_id": "fluent.tui.5d9718118ef7",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/number-of-blades",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/number-of-blades",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/number-of-blades"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/number-of-blades"
     },
     {
       "command_id": "fluent.tui.4cef678b5649",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/root-radius",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/root-radius",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/root-radius"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/root-radius"
     },
     {
       "command_id": "fluent.tui.ce3707a07af2",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/rotor-speed",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/rotor-speed",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/rotor-speed"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/rotor-speed"
     },
     {
       "command_id": "fluent.tui.40db239b6162",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/tip-radius",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/tip-radius",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/basic-info/tip-radius"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/basic-info/tip-radius"
     },
     {
       "command_id": "fluent.tui.0db0df62a874",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/",
       "kind": "menu",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/"
     },
     {
       "command_id": "fluent.tui.dcecb7c5cc5d",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-flapping-cone",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-flapping-cone",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-flapping-cone"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-flapping-cone"
     },
     {
       "command_id": "fluent.tui.923b084e226a",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-flapping-cyclic-cos",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-flapping-cyclic-cos",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-flapping-cyclic-cos"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-flapping-cyclic-cos"
     },
     {
       "command_id": "fluent.tui.ad9298423bf2",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-flapping-cyclic-sin",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-flapping-cyclic-sin",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-flapping-cyclic-sin"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-flapping-cyclic-sin"
     },
     {
       "command_id": "fluent.tui.23cfccacb4fb",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-pitch-collective",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-pitch-collective",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-pitch-collective"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-pitch-collective"
     },
     {
       "command_id": "fluent.tui.6c22eb9c0769",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-pitch-cyclic-cos",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-pitch-cyclic-cos",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-flap-angles/blade-pitch-cyclic-cos"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-flap-angles/blade-pitch-cyclic-cos"
     },
     {
       "command_id": "fluent.tui.15683a5a9b28",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-pitch-angles/",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-pitch-angles/",
       "kind": "menu",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/blade-pitch-angles/"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/blade-pitch-angles/"
     },
     {
       "command_id": "fluent.tui.c083b4779814",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-id",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-id",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-id"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-id"
     },
     {
       "command_id": "fluent.tui.aa8990c63387",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-id/embedded-face-zone",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-id/embedded-face-zone",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-id/embedded-face-zone"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-id/embedded-face-zone"
     },
     {
       "command_id": "fluent.tui.b586de27fef2",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/",
       "kind": "menu",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/"
     },
     {
       "command_id": "fluent.tui.b015219f7a9e",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-bank-angle",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-bank-angle",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-bank-angle"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-bank-angle"
     },
     {
       "command_id": "fluent.tui.f5c60c098a3b",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-normal-x",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-normal-x",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-normal-x"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-normal-x"
     },
     {
       "command_id": "fluent.tui.a7cbfd5a6a38",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-normal-y",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-normal-y",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-normal-y"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-normal-y"
     },
     {
       "command_id": "fluent.tui.697a69a81618",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-normal-z",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-normal-z",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-normal-z"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-normal-z"
     },
     {
       "command_id": "fluent.tui.ce1756709798",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-pitch-angle",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-pitch-angle",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/disk-pitch-angle"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/disk-pitch-angle"
     },
     {
       "command_id": "fluent.tui.63fb38799c62",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/terminology",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/terminology",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-orientation/terminology"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-orientation/terminology"
     },
     {
       "command_id": "fluent.tui.86cb2a4c47e5",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-origin",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-origin",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-origin"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-origin"
     },
     {
       "command_id": "fluent.tui.717641bc74dc",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-origin/disk-origin-x",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-origin/disk-origin-x",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-origin/disk-origin-x"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-origin/disk-origin-x"
     },
     {
       "command_id": "fluent.tui.ef2208c311f8",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-origin/disk-origin-y",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-origin/disk-origin-y",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-origin/disk-origin-y"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-origin/disk-origin-y"
     },
     {
       "command_id": "fluent.tui.19cf8f928a1a",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-origin/disk-origin-z",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-origin/disk-origin-z",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/disk-origin/disk-origin-z"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/disk-origin/disk-origin-z"
     },
     {
       "command_id": "fluent.tui.c103e58e76ce",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/tip-loss",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/tip-loss",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/tip-loss"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/tip-loss"
     },
     {
       "command_id": "fluent.tui.0611a9ff5753",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/tip-loss/model-tip-loss",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/tip-loss/model-tip-loss",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/tip-loss/model-tip-loss"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/tip-loss/model-tip-loss"
     },
     {
       "command_id": "fluent.tui.7c2aaf278dc4",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/tip-loss/prandtl-tuning-coefficient",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/tip-loss/prandtl-tuning-coefficient",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/tip-loss/prandtl-tuning-coefficient"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/tip-loss/prandtl-tuning-coefficient"
     },
     {
       "command_id": "fluent.tui.1fb30c196725",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”general/tip-loss/tip-loss-limit",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/tip-loss/tip-loss-limit",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”general/tip-loss/tip-loss-limit"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeneral/tip-loss/tip-loss-limit"
     },
     {
       "command_id": "fluent.tui.fbf0a2281c93",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry"
     },
     {
       "command_id": "fluent.tui.a37565dae047",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/delete",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/delete",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/delete"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/delete"
     },
     {
       "command_id": "fluent.tui.3ace6aa86bdb",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit"
     },
     {
       "command_id": "fluent.tui.07c5fe219073",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit“SecName”airfoil-data-file",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit\u201cSecName\u201dairfoil-data-file",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit“SecName”airfoil-data-file"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit\u201cSecName\u201dairfoil-data-file"
     },
     {
       "command_id": "fluent.tui.c9a38e856510",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit“SecName”chord",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit\u201cSecName\u201dchord",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit“SecName”chord"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit\u201cSecName\u201dchord"
     },
     {
       "command_id": "fluent.tui.4294bc1a511c",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit“SecName”radius-ratio",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit\u201cSecName\u201dradius-ratio",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit“SecName”radius-ratio"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit\u201cSecName\u201dradius-ratio"
     },
     {
       "command_id": "fluent.tui.64c3d1744c07",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit“SecName”twist",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit\u201cSecName\u201dtwist",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/edit“SecName”twist"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/edit\u201cSecName\u201dtwist"
     },
     {
       "command_id": "fluent.tui.1ae6f0547141",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/list",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/list",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/list"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/list"
     },
     {
       "command_id": "fluent.tui.58c63a273387",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/list-properties",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/list-properties",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/list-properties"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/list-properties"
     },
     {
       "command_id": "fluent.tui.4a0fc5746cc2",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/make-a-copy",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/make-a-copy",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/make-a-copy"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/make-a-copy"
     },
     {
       "command_id": "fluent.tui.e26482654a3c",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/new",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/new",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/new"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/new"
     },
     {
       "command_id": "fluent.tui.d6039b200331",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”geometry/rename",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/rename",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”geometry/rename"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dgeometry/rename"
     },
     {
       "command_id": "fluent.tui.7e3e69168b06",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”trimming",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”trimming"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming"
     },
     {
       "command_id": "fluent.tui.6fed69af8c86",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”trimming/damping-factor",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/damping-factor",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”trimming/damping-factor"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/damping-factor"
     },
     {
       "command_id": "fluent.tui.b206bbadf737",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”trimming/pitch-moment-coef",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/pitch-moment-coef",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”trimming/pitch-moment-coef"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/pitch-moment-coef"
     },
     {
       "command_id": "fluent.tui.4220e1e47bac",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”trimming/roll-moment-coef",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/roll-moment-coef",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”trimming/roll-moment-coef"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/roll-moment-coef"
     },
     {
       "command_id": "fluent.tui.3a581b66ec2c",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”trimming/thrust-coef",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/thrust-coef",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”trimming/thrust-coef"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/thrust-coef"
     },
     {
       "command_id": "fluent.tui.630d5a93eabe",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”trimming/trim-option",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/trim-option",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”trimming/trim-option"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/trim-option"
     },
     {
       "command_id": "fluent.tui.62359b9f8d1e",
-      "command_path": "/define/models/virtual-blade-model/rotor/edit“RotorName”trimming/update-frequency",
+      "command_path": "/define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/update-frequency",
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit“RotorName”trimming/update-frequency"
+      "locator": "Part III, 2. define/, command path define/models/virtual-blade-model/rotor/edit\u201cRotorName\u201dtrimming/update-frequency"
     },
     {
       "command_id": "fluent.tui.3b53a4c833ce",
@@ -21113,7 +21372,56 @@
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-tuix1-20002",
-      "locator": "Part III, 2. define/, command path define/models/viscous/kw-sst?"
+      "locator": "Part III, 2. define/, command path define/models/viscous/kw-sst?",
+      "parameter_status": "complete",
+      "signature_locator": "Part III, 2. define/, command path define/models/viscous/kw-sst? (enable k-omega SST model yes/no)",
+      "parameters": [
+        {
+          "name": "Enable",
+          "type": "enum",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "yes"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-solution-tuix1-20002"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "enable",
+          "parameter": "Enable"
+        }
+      ],
+      "prompt_start": "enable",
+      "parameter_evidence": [
+        {
+          "field": "parameters.Enable.type",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/models/viscous/kw-sst? (enable k-omega SST model yes/no)"
+        },
+        {
+          "field": "parameters.Enable.required",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/models/viscous/kw-sst? (enable k-omega SST model yes/no)"
+        },
+        {
+          "field": "parameters.Enable.default",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/models/viscous/kw-sst? (enable k-omega SST model yes/no)"
+        },
+        {
+          "field": "parameters.Enable.choices",
+          "source_id": "fluent-25r2-tui-solution-tuix1-20002",
+          "locator": "Part III, 2. define/, command path define/models/viscous/kw-sst? (enable k-omega SST model yes/no)"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.f83137b6302f",
@@ -28687,6 +28995,55 @@
           "source_id": "fluent-25r2-tui-solution-x1-40004",
           "locator": "Part III, 4. exit / close-fluent, command path exit"
         }
+      ],
+      "parameter_status": "complete",
+      "signature_locator": "Part II, 5. exit, command path exit (confirm exit yes/no)",
+      "parameters": [
+        {
+          "name": "Confirm",
+          "type": "enum",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "yes"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-meshing-tgd-tcl-tui-exit"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "confirm",
+          "parameter": "Confirm"
+        }
+      ],
+      "prompt_start": "confirm",
+      "parameter_evidence": [
+        {
+          "field": "parameters.Confirm.type",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-exit",
+          "locator": "Part II, 5. exit, command path exit (confirm exit yes/no)"
+        },
+        {
+          "field": "parameters.Confirm.required",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-exit",
+          "locator": "Part II, 5. exit, command path exit (confirm exit yes/no)"
+        },
+        {
+          "field": "parameters.Confirm.default",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-exit",
+          "locator": "Part II, 5. exit, command path exit (confirm exit yes/no)"
+        },
+        {
+          "field": "parameters.Confirm.choices",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-exit",
+          "locator": "Part II, 5. exit, command path exit (confirm exit yes/no)"
+        }
       ]
     },
     {
@@ -28890,6 +29247,55 @@
         {
           "source_id": "fluent-25r2-tui-solution-x1-50005",
           "locator": "Part III, 5. file/, command path file/confirm-overwrite?"
+        }
+      ],
+      "parameter_status": "complete",
+      "signature_locator": "Part II, 6. file/, command path file/confirm-overwrite? (yes/no confirmation toggle)",
+      "parameters": [
+        {
+          "name": "Confirm",
+          "type": "enum",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "yes"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-meshing-tgd-tcl-tui-file"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "confirm",
+          "parameter": "Confirm"
+        }
+      ],
+      "prompt_start": "confirm",
+      "parameter_evidence": [
+        {
+          "field": "parameters.Confirm.type",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/confirm-overwrite? (yes/no confirmation toggle)"
+        },
+        {
+          "field": "parameters.Confirm.required",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/confirm-overwrite? (yes/no confirmation toggle)"
+        },
+        {
+          "field": "parameters.Confirm.default",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/confirm-overwrite? (yes/no confirmation toggle)"
+        },
+        {
+          "field": "parameters.Confirm.choices",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/confirm-overwrite? (yes/no confirmation toggle)"
         }
       ]
     },
@@ -29977,6 +30383,46 @@
           "source_id": "fluent-25r2-tui-solution-x1-50005",
           "locator": "Part III, 5. file/, command path file/start-transcript"
         }
+      ],
+      "parameter_status": "complete",
+      "signature_locator": "Part II, 6. file/, command path file/start-transcript (transcript file name)",
+      "parameters": [
+        {
+          "name": "FileName",
+          "type": "string",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "fluent-run.trn"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-meshing-tgd-tcl-tui-file"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "FileName"
+        }
+      ],
+      "prompt_start": "filename",
+      "parameter_evidence": [
+        {
+          "field": "parameters.FileName.type",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/start-transcript (transcript file name)"
+        },
+        {
+          "field": "parameters.FileName.required",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/start-transcript (transcript file name)"
+        },
+        {
+          "field": "parameters.FileName.default",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/start-transcript (transcript file name)"
+        }
       ]
     },
     {
@@ -30358,6 +30804,46 @@
         {
           "source_id": "fluent-25r2-tui-solution-x1-50005",
           "locator": "Part III, 5. file/, command path file/write-case"
+        }
+      ],
+      "parameter_status": "complete",
+      "signature_locator": "Part II, 6. file/, command path file/write-case (case file path)",
+      "parameters": [
+        {
+          "name": "FileName",
+          "type": "path",
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "case.cas.h5"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-meshing-tgd-tcl-tui-file"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "filename",
+          "parameter": "FileName"
+        }
+      ],
+      "prompt_start": "filename",
+      "parameter_evidence": [
+        {
+          "field": "parameters.FileName.type",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/write-case (case file path)"
+        },
+        {
+          "field": "parameters.FileName.required",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/write-case (case file path)"
+        },
+        {
+          "field": "parameters.FileName.default",
+          "source_id": "fluent-25r2-tui-meshing-tgd-tcl-tui-file",
+          "locator": "Part II, 6. file/, command path file/write-case (case file path)"
         }
       ]
     },
@@ -38833,7 +39319,56 @@
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-x1-1000010",
-      "locator": "Part III, 12. solve/, command path solve/monitors/residual/plot?"
+      "locator": "Part III, 12. solve/, command path solve/monitors/residual/plot?",
+      "parameter_status": "complete",
+      "signature_locator": "Part III, 12. solve/, command path solve/monitors/residual/plot? (plot residuals yes/no)",
+      "parameters": [
+        {
+          "name": "Enable",
+          "type": "enum",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "yes"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-solution-x1-1000010"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "enable",
+          "parameter": "Enable"
+        }
+      ],
+      "prompt_start": "enable",
+      "parameter_evidence": [
+        {
+          "field": "parameters.Enable.type",
+          "source_id": "fluent-25r2-tui-solution-x1-1000010",
+          "locator": "Part III, 12. solve/, command path solve/monitors/residual/plot? (plot residuals yes/no)"
+        },
+        {
+          "field": "parameters.Enable.required",
+          "source_id": "fluent-25r2-tui-solution-x1-1000010",
+          "locator": "Part III, 12. solve/, command path solve/monitors/residual/plot? (plot residuals yes/no)"
+        },
+        {
+          "field": "parameters.Enable.default",
+          "source_id": "fluent-25r2-tui-solution-x1-1000010",
+          "locator": "Part III, 12. solve/, command path solve/monitors/residual/plot? (plot residuals yes/no)"
+        },
+        {
+          "field": "parameters.Enable.choices",
+          "source_id": "fluent-25r2-tui-solution-x1-1000010",
+          "locator": "Part III, 12. solve/, command path solve/monitors/residual/plot? (plot residuals yes/no)"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.1de6ebbc6c27",
@@ -38841,7 +39376,56 @@
       "kind": "executable",
       "mode_scope": "solution",
       "source_id": "fluent-25r2-tui-solution-x1-1000010",
-      "locator": "Part III, 12. solve/, command path solve/monitors/residual/print?"
+      "locator": "Part III, 12. solve/, command path solve/monitors/residual/print?",
+      "parameter_status": "complete",
+      "signature_locator": "Part III, 12. solve/, command path solve/monitors/residual/print? (print residuals yes/no)",
+      "parameters": [
+        {
+          "name": "Enable",
+          "type": "enum",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "required": false,
+          "default": {
+            "kind": "literal",
+            "value": "yes"
+          },
+          "source_ids": [
+            "fluent-25r2-tui-solution-x1-1000010"
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "id": "enable",
+          "parameter": "Enable"
+        }
+      ],
+      "prompt_start": "enable",
+      "parameter_evidence": [
+        {
+          "field": "parameters.Enable.type",
+          "source_id": "fluent-25r2-tui-solution-x1-1000010",
+          "locator": "Part III, 12. solve/, command path solve/monitors/residual/print? (print residuals yes/no)"
+        },
+        {
+          "field": "parameters.Enable.required",
+          "source_id": "fluent-25r2-tui-solution-x1-1000010",
+          "locator": "Part III, 12. solve/, command path solve/monitors/residual/print? (print residuals yes/no)"
+        },
+        {
+          "field": "parameters.Enable.default",
+          "source_id": "fluent-25r2-tui-solution-x1-1000010",
+          "locator": "Part III, 12. solve/, command path solve/monitors/residual/print? (print residuals yes/no)"
+        },
+        {
+          "field": "parameters.Enable.choices",
+          "source_id": "fluent-25r2-tui-solution-x1-1000010",
+          "locator": "Part III, 12. solve/, command path solve/monitors/residual/print? (print residuals yes/no)"
+        }
+      ]
     },
     {
       "command_id": "fluent.tui.7c7e59428f48",

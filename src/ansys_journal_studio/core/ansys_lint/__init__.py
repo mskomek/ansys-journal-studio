@@ -16,7 +16,7 @@ from .model import (
 
 __version__ = ENGINE_VERSION
 PLUGIN_ID = "org.hpcclient.ansyslint"
-PLUGIN_VERSION = "0.3.0"
+PLUGIN_VERSION = "0.4.0"
 ENGINE_ENTRYPOINT = "engine/ansys_lint/__init__.py"
 
 __all__ = [

@@ -5,7 +5,7 @@
   "research": {
     "model": "opencode-go/hy4-flash",
     "batch_id": "W09-MULTIRELEASE-MAPDL-APIMAP",
-    "raw_log": "D:/Projeler/.tmp/ansys-journal-studio/command-builder/20261221/round5/hy4-sandbox/W09-MAPDL-hy4-response.ndjson",
+    "raw_log": "<local-tmp>/ansys-journal-studio/command-builder/20261221/round5/hy4-sandbox/W09-MAPDL-hy4-response.ndjson",
     "raw_log_sha256": "6b31765f7c47d4b104614dc928e7327e6fd9096a35cc3323def938c74aba2e3f",
     "role": "internet research candidate only; direct-source claims independently checked below"
   },

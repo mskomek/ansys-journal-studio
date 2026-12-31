@@ -308,7 +308,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - Dokuz resmî Ansys 25.2 Fluent sayfası doğrudan HTTP 200 verdi; yönlendirme
   veya sign-in formu yok. PyFluent `/version/25.2/` 404, stable sayfası 0.45.0.
   Tur 3 kaynak ve model kanıtı `reports/command-builder/W06` ile
-  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round3\` altında.
+  `<local-tmp>\ansys-journal-studio\command-builder\20261221\round3\` altında.
 - Fluent katalog kapsamı 4.882 kayıt: 99 Meshing, 65 Solution, 4.718 mode
   unknown; Fluent unresolved ledger 4.861. W06 index v29 226 packet olarak
   kaldı. Coverage r24 (7.128 kayıt, 7.027 unresolved) ve `unresolved.jsonl`
@@ -350,7 +350,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
 - W17 coverage r25 adayı ile mevcut r24 ve `unresolved.jsonl` byte-identical;
   W17/W06 çıktılarını güncellemek gerekmedi. W06 index v29 226 packet kaldı.
   W20 bağımsız audit ve SHA-256 manifesti `reports/command-builder/W20/AUDIT-20261221-r19.md`
-  ve `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round4\SHA256SUMS.txt` içinde.
+  ve `<local-tmp>\ansys-journal-studio\command-builder\20261221\round4\SHA256SUMS.txt` içinde.
 - W08 `PARTIAL`; W06–W17 ve W20 `PARTIAL`; W18 paketleme sözleşmesinde `PASS`;
   W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`. Push, PR, merge, release/tag,
   cluster, SSH veya lisans işlemi yapılmadı.
@@ -393,7 +393,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   izole kurulumla aynı hash'e sahip. Plugin API 2
   `org.hpcclient.ansyslint` export manifestindeki 38 dosyanın hash'i doğrulandı.
 - Log ve tutulan HTTP/PDF/wheel/plugin kanıt hash'leri
-  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round5\SHA256SUMS.txt`;
+  `<local-tmp>\ansys-journal-studio\command-builder\20261221\round5\SHA256SUMS.txt`;
   bağımsız ikinci geçiş `reports/command-builder/W20/AUDIT-20261221-r20.md`.
   W09–W12 ürün komut kapsamı `PARTIAL`; W17 ve W20 `PARTIAL`; W18 paketleme
   sözleşmesi `PASS`; W19 `BLOCKED`, gerçek ANSYS `NOT_RUN`. Push, PR, merge,
@@ -417,7 +417,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   geçişi ve klavye olayı testi geçti. DPI ve ekran okuyucu manuel kapısı açık.
 - Tam native Windows `.venv` suite 324 geçti. Ruff geçti. 192 izlenen Python
   dosyasından hiçbiri 450 satırı aşmadı (en uzun 448). `git diff --check` geçti.
-  Loglar ve paket kanıtları `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round6\`
+  Loglar ve paket kanıtları `<local-tmp>\ansys-journal-studio\command-builder\20261221\round6\`
   altında; `SHA256SUMS.txt` içerik özetlerini listeliyor.
 - Sistem Python 3.12.4 ile `--no-index` wheel üretildi ve ayrı venv'e
   `--no-index --no-deps` ile kuruldu. 128 paket dosyası kaynak/wheel/kurulum
@@ -460,7 +460,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   hata bulmadı. 64 HTTP kaydını veya committed r25 yeniden üretimini test eden
   otomatik guard bulunmaması düşük önem notudur. Tur 7 log, HTTP, wheel ve plugin
   kanıt SHA-256 listesi
-  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round7\SHA256SUMS.txt`.
+  `<local-tmp>\ansys-journal-studio\command-builder\20261221\round7\SHA256SUMS.txt`.
 - W00 ve W06–W17 `PARTIAL`; W01–W05 `PASS`; W18 yalnız uygulanmış paketleme
   sözleşmesi kapsamında `PASS`; W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`; W20
   `PARTIAL`. Kaynak kullanım hakları ve tam imza kapsamı açık. Push, PR, merge,
@@ -498,13 +498,13 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   W18 uygulanan paketleme sözleşmesinde `PASS`; W19 `BLOCKED`, gerçek ANSYS
   `NOT_RUN`. Kaynak hakları, genel imza kapsamı ve runtime kabulü açık. Log ve
   wheel/plugin/HTTP kanıt hash'leri
-  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round8\SHA256SUMS.txt`;
+  `<local-tmp>\ansys-journal-studio\command-builder\20261221\round8\SHA256SUMS.txt`;
   ikinci geçiş `reports/command-builder/W20/AUDIT-20261221-r23.md`.
 
 ## Güncel durum · 2026-12-21 Tur 9 — MAPDL dosya alanları ve browser kabulü
 
 - Tur 9 başlangıç HEAD'i `63266304cd2394304845cc028bde404240376bd3`;
-  depo kökü `D:\Projeler\ansys-journal-studio-app`, dal
+  depo kökü `<repo-root>`, dal
   `codex/ansys-command-builder-waves`, başlangıç çalışma ağacı temizdi.
   W04-C37 `29c2b0659b24eb8ed60f925ac339012b64f785e8`, W05-C38
   `628e239e4fd6ea3f55484a1c08db72fdff896e90`, W14-C39
@@ -538,7 +538,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   `NOT_RUN`; W20 `PARTIAL`. Tam ürün imza kapsamı ve kaynak dağıtım hakları
   açık. Luna'nın ikinci geçişi aynı ajan tarafından yapıldı; ayrı reviewer
   değildi. Log ve artifact hash manifesti
-  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261221\round9\SHA256SUMS.txt`;
+  `<local-tmp>\ansys-journal-studio\command-builder\20261221\round9\SHA256SUMS.txt`;
   ayrıntı `reports/command-builder/W20/AUDIT-20261221-r24.md`.
   Push, PR, merge, release, tag, cluster, SSH, lisans işlemi veya gerçek ANSYS
   çalıştırması yapılmadı.
@@ -584,7 +584,7 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   W14/W15/W17 ve W20 `PARTIAL`; W18 uygulanan paketleme sözleşmesinde `PASS`;
   W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`. Luna'nın ikinci geçişi aynı ajan
   tarafından yapıldı; bağımsız reviewer değildi. Log ve artifact SHA listesi
-  `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261222\round10\SHA256SUMS.txt`;
+  `<local-tmp>\ansys-journal-studio\command-builder\20261222\round10\SHA256SUMS.txt`;
   ayrıntı `reports/command-builder/W20/AUDIT-20261222-r25.md`. Push, PR,
   merge, release, tag, cluster, SSH, lisans veya ANSYS çalıştırması yapılmadı.
 
@@ -627,4 +627,4 @@ Başlangıç: paket oluşturuldu; kod/araştırma/test uygulanmadı. Luna her wa
   W18 paketleme kapsamında `PASS`; W19 `BLOCKED`; gerçek ANSYS `NOT_RUN`.
   Gerçek ANSYS, cluster, SSH, lisans, push, PR, merge, release veya tag yok.
   Ayrıntı `reports/command-builder/W20/AUDIT-20261222-r26.md`; log ve artifact
-  hash listesi `D:\Projeler\.tmp\ansys-journal-studio\command-builder\20261222\round11\SHA256SUMS.txt`.
+  hash listesi `<local-tmp>\ansys-journal-studio\command-builder\20261222\round11\SHA256SUMS.txt`.

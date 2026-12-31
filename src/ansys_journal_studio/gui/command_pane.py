@@ -5,10 +5,11 @@ from __future__ import annotations
 import wx
 
 from . import i18n
+from .command_summaries import command_doc_url, command_summary_text
 from .command_tree_actions import CommandTreeActions
 from .browser_views import (
-    browser_entries, documented_fields, is_command_ready, mode_matches, reference_form_labels,
-    reference_workflows, search_text, workflow_group_labels,
+    browser_entries, documented_fields, is_command_ready, matches_search, mode_matches,
+    reference_form_labels, reference_workflows, search_text, workflow_group_labels,
 )
 
 
@@ -27,6 +28,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self._saved_page = 0
         self._filter_timer = None
         self._context = (None, None)
+        self._fallback_release = None
         self._view = "workflow"
         self.view_choice = wx.Choice(self, choices=[i18n.text("view.workflow"),
                                                      i18n.text("view.tree"), "A–Z"])
@@ -95,8 +97,6 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         self._packs = list(packs)
         self._entries_cache.clear()
         self._search_index = {self._command_key(row): search_text(row) for row in self._commands}
-        if not self._expanded and not self._state_restored:
-            self._expanded.add(("group", "workflow", "unknown"))
         self._filter()
 
     def set_context(self, product=None, release=None):
@@ -138,9 +138,12 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
     def _update_count(self):
         shown = getattr(self, "_shown", 0)
         start = self._page * self.PAGE_SIZE + 1 if shown else 0
-        self.count.SetLabel(i18n.text("tree.count").format(
+        label = i18n.text("tree.count").format(
             shown=shown, start=start, end=start + shown - 1 if shown else 0,
-            total=getattr(self, "_total", 0)))
+            total=getattr(self, "_total", 0))
+        if getattr(self, "_fallback_release", None) and self._context[1]:
+            label += f" · Baseline catalog: {self._fallback_release} (requested {self._context[1]})"
+        self.count.SetLabel(label)
 
     def _schedule_filter(self, event):
         if self._filter_timer:
@@ -184,7 +187,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         if self._filter_timer:
             self._filter_timer.Stop()
             self._filter_timer = None
-        query = self.search.GetValue().casefold().strip()
+        query = self.search.GetValue().strip()
         selection = self._selection_key()
         if query and not self._searching:
             self._saved_selection = selection
@@ -199,13 +202,30 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
         if self._view not in self._entries_cache:
             self._entries_cache[self._view] = browser_entries(self._commands, self._view, self._packs)
         entries = self._entries_cache[self._view]
+        effective_release = release
+        self._fallback_release = None
+        if release:
+            has_exact = any(
+                (not product or row.get("product_id") == product)
+                and row.get("version_id") == release
+                for _groups, row in entries
+            )
+            if not has_exact:
+                baseline = "25.2"
+                if any(
+                    (not product or row.get("product_id") == product)
+                    and row.get("version_id") == baseline
+                    for _groups, row in entries
+                ):
+                    effective_release = baseline
+                    self._fallback_release = baseline
         ready_only = self.ready_only.GetValue()
         items = [(groups, row) for groups, row in entries
                  if (not product or row.get("product_id") == product)
-                 and (not release or row.get("version_id") == release)
+                 and (not effective_release or row.get("version_id") == effective_release)
                  and mode_matches(row.get("mode_scope"), self._mode)
                  and (not ready_only or is_command_ready(row))
-                 and (not query or query in self._search_index[self._command_key(row)])]
+                 and (not query or matches_search(query, self._search_index[self._command_key(row)]))]
         self._total = len(items)
         self._last_page = max(0, (len(items) - 1) // self.PAGE_SIZE)
         self._page = min(page, self._last_page)
@@ -232,7 +252,7 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
                 return self._nodes[key]
 
             if self._view == "workflow" and not query and not ready_only:
-                for flow in reference_workflows(self._packs, product, release, self._mode):
+                for flow in reference_workflows(self._packs, product, effective_release, self._mode):
                     parent = group(("group", "reference", flow["id"]),
                                    i18n.text(flow["label_key"]), root)
                     sources = {source["source_id"]: source for source in flow["sources"]}
@@ -260,15 +280,28 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
                 leaf = self.tree.AppendItem(parent, str(command.get("command_path", "")))
                 self.tree.SetItemData(leaf, command)
                 self._nodes.setdefault(self._command_key(command), leaf)
+            auto_expand_workflows = (
+                self._view == "workflow" and not self._expanded and not self._state_restored
+            )
             for key, item in self._nodes.items():
-                if key[0] == "group" and (query or key in self._expanded):
+                if key[0] == "group" and (
+                    query
+                    or key in self._expanded
+                    or (auto_expand_workflows and len(key) == 3 and key[1] == "workflow")
+                ):
                     self.tree.Expand(item)
             if selection in self._nodes:
                 self.tree.SelectItem(self._nodes[selection])
                 self.insert_button.Enable(bool(self.selected_command()))
                 self.edit_button.Enable(bool(self.selected_command()))
             else:
-                self.help.SetValue(i18n.text("command.select_hint"))
+                hint = i18n.text("command.select_hint")
+                if self._fallback_release and release:
+                    hint = (
+                        f"Baseline catalog: {self._fallback_release} "
+                        f"(requested {release})\n\n{hint}"
+                    )
+                self.help.SetValue(hint)
         finally:
             self.tree.Thaw()
             self.tree.Enable(True)
@@ -292,10 +325,14 @@ class CommandBrowserPane(CommandTreeActions, wx.Panel):
             ))
             return
         details = [str(command.get("command_path", "")),
+                   command_summary_text(command),
                    f"{i18n.text('command.category')}: {command.get('category') or command.get('legacy', {}).get('category', '')}",
                    f"{i18n.text('command.product_version')}: {command.get('product_id', '')} {command.get('version_id', '')}",
                    f"{i18n.text('command.mode')}: {command.get('mode_scope', 'unknown')}",
                    f"{i18n.text('command.verification')}: {command.get('verification_status', 'unknown')}"]
+        doc_url = command_doc_url(command)
+        if doc_url:
+            details.append(f"Docs: {doc_url}")
         if command.get("parameters"):
             details.append(f"{i18n.text('command.parameters')}: {', '.join(map(str, command['parameters']))}")
         forms = reference_form_labels(command)
