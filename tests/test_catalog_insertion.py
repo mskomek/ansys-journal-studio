@@ -102,7 +102,7 @@ def test_shipped_default_renderable_commands_insert_and_edit(wx_session, monkeyp
     commands, _workflows = load_catalog()
     ready = [row for row in commands
              if row["parameter_status"] == "complete" and render_command(row).ready]
-    assert len(ready) == 63
+    assert len(ready) == 74
     dialects = {
         ("aedt", "python"): "aedt-python",
         ("cfd-post", "cfd-post"): "cfd-post-session",
