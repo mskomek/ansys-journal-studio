@@ -21,16 +21,29 @@ def build_toolbar(frame):
               (('action.export', wx.ART_FILE_SAVE_AS, frame.diagnostics.export_report),
                ('action.cancel', wx.ART_CROSS_MARK, frame.cancel_lint)))
     frame._tool_items = []
+    frame._toolbar_buttons = []
+    button_attrs = {
+        "action.lint": "lint_button",
+        "action.new_template": "template_button",
+        "action.commands": "commands_button",
+    }
     for group in groups:
         if frame._tool_items:
             toolbar.AddSeparator()
         for key, art, handler in group:
             label = i18n.text(key)
-            if key == "action.lint":
-                frame.lint_button = wx.Button(toolbar, label=i18n.text("toolbar.lint"))
-                frame.lint_button.SetToolTip(label)
-                frame.lint_button.Bind(wx.EVT_BUTTON, lambda _event, callback=handler: callback())
-                toolbar.AddControl(frame.lint_button)
+            if key in button_attrs:
+                button_label = (
+                    i18n.text("toolbar.lint")
+                    if key == "action.lint"
+                    else i18n.toolbar_label(key)
+                )
+                button = wx.Button(toolbar, label=button_label)
+                button.SetToolTip(label)
+                button.Bind(wx.EVT_BUTTON, lambda _event, callback=handler: callback())
+                toolbar.AddControl(button)
+                setattr(frame, button_attrs[key], button)
+                frame._toolbar_buttons.append((button, key))
                 continue
             bitmap = wx.ArtProvider.GetBitmap(art, wx.ART_TOOLBAR, frame.FromDIP(wx.Size(16, 16)))
             tool = toolbar.AddTool(wx.ID_ANY, label, bitmap, shortHelp=label)

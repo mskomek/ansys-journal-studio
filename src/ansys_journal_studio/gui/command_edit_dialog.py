@@ -72,8 +72,8 @@ class CommandEditDialog(wx.Dialog):
         self.copy_button = wx.Button(self, label=i18n.text("edit.copy_preview"))
         self.draft = wx.Button(self, label=i18n.text("edit.draft"))
         self.insert = wx.Button(self, wx.ID_OK, label=i18n.text("button.insert"))
-        cancel = wx.Button(self, wx.ID_CANCEL)
-        for button in (self.reset_button, self.copy_button, self.draft, self.insert, cancel):
+        self.cancel_button = wx.Button(self, wx.ID_CANCEL, label=i18n.text("action.cancel_close"))
+        for button in (self.reset_button, self.copy_button, self.draft, self.insert, self.cancel_button):
             buttons.Add(button, 0, wx.ALL, 4)
         root.Add(buttons, 0, wx.ALIGN_RIGHT | wx.RIGHT, 8)
         self.SetSizer(root)

@@ -91,8 +91,14 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
                           .Caption(i18n.text("pane.diagnostics")).BestSize(self.FromDIP(wx.Size(700, 230))))
         self._aui.AddPane(self.details, aui.AuiPaneInfo().Right().Name("details")
                           .Caption(i18n.text("pane.details")).BestSize(self.FromDIP(wx.Size(320, 420))))
-        self._aui.AddPane(self.command_pane, aui.AuiPaneInfo().Left().Position(1).Name("commands")
-                          .Caption(i18n.text("pane.commands")).BestSize(self.FromDIP(wx.Size(360, 480))).Hide())
+        self._aui.AddPane(
+            self.command_pane,
+            aui.AuiPaneInfo().Left().Layer(1).Name("commands")
+            .Caption(i18n.text("pane.commands"))
+            .MinSize(self.FromDIP(wx.Size(300, 420)))
+            .BestSize(self.FromDIP(wx.Size(340, 520)))
+            .Hide(),
+        )
         self._aui.Update()
         self.CreateStatusBar(4)
         self.SetStatusWidths([-3, -2, -1, -2])
@@ -409,8 +415,13 @@ class AnsysFrame(FrameDocumentsMixin, FrameCommandsMixin, FramePreferencesMixin,
         dialog = TemplateGalleryDialog(self, templates)
         if dialog.ShowModal() == wx.ID_OK and dialog.selected_template():
             path, content = dialog.selected_template()
-            self.new_document(content, f"Untitled-{path.stem}.jou")
+            self.new_document(content, _template_document_name(path))
         dialog.Destroy()
+
+
+def _template_document_name(path: Path) -> str:
+    stem = Path(path).stem
+    return f"Untitled-{stem}" if Path(stem).suffix else f"Untitled-{stem}.jou"
 
 
 

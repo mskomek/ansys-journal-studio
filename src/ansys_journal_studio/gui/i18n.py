@@ -7,6 +7,21 @@ from importlib.resources import files
 
 _language = "en"
 _catalogs: dict[str, dict[str, str]] = {}
+_FALLBACK_KEYS = {
+    "button.cancel": "action.cancel_close",
+}
+_TOOLBAR_LABELS = {
+    "en": {
+        "action.lint": "Lint",
+        "action.new_template": "Templates",
+        "action.commands": "Commands",
+    },
+    "tr": {
+        "action.lint": "Lint",
+        "action.new_template": "Şablonlar",
+        "action.commands": "Komutlar",
+    },
+}
 
 
 def catalog(language: str) -> dict[str, str]:
@@ -28,4 +43,12 @@ def language() -> str:
 
 
 def text(key: str) -> str:
-    return catalog(_language).get(key, key)
+    entries = catalog(_language)
+    if key in entries:
+        return entries[key]
+    alias = _FALLBACK_KEYS.get(key)
+    return entries.get(alias, key) if alias else key
+
+
+def toolbar_label(key: str) -> str:
+    return _TOOLBAR_LABELS.get(_language, _TOOLBAR_LABELS["en"]).get(key, text(key))
