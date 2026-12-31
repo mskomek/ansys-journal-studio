@@ -93,10 +93,26 @@ def test_shipped_pack_migrates_offline():
     pack = load_pack("fluent", "25.2")
     assert len(pack["commands"]) == 4953
     assert all(row["parameter_status"] in ("unknown", "partial", "complete") for row in pack["commands"])
-    assert [row["command_path"] for row in pack["commands"] if row["parameter_status"] == "complete"] == [
-        "/solve/initialize/initialize-flow", "switch-to-solution-mode", "cd", "!cd", "?",
+    assert set(row["command_path"] for row in pack["commands"] if row["parameter_status"] == "complete") == {
+        "/define/boundary-conditions/zone-type",
+        "/define/models/energy",
+        "/define/models/viscous/kw-sst?",
+        "/exit",
+        "/file/confirm-overwrite?",
+        "/file/start-transcript",
+        "/file/write-case",
+        "/file/write-case-data",
+        "/file/write-mesh",
+        "/mesh/auto-mesh",
+        "/solve/initialize/initialize-flow",
+        "/solve/monitors/residual/plot?",
+        "/solve/monitors/residual/print?",
+        "switch-to-solution-mode",
+        "cd",
+        "!cd",
+        "?",
         "ti-menu-load-string",
-    ]
+    }
     assert sum(row["parameter_status"] == "partial" for row in pack["commands"]) == 8
 
 
